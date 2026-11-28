@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "farragut-little-black-bear-first-disc-golf-round",
+    title: "Try Your First Round of Disc Golf at Farragut",
+    description: "Start with a few holes on Farragut State Park’s Little Black Bear course, then save a Regular Whatever Bowl and Pitaya Paradise smoothie for a future Spokane Valley stop.",
+    category: "North Idaho",
+    date: "2026-11-28",
+    readMins: 4,
+    image: "/blog-img/farragut-state-park-entrance-tony-webster.jpg",
+    imageAlt: "An Idaho-shaped Farragut State Park welcome sign beside the highway, with forested hills behind it",
+    keywords: ["Farragut State Park disc golf", "Little Black Bear course", "beginner disc golf North Idaho", "Regular Whatever Bowl", "Pitaya Paradise smoothie"],
+    disclaimer: "Check Farragut’s park information and Everbowl Spokane Valley’s location page for updates before traveling.",
+    body: `
+      <p>Farragut State Park near Athol has a disc golf course for the people in your group who have never thrown at a basket. Idaho Parks and Recreation lists <a href="https://parksandrecreation.idaho.gov/state-park/farragut-state-park/">Little Black Bear</a> as its beginner and family course. In late November, a few holes can be enough for an afternoon outside. Give everyone a chance to try a tee shot and a putt, then decide whether you want to keep going.</p>
+      <h2>Find the right first tee</h2>
+      <p>Farragut has five 18-hole courses, so look for Little Black Bear by name when you arrive. The <a href="https://www.pdga.com/course-directory/course/farragut-state-park-little-black-bear">Professional Disc Golf Association course listing</a> shows the parking and first-tee locations and describes the course as short and wooded. The <a href="https://farragutopen.org/maps/">Farragut Open map page</a> has a separate Little Black Bear layout. Save the layout before you leave home so you can follow the right route from the parking area and see how the holes are arranged.</p>
+      <p>One disc per person is enough to get started. If you’re bringing children, write names or initials on the discs before leaving home so you know whose is whose when they land close together. Farragut lists discs for sale at its gift shop. If you’re counting on buying one there, confirm availability with the visitor center.</p>
+      <h2>Make the first few holes a practice round</h2>
+      <p>The <a href="https://www.pdga.com/introduction/">PDGA’s beginner guide</a> explains the basic sequence. Start at the tee and make each throw from where the disc stopped. The hole ends when your disc lands in the basket. If you want to keep score, count every throw from the tee through the putt. Walk to the next numbered tee before starting the next hole.</p>
+      <p>At the tee, find the basket and check that the area ahead is clear. On a wooded hole, pick a gap you can reach with a comfortable throw. Aim for a spot that gives you an easy next shot. Wait until everyone has thrown and the area ahead is clear before moving up together.</p>
+      <p>Once you’re near the basket, take a moment to see how far away you can stand and still make a comfortable putt. If kids are playing, let each one pick a spot close enough that the chains are within reach of an easy toss. On the next hole, you can try to finish in one fewer throw. Writing down scores is optional. A first visit is mostly a chance to learn the layout and see who wants to come back.</p>
+      <p>Pick a place to wrap up after you’ve looked at the map. If you finish early, step out of play and use the marked routes back toward the parking area. A short round leaves time for everyone to get a few good throws in without feeling committed to all 18 holes.</p>
+      <h2>Plan for the short November afternoon</h2>
+      <p>The park entrance is at 13550 E. Highway 54 near Athol. The park posts winter visitor center hours of 9 a.m. to 4 p.m. and general day-use hours of 7 a.m. to 10 p.m., subject to local changes. The <a href="https://parksandrecreation.idaho.gov/discounts-policies-info/">state park fee schedule</a> lists vehicle entry at $7 for Idaho residents and $14 for nonresidents at Farragut. Call the park at 208-262-4444 if you want to check course access or conditions before making the drive.</p>
+      <p>Start while you have plenty of daylight. Bring a layer you can move in and a small towel to dry a wet disc. If the tee areas are slick or the course is posted closed, save the round for another day. Check <a href="https://511.idaho.gov/">Idaho 511</a> for road conditions before you leave.</p>
+      <h2>Two menu picks for another day on East Sprague</h2>
+      <p>Save the <a href="/#your-way">Regular Whatever Bowl</a> if you like choosing your own base, fruit, and toppings. For a drink with a set flavor combination, the <a href="/#smoothies">Pitaya Paradise smoothie</a> blends pitaya, Coco Love, strawberry, pineapple, and coconut milk. As of November 28, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Check for an opening update before adding an Everbowl stop to a future outing.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Farragut_State_Park_Welcome_Sign,_Idaho_(40479710922).jpg">Farragut State Park Welcome Sign, Idaho</a> (2016) by Tony Webster via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized for the web.</small></p>
+    `
+  },
+  {
     slug: "fort-walla-walla-museum-thirty-three-mule-team",
     title: "Meet the 33-Mule Team at Fort Walla Walla Museum",
     description: "Spend a late-November afternoon with a century-old wheat combine and its life-size mule team, then save two Everbowl picks for a future Spokane Valley stop.",
