@@ -4795,4 +4795,52 @@ export const POSTS = [
       <p>Cyber Monday is an easy day to let slide into no real meals and too much coffee, precisely because it doesn't feel like a big production the way Black Friday does. Give yourself the same two or three deliberate meal stops you'd plan for any busy day, screen or no screen. Everbowl Spokane's Sprague Ave shop is <a href="/#location">opening soon</a>; check the location page for updates, or see the full <a href="/#menu">menu</a> for what's coming the next time deal-hunting from the couch turns into an all-day event.</p>
     `,
   },
+  {
+    slug: "post-thanksgiving-sunday-reset-spokane-valley",
+    title: "The Sunday Reset: Getting Back on Track After a Big Spokane Valley Holiday Weekend",
+    description:
+      "Thanksgiving, Black Friday, and Cyber Monday deals have left your schedule in pieces. A simple, no-guilt Sunday reset before the week ahead in Spokane Valley.",
+    category: "Health",
+    date: "2026-11-29",
+    readMins: 5,
+    image: "/new/assets/brand/glow-up.webp",
+    imageAlt: "Everbowl's Glow Up smoothie, blended with mango, pineapple, and apple juice",
+    keywords: [
+      "sunday reset spokane valley",
+      "after thanksgiving routine",
+      "post holiday weekend nutrition",
+      "everbowl spokane",
+      "healthy reset smoothie",
+    ],
+    body: `
+      <p>By the time Sunday rolls around after Thanksgiving, most households in Spokane Valley have run through about four different schedules in five days. There was the Thursday feast, the Friday mall run or the quiet decision to skip it, a Saturday that may or may not have involved a Christmas tree, and a Monday-adjacent stretch of online shopping that blurred into Sunday without anyone noticing. None of that is a problem on its own. The problem shows up when Monday morning arrives and nobody's eaten a real vegetable since the green bean casserole.</p>
+
+      <h2>Why the week after Thanksgiving is its own category</h2>
+      <p>A single big meal is easy to bounce back from. A five-day stretch of grazing — leftover stuffing at 10am, a handful of chocolate from a gift basket at 2pm, whatever was fastest between errands — is a different animal, because there's no clear "event" to recover from. It's a slow drift, not a spike, and slow drifts are harder to notice until you're tired, a little foggy, and oddly not hungry at normal mealtimes even though you haven't eaten well.</p>
+      <ul>
+        <li><strong>Leftovers lose their shape as meals.</strong> A plate of turkey and pie at 3pm isn't really lunch or dessert — it's both, and it crowds out whatever would have been an actual balanced meal.</li>
+        <li><strong>Shopping days eat into real ones.</strong> Between Black Friday and Cyber Monday, a lot of normal eating rhythm gets replaced by whatever's in arm's reach.</li>
+        <li><strong>Short days make it worse.</strong> The sun's down by late afternoon in Spokane Valley this time of year, which saps the motivation to cook something real instead of reheating more pie.</li>
+      </ul>
+
+      <h2>A Sunday reset doesn't mean starting over</h2>
+      <p>You don't need a detox, a cleanse, or a dramatic "back on track Monday" declaration. You need one normal day with real meals at normal times, so your body isn't walking into the work week still running on holiday leftovers and parking-lot snacks.</p>
+      <ol>
+        <li><strong>Eat something with protein before noon.</strong> Eggs, a protein smoothie, whatever's fastest — the point is starting the day on food instead of coffee and a cookie someone left on the counter.</li>
+        <li><strong>Put something green or colorful back on the plate.</strong> After days of beige comfort food, your next few meals don't need to be austere, just a little more fruit and vegetables than you've had since Wednesday.</li>
+        <li><strong>Drink water like it's a normal day.</strong> Travel, shopping, and standing around a kitchen all quietly cut into how much you actually drink.</li>
+      </ol>
+
+      <blockquote>You're not undoing Thanksgiving dinner. You're just giving your body one ordinary day of real food before Monday asks something of you again.</blockquote>
+
+      <h2>Where Everbowl fits into the reset</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of day — real fruit, a cold blend, and nothing that requires turning on the oven after a week of using it nonstop. The <a href="/#menu">Berry Boost</a> bowl layers açaí, strawberry, blueberry, and goji berry over chia pudding, which is a straightforward way to get color and fiber back into a meal without any effort of your own. If you'd rather sip something on the way to tackle the last of the holiday errands, a <a href="/#smoothies">Glow Up</a> smoothie — mango, pineapple, and apple juice — is fast, cold, and doesn't ask you to sit down anywhere.</p>
+
+      <h2>Let Giving Tuesday be the actual turning point</h2>
+      <p>If Sunday still feels like holiday leftovers, that's fine — Giving Tuesday lands this week, and it's a reasonable mental marker for "the shopping stretch is over, normal life resumes." Use it as your line in the sand. You don't need to hit it perfectly; you just need Monday's meals to look more like a Tuesday in October than a Thursday in November.</p>
+
+      <h2>The bottom line</h2>
+      <p>The week after Thanksgiving doesn't need a strict plan, just one deliberate day of real meals before the calendar goes back to normal. Order ahead for pickup through <a href="/#order">online ordering</a>, or stop in and build something with actual fruit on it. Everbowl Spokane Valley's Sprague Ave shop is <a href="/#location">opening soon</a> — check the location page for updates before your next stop. (General wellness information, not medical or dietary advice.)</p>
+    `,
+  },
 ];
