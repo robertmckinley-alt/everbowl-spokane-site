@@ -4843,4 +4843,52 @@ export const POSTS = [
       <p>The week after Thanksgiving doesn't need a strict plan, just one deliberate day of real meals before the calendar goes back to normal. Order ahead for pickup through <a href="/#order">online ordering</a>, or stop in and build something with actual fruit on it. Everbowl Spokane Valley's Sprague Ave shop is <a href="/#location">opening soon</a> — check the location page for updates before your next stop. (General wellness information, not medical or dietary advice.)</p>
     `,
   },
+  {
+    slug: "spokane-coeur-dalene-holiday-lights-road-trip",
+    title: "Holiday Lights Road Trip: Fueling a Spokane-to-Coeur d'Alene Night Out",
+    description:
+      "December means holiday lights season in the Inland Northwest — from downtown Spokane to the Journey to the North Pole cruise in Coeur d'Alene. Here's how to fuel the drive.",
+    category: "Local Events",
+    date: "2026-11-29",
+    readMins: 5,
+    image: "/new/assets/brand/evergreen.webp",
+    imageAlt: "Everbowl's Evergreen smoothie, blended with spinach, pineapple, and banana",
+    keywords: [
+      "spokane holiday lights",
+      "coeur d'alene christmas lights",
+      "journey to the north pole cruise",
+      "riverfront park holiday lights",
+      "spokane valley holiday road trip",
+    ],
+    body: `
+      <p>Once Thanksgiving leftovers run out, the Inland Northwest quietly flips a switch — literally. Downtown Spokane's holiday lighting season kicks off in late November, Riverfront Park's Numerica Skate Ribbon gets strung with lights for the season, and down I-90 in Coeur d'Alene, the lake cruises and resort light shows start running nightly. If your family is planning one of those evenings out, the trick isn't the lights — it's getting everyone fed, warm, and not hangry before you're thirty minutes from home in the dark.</p>
+
+      <h2>What's actually running this December</h2>
+      <p>A few Inland Northwest staples are worth building a night around:</p>
+      <ul>
+        <li><strong>Downtown Spokane's lighting season.</strong> The holiday lights go up around Riverfront Park and the surrounding downtown blocks, with the Skate Ribbon as a lit-up centerpiece if you want to combine lights-looking with actual skating.</li>
+        <li><strong>Coeur d'Alene's Journey to the North Pole.</strong> Lake Coeur d'Alene Cruises typically runs this lake cruise nightly from the day after Thanksgiving through New Year's Day, taking passengers across the water to see past seasons' displays of well over a million lights strung along the shoreline.</li>
+        <li><strong>The Coeur d'Alene Resort's holiday light show.</strong> The Resort's own shoreline display has been recognized by national travel outlets as one of the better holiday light shows in the country, and it's an easy pair with the cruise or a walk along the boardwalk.</li>
+      </ul>
+      <p>Schedules, departure times, and ticket prices shift from year to year, so check Lake Coeur d'Alene Cruises' and the City of Spokane's own event pages before you go, rather than planning around last season's details.</p>
+
+      <h2>Spokane Valley sits right in the middle</h2>
+      <p>If you're coming from Spokane Valley, you're already closer to Coeur d'Alene than most of Spokane proper is — it's a straight shot down I-90, usually 30 to 40 minutes depending on where you start. That makes a lights night genuinely doable on a weeknight, not just a weekend production, and it's a good excuse to build dinner around the drive instead of squeezing it in beforehand while everyone's still getting coats on.</p>
+
+      <blockquote>A lights tour is mostly standing around outside in the cold, on and off, for a couple of hours. Fuel for that looks different than fuel for a hike or a workout — you want something warm or filling that won't leave anyone running out of steam by the second light display.</blockquote>
+
+      <h2>How to fuel the evening without overthinking it</h2>
+      <ol>
+        <li><strong>Eat something warm before you leave, not just a snack.</strong> A bowl of <a href="/#menu">Hot Oats</a> with banana and cinnamon gives you real carbohydrate and staying power before a few cold hours outside — much steadier than the candy-cane cocoa everyone grabs halfway through the night.</li>
+        <li><strong>Pack something portable for the car.</strong> An <a href="/#smoothies">Evergreen smoothie</a> — spinach, pineapple, and banana blended thick — travels well in a cup holder and sneaks a serving of greens into a day that's otherwise all cookies and candy canes. It's an easy way to balance out a holiday-heavy week without anyone noticing.</li>
+        <li><strong>Don't skip water because it's cold outside.</strong> Dry winter air and standing around outside both pull more moisture out of you than people expect; dehydration doesn't feel like summer heat, it feels like a headache and low energy by the second stop on your tour.</li>
+      </ol>
+
+      <h2>Make it a Spokane Valley stop, not just a pass-through</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop on the way out to Coeur d'Alene or on the way back through town. Order ahead through <a href="/#order">online ordering</a> so the Hot Oats and smoothies are ready right as you're loading everyone into the car, or swing by after the lights for something cold and bright to close out the night. Check the <a href="/#location">location page</a> for current hours before you build your route around it.</p>
+
+      <h2>The bottom line</h2>
+      <p>Holiday lights season in the Inland Northwest is genuinely worth the drive, whether you stay in downtown Spokane or head down to Coeur d'Alene for the cruise. Treat it like any other cold-weather outing: eat something real before you leave, bring something for the drive, and don't let "it's just lights" talk you out of planning food the way you would for a hike. Everyone enjoys the display more when nobody's running on an empty tank by the second stop.</p>
+    `,
+  },
 ];
