@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "art-salvage-spokane-reuse-gift-wrapping-station",
+    title: "Wrap Holiday Gifts With Reused Materials at Art Salvage",
+    description: "Bring a gift to Art Salvage’s free Spokane wrapping station, try a few ways to reuse paper and ribbon, and save two Everbowl picks for another day.",
+    category: "Spokane Area",
+    date: "2026-11-29",
+    readMins: 4,
+    image: "/new/assets/brand/acai-seed-bracelet.webp",
+    imageAlt: "Everbowl’s natural-colored Acai Seed Bracelet arranged in a circle",
+    keywords: ["Art Salvage Spokane", "Spokane holiday gift wrapping", "creative reuse gift wrap", "Classic Avocado Toast", "Ice Blended Matcha"],
+    disclaimer: "Check Art Salvage’s event calendar and Everbowl Spokane Valley’s location page for updates before traveling.",
+    body: `
+      <p>Pick one gift you’re giving this year and bring it to <a href="https://www.artsalvagespokane.com/giftwrappingstation">Art Salvage’s Gift Wrapping Station</a> in Spokane. At the free, do-it-yourself station, you supply the gift and Art Salvage supplies reused paper, ribbons, and ideas for finishing the package. Donations are welcome. It’s an easy way to try a different kind of holiday wrapping before you tackle the rest of your list.</p>
+      <h2>Go during the wrapping station’s open hours</h2>
+      <p>Art Salvage is at 610 E. North Foothills Drive. Its <a href="https://www.artsalvagespokane.com/events">event calendar</a> lists the station from November 28 through December 19, 2026. The posted hours are 10 a.m. to 5 p.m. on Tuesdays, Wednesdays, and Saturdays and 10 a.m. to 7 p.m. on Thursdays and Fridays. For a visit this coming week, look for the December 1–5 listing. The calendar also lists wrapping dates for the following two weeks.</p>
+      <p>If you’re making this a family outing, take one small gift per person on the first visit. A paperback or a small box gives younger helpers a flat surface to fold against. If the gift is for someone coming along, put it in a plain box at home first. Then you can pick paper and write a tag together without giving away what’s inside.</p>
+      <p>The <a href="https://www.artsalvagespokane.com/creative-reuse-center">Creative Reuse Center</a> is open to the public at the same address. If you’re new to the space, give yourself a little time to see how it’s set up before spreading out your supplies. Keep the project small enough to carry away in the bag you brought.</p>
+      <h2>Work with the paper you find</h2>
+      <p>Before cutting anything, turn the gift sideways on the sheet to see where the edges meet. One orientation may leave room to fold both ends. If nothing fits, try a bag with a tag made from the scrap you like best. The <a href="https://www.artsalvagespokane.com/events/2026/11/28/gift-wrapping-station">organizer’s listing</a> mentions examples for making gift bags and stamped paper. Use those ideas as a starting point when you see what’s on the table.</p>
+      <p>Make the tag while the recipient’s name is fresh in your mind. With patterned paper, an unprinted scrap can make the writing easier to read. Use a strip of contrasting paper or a short piece of ribbon if the package needs one more detail. For a bracelet or another small item, start with a little box or envelope and tie the tag around that, where it’s easier to find.</p>
+      <p>If an otherwise useful sheet has a crease, try lining it up with an edge of the box. If it has a torn corner, see whether that corner can fold underneath. Wrapping a second gift? Save the offcut until you’ve checked whether it fits the smaller package.</p>
+      <h2>Bring one idea home</h2>
+      <p>Whenever a paper or ribbon combination works well, take a quick photo before the package goes into your bag. Later, look for a similar piece in your own stack of saved paper. The detail you bring home could be as simple as turning a paper bag inside out for a plain surface or keeping a strip of leftover paper for the next tag.</p>
+      <p>For a gift that has to travel in a backpack or get tucked into a larger box, try a flat tag and a simple ribbon tie. Save the bigger bow for a gift you’re handing straight to someone. Thinking about how you’ll deliver it makes it easier to choose a finish from whatever materials are available.</p>
+      <h2>Two menu picks for a future Spokane Valley stop</h2>
+      <p>For something savory on another day, save the <a href="/#toast">Classic Avocado Toast</a>. It comes with avocado spread, everything seasoning, chili flakes, and honey. The <a href="/#sips">Ice Blended Matcha</a> is a separate pick for when you’re in the mood for a blended drink. If you’re browsing small gift ideas, the store’s <a href="/#more-everbowl">merchandise preview</a> shows the Acai Seed Bracelet pictured here.</p>
+      <p>As of November 29, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Check the location page for an opening update before planning a visit, and use Art Salvage’s calendar to pick the day you’ll wrap.</p>
+    `
+  },
+  {
     slug: "farragut-little-black-bear-first-disc-golf-round",
     title: "Try Your First Round of Disc Golf at Farragut",
     description: "Start with a few holes on Farragut State Park’s Little Black Bear course, then save a Regular Whatever Bowl and Pitaya Paradise smoothie for a future Spokane Valley stop.",
