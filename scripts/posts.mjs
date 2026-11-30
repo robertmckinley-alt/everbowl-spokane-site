@@ -4891,4 +4891,54 @@ export const POSTS = [
       <p>Holiday lights season in the Inland Northwest is genuinely worth the drive, whether you stay in downtown Spokane or head down to Coeur d'Alene for the cruise. Treat it like any other cold-weather outing: eat something real before you leave, bring something for the drive, and don't let "it's just lights" talk you out of planning food the way you would for a hike. Everyone enjoys the display more when nobody's running on an empty tank by the second stop.</p>
     `,
   },
+  {
+    slug: "giving-tuesday-spokane-valley-volunteer-fuel",
+    title: "Giving Tuesday in Spokane Valley: Fueling a Day of Volunteering and Giving Back",
+    description:
+      "Giving Tuesday follows the Black Friday and Cyber Monday rush with a day built around volunteering and donating instead of shopping. Here's how to fuel it right in Spokane Valley.",
+    category: "Local Events",
+    date: "2026-11-30",
+    readMins: 5,
+    image: "/new/assets/brand/nutty-butty.webp",
+    imageAlt: "Everbowl's Nutty Butty bowl with peanut butter, banana, and granola",
+    keywords: [
+      "giving tuesday spokane valley",
+      "giving tuesday volunteer fuel",
+      "second harvest inland northwest",
+      "spokane valley community giving",
+      "everbowl spokane",
+    ],
+    body: `
+      <p>After a weekend of Black Friday lines and a Monday spent clicking "add to cart," Giving Tuesday is the Inland Northwest's annual reset button. It lands the Tuesday after Thanksgiving every year, and instead of a deal, it points people toward something that doesn't show up on a receipt: an afternoon spent sorting donations at a food bank, a shift at a toy drive, or simply writing a check to a cause that matters to your family. It's a good tradition. It's also, in practice, a surprisingly physical and logistically busy day — and that's exactly where it gets overlooked as something that needs real fuel.</p>
+
+      <h2>Giving Tuesday isn't a passive day</h2>
+      <p>It's easy to picture "giving back" as something that happens while sitting at a kitchen table with a laptop. For a lot of Spokane Valley families and coworkers, it looks more like standing for three hours at a Second Harvest Inland Northwest sorting shift, hauling boxes of canned goods at a church collection drive, or running a toy or coat drive table at a school or workplace. Add in errands squeezed around all of it — dropping off donations, picking up kids, prepping dinner — and Giving Tuesday can end up being one of the busier days of the week, not a quiet one.</p>
+      <ul>
+        <li><strong>Volunteer shifts are real labor.</strong> Standing, lifting, and repetitive sorting for a few hours burns more energy than people expect, especially if it follows a weekend of grazing on leftovers.</li>
+        <li><strong>It often gets squeezed into an already full day.</strong> Giving Tuesday doesn't replace work or school — it gets stacked on top, which means meals are more likely to get skipped or rushed.</li>
+        <li><strong>Cold weather adds to the load.</strong> Loading donation boxes into a car in late-November Spokane Valley cold takes more out of you than the same task would in summer.</li>
+      </ul>
+
+      <h2>A simple way to fuel a giving-back day</h2>
+      <p>You don't need a special plan for Giving Tuesday — you need the same thing you'd want before any physically active, oddly-scheduled day: something with real substance before you start, and something easy to grab if the day runs long.</p>
+      <ol>
+        <li><strong>Eat something with protein and fiber before a sorting shift.</strong> A <a href="/#menu">Nutty Butty</a> bowl — peanut butter, banana, and granola layered over the açaí base — gives you steady energy for a few hours of standing and lifting, without the sugar crash a pastry or a quick bagel can leave you with halfway through.</li>
+        <li><strong>Keep something warm in your plans if you're outside for a collection drive.</strong> A <a href="/#sips">Cacao Ice Blended Coffee</a> is a reasonable mid-shift pick-me-up that still has some real cacao and protein behind it, instead of just caffeine and sugar.</li>
+        <li><strong>Don't skip the meal that comes after.</strong> A volunteer shift that runs through lunch or dinner is easy to shrug off as "I'll eat later." Treat it like you would after a workout — your body did real work and deserves a real meal, not just whatever's left in the pantry at 8pm.</li>
+      </ol>
+
+      <blockquote>Giving Tuesday asks something of your time and your effort, the same way a workout or a long shift does. It deserves the same basic respect of showing up fed, not just showing up willing.</blockquote>
+
+      <h2>Make Everbowl part of the plan, not an afterthought</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits close to a lot of the Sprague-corridor routes volunteers already use to reach donation drop-offs, school collection tables, and church-run drives. If your shift starts early, <a href="/#order">order ahead online</a> so a bowl or smoothie is ready the moment you're out the door, rather than hoping the break room has something decent. If you're coordinating a group — a workplace team doing a group volunteer shift, a youth group running a drive — consider building in a stop on both ends: fuel up before, and regroup with something cold and real afterward as a small, well-earned thank-you for the work.</p>
+
+      <h2>Giving Tuesday is a good excuse, not an obligation</h2>
+      <p>Not every household has a volunteer shift lined up, and that's fine — Giving Tuesday works just as well as a quieter day of writing a donation, picking a local cause, or simply being a little more generous with time toward a neighbor. Whatever shape it takes for your family, the same logic applies: a day built around giving something of yourself is still a day, and it still runs better on real food than on whatever's closest when you finally sit down.</p>
+
+      <h2>The bottom line</h2>
+      <p>Giving Tuesday is one of the better traditions to come out of the post-Thanksgiving rush, precisely because it isn't about buying anything. Treat the volunteering, donating, and running around that comes with it as the real work it is — eat something with substance beforehand, keep something easy on hand if the day runs long, and don't skip the meal afterward. Stop by Everbowl Spokane Valley before or after your shift, or <a href="/#order">order online</a> so it's one less thing to plan on an already full day.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];
