@@ -4941,4 +4941,55 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+  {
+    slug: "cut-your-own-christmas-tree-spokane-cda-fuel",
+    title: "Cutting Your Own Christmas Tree Near Spokane and Coeur d'Alene: A Fueling Guide",
+    description:
+      "National Forest Christmas tree permits turn into a half-day family hike through snow with a saw. Here's how to fuel the search, the cutting, and the drive home.",
+    category: "Spokane & Movement",
+    date: "2026-11-30",
+    readMins: 5,
+    image: "/blog-img/duo-oats-whatever-bowl--pb-cacao-dream.jpg",
+    imageAlt: "A Hot Oats Whatever Bowl and a PB Cacao Dream smoothie from Everbowl, ready before a cold morning outside",
+    keywords: [
+      "cut your own christmas tree spokane",
+      "christmas tree permit colville national forest",
+      "idaho panhandle national forest christmas tree",
+      "spokane coeur d'alene holiday tradition",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every December, a specific kind of Inland Northwest family tradition kicks off: loading into the car with a saw, a tarp, and a permit tucked in the cupholder, and heading out into the Colville National Forest or the Idaho Panhandle National Forests to cut down your own Christmas tree. It's one of the better reasons to get outside this time of year — but it's also a longer, colder, more physical outing than most people plan for. Between the drive, the search for "the one," the actual cutting, and hauling a tree back through snow, a tree-cutting trip is closer to a winter hike than an errand. It deserves the same fueling plan.</p>
+
+      <h2>It's a bigger outing than it looks on paper</h2>
+      <p>On the surface, cutting your own tree sounds like a quick stop. In practice, most families spend an hour or more walking through snow-covered forest, comparing trees, backtracking when the "perfect one" turns out to be lopsided from the other side, and then sawing through a trunk at ground level in the cold — which is harder work than it sounds. Add in dragging or carrying the tree back to the car, often uphill, and you've put in a real morning of physical effort before anyone's even started decorating.</p>
+      <ul>
+        <li><strong>Cold burns more energy than you'd expect.</strong> Your body works harder to stay warm, which means you're running through fuel faster than a similar walk on a mild day.</li>
+        <li><strong>Snow travel is a workout on its own.</strong> Walking through a few inches of snow, even on flat ground, takes noticeably more effort than walking on a cleared trail.</li>
+        <li><strong>The search takes longer than the cutting.</strong> Most of the trip is spent on foot comparing trees, not standing still, so it adds up to more activity than people expect going in.</li>
+      </ul>
+
+      <h2>Before you go: check the permit rules, not just the weather</h2>
+      <p>Both the Colville National Forest and the Idaho Panhandle National Forests typically sell Christmas tree cutting permits each winter, usually through a local ranger district office or online. The exact cost, cutting areas, tree-height limits, and how far you need to be from roads and trails can change from year to year, so check the current season's rules on the relevant national forest's website or by calling the ranger district before you head out. It's also worth checking a mountain pass or road-conditions report the morning of your trip — forest roads this time of year can be snow-packed or require chains well before you reach cleared highway.</p>
+
+      <h2>Fuel the search, not just the drive</h2>
+      <p>A lot of families treat tree-cutting day like a sightseeing trip and skip a real breakfast because "we'll just be driving." Then they're an hour into post-holing through snow with a bow saw before anyone realizes nobody's eaten since the car.</p>
+      <ol>
+        <li><strong>Eat something warm and substantial before you leave.</strong> A <a href="/#menu">Hot Oats</a> bowl is built for exactly this kind of cold-weather morning — oats hold their energy longer than a pastry or a quick bowl of cereal, which matters when "quick stop" turns into ninety minutes in the snow.</li>
+        <li><strong>Bring something that travels for the ride home.</strong> A <a href="/#smoothies">PB Cacao Dream</a> smoothie is a good reward for the drive back — cacao and peanut butter give it some staying power, and it's a nice contrast to standing around in the cold for an hour.</li>
+        <li><strong>Pack water, even in winter.</strong> It's easy to forget to hydrate when you're not sweating, but cold, dry air and physical effort still pull fluid from your body. Bring a bottle for everyone, kids included.</li>
+      </ol>
+
+      <blockquote>A tree-cutting trip is a winter hike wearing a holiday costume. Treat the fueling the same way you would any other cold, active morning outside.</blockquote>
+
+      <h2>Make Everbowl the bookend, not an afterthought</h2>
+      <p>Everbowl Spokane's Sprague Ave shop, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop if your route runs through the valley on the way out toward the Colville National Forest's southern districts or back from the Idaho Panhandle side near Coeur d'Alene. <a href="/#order">Order ahead online</a> so a Hot Oats bowl is ready right as you're loading the saw and tarp into the car, or plan a stop on the way home once the tree's strapped to the roof and everyone's ready for something real. The Sprague Ave location is <a href="/#location">opening soon</a> — check the location page for the latest update before you build a stop into your route.</p>
+
+      <h2>Keep the trip simple</h2>
+      <p>You don't need special gear beyond what the permit requires — a saw, something to haul the tree, and warm layers. Bring snacks for the car, but don't let snacks replace an actual breakfast before you go. A cold, physical morning in the snow is more fun, and less miserable, when nobody in your group is running on an empty stomach by the time you've found the tree.</p>
+
+      <h2>The bottom line</h2>
+      <p>Cutting your own Christmas tree near Spokane or Coeur d'Alene is a genuinely good Inland Northwest tradition — just plan for it like the cold, active outing it actually is, not a quick errand. Check your permit and current forest rules first, eat something warm and real before you leave, and bring something worth coming home to. Swing by Everbowl Spokane Valley before or after your trip, or see the full <a href="/#menu">menu</a> for what's waiting once the tree's finally in the stand.</p>
+    `,
+  },
 ];
