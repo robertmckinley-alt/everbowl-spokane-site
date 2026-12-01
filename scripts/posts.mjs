@@ -4992,4 +4992,52 @@ export const POSTS = [
       <p>Cutting your own Christmas tree near Spokane or Coeur d'Alene is a genuinely good Inland Northwest tradition — just plan for it like the cold, active outing it actually is, not a quick errand. Check your permit and current forest rules first, eat something warm and real before you leave, and bring something worth coming home to. Swing by Everbowl Spokane Valley before or after your trip, or see the full <a href="/#menu">menu</a> for what's waiting once the tree's finally in the stand.</p>
     `,
   },
+
+  {
+    slug: "winter-solstice-shortest-day-fuel-spokane-valley",
+    title: "Shortest Day of the Year: Fueling Around the Winter Solstice in Spokane Valley",
+    description:
+      "The winter solstice is the literal darkest point of the year in Spokane Valley — here's how to eat for steady energy on the shortest-daylight day, and treat it as a turning point.",
+    category: "Health",
+    date: "2026-12-01",
+    readMins: 5,
+    image: "/new/assets/brand/oats-whatever-bowl.webp",
+    imageAlt: "Hot Oats Whatever Bowl from Everbowl, a warm breakfast built for the shortest, darkest day of the year",
+    keywords: [
+      "winter solstice spokane",
+      "shortest day of the year fuel",
+      "december darkness energy spokane valley",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Sometime around December 21st, Spokane Valley hits the literal darkest point of its year — the winter solstice, the day with the least daylight of any on the calendar. By then, sunrise is creeping toward 7:45am and sunset is sliding in well before 4:30pm, which leaves a workday that starts and ends in the dark on both ends. It's easy to treat that stretch as the low point of the season, something to just survive until the days start getting longer again. It's worth flipping that framing: the solstice isn't the bottom of a hole, it's the turning point. From the 22nd on, every single day adds a little more light back. That's a good day to treat your own routine the same way — as a reset, not a retreat.</p>
+
+      <h2>Why the dark hits harder here than the calendar suggests</h2>
+      <p>The Inland Northwest doesn't just lose daylight hours in December — it loses light quality, too. Low valley cloud and inversion fog are common this time of year, so even the daylight that is available often arrives gray and flat rather than bright. Add a commute that starts before sunrise and ends after sunset for most of the month, and it's no surprise that energy, motivation, and mood all tend to dip around the solstice. None of that is a character flaw — it's a predictable response to less light, and it's worth planning around rather than fighting through on willpower alone.</p>
+      <ul>
+        <li><strong>Eat on a schedule, even in the dark.</strong> When there's no bright morning to cue "start the day," it's easy to let breakfast slide later and later. A consistent eating schedule helps anchor energy even when the sky isn't offering any cues of its own.</li>
+        <li><strong>Don't let short days become skipped meals.</strong> A rushed, dark morning commute is exactly when people grab just coffee and call it breakfast — which tends to backfire by mid-morning.</li>
+        <li><strong>Get outside in whatever daylight exists.</strong> Even a short midday walk around Mirabeau Point Park or along the Appleway Trail during the brightest hour of the day is worth more than it sounds like on paper.</li>
+      </ul>
+
+      <h2>Eating for steady energy on the year's shortest window</h2>
+      <p>On a day with barely eight and a half hours between sunrise and sunset, the goal isn't a quick sugar-and-caffeine spike — it's steady fuel that doesn't crash by 2pm, when the light is already starting to fade again. That means leaning on breakfasts and lunches with real protein and fiber instead of fast carbs alone, so energy holds through the parts of the day when the sky offers the least help.</p>
+
+      <blockquote>The solstice isn't the day to white-knuckle through. It's the day daylight starts working in your favor again — eat like you're planning to notice the difference.</blockquote>
+
+      <h2>Where Everbowl fits into the darkest morning of the year</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of morning. A <a href="/#menu">Hot Oats</a> bowl is warm, real, and holds its energy far longer than a pastry grabbed on the way out the door into the dark — a genuinely useful thing on a morning when the sun isn't up to help you wake up. If the short daylight hours have you reaching for a second or third cup of plain coffee by early afternoon, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you caffeine and real cacao in one cold, easy order instead of another empty refill. <a href="/#order">Order ahead online</a> so it's ready before you head out into the dark commute, and check the <a href="/#location">location page</a> for current hours this time of year.</p>
+
+      <ol>
+        <li><strong>Before sunrise:</strong> eat something warm and real — oats, protein, fruit — rather than coffee alone.</li>
+        <li><strong>Midday:</strong> step outside during the brightest hour you've got, even for ten minutes.</li>
+        <li><strong>After sunset:</strong> keep dinner normal-sized; the dark evening doesn't need to turn into grazing on snacks because the day already feels "over."</li>
+      </ol>
+
+      <h2>The turning point mindset</h2>
+      <p>However you spend December 21st in Spokane Valley, it's worth remembering it's not a day to simply endure — it's the hinge the whole winter swings on. Every day after it adds light back, a little at a time, through the rest of ski season and into spring. Treat today's eating the same way: a steady, real breakfast and a genuine lunch instead of just running on caffeine until dark. Stop by Everbowl Spokane Valley on your way through the dark morning, or see the full <a href="/#menu">menu</a> for what's ready to help you get through the shortest day of the year.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor if you have ongoing concerns about low energy or mood during the darker months.</em></p>
+    `,
+  },
 ];
