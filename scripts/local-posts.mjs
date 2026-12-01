@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "fort-sherman-chapel-candlelight-christmas",
+    title: "A December Evening at Coeur d’Alene’s Fort Sherman Chapel",
+    description: "Plan a visit to a free December candlelight service at historic Fort Sherman Chapel, then save two Everbowl picks for a future Spokane Valley stop.",
+    category: "North Idaho",
+    date: "2026-12-01",
+    readMins: 4,
+    image: "/blog-img/fort-sherman-chapel-carol-highsmith.jpg",
+    imageAlt: "Fort Sherman Chapel’s red wooden exterior with white-trimmed arched windows in Coeur d’Alene",
+    keywords: ["Fort Sherman Chapel", "Candlelight Christmas Coeur d’Alene", "December in North Idaho", "Bruschetta Avocado Toast", "Blue Lagoon bowl"],
+    disclaimer: "Check the Museum of North Idaho’s event listing and Everbowl Spokane Valley’s location page before traveling.",
+    body: `
+      <p>There’s a small red chapel near North Idaho College that once served as a school, a library, and a meeting hall. In December you can see it during <a href="https://museumni.org/event/candlelight-christmas/2026-12-02/">Candlelight Christmas at the Chapel</a>, a series of Advent services listed by the Museum of North Idaho. The first is Wednesday, December 2, 2026, at Fort Sherman Chapel in Coeur d’Alene. The museum lists it from 6 to 7:30 p.m. Pacific and says admission is free and open to the public.</p>
+      <h2>Pick a Wednesday and head to Hubbard Street</h2>
+      <p>The December 2 service is led by Community of the Holy Spirit. The museum lists additional Wednesday services at 6 p.m. on December 9, 16, and 23, with a different local congregation leading each one. Check your date on the <a href="https://museumni.org/events/list/">museum calendar</a> before leaving. The event at 332 N. Hubbard St. is a religious service with music and reflection, and the museum welcomes people who are coming to see the historic chapel as well.</p>
+      <p>Use the chapel address when you set your directions. The museum’s main galleries are at 720 E. Young Ave., a different stop. If you’re meeting friends in Coeur d’Alene, send them the Hubbard Street address and agree on a time to meet before the service. The museum lists a contact number and email on the event page if you have questions about seating or building access.</p>
+      <h2>Look up at the arches on the way in</h2>
+      <p>The <a href="https://museumni.org/properties/">Museum of North Idaho’s history</a> dates the chapel to 1880, when it was built at the military post on the site of today’s North Idaho College. The <a href="https://npgallery.nps.gov/GetAsset/ecdf0aaa-5c64-4559-b1a0-460f359c8598#page=7">historic register nomination</a> describes the deep red exterior and the rounded openings. Look for three narrow windows grouped above the door, then compare their rounded tops with the sharp lines of the roof. The building’s shape is easy to recognize even if you’re seeing it for the first time after dark.</p>
+      <p>Inside, the museum describes traditional wooden pews. Imagine how this single room had to work for people gathering for different reasons over the years. As a school it needed room for lessons, as a library it gave people a place to read, and as a meeting hall it brought neighbors together.</p>
+      <p>The chapel returned to community use after the military post closed in 1900. The museum records that the remaining fort buildings were auctioned in 1905 and that several religious denominations used the chapel in the years that followed. Preservation efforts began in 1934, and the museum received the chapel in 1984. The Wednesday series continues that shared use, with a different group leading each service.</p>
+      <h2>Leave time for a small venue</h2>
+      <p>The museum’s <a href="https://museumni.org/private-events/">chapel description</a> lists 16 pews, which gives you an idea of the room’s scale. Give yourself enough time to find the entrance and get seated before the service. If you’re taking children, tell them beforehand that there will be music and periods of quiet. One thing to look for afterward is how the interior light makes the window shapes stand out from outside. The daylight photograph here shows the red siding and white window trim.</p>
+      <h2>Two menu picks to save for Spokane Valley</h2>
+      <p>For another day on East Sprague, the <a href="/#toast">Bruschetta Avocado Toast</a> has avocado spread, marinated tomatoes, basil, and balsamic glaze. The <a href="/#menu">Blue Lagoon bowl</a> takes a fruit-forward route with Blue Majic, pitaya, Coco Love, and chia pudding, topped with strawberry, pineapple, and coconut. Save the toast if you’re in the mood for something savory or the bowl if you’d like fruit and coconut.</p>
+      <p>As of December 1, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Use the museum’s calendar to plan the chapel visit and check the store page for an opening update before planning an Everbowl stop.</p>
+      <p><small><a href="https://loc.gov/pictures/resource/highsm.71811/">Fort Sherman Chapel photograph</a> by Carol M. Highsmith, Library of Congress, Prints &amp; Photographs Division, LC-DIG-highsm-71811.</small></p>
+    `
+  },
+  {
     slug: "palouse-falls-late-fall-overlook-guide",
     title: "What to Look For at Palouse Falls in Late Fall",
     description: "See the waterfall and basalt canyon from the park’s designated viewpoints, check winter access, and save two menu picks for a future Spokane Valley stop.",
