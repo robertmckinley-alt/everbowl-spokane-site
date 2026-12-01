@@ -5040,4 +5040,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor if you have ongoing concerns about low energy or mood during the darker months.</em></p>
     `,
   },
+
+  {
+    slug: "cookie-exchange-season-office-treats-spokane-valley",
+    title: "Cookie Exchange Season: Surviving a December Full of Office Treats and Bake Sales",
+    description:
+      "Cookie exchanges, office treat tables, and school bake sales hit nonstop in December — a practical, no-guilt way to enjoy the season in Spokane Valley without the 3pm sugar crash.",
+    category: "Health",
+    date: "2026-12-01",
+    readMins: 5,
+    image: "/new/assets/brand/pb-cacao-dream.webp",
+    imageAlt: "PB Cacao Dream smoothie from Everbowl Spokane, a protein-forward counterbalance to cookie season",
+    keywords: [
+      "cookie exchange season spokane",
+      "holiday office treats spokane valley",
+      "december sugar crash spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Somewhere between the first cookie exchange invite and the last school bake sale flyer, December in Spokane Valley turns into one long, slow-moving dessert table. The break room has a tin of frosted sugar cookies that never seems to empty. Your kid's class is doing a cookie swap. The neighbor dropped off a plate of fudge. None of that is a problem on its own — it's one of the better parts of the season — but a month of grazing on sugar from 9am to 9pm, with almost nothing but caffeine holding the hours together, is a real way to end up tired, foggy, and oddly hungry despite eating constantly. The fix isn't skipping the cookies. It's making sure they're not the only thing you're running on.</p>
+
+      <h2>Why this particular month hits differently</h2>
+      <p>Cookie season isn't just one dessert — it's a dozen small ones, scattered across every day, with almost no spacing between them. A single holiday treat is a non-event nutritionally. A rotating buffet of them, with no real breakfast or lunch underneath to buffer it, is what actually causes the mid-afternoon crash people blame on "winter tiredness." Add the Inland Northwest's already-short December daylight into the mix, and a sugar-heavy, protein-light day can leave you feeling flat well before the holiday party even starts.</p>
+      <ul>
+        <li><strong>It's cumulative, not isolated.</strong> One cookie at the exchange, one slice of fudge from the neighbor, and a treat-table candy cane by 3pm adds up fast even though each felt small on its own.</li>
+        <li><strong>Treats without a protein anchor hit harder.</strong> Sugar on an empty stomach spikes and drops faster than the same sugar eaten alongside real protein and fiber.</li>
+        <li><strong>"I'll just skip lunch to save room" backfires.</strong> Showing up to the office cookie table hungry is exactly how a planned one-cookie stop turns into four.</li>
+      </ul>
+
+      <h2>The strategy: anchor the day, don't ban the cookies</h2>
+      <p>The goal isn't willpower at the treat table — it's not needing much willpower in the first place, because the rest of your day is already solid. A little protein and fiber before a cookie exchange keeps blood sugar steadier through the sweets, so you actually enjoy the cookie instead of riding the spike-and-crash that follows an empty-stomach sugar hit.</p>
+
+      <blockquote>You don't need to out-discipline December. You just need one real meal under the cookies so they're a bonus, not the whole day.</blockquote>
+
+      <h2>Two Everbowl picks built for exactly this</h2>
+      <p>This is where Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, earns its keep during cookie season. The <a href="/#menu">Chia Pudding Bowl</a> is a make-ahead, protein-and-fiber base you can eat before heading into a day of office treats — it holds you steady in a way a plain pastry never will. On the days when the treat table has already won and you want something that still feels a little indulgent but actually does some work for you, the <a href="/#smoothies">PB Cacao Dream</a> smoothie is the move: peanut butter and cacao give it a genuinely dessert-like flavor, with real protein behind it instead of just sugar. Stop in before a cookie exchange, or <a href="/#order">order ahead online</a> so it's ready between errands.</p>
+
+      <ol>
+        <li><strong>Before the office treat table:</strong> eat something with protein first, even something small — it changes how the rest of the day goes.</li>
+        <li><strong>At the actual cookie exchange:</strong> pick your favorite one or two and actually enjoy them, instead of grazing on everything out of habit.</li>
+        <li><strong>Mid-afternoon:</strong> if you're sliding toward a third "just one more" cookie, a PB Cacao Dream scratches the same craving with staying power attached.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>A month full of cookie exchanges, bake sales, and treat-table candy isn't something to white-knuckle through or feel guilty about — it's one of the genuinely fun parts of December in Spokane Valley. The trick is giving the rest of your day a little structure so the cookies stay a bonus instead of becoming the only thing you ate. Swing by Everbowl Spokane Valley on your way to the next cookie exchange, or check the full <a href="/#menu">menu</a> for what else can anchor your day through the rest of the season.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
