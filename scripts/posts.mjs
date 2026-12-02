@@ -5136,4 +5136,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "farragut-state-park-winter-day-trip-spokane-cda",
+    title: "Winter at Farragut State Park: A Cold-Weather Day Trip From Spokane and Coeur d'Alene",
+    description:
+      "Farragut State Park on Lake Pend Oreille turns into a winter playground of sledding hills, quiet snowshoe trails, and dark-sky stargazing — here's how to fuel the drive from Spokane Valley.",
+    category: "Spokane & Movement",
+    date: "2026-12-02",
+    readMins: 5,
+    image: "/blog-img/duo-nutty-butty--pb-cacao-dream.jpg",
+    imageAlt: "Nutty Butty bowl and PB Cacao Dream smoothie from Everbowl Spokane Valley",
+    keywords: [
+      "farragut state park winter",
+      "spokane to coeur d'alene day trip",
+      "sledding near spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>About an hour and a half past Coeur d'Alene, tucked along the southern tip of Lake Pend Oreille near the little town of Bayview, Farragut State Park turns into a completely different place once the snow sets in. The same ground that was a World War II naval training station, and later a packed Boy Scout Jamboree site, spends December through February as one of the Inland Northwest's better-kept winter secrets — a sprawling stretch of hills, pine forest, and lake shoreline with almost none of the crowds you'd find at Mt. Spokane or Schweitzer on a Saturday.</p>
+
+      <h2>Why Farragut is worth the drive in winter</h2>
+      <p>You don't need a lift ticket or a pair of skis to get something out of a winter day at Farragut. The rolling terrain near the park's entrance and old parade grounds is popular with families dragging sleds and saucers, since you don't need steep or technical terrain to get a good run — just packed snow and a hill with a clear runout. Beyond the sledding areas, trails like Mineral Point and Beach wind through quiet timber with occasional lake views, and they're genuinely peaceful once snow has settled the underbrush and thinned out the usual summer foot traffic.</p>
+      <ul>
+        <li><strong>Sledding and tubing:</strong> open slopes near the park entrance, no lift required, just bring your own sled.</li>
+        <li><strong>Snowshoeing or a cold-weather hike:</strong> Mineral Point and the Beach Trail stay walkable for most of the winter and rarely feel crowded.</li>
+        <li><strong>Stargazing:</strong> Farragut is home to the Farragut Astronomical Society's observatory, and on a clear, cold night the lack of city light around Lake Pend Oreille makes for genuinely dark skies.</li>
+      </ul>
+
+      <h2>The part that actually trips people up: the drive and the cold</h2>
+      <p>A Farragut day trip from Spokane Valley is a real commitment — figure on close to two hours each way once you're actually at the park and not just in Coeur d'Alene. That's a long stretch of driving and outdoor time on either side of a short winter day, and it's exactly the kind of outing where showing up under-fueled turns a fun trip into a cranky, cold, low-energy slog by early afternoon. Cold weather itself burns through energy faster than people expect, since your body is working to stay warm even while you're just standing around watching someone else take a turn on the sled.</p>
+
+      <blockquote>You don't need to eat perfectly before a Farragut trip. You need something with real protein and lasting energy in you before you're an hour from the nearest real meal, so the cold doesn't catch you running on empty.</blockquote>
+
+      <h2>Fueling the trip through Everbowl Spokane Valley</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits right on the way out of town toward Coeur d'Alene and Bayview, which makes it an easy last stop before the drive gets long. Before a sledding run or a cold trailhead start, a <a href="/#menu">Nutty Butty</a> bowl gives you real protein and lasting energy in a form that's easy to sit down and eat in ten minutes, not a snack you're still picking at an hour later. If you're loading the car and want something easier to hand someone while they're getting bundled up, a <a href="/#smoothies">PB Cacao Dream</a> smoothie travels well and gives you real protein and energy instead of just caffeine and sugar. Either way, <a href="/#order">order ahead online</a> so it's ready when you swing through, and check the <a href="/#location">location page</a> for current winter hours before you head out early.</p>
+
+      <ol>
+        <li><strong>Before you leave Spokane Valley:</strong> eat something with real protein — a Nutty Butty bowl or a PB Cacao Dream smoothie both work.</li>
+        <li><strong>On the drive out:</strong> bring water, not just coffee; cold weather hides how dehydrated you're getting.</li>
+        <li><strong>At the park:</strong> take breaks to warm up between sledding runs or trail segments — cold saps energy faster than you'll notice in the moment.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Farragut State Park isn't a place most Spokane Valley residents think to visit once summer camping season ends, but a clear, cold winter day there — sledding on the old parade ground hills, a quiet snowshoe past Lake Pend Oreille, or a night under genuinely dark skies — is one of the better low-key day trips the Inland Northwest has to offer in December and January. Fuel up at Everbowl Spokane Valley before you make the drive, or check the full <a href="/#menu">menu</a> for something that'll hold up on a long winter outing.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
