@@ -5088,4 +5088,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "christmas-eve-christmas-day-family-marathon-spokane-valley",
+    title: "Christmas Eve and Christmas Day: Keeping Real Food in the Mix During the Family Marathon",
+    description:
+      "Christmas Eve and Christmas Day in Spokane Valley are a two-day relay of church, in-laws, gifts, and dinner — here's how to eat real food between stops instead of running on candy canes.",
+    category: "Spokane & Movement",
+    date: "2026-12-02",
+    readMins: 5,
+    image: "/new/assets/brand/pitaya-paradise.webp",
+    imageAlt: "Pitaya Paradise smoothie from Everbowl Spokane Valley, a grab-and-go option between Christmas stops",
+    keywords: [
+      "christmas eve spokane valley",
+      "christmas day food spokane",
+      "holiday family schedule nutrition",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Christmas Eve and Christmas Day in Spokane Valley rarely look like two relaxed days off. They look like a relay: an early service or a candlelight one, a stop at the in-laws', gift opening at your place or someone else's, a drive out to Liberty Lake or across to Coeur d'Alene for a second family gathering, and then the big dinner itself, usually scheduled for whenever everyone can actually be in the same room. Between all of that, there's almost no normal meal window — just a string of appetizer tables, cookie plates, and whatever's left in the car's cupholder. None of that is a complaint about the holiday. It's just the shape of it, and it's worth planning your food around that shape instead of hoping a "real meal" magically appears somewhere between stop two and stop three.</p>
+
+      <h2>Why these two days are different from a normal weekend</h2>
+      <p>Most days have built-in meal cues: breakfast before work, lunch at a predictable hour, dinner in the evening. December 24th and 25th throw that out. Church service might run through what would normally be dinner. Gift opening at one house bleeds into "we'll eat at the other house in an hour," which turns into two hours. By the time an actual sit-down meal shows up, you've often been running on coffee, a few Christmas cookies, and nervous energy for six or seven hours straight.</p>
+      <ul>
+        <li><strong>The schedule is the obstacle, not your willpower.</strong> It's not that you forgot to eat well — there was genuinely no clear window to do it in.</li>
+        <li><strong>Treat tables are everywhere, real food is nowhere.</strong> Nearly every stop has a cookie plate or a candy dish within reach, but almost none of them have something with protein in it.</li>
+        <li><strong>Driving between Spokane Valley and Coeur d'Alene eats time, not calories.</strong> A 25-minute drive between family stops is exactly when a dashboard granola bar starts looking like a full meal.</li>
+      </ul>
+
+      <h2>The fix: fuel the gaps, don't wait for the feast</h2>
+      <p>The goal across both days isn't to eat "perfectly" — it's to make sure something real goes in before the long gaps between stops, so you're not arriving at Christmas dinner starving and running purely on sugar and adrenaline. A grab-and-go breakfast before the first service or stop of the day does more for how you feel by 3pm than anything you could do once you're already deep into the schedule.</p>
+
+      <blockquote>You don't need a perfect Christmas Eve diet. You need one real thing in your stomach before the marathon starts, so the cookie plates stay a bonus instead of the only thing holding you up.</blockquote>
+
+      <h2>Two Everbowl orders built for a two-day relay</h2>
+      <p>This is exactly the kind of schedule Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for. Before the first stop of the day — whether that's an early service or the drive to the in-laws' — a <a href="/#toast">Classic Avocado Toast</a> is quick, real food you can eat in a few minutes and that actually holds you through a long gap before the next meal. If your morning is more rushed than sit-down, a <a href="/#smoothies">Pitaya Paradise</a> smoothie travels well in the car between Spokane Valley and wherever the day's second stop is, and it gives you real fruit and protein instead of whatever's left in the glovebox. Swing by on the 24th before the relay starts, or <a href="/#order">order ahead online</a> so it's ready and you're not waiting around on a day that's already tightly scheduled. Check the <a href="/#location">location page</a> for Christmas week hours, since they shift from the normal schedule.</p>
+
+      <ol>
+        <li><strong>Before the first stop:</strong> eat something with real protein, even if it's quick — it changes how stop three and four feel.</li>
+        <li><strong>Between stops:</strong> a smoothie or toast in the car beats arriving at the next house already running on empty.</li>
+        <li><strong>At the actual dinner:</strong> show up hungry enough to genuinely enjoy it, not so starving that you overshoot before the pie even comes out.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Christmas Eve and Christmas Day in Spokane Valley are built around other people's schedules, not your own meal times, and that's part of what makes them good — it's two days built entirely around family instead of routine. Giving yourself one or two real stops for actual food along the way just means you get to be present for all of it, instead of running on fumes and cookie plates until the big dinner finally arrives. Stop by Everbowl Spokane Valley before the relay starts, or see the full <a href="/#menu">menu</a> for what else can hold you over between stops this Christmas.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
