@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-civic-theatre-wonderful-life-live-radio-play",
+    title: "Watch the Sound Effects at Spokane Civic Theatre’s Holiday Radio Play",
+    description: "See how Spokane Civic Theatre makes It’s a Wonderful Life sound like a live radio broadcast, then save two Everbowl picks for a future Valley stop.",
+    category: "Spokane Area",
+    date: "2026-12-02",
+    readMins: 4,
+    image: "/new/assets/brand/sip-toast-combo.webp",
+    imageAlt: "Hands holding Everbowl avocado toast and a blended drink against a blue sky",
+    keywords: ["Spokane Civic Theatre", "It’s a Wonderful Life live radio play", "Firth J Chew Studio Theatre", "live Foley sound effects", "Classic Avocado Toast", "Cinnamon Ice Blended Coffee"],
+    disclaimer: "Check Spokane Civic Theatre’s ticket calendar and Everbowl Spokane Valley’s location page before traveling.",
+    body: `
+      <p>At Spokane Civic Theatre’s December production of <a href="https://spokanecivictheatre.com/productions/its-a-wonderful-life-radio-play/">It’s a Wonderful Life: A Live Radio Play</a>, part of the fun is seeing where the sounds come from. The actors recreate a 1940s radio broadcast, and a Foley artist makes the sound effects live. If you already know George Bailey’s story from the film, pick a moment when you can watch the person making the sound and hear what it adds to the scene.</p>
+      <h2>Listen for a change of place</h2>
+      <p>In a radio story, a few sounds can tell you how far away someone is or whether a character has just come indoors. A knock can start a scene before anyone says a word. The <a href="https://www.eno.org/engage/the-foley-artist/">English National Opera’s introduction to Foley</a> explains how performers reproduce everyday sounds, such as footsteps or rustling paper. At Civic, listen for an effect that tells you something the dialogue leaves unsaid.</p>
+      <p>The <a href="https://spokanecivictheatre.com/announcing-the-cast-of-its-a-wonderful-life-radio-play/">theatre’s cast announcement</a> describes a small group of performers playing dozens of characters. Listen for what changes when one actor switches roles. It might be the rhythm of a sentence, the pitch of a voice, or the length of the pause before an answer. Afterward, compare notes with whoever came with you. One person may remember a voice while another remembers a sound that worked so well they almost missed it.</p>
+      <p>Joe Landry’s adaptation sets the familiar story inside a radio studio. That gives you two things to watch at once. There’s the scene the actors want listeners to picture, and there’s the work of creating it in front of you. Try following the dialogue for one scene, then watching for the next sound cue. Notice who is ready with the effect before it’s time to make it.</p>
+      <p>On the way home, pick a sound from the show and see whether everyone agrees on what it suggested. If you want to try the idea at home, have someone make a sound out of sight with an everyday object and let the others guess what it might represent in a story. The same rustle could be a letter being opened or someone getting ready to go out into the cold.</p>
+      <h2>Pick a showing and use the Studio Theatre entrance</h2>
+      <p>The run is December 4–20, 2026, in the Firth J Chew Studio Theatre. The theatre lists most Thursday through Saturday shows at 7:30 p.m. and Sunday matinees at 2 p.m., with a separate schedule for December 12 and 19. Use the production page’s ticket link to check the calendar for your date and see what seats are available. The theatre posts ticket rates and a per-ticket service fee there as well.</p>
+      <p>The address is 1020 N. Howard St. The theatre’s <a href="https://spokanecivictheatre.com/know-before-you-go/">visitor guide</a> puts the Studio Theatre entrance near the southeast corner of the building, off Dean Street and Joe Albi Way. If you’re meeting someone, name the Studio entrance so they know which side of the building to use. The guide lists paid parking nearby and explains where to drop off guests who need street-level access. Call the box office to ask about accessible seating before booking.</p>
+      <p>The theatre rates the production PG, recommends it for ages eight and up, and says children under five won’t be admitted. If you’re choosing a show for a family outing, read the content note on the production page. The Sunday matinee is an option if an evening show would make for a late trip home.</p>
+      <h2>Two picks for another day in Spokane Valley</h2>
+      <p>On a future East Sprague stop, the <a href="/#toast">Classic Avocado Toast</a> pictured here combines avocado spread with everything seasoning, chili flakes, and honey. Save <a href="/#sips">Cinnamon Ice Blended Coffee</a> from the drinks menu if you want cinnamon in a blended coffee. As of December 2, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Check for opening updates before planning a visit.</p>
+      <p><small>Everbowl brand photograph of avocado toast and a blended drink.</small></p>
+    `
+  },
+  {
     slug: "fort-sherman-chapel-candlelight-christmas",
     title: "A December Evening at Coeur d’Alene’s Fort Sherman Chapel",
     description: "Plan a visit to a free December candlelight service at historic Fort Sherman Chapel, then save two Everbowl picks for a future Spokane Valley stop.",
