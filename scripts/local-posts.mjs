@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "ritzville-christmas-at-the-carnegie",
+    title: "A Holiday Craft and Tree Lighting at Ritzville’s Carnegie Library",
+    description: "Plan a December 4 visit to Ritzville’s Carnegie Library for a craft, tree lighting, and cocoa, then save two Everbowl picks for a future Spokane Valley stop.",
+    category: "Inland Northwest",
+    date: "2026-12-03",
+    readMins: 4,
+    image: "/blog-img/ritzville-carnegie-library-carol-highsmith-2018.jpg",
+    imageAlt: "Ritzville’s tan brick Carnegie Library with a pair of columns at the entrance and a patterned brick band below the roof",
+    keywords: ["Christmas at the Carnegie", "Ritzville Carnegie Library", "Ritzville tree lighting", "Inland Northwest December outings", "Large Whatever Bowl", "Ice Blended Strawberry Matcha"],
+    disclaimer: "Check the Ritzville Chamber’s event listing and Everbowl Spokane Valley’s location page for updates before traveling.",
+    body: `
+      <p>On Friday, December 4, Ritzville’s Carnegie Library is putting a craft table, a tree lighting, and a cup of cocoa into a two-hour visit. <a href="https://www.ritzvillechamber.com/event-details/christmas-at-the-carnegie">Christmas at the Carnegie</a> runs from 4 to 6 p.m. Pacific at 302 W. Main Ave. If you arrive before dark, take a minute at the library door to look at the brickwork above it.</p>
+      <h2>Arrive for the part you want to do</h2>
+      <p>The Ritzville Chamber lists the seasonal craft at 4 p.m. and the tree lighting at 5:15 p.m. The Friends of the Ritzville Public Library will provide cookies and cocoa at 5:45 p.m. For a visit with kids who want to make something, aim for the first part of the program. If you’re meeting people after work for the lighting, give them the lighting time and the library address so everyone has the same plan.</p>
+      <p>The Chamber advertises the event to the community. If you have a question about the craft setup or step-free entry, call the library at <a href="tel:+15096591222">509-659-1222</a> before leaving. Use the Chamber’s listing for the Friday schedule. If you’re driving from Spokane or Spokane Valley, check the <a href="https://wsdot.com/Travel/Real-time/Map/">WSDOT travel map</a> for current road conditions and give yourself a little time to find the library before the program starts.</p>
+      <h2>Look for three things on the front of the library</h2>
+      <p>Start just under the roof. The <a href="https://npgallery.nps.gov/GetAsset/ee40fa3c-02aa-4fb7-8570-878c28a1968c">historic building survey</a> calls the patterned brickwork corbelling. Small sections of brick project from the wall and cast shadows that make the band easier to see. Follow it from the front to the corner and see where it carries around the building.</p>
+      <p>Then look at the two columns by the doorway and the windows on either side. The survey notes that putting the entrance on the short side was unusual for a Carnegie library. From Main Avenue, you can see how neatly the columns and windows balance around that narrow front.</p>
+      <p>Finally, look for the triangular shape that carries the Carnegie Library name. It rises above a flat roof. If you’re going with a child, let them guess the roof shape from the front, then see what they can spot from farther along the sidewalk. Carol M. Highsmith’s daylight photograph above gives you a preview of all three details.</p>
+      <p>The building dates to 1907 and was designed by the Spokane firm Preusse &amp; Zittel. The <a href="https://npgallery.nps.gov/AssetDetail/NRIS/82004192">National Register entry</a> documents the building. <a href="https://www.historylink.org/File/7831">HistoryLink’s account of the cornerstone ceremony</a> traces the library back to a local book collection and the Carnegie grant that helped give it a home. More than a century later, the library is still the place on the invitation.</p>
+      <h2>Save these two Everbowl picks for Spokane Valley</h2>
+      <p>For a future visit, the <a href="/#your-way">Large Whatever Bowl</a> lets you choose your bases, fruit, and toppings. Start with a base you know you like and pick a fruit that adds a different texture. The <a href="/#sips">Ice Blended Strawberry Matcha</a> is a separate pick if you’d like strawberry with matcha in a blended drink.</p>
+      <p>As of December 3, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Plan Friday around the library’s schedule and check the store page for an opening update before making a separate stop.</p>
+      <p><small><a href="https://www.loc.gov/item/2018699114/">Ritzville Carnegie Library photograph</a> (June 2018), Library of Congress, Prints &amp; Photographs Division, photograph by Carol M. Highsmith, LC-DIG-highsm-50912. <a href="https://wwws.loc.gov/rr/print/res/482_high.html">Public domain</a>.</small></p>
+    `
+  },
+  {
     slug: "spokane-civic-theatre-wonderful-life-live-radio-play",
     title: "Watch the Sound Effects at Spokane Civic Theatre’s Holiday Radio Play",
     description: "See how Spokane Civic Theatre makes It’s a Wonderful Life sound like a live radio broadcast, then save two Everbowl picks for a future Valley stop.",
