@@ -5232,4 +5232,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "finals-week-fuel-spokane-college-students-december",
+    title: "Finals Week Fuel: Keeping Spokane's College Students Sharp Through December Finals",
+    description:
+      "Finals week hits Gonzaga, Whitworth, EWU, SCC, and SFCC the same week the days get darkest. Here's how to eat for focus and sleep instead of running on vending machines and energy drinks.",
+    category: "Health",
+    date: "2026-12-03",
+    readMins: 5,
+    image: "/new/assets/brand/cacao-ice-blended-coffee.webp",
+    imageAlt: "Cacao Ice Blended Coffee from Everbowl Spokane Valley, a steady caffeine option for finals week",
+    keywords: [
+      "finals week spokane",
+      "study fuel students",
+      "gonzaga whitworth ewu finals",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Midterms in October are one kind of stress. Finals in December are another, because they land right on top of the darkest, coldest stretch of the year, with the library open later than usual and the walk back to the dorm already freezing by 4:30pm. Across Spokane's campuses — Gonzaga, Whitworth, Eastern Washington, Spokane Community College, Spokane Falls Community College, and every high schooler with a final exam schedule of their own — the last full week before winter break tends to run on the same fuel: vending machine candy, a second or third energy drink, and whatever fast food is still open at 11pm. It gets everyone through the week, technically. It also means a lot of students walk into their hardest exam of the semester running on substances that spike and then drop, right when they need steady focus for two straight hours.</p>
+
+      <h2>Why finals week eating is different from a normal week</h2>
+      <p>A normal college week has some rhythm to it — class, a dining hall meal, maybe a late-night snack. Finals week erases that rhythm entirely. Sleep schedules shift, meals get skipped or replaced with coffee, and the only consistent "meal" some students eat between Monday and their last exam is whatever's closest to the library. That pattern is rough on focus specifically, because a brain running on sugar crashes and caffeine jitters doesn't hold a steady attention span through a long exam — it spikes early and fades by the second half, which is exactly the part of a cumulative final where you need to still be sharp.</p>
+      <ul>
+        <li><strong>Vending machine sugar spikes, then drops.</strong> Great for the first twenty minutes of a study session, rough for the two hours after that.</li>
+        <li><strong>Energy drink after energy drink stacks caffeine without food underneath it.</strong> That's what turns into jittery hands and a racing heart during the actual exam.</li>
+        <li><strong>Skipped meals catch up at the worst time.</strong> An empty stomach during a three-hour final is its own kind of distraction.</li>
+      </ul>
+
+      <h2>The fix: steady fuel, not another energy drink</h2>
+      <p>The goal during finals week isn't a perfect diet — nobody expects a student pulling a late library session to meal-prep. It's picking food that holds steady for a few hours instead of spiking and crashing, and getting real protein into the mix instead of running on caffeine and sugar alone. That's a small shift, but it's the difference between still thinking clearly on page three of an essay exam and watching your focus fall apart halfway through.</p>
+
+      <blockquote>You don't need a perfect diet during finals week. You need food that holds steady for a few hours, so your focus doesn't fall apart halfway through the exam you studied hardest for.</blockquote>
+
+      <h2>Two Everbowl orders built for a library night</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a quick stop between the library and home, or an easy online order to pick up on the way to campus. If you need caffeine that doesn't come with a crash, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you real coffee alongside cacao instead of another can of pure sugar and caffeine. If you've got a long study block ahead and no time for a sit-down meal, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie packs real fruit and protein into something you can drink one-handed while you keep reading notes. Either way, <a href="/#order">order ahead online</a> so it's ready between classes, and check the <a href="/#location">location page</a> for hours during finals week.</p>
+
+      <ol>
+        <li><strong>Before a long study block:</strong> a Nanaberry Bliss smoothie for real fruit and protein you can drink while you work.</li>
+        <li><strong>Mid-afternoon or late-night slump:</strong> a Cacao Ice Blended Coffee instead of another energy drink.</li>
+        <li><strong>Morning of the exam itself:</strong> eat something with protein before you walk in — not just coffee on an empty stomach.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Finals week in Spokane always lands during the darkest, most exhausting stretch of the year, and the easiest food available — vending machines, energy drinks, late-night fast food — is exactly the kind that spikes focus and then drops it. Swapping even one of those for something steadier can be the difference between fading on the last question and finishing strong. Stop by Everbowl Spokane Valley on your way to or from the library, or check the full <a href="/#menu">menu</a> for what else can get you through the week.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
