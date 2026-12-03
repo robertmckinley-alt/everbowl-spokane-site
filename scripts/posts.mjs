@@ -5184,4 +5184,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "new-years-eve-spokane-valley-long-night-fuel",
+    title: "New Year's Eve in Spokane Valley: Fueling a Night That Starts Early and Ends Late",
+    description:
+      "New Year's Eve in Spokane Valley often means two countdowns — an early one with the kids and a later one with friends. Here's how to pace food across a night with no normal dinner hour.",
+    category: "Spokane & Movement",
+    date: "2026-12-03",
+    readMins: 5,
+    image: "/new/assets/brand/cold-brew.webp",
+    imageAlt: "Cold Brew from Everbowl Spokane Valley, a lift for a late New Year's Eve night",
+    keywords: [
+      "new year's eve spokane valley",
+      "nye fueling tips",
+      "late night food spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>December 31st in Spokane Valley rarely runs on a normal clock. A lot of households end up with two New Year's Eves stacked on top of each other: an early countdown with the kids around 7 or 8pm, complete with sparkling juice and a "midnight" that's really just bedtime moved up a few hours, followed by a second, later one for the adults once the babysitter arrives or the kids are finally down. Other years it's one long stretch — a casual dinner party that starts at 6 and is still going strong past midnight, or a drive between a couple of different gatherings around Spokane Valley and into Coeur d'Alene. Either way, the night doesn't have a normal dinner hour, and that's exactly the kind of schedule that quietly wrecks how you feel by the time the ball actually drops.</p>
+
+      <h2>Why New Year's Eve eats differently than every other night</h2>
+      <p>Most nights have one clear meal built around one clear time. NYE stretches that into a six-hour-plus window with no obvious anchor point, filled instead with appetizer spreads, a cheese board that shows up around 9, and a champagne toast that's doing a lot of the "food" heavy lifting by 11:30. None of that is bad on its own — it's just thin. A few crackers and a glass of something sparkling over five hours adds up to a lot less real food than it feels like in the moment.</p>
+      <ul>
+        <li><strong>There's no single dinner hour to build around.</strong> The night is really two or three mini-events stacked together, not one meal.</li>
+        <li><strong>Snack tables fill the gaps, not the need.</strong> Chips, dip, and cocktail hour appetizers are everywhere; protein and real food are the exception.</li>
+        <li><strong>Staying up past midnight on empty catches up with you.</strong> The crash that hits around 11pm is usually about fuel, not actually being tired.</li>
+      </ul>
+
+      <h2>The fix: treat it like a long event, not a dinner</h2>
+      <p>The move isn't to skip the appetizers or show up to the party having already "eaten dinner" so you can coast on willpower all night. It's to put one real, protein-forward meal into the early part of the evening — before the first countdown, not after — so the snack table stays a bonus instead of the only thing between you and midnight. If you're doing the two-countdown version of the night, that early meal matters even more, since you're fueling both the kids' celebration and whatever comes later for the adults.</p>
+
+      <blockquote>You don't need to eat a full dinner at a normal hour on New Year's Eve. You need one real meal somewhere in the early evening, so the long stretch after it isn't running on crackers and champagne alone.</blockquote>
+
+      <h2>Two Everbowl orders for a night with no normal dinner hour</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is an easy stop on the way to wherever your night is actually happening. Before the early countdown with the kids, or before you head out to a friend's place, a <a href="/#menu">Berry Boost</a> bowl gives you real fruit, fiber, and protein in a sit-down meal that actually holds through a long night, instead of thinning out by 10pm like a plate of crackers does. If the plan is a later night and you need something to help you stay sharp without just running on sugar, a <a href="/#sips">Cold Brew</a> from Everbowl is a straightforward way to get a lift without relying on the champagne to carry you to midnight. Either way, <a href="/#order">order ahead online</a> so it's ready before the evening gets going, and check the <a href="/#location">location page</a> for New Year's Eve hours, since they're almost always shortened.</p>
+
+      <ol>
+        <li><strong>Early evening, before the first celebration:</strong> eat a real meal with protein — a Berry Boost bowl works well here.</li>
+        <li><strong>Mid-evening, if the night is running long:</strong> a Cold Brew helps more than another trip to the snack table.</li>
+        <li><strong>Right before midnight:</strong> keep water in the rotation between drinks so the next morning is easier than it has to be.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>New Year's Eve in Spokane Valley is built around two different nights for a lot of families — an early one and a late one — and neither of them lines up with a normal dinner hour. Anchoring the evening with one real meal before the first countdown is the simplest way to actually enjoy both parts of the night instead of running on crackers and sparkling cider until the ball drops. Stop by Everbowl Spokane Valley before your night gets going, or check the full <a href="/#menu">menu</a> for what else can carry you to midnight.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
