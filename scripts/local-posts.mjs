@@ -1,5 +1,31 @@
 export const LOCAL_POSTS = [
   {
+    slug: "wallace-reindeer-fun-run-railroad-depot",
+    title: "Wallace’s Reindeer Fun Run Starts at the Railroad Depot",
+    description: "Plan a December 5 outing around Wallace’s costumed Reindeer Fun Run at the Northern Pacific Depot, with two Everbowl picks for a future Spokane Valley stop.",
+    category: "North Idaho",
+    date: "2026-12-04",
+    readMins: 4,
+    image: "/blog-img/wallace-railroad-depot-warren-lemay-2023.jpg",
+    imageAlt: "The Northern Pacific Depot in Wallace, Idaho, with its round corner tower, steep roof, and timber-trimmed upper story",
+    keywords: ["Wallace Reindeer Fun Run", "Christmas in Wallace", "Northern Pacific Depot Museum", "North Idaho December outings", "PB Crunch Toast", "Evergreen smoothie"],
+    disclaimer: "Check the Historic Wallace Chamber’s event page, current road conditions, and Everbowl Spokane Valley’s location page before traveling.",
+    body: `
+      <p>There’s room for a holiday sweater and a walking pace at Wallace’s <a href="https://business.wallaceid.fun/calendar/Details/reindeer-fun-run-christmas-in-wallace-sat-dec-5th-2026-1937214?sourceTypeId=Website">Reindeer Fun Run</a>. The Historic Wallace Chamber of Commerce lists the start at 2 p.m. Pacific on Saturday, December 5, 2026, at the Northern Pacific Depot Museum, 219 Sixth St. The run is part of <a href="https://business.wallaceid.fun/events/Details/2026-christmas-in-wallace-1980869?sourceTypeId=Website">Christmas in Wallace</a>, the chamber’s community celebration. The depot is easy to spot by its round tower and pointed roof.</p>
+      <h2>Meet at the depot before 2 p.m.</h2>
+      <p>The organizer asks participants to meet ten minutes before the start, at 1:50 p.m. Use the <a href="https://business.wallaceid.fun/ap/Events/Register/9eFOynjCWC9Cx">official registration page</a> to check whether entries are available. The event listing gives a chamber contact for questions about the course, distance, or registration. If you’re bringing a group with different paces, agree on a way to meet afterward before everyone sets off.</p>
+      <p>The chamber plans awards for the fastest finishers and a separate costume contest for walkers and runners. A bright hat, antlers that stay put, or a sweater over your usual layers can make an outfit without getting in the way of your stride. If you’re walking, give yourself time to warm up and keep the pace comfortable. The event listing puts light refreshments and awards back at the depot after the run, so you can use the same address for your meetup.</p>
+      <p>For the drive into the Silver Valley, check <a href="https://itd.idaho.gov/travel/">Idaho Transportation Department’s travel page</a> for the 511 map, highway cameras, and road conditions. Build in enough time to find the depot and sort out your layers before the group meets. If you’re watching, ask the organizer where to stand so you can see people finish while leaving the course clear.</p>
+      <h2>Take a closer look at the depot</h2>
+      <p>The <a href="https://npdepot.org/about-the-museum/">Northern Pacific Depot Museum</a> dates the building to 1901. In 1986, it was moved about 200 feet across the South Fork of the Coeur d’Alene River to make room for construction on I-90. The depot stayed in Wallace, and today its exhibits tell the story of railroading in the Silver Valley. As you wait for the start, look for the big canopy under the corner tower and the bands of contrasting trim on the upper floor. In the photograph above, you can see how the tower would help someone pick out the building from farther down the street.</p>
+      <p>The museum’s regular hours run from April 15 through October 15. In winter it opens by request and in conjunction with some local events. The fun run listing confirms the depot as the gathering place. If you want to see the exhibits or check indoor access on race day, call the museum at <a href="tel:+12087520111">208-752-0111</a> to confirm its plans.</p>
+      <h2>Two Everbowl picks for a future Valley visit</h2>
+      <p>For another day out, save <a href="/#toast">PB Crunch Toast</a> for a snack with crunchy peanut butter spread, banana, cacao nibs, and honey. The <a href="/#smoothies">Evergreen smoothie</a> brings together mango, pineapple, spinach, and apple juice with Blue Majic and Coco Love.</p>
+      <p>As of December 4, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13324 E. Sprague Ave., Suite 101 as opening soon. Check the location page for an opening update before planning a stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Old_Wallace_Northern_Pacific_Railway_Depot,_6th_Street,_Wallace,_ID.jpg">Old Wallace Northern Pacific Railway Depot, 6th Street, Wallace, ID</a> (July 2023) by Warren LeMay via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized for the web.</small></p>
+    `
+  },
+  {
     slug: "ritzville-christmas-at-the-carnegie",
     title: "A Holiday Craft and Tree Lighting at Ritzville’s Carnegie Library",
     description: "Plan a December 4 visit to Ritzville’s Carnegie Library for a craft, tree lighting, and cocoa, then save two Everbowl picks for a future Spokane Valley stop.",
