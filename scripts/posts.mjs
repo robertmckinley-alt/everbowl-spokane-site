@@ -5328,4 +5328,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "grinchmas-breakfast-with-santa-spokane-valley-kids",
+    title: "Grinchmas and Breakfast With Santa: Fueling Spokane Valley's Kid-Centric Holiday Events",
+    description:
+      "How to feed kids before a morning of Santa photo lines and holiday events in Spokane Valley, so the wait doesn't end in a meltdown or a sugar crash.",
+    category: "Local Events",
+    date: "2026-12-04",
+    readMins: 5,
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--cinnamon-ice-blended-coffee.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Cinnamon Ice Blended Coffee from Everbowl",
+    keywords: [
+      "breakfast with santa spokane valley",
+      "holiday events spokane valley kids",
+      "centerplace event center santa",
+      "everbowl spokane valley kids",
+    ],
+    body: `
+      <p>December in Spokane Valley means a packed calendar of kid-centric holiday events — breakfast-with-Santa mornings at CenterPlace Event Center, mall Santa photo lines at the Spokane Valley Mall, Grinch-themed story times at the library, and more than a few classroom holiday parties squeezed in between. All of it is fun. Almost none of it happens on a normal meal schedule, which is exactly how a sweet morning turns into a meltdown at the worst possible moment — right as you're next in line for the photo.</p>
+
+      <h2>Why holiday-event mornings go sideways</h2>
+      <p>Most of these events run early, involve standing in a line for longer than anyone budgeted for, and are often surrounded by candy canes, cookies, and hot cocoa before anyone's had a real meal. A kid (or a parent) running on sugar and adrenaline instead of protein and fiber tends to crash hard right around the time the photographer finally calls your name. The fix isn't skipping the cocoa — it's making sure something with real substance happens first.</p>
+      <ul>
+        <li><strong>Protein and fiber before the sugar:</strong> A meal with real protein slows how fast sugar hits the bloodstream later, which is most of what prevents the crash.</li>
+        <li><strong>Something kids will actually eat fast:</strong> Holiday mornings are rushed. A breakfast that takes 20 minutes to coax down isn't realistic before a 9am Santa slot.</li>
+        <li><strong>Hydration, even in the cold:</strong> Kids bundled up in coats and lines often don't drink enough simply because they don't feel hot, which makes the mid-morning crash worse.</li>
+      </ul>
+
+      <h2>A fast, kid-friendly plan that still holds up</h2>
+      <p>Everbowl Spokane Valley, at 13324 E Sprague Ave, Suite 101, is an easy stop on the way to CenterPlace or the mall, and it's built for exactly this kind of rushed, everyone-in-the-car-seats-already morning. A <a href="/#menu">Chia Pudding Bowl</a> is naturally sweet, easy for younger kids to spoon through in the car, and brings real fiber and slow-digesting energy instead of a sugar spike before you've even found parking. Pair it with a <a href="/#smoothies">Pitaya Paradise</a> smoothie — bright pink, genuinely fun for a kid who's already in a holiday mood, and an easy way to sneak in fruit and hydration without a fight.</p>
+
+      <blockquote>You don't need to skip the candy cane at the Santa line. You just need something real in everyone's stomach before you get there, so the holiday magic doesn't collapse into a hangry meltdown at the front of the photo line.</blockquote>
+
+      <h2>Making it work on a tight holiday schedule</h2>
+      <p><a href="/#order">Order ahead online</a> the night before a big event morning, so bowls and smoothies are ready to grab on your way out the door instead of adding another stop to an already tight schedule. If you're coordinating a few families meeting up for the same breakfast-with-Santa slot, it's also an easy way to feed everyone the same thing without a debate in the parking lot about who wants pancakes versus waffles. Check the <a href="/#location">location page</a> for current hours before you build it into your morning, since December hours can shift around the holiday events themselves.</p>
+
+      <p>It works just as well in reverse. A lot of families treat breakfast-with-Santa or a mall photo session as the start of a longer holiday outing — maybe a loop through the Spokane Valley Mall after, or a drive to see lights once the sun goes down. If you're stacking a few stops into one day, grabbing a bowl on the way in means nobody's running on empty by the second or third stop, and grandparents tagging along for the whole circuit will appreciate not having to hunt for a sit-down lunch spot between events.</p>
+
+      <ol>
+        <li><strong>The night before:</strong> place an online order so pickup is quick on a rushed holiday morning.</li>
+        <li><strong>On the way:</strong> eat in the car if you have to — a Chia Pudding Bowl holds up fine to a bumpy five-minute drive.</li>
+        <li><strong>In line:</strong> bring water or the smoothie itself, since cold weather hides thirst in both kids and adults.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Spokane Valley's December lineup of Santa photos, Grinch events, and classroom parties is genuinely one of the best parts of the season for families — it just runs on a schedule that fights against good eating unless you plan for it. Build in five real minutes for breakfast before you leave the house, and the whole morning goes smoother. Swing by Everbowl Spokane Valley on your way to the next holiday event, or check the full <a href="/#menu">menu</a> for more fast options that travel well in a car seat.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
