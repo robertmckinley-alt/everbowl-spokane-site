@@ -5280,4 +5280,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "mt-spokane-night-skiing-after-work-fuel",
+    title: "Mt. Spokane Night Skiing: Fueling a Weeknight Run Up the Hill After Work",
+    description:
+      "Mt. Spokane's lit night-skiing hours turn a Tuesday into a ski day without burning vacation time — here's how to fuel a quick after-work run up the hill and back.",
+    category: "Sports & Movement",
+    date: "2026-12-04",
+    readMins: 5,
+    image: "/new/assets/brand/cinnamon-ice-blended-coffee.webp",
+    imageAlt: "A Cinnamon Ice Blended Coffee from Everbowl Spokane Valley, a warm-up drink after a night ski run",
+    keywords: [
+      "mt spokane night skiing",
+      "spokane after work ski",
+      "night skiing inland northwest",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>One of the better-kept secrets of living within forty minutes of Mt. Spokane is that a weeknight doesn't have to end with the couch. Once the lifts switch over to night hours each winter, a Tuesday or Thursday turns into a real ski day — drive up after work, get a couple hours of runs in under the lights, and still be home in time to shower and sleep like you didn't just do anything unusual. It's one of the most Inland Northwest things you can do with an ordinary weeknight, and it works precisely because it's short. Which is also exactly why so many people get it wrong on the food side.</p>
+
+      <h2>Why a quick night session trips people up more than a full ski day</h2>
+      <p>A Saturday at Mt. Spokane comes with a built-in rhythm — breakfast before you leave, a real lunch at the lodge, snacks in the car. A weeknight night-skiing run has none of that structure. You're coming straight from a workday, often skipping or rushing dinner because you're racing the clock to make it up the hill before the lights come on, and then skiing two or three hours of real physical effort in freezing temperatures on whatever was in your stomach at 2pm. That's a rough combination: cold burns fuel faster than people expect, and skiing itself is more demanding than a casual activity, even for an experienced skier who isn't pushing hard.</p>
+      <ul>
+        <li><strong>You're skipping the normal dinner hour, not adding to it.</strong> A night session usually lands right when you'd otherwise be sitting down to eat.</li>
+        <li><strong>Cold plus exertion drains energy faster than either one alone.</strong> Your body is working to stay warm and to ski at the same time.</li>
+        <li><strong>"I'll eat when I get home" leaves you running on fumes by run six.</strong> That's usually the point people notice their legs are shaky and their focus on the icy sections has slipped.</li>
+      </ul>
+
+      <h2>The fix: a real meal before you leave work, not after you ski</h2>
+      <p>The whole appeal of a weeknight ski session is speed — you don't have hours to spare for a sit-down dinner before or after. That means the meal has to happen fast and early, ideally in the window between leaving work and pulling into the Mt. Spokane lot, not after you're already back down the hill and starving at 9pm.</p>
+
+      <blockquote>You don't need a pre-ski feast on a weeknight. You need something with real protein in you before the lift starts turning, so the last hour under the lights doesn't feel like survival mode.</blockquote>
+
+      <h2>Two Everbowl orders built for a short ski window</h2>
+      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits close enough to the route north that it's an easy stop between work and the mountain. On your way out, a <a href="/#menu">PB Everbowl</a> gives you real protein and lasting energy in a sit-down format you can eat in ten minutes flat — fast enough to not eat into your drive time, substantial enough to actually hold through two or three hours in the cold. If you want something warm waiting for the drive back down, a <a href="/#sips">Cinnamon Ice Blended Coffee</a> is a genuinely good reward after a night session, with real coffee and cacao instead of just sugar and caffeine. Either way, <a href="/#order">order ahead online</a> so it's ready right as you're leaving work, and check the <a href="/#location">location page</a> for hours before you build it into a weeknight run.</p>
+
+      <ol>
+        <li><strong>Leaving work:</strong> eat something with real protein before you drive north — a PB Everbowl works well on a tight schedule.</li>
+        <li><strong>On the way up:</strong> bring water, not just coffee; cold air hides how dehydrated you're getting even on a short session.</li>
+        <li><strong>On the way home:</strong> a Cinnamon Ice Blended Coffee is a better finish than skipping dinner entirely and crashing straight to bed.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Night skiing at Mt. Spokane is one of the easiest ways to turn a random Tuesday into a real ski day without touching a vacation day, but it only works if you treat the food side like the short, intense window it actually is. Eat something real on your way out of work, not after you're already back down the hill. Stop by Everbowl Spokane Valley on your way north, or check the full <a href="/#menu">menu</a> for what else can fuel a weeknight run up the mountain.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];

@@ -624,6 +624,34 @@
       "category": "Health",
       "season": "January",
       "angle": "Jan 1 as a low-key reset day after NYE, not a crash-diet start to resolutions; one calm, real breakfast to start the year instead of extremes; feature Nutty Butty bowl + Iced Matcha; Sprague Ave store/order tie-in; soft bridge into the existing queued 'New Year, Real Fuel' resolutions topic."
+    },
+    {
+      "used": true,
+      "title": "Mt. Spokane Night Skiing: Fueling a Weeknight Run Up the Hill After Work",
+      "category": "Sports & Movement",
+      "season": "December",
+      "angle": "Mt. Spokane's lit night-skiing hours drawing a quick after-work crowd through the darkest months; eating a real meal before a short weeknight ski session instead of skipping dinner to beat traffic up the hill; feature PB Everbowl + Cinnamon Ice Blended Coffee; Sprague Ave store/order tie-in. (Written outside queue order because every remaining queued topic is January-July; none fit December 4. A 'Garland Theater holiday movie' angle was drafted first but dropped: it duplicated local-posts.mjs's existing 'A Free Wizard of Oz Matinee at Spokane's Garland Theater' post and its image. Added 4 fresh December-season topics below so the December bucket isn't empty again next time.)"
+    },
+    {
+      "used": false,
+      "title": "Snow Day Pantry: Fueling Spokane Valley Kids on an Unplanned School Closure",
+      "category": "Spokane & Movement",
+      "season": "December",
+      "angle": "An unplanned snow-day school closure in Spokane Valley; keeping active, bored kids fed through an unstructured day at home without relying on screen-time snacking; feature Chia Pudding Bowl + Nanaberry Bliss smoothie; Sprague Ave store/order tie-in."
+    },
+    {
+      "used": false,
+      "title": "Grinchmas and Breakfast With Santa: Fueling Spokane Valley's Kid-Centric Holiday Events",
+      "category": "Local Events",
+      "season": "December",
+      "angle": "CenterPlace and mall-circuit breakfast-with-Santa and family holiday events across Spokane Valley in December; feeding kids before a long morning of waiting in line and photo ops without a sugar crash; feature Chia Pudding Bowl + Pitaya Paradise smoothie; Sprague Ave store/order tie-in."
+    },
+    {
+      "used": false,
+      "title": "The Week Between Christmas and New Year's: A Low-Structure Eating Plan for Spokane Valley",
+      "category": "Health",
+      "season": "December",
+      "angle": "The strange, schedule-free week between Dec 25 and Jan 1 when normal routines disappear; keeping some rhythm to meals without forcing a rigid plan during a genuinely restful week; feature Berry Boost bowl + Iced Matcha; Sprague Ave store/order tie-in."
     }
   ]
 }
