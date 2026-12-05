@@ -34,7 +34,7 @@ const NAV = `
 const FOOTER = `
   <footer class="eb-foot">
     <div class="wrap-wide row">
-      <div>© ${new Date().getUTCFullYear()} Everbowl Spokane · 13316 E Sprague Ave, Suite 101, Spokane Valley, WA</div>
+      <div>© ${new Date().getUTCFullYear()} Everbowl Spokane · 13316 E Sprague Ave, Spokane Valley, WA</div>
       <div><a href="/">Home</a> · <a href="/blog/">Journal</a> · <a href="https://www.instagram.com/everbowl/" rel="noopener">Instagram</a></div>
     </div>
   </footer>`;
