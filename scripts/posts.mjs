@@ -5426,4 +5426,56 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "week-between-christmas-new-years-spokane-valley",
+    title: "The Week Between Christmas and New Year's: A Low-Structure Eating Plan for Spokane Valley",
+    description:
+      "The strange, schedule-free stretch between Dec 25 and Jan 1 doesn't need a rigid meal plan — here's how Spokane Valley families can keep some rhythm without forcing one.",
+    category: "Health",
+    date: "2026-12-05",
+    readMins: 5,
+    image: "/blog-img/duo-berry-boost--bruschetta-avocado-toast.jpg",
+    imageAlt: "Berry Boost bowl and Bruschetta Avocado Toast from Everbowl Spokane Valley",
+    keywords: [
+      "week between christmas and new years",
+      "spokane valley holiday break eating",
+      "no school this week spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>There's a strange little stretch on the calendar between December 25th and January 1st that doesn't behave like a normal week. School's out, a lot of workplaces slow down or close entirely, and the usual anchors — a bell schedule, a commute, a lunch hour — just disappear. In Spokane Valley, where the days are already short and the roads are often snowy enough to keep people closer to home, this week tends to turn into a loose stretch of late mornings, leftover plates, and meals that happen whenever someone gets hungry rather than at any particular time. That's not a bad thing. It's genuinely one of the more restful weeks of the year. It's also the week most people's eating goes fully off the rails, not because anyone's trying to indulge, but because nothing is pulling them back toward a real meal.</p>
+
+      <h2>Why this week is different from a normal day off</h2>
+      <p>A single day off still sits inside a week with structure around it — you know Monday is coming. The week between Christmas and New Year's has no such edges. For a lot of families it runs on cookie plates, charcuterie leftovers, and whatever's left in the fridge from the big Christmas dinner, grazed on across the day instead of gathered into actual meals. That's fine for a day or two. By day four or five, a lot of people notice they feel foggy, low on energy, or strangely hungry all the time despite having eaten more or less constantly — a pattern that tracks less with how much food went in and more with how little of it was a real, sit-down meal.</p>
+      <ul>
+        <li><strong>Grazing replaces meals, not just snacks.</strong> Without a schedule, "I'll just have some of this" can quietly become the entire day's food.</li>
+        <li><strong>Protein is usually the first thing to slip.</strong> Cookies, bread, and casserole leftovers are easy to reach for; a real protein portion often isn't sitting right there in the fridge.</li>
+        <li><strong>Short, dark days make it worse.</strong> With sunset well before 5pm in Spokane Valley this time of year, low energy from skipped real meals is easy to mistake for just being tired from the season.</li>
+      </ul>
+
+      <h2>The goal isn't a strict plan — it's one or two anchors</h2>
+      <p>Nobody wants a rigid meal schedule during one of the most relaxed weeks of the year, and you don't need one. What actually helps is picking one or two points in the day that are a real meal rather than grazing, so the rest of the day has some shape to drift around. It doesn't have to be breakfast and dinner in the traditional sense — for a lot of families this week, it's more like a late, substantial first meal and then a lighter check-in later, which fits the slower rhythm of the week instead of fighting it.</p>
+
+      <blockquote>You don't need a meal plan for the week between Christmas and New Year's. You need one real stop in the day that isn't a handful of cookies off the counter, so the rest of the lazy, restful stretch doesn't leave you feeling run down by New Year's Eve.</blockquote>
+
+      <h2>Two easy Everbowl anchors for a schedule-free week</h2>
+      <p>Everbowl Spokane Valley, at 13316 E Sprague Ave, is an easy way to build in that one real stop without any actual cooking or planning — which matters during a week when nobody wants to deal with dishes from another big meal. A <a href="/#menu">Berry Boost bowl</a> is a good late-morning anchor: real fruit, real protein, and enough substance to actually function as a meal rather than another plate of grazing food. If you're more in the mood for something savory than sweet, a <a href="/#toast">Bruschetta Avocado Toast</a> covers the same ground with tomato, basil, and good fat instead of sugar — either one works as the day's one deliberate, sit-down meal, whatever time it actually happens.</p>
+
+      <h2>Making it work on a week with no real schedule</h2>
+      <p><a href="/#order">Order ahead online</a> on a morning when getting everyone dressed and out the door feels like too much, or swing by in person if a slow walk out of the house is exactly the kind of structure the day needs. Check the <a href="/#location">location page</a> for hours before you head over, since this week can bring shifted hours around the holiday itself. A lot of Spokane Valley families use this stretch to finally get out and see the <a href="/#order">Holiday Lights</a> around town or make a low-key loop to Coeur d'Alene — a bowl or toast order on the way out the door is an easy way to make sure that outing starts with something real in everyone's stomach instead of three cookies and a coffee.</p>
+
+      <p>It also helps to let go of any guilt about the rest of the day being loose. One real meal doesn't erase whatever else happens — more cookies, another round of leftovers, a second cup of cocoa. The point of an anchor isn't control, it's just making sure the week has at least one or two moments that aren't grazing, so energy doesn't quietly drain out from under a week that's supposed to be restful.</p>
+
+      <ol>
+        <li><strong>Pick your anchor time:</strong> a late breakfast or an early dinner both work — whatever actually fits this looser week.</li>
+        <li><strong>Make it a real plate:</strong> a Berry Boost bowl or Bruschetta Avocado Toast both bring real protein and fiber, not just sugar.</li>
+        <li><strong>Let the rest of the day stay loose:</strong> one solid anchor is enough; you don't need to police the cookie plate too.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>The week between Christmas and New Year's is one of the few genuinely unstructured stretches on the calendar, and it deserves to stay that way. You just need one or two real meals somewhere in the middle of it to keep energy steady through the lazy mornings and dark afternoons. Stop by Everbowl Spokane Valley for an easy, no-cooking-required anchor, or check the full <a href="/#menu">menu</a> for more options that fit a week with no real schedule at all.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
