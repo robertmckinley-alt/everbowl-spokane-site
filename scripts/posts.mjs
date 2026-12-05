@@ -5377,4 +5377,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "snow-day-pantry-spokane-valley-kids",
+    title: "Snow Day Pantry: Fueling Spokane Valley Kids on an Unplanned School Closure",
+    description:
+      "When a surprise snow day cancels school in Spokane Valley, the hardest part isn't the shoveling — it's feeding bored, wound-up kids through a day with no bells or lunch bell.",
+    category: "Spokane & Movement",
+    date: "2026-12-05",
+    readMins: 5,
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--coco-love-base-pint.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Coco Love base from Everbowl, a snow-day-friendly snack",
+    keywords: [
+      "spokane valley snow day",
+      "school closure spokane kids food",
+      "snow day snacks spokane",
+      "everbowl spokane valley kids",
+    ],
+    body: `
+      <p>Central Valley, East Valley, and West Valley school closures don't send out much warning here — a band of lake-effect snow rolls through overnight, the roads glaze over, and by 6am there's a robocall telling you school's cancelled. What follows is a day with none of the usual structure: no bell schedule, no cafeteria lunch, no after-school pickup line. Just a house full of kids who are thrilled about the snow and, by midmorning, circling the pantry every twenty minutes because there's nothing else to do.</p>
+
+      <h2>Why snow days are harder on eating than a normal day off</h2>
+      <p>A planned day off — a weekend, a scheduled break — usually still has some rhythm to it. A snow day has none. Kids wake up to a surprise, burn a huge amount of energy sledding the hill behind the house or building a fort in the backyard, then come inside cold and keyed up with no real plan for food until someone notices it's already 1pm and nobody's eaten anything but a granola bar. Add in that school normally structures two of their three daily meals, and a snow day quietly removes both of those checkpoints at once.</p>
+      <ul>
+        <li><strong>Grazing replaces real meals.</strong> Without a lunch bell, snacking on whatever's closest in the pantry fills the gap, and it's rarely what actually refuels a kid who's been sledding for an hour.</li>
+        <li><strong>Cold-weather play burns more fuel than parents expect.</strong> Shivering and trudging through snow in boots is real work, even if it looks like play from the window.</li>
+        <li><strong>Screen-time snacking sneaks in by default.</strong> With no school schedule to push against, an unstructured day at home tends to drift toward the couch and whatever snack is within reach.</li>
+      </ul>
+
+      <h2>A simple fix: anchor the day with one or two real stops</h2>
+      <p>You don't need to recreate a school lunch schedule at home. You just need one or two real food moments that aren't grazing, so the day has at least some structure even when the roads don't. Everbowl Spokane Valley, at 13324 E Sprague Ave, Suite 101, is an easy mid-morning or early-afternoon stop if the roads have cleared enough to drive, or an easy pickup order to grab once you're already out shoveling the driveway. A <a href="/#menu">Chia Pudding Bowl</a> gives kids something naturally sweet with real fiber and slow-digesting energy — a genuinely better fit after an hour of sledding than another handful of crackers. Pair it with a <a href="/#smoothies">Nanaberry Bliss</a> smoothie, which reads more like a treat than a chore to drink, and quietly covers fruit and hydration that kids bundled in snow gear often skip without noticing they're thirsty.</p>
+
+      <blockquote>A snow day doesn't need a strict meal plan. It just needs one or two real stops in the day that aren't grazing, so energy doesn't crash right as the sledding gets good again.</blockquote>
+
+      <h2>Making it work when the roads are iffy</h2>
+      <p><a href="/#order">Order ahead online</a> if you'd rather not load bundled-up kids back into the car once they're already soaked from the snow — a lot of Spokane Valley parents use a snow day to batch an order for the whole household, then grab it in one quick trip once the plows have been through. If you're keeping an eye on conditions before heading out, check the <a href="/#location">location page</a> for current hours, since a bigger storm can occasionally shift them.</p>
+
+      <p>It also works as a reward structure for the day. Tell kids the sledding hill is the morning activity and a bowl run is the reward once boots come off and wet clothes are hung up — it gives a loose shape to a day that otherwise has none, and it's an easy way to get everyone back inside without a fight over screen time.</p>
+
+      <ol>
+        <li><strong>Morning:</strong> let the sledding and fort-building happen, but have a real breakfast in everyone first.</li>
+        <li><strong>Midday:</strong> swap the grazing for one real stop — a Chia Pudding Bowl and Nanaberry Bliss smoothie cover both fiber and hydration.</li>
+        <li><strong>Afternoon:</strong> keep water or a smoothie nearby if the sledding continues; cold-weather thirst is easy to miss.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>A surprise school closure in Spokane Valley is a genuinely fun day for most kids and a logistical scramble for most parents. You don't need a rigid plan to get through it — just one or two real food stops to break up the grazing and keep energy steady between sledding runs. Swing by Everbowl Spokane Valley once the driveway's clear, or check the full <a href="/#menu">menu</a> for more options that travel well to a house full of wound-up kids.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
