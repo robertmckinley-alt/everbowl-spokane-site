@@ -34,7 +34,7 @@ const NAV = `
 const FOOTER = `
   <footer class="eb-foot">
     <div class="wrap-wide row">
-      <div>© ${new Date().getUTCFullYear()} Everbowl Spokane · 13324 E Sprague Ave, Suite 101, Spokane Valley, WA</div>
+      <div>© ${new Date().getUTCFullYear()} Everbowl Spokane · 13316 E Sprague Ave, Suite 101, Spokane Valley, WA</div>
       <div><a href="/">Home</a> · <a href="/blog/">Journal</a> · <a href="https://www.instagram.com/everbowl/" rel="noopener">Instagram</a></div>
     </div>
   </footer>`;
@@ -42,7 +42,7 @@ const FOOTER = `
 const CTA = `
   <div class="callout">
     <h3>Refuel at Everbowl Spokane Valley</h3>
-    <p>Cold-blended açaí, pitaya, and smoothie bowls made to order at 13324 E Sprague Ave. Perfect after the trail, the river, or the gym.</p>
+    <p>Cold-blended açaí, pitaya, and smoothie bowls made to order at 13316 E Sprague Ave. Perfect after the trail, the river, or the gym.</p>
     <a class="btn" href="/#menu">See the menu →</a>
   </div>`;
 

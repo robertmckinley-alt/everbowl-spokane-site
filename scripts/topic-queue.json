@@ -2,7 +2,7 @@
   "_editorial_rules": [
     "AUDIENCE + PLACE: Write for the Spokane, WA and Coeur d'Alene, ID (Inland Northwest) area. Name real local places, events, trails, lakes, and seasons.",
     "SEASONAL + WEATHER: Each post must fit the time of year it publishes (heat, smoke season, first snow, mud season, allergy season, etc.). Pick the queue topic whose season matches today's date.",
-    "STORE TIE-IN (required): Every post must reference Everbowl Spokane's store at 13324 E Sprague Ave, Suite 101, Spokane Valley, and drive a visit or online order.",
+    "STORE TIE-IN (required): Every post must reference Everbowl Spokane's store at 13316 E Sprague Ave, Suite 101, Spokane Valley, and drive a visit or online order.",
     "PRODUCT TIE-IN (required): Every post must name and link at least 2 real menu items (e.g. PB Everbowl, Blue Lagoon, Pitaya Paradise smoothie, Nanaberry Bliss, Classic Avocado Toast, Iced Matcha) using anchor links to /#menu, /#smoothies, /#toast, or /#order.",
     "UNIQUE IMAGE (required): Every post must use an image no other post has ever used. Run node scripts/pick-image.mjs and use exactly the IMAGE and ALT it prints. NEVER reuse an image filename already in posts.mjs.",
     "LENGTH + QUALITY: ~700-900 words, genuinely useful, honest wellness info (not medical advice), original. Keep the disclaimer.",
@@ -161,14 +161,14 @@
       "title": "Antoine Peak: The Fall Hike Hiding in Spokane Valley's Backyard",
       "category": "Spokane & Movement",
       "season": "October",
-      "angle": "Antoine Peak Conservation Area off Fairview/Evergreen is minutes from the Spokane Valley store, making it an after-work fall hike rather than a day trip; feature Nanaberry Bliss (pre) + PB Everbowl (post) + Iced Matcha; close the loop with a stop at 13324 E Sprague. (Original topic written outside the queue order because no queued topic matched October -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
+      "angle": "Antoine Peak Conservation Area off Fairview/Evergreen is minutes from the Spokane Valley store, making it an after-work fall hike rather than a day trip; feature Nanaberry Bliss (pre) + PB Everbowl (post) + Iced Matcha; close the loop with a stop at 13316 E Sprague. (Original topic written outside the queue order because no queued topic matched October -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
     },
     {
       "used": true,
       "title": "Spokane Marathon Weekend: A Race-Day Fueling Plan for Mirabeau Point",
       "category": "Fitness & Recovery",
       "season": "October",
-      "angle": "The Spokane Marathon (full/half/5K) finishes near Mirabeau Point Park in Spokane Valley each October; carb-loading in race week, race-morning fuel, and post-race recovery for runners and the friends cheering them on; feature Nanaberry Bliss (pre-race) + PB Everbowl (post-race) + Strawberry Lemonade; close the loop with a stop at 13324 E Sprague after the finish. (Original topic written outside the queue order because no queued topic matched October -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
+      "angle": "The Spokane Marathon (full/half/5K) finishes near Mirabeau Point Park in Spokane Valley each October; carb-loading in race week, race-morning fuel, and post-race recovery for runners and the friends cheering them on; feature Nanaberry Bliss (pre-race) + PB Everbowl (post-race) + Strawberry Lemonade; close the loop with a stop at 13316 E Sprague after the finish. (Original topic written outside the queue order because no queued topic matched October -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
     },
     {
       "used": true,
@@ -203,7 +203,7 @@
       "title": "October's Last Stretch: A Fall Wellness Check-In Before Spokane Valley Turns to Winter",
       "category": "Nutrition",
       "season": "October",
-      "angle": "End-of-October reflection on which fall habits (breakfast, hydration, outdoor movement) are worth protecting into winter; feature Berry Boost + PB Cacao Dream; drive visit at 13324 E Sprague Ave. (Original topic written outside the queue order because no queued topic matched October 31 -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
+      "angle": "End-of-October reflection on which fall habits (breakfast, hydration, outdoor movement) are worth protecting into winter; feature Berry Boost + PB Cacao Dream; drive visit at 13316 E Sprague Ave. (Original topic written outside the queue order because no queued topic matched October 31 -- all queued October and 'any' slots were already used; the queued December ski-season topics remain for their season.)"
     },
     {
       "used": true,
@@ -245,7 +245,7 @@
       "title": "Mud Season Motivation: Early-Spring Training Fuel in the Inland Northwest",
       "category": "Fitness & Recovery",
       "season": "March",
-      "angle": "Slushy trails, base-building; carbs for longer efforts returning; feature Mango Majic + Nanaberry Bliss; refuel at 13324 E Sprague after muddy miles."
+      "angle": "Slushy trails, base-building; carbs for longer efforts returning; feature Mango Majic + Nanaberry Bliss; refuel at 13316 E Sprague after muddy miles."
     },
     {
       "used": false,
@@ -315,7 +315,7 @@
       "title": "Smoothie vs. Bowl: Which to Order Before and After Your Workout",
       "category": "Fitness & Recovery",
       "season": "any",
-      "angle": "Digestion speed + use cases; feature Nanaberry Bliss (pre) + Nutty Butty (post); order ahead online and skip the line at 13324 E Sprague."
+      "angle": "Digestion speed + use cases; feature Nanaberry Bliss (pre) + Nutty Butty (post); order ahead online and skip the line at 13316 E Sprague."
     },
     {
       "used": true,
@@ -371,7 +371,7 @@
       "title": "Short Days, Steady Mood: Food, Light, and Energy in the Darkest Weeks",
       "category": "Health",
       "season": "December",
-      "angle": "Winter solstice darkness; omega-3s, vitamin D foods, regular meals, morning light walks; feature Chia Pudding Bowl + Evergreen; a bright stop at 13324 E Sprague."
+      "angle": "Winter solstice darkness; omega-3s, vitamin D foods, regular meals, morning light walks; feature Chia Pudding Bowl + Evergreen; a bright stop at 13316 E Sprague."
     },
     {
       "used": true,

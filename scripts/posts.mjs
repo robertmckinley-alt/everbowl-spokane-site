@@ -131,7 +131,7 @@ export const POSTS = [
       <p><strong>Trying to lose fat:</strong> You still benefit from fueling around training. Adjust total daily intake, not the smart habit of eating around your hardest sessions.</p>
 
       <h2>The Spokane version</h2>
-      <p>Grab a smoothie on the way to the gym or the trailhead, put in the work, then swing by for a protein-topped bowl on the way home. Simple, repeatable, and it tastes a lot better than a chalky shake. Find us at <a href="/#location">13324 E Sprague Ave in Spokane Valley</a>.</p>
+      <p>Grab a smoothie on the way to the gym or the trailhead, put in the work, then swing by for a protein-topped bowl on the way home. Simple, repeatable, and it tastes a lot better than a chalky shake. Find us at <a href="/#location">13316 E Sprague Ave in Spokane Valley</a>.</p>
     `,
   },
 
@@ -250,7 +250,7 @@ export const POSTS = [
       <p>If you exercise in summer, shift the hard stuff to early morning or after the sun drops behind the hills — and hydrate <em>before</em> you feel thirsty. A light smoothie an hour beforehand tops off your tank; a bigger bowl afterward replaces what you sweated out. Watching kids at a park all afternoon or working outside counts too: those are exactly the days a mid-afternoon cold bowl keeps everyone from wilting.</p>
 
       <h2>Skip the line, skip the heat</h2>
-      <p>On the worst days, you don't even have to stand outside. <a href="/#order">Order ahead online</a>, park for two minutes, and grab it cold. We're at <strong>13324 E Sprague Ave, Suite 101 in Spokane Valley</strong> — an easy stop on the way home from the river, the gym, or the office. Stay cool, stay fueled, and let the fruit do the work.</p>
+      <p>On the worst days, you don't even have to stand outside. <a href="/#order">Order ahead online</a>, park for two minutes, and grab it cold. We're at <strong>13316 E Sprague Ave, Suite 101 in Spokane Valley</strong> — an easy stop on the way home from the river, the gym, or the office. Stay cool, stay fueled, and let the fruit do the work.</p>
     `,
   },
 
@@ -286,7 +286,7 @@ export const POSTS = [
       <p>Smoky, dry air pulls moisture from you fast. Blended fruit and coconut help you stay hydrated when plain water gets boring, and staying hydrated keeps airways more comfortable. A cold bowl or smoothie is an easy win on a day the workout got cancelled.</p>
 
       <h2>An indoor-day routine</h2>
-      <p>Move your session indoors, keep it moderate, then refuel with something antioxidant-dense and cold. If you'd rather not be out in it at all, <a href="/#order">order online</a> and make it a quick grab at <strong>13324 E Sprague Ave in Spokane Valley</strong>. When the smoke finally clears — and it always does — you'll be ready to get back after it. Reminder: this is general wellness info, not medical advice; if smoke aggravates a health condition, follow your doctor's and local air-quality guidance.</p>
+      <p>Move your session indoors, keep it moderate, then refuel with something antioxidant-dense and cold. If you'd rather not be out in it at all, <a href="/#order">order online</a> and make it a quick grab at <strong>13316 E Sprague Ave in Spokane Valley</strong>. When the smoke finally clears — and it always does — you'll be ready to get back after it. Reminder: this is general wellness info, not medical advice; if smoke aggravates a health condition, follow your doctor's and local air-quality guidance.</p>
     `,
   },
 
@@ -321,7 +321,7 @@ export const POSTS = [
       <blockquote>The lake takes more out of you than it feels like. A light smoothie going out, a protein-topped bowl coming back — that's the whole plan.</blockquote>
 
       <h2>Right on the way home</h2>
-      <p>Coming back toward Spokane from CdA, we're an easy pull-off in the Valley at <strong>13324 E Sprague Ave, Suite 101</strong>. <a href="/#order">Order ahead</a> from the beach and it'll be waiting cold when you roll through. Sun-tired but well-fed beats sun-tired and hangry every time.</p>
+      <p>Coming back toward Spokane from CdA, we're an easy pull-off in the Valley at <strong>13316 E Sprague Ave, Suite 101</strong>. <a href="/#order">Order ahead</a> from the beach and it'll be waiting cold when you roll through. Sun-tired but well-fed beats sun-tired and hangry every time.</p>
     `,
   },
 
@@ -351,7 +351,7 @@ export const POSTS = [
       <p>On top of great fruit, a bowl layers in things that are harder to grab at a stand — açaí's antioxidants, chia's fiber and omega-3s, goji berries' vitamin A. It's a nutrient-dense way to enjoy the season without any work.</p>
 
       <h2>Make a morning of it</h2>
-      <p>Hit your market, then swing by <strong>13324 E Sprague Ave, Suite 101 in Spokane Valley</strong> to round out the morning — or <a href="/#order">order ahead</a> so it's ready when you're done browsing. Peak berry season doesn't last long around here. Enjoy it while it's this good.</p>
+      <p>Hit your market, then swing by <strong>13316 E Sprague Ave, Suite 101 in Spokane Valley</strong> to round out the morning — or <a href="/#order">order ahead</a> so it's ready when you're done browsing. Peak berry season doesn't last long around here. Enjoy it while it's this good.</p>
     `,
   },
 
@@ -383,7 +383,7 @@ export const POSTS = [
       <blockquote>The best breakfast is the one that actually gets eaten. Something balanced and portable beats a perfect meal nobody has time for.</blockquote>
 
       <h2>Beat the morning rush</h2>
-      <p>On the mornings that go sideways, let us handle it. <a href="/#order">Order online</a> on the drive and grab it on the way to school — we're at <strong>13324 E Sprague Ave, Suite 101 in Spokane Valley</strong>, minutes from Valley schools. A steady, real-food breakfast is one of the easiest wins of the school year. (General wellness info, not medical or dietary advice — every kid is different.)</p>
+      <p>On the mornings that go sideways, let us handle it. <a href="/#order">Order online</a> on the drive and grab it on the way to school — we're at <strong>13316 E Sprague Ave, Suite 101 in Spokane Valley</strong>, minutes from Valley schools. A steady, real-food breakfast is one of the easiest wins of the school year. (General wellness info, not medical or dietary advice — every kid is different.)</p>
     `,
   },
 
@@ -420,7 +420,7 @@ export const POSTS = [
       <p>You'll inevitably come home with more peaches and apples than you can eat before they turn. Freeze the extras for smoothies, slice apples with nut butter for a snack that mirrors what we do on our <a href="/#toast">PB Crunch Toast</a>, and lean on whole fruit over anything processed while the picking's this good. Late-summer produce this fresh only lasts a few weeks.</p>
 
       <h2>Refuel on the way back through the Valley</h2>
-      <p>Green Bluff makes for a full day, and everyone's ready for something real by the time you're heading home. We're an easy stop at <strong>13324 E Sprague Ave, Suite 101 in Spokane Valley</strong> — <a href="/#order">order ahead online</a> and grab it cold and ready. Enjoy the harvest; it's one of the best things about living here. (General wellness info, not medical or dietary advice.)</p>
+      <p>Green Bluff makes for a full day, and everyone's ready for something real by the time you're heading home. We're an easy stop at <strong>13316 E Sprague Ave, Suite 101 in Spokane Valley</strong> — <a href="/#order">order ahead online</a> and grab it cold and ready. Enjoy the harvest; it's one of the best things about living here. (General wellness info, not medical or dietary advice.)</p>
     `,
   },
   {
@@ -471,7 +471,7 @@ export const POSTS = [
       <blockquote>The simplest antioxidant strategy is also the oldest one: eat a variety of real, colorful plants, most days, in ordinary amounts.</blockquote>
 
       <h2>Come find the colorful version</h2>
-      <p>If your late-summer eating has drifted beige, a bowl is an easy reset. We're at <strong>13324 E Sprague Ave, Suite 101 in Spokane Valley</strong> — <a href="/#order">order ahead online</a> and pick it up cold, or come in and build something with every color on it. (General wellness info, not medical or dietary advice.)</p>
+      <p>If your late-summer eating has drifted beige, a bowl is an easy reset. We're at <strong>13316 E Sprague Ave, Suite 101 in Spokane Valley</strong> — <a href="/#order">order ahead online</a> and pick it up cold, or come in and build something with every color on it. (General wellness info, not medical or dietary advice.)</p>
     `,
   },
 
@@ -501,7 +501,7 @@ export const POSTS = [
       <p>These are morning-friendly hikes, so eat like it. A couple hours ahead, you want slow carbs, a little protein, and nothing heavy. A <a href="/#menu">Hot Oats</a> bowl with banana does the job on a cold morning; so does a <a href="/#toast">PB Crunch Toast</a> if you're grabbing something on the way out of Spokane Valley — we're right on E Sprague, basically on your route to I-90.</p>
 
       <h2>The refuel on the way home</h2>
-      <p>The drive back from Mineral Ridge to Spokane Valley is about 35 minutes, which is roughly how long your muscles stay most eager to restock glycogen. That's good timing. Swing into Everbowl at 13324 E Sprague Ave, Suite 101 and build the recovery plate:</p>
+      <p>The drive back from Mineral Ridge to Spokane Valley is about 35 minutes, which is roughly how long your muscles stay most eager to restock glycogen. That's good timing. Swing into Everbowl at 13316 E Sprague Ave, Suite 101 and build the recovery plate:</p>
       <ul>
         <li><strong>Carbs to restock:</strong> an açaí or pitaya base with banana and granola — the <a href="/#menu">Pitayum</a> covers all of it in one bowl.</li>
         <li><strong>Protein to repair:</strong> peanut or almond butter, or go straight to the <a href="/#menu">PB Everbowl</a>.</li>
@@ -544,7 +544,7 @@ export const POSTS = [
       <p>Nobody has to pick a single team, but here's the honest matchup. Overnight-style oats (our <a href="/#menu">Oats Bowl</a>) are cold, convenient, and great after a workout. Açaí bowls bring the biggest antioxidant load and the most fruit per spoonful. Hot oats win mornings when the car windshield is frosted, you've got a long day ahead, and warm-and-slow beats cold-and-bright. Through a Spokane fall and winter, that's a lot of mornings.</p>
 
       <h2>Make it a routine, not a decision</h2>
-      <p>Food habits stick when you remove the morning negotiation. If your commute runs anywhere near E Sprague in Spokane Valley, the play is simple: <a href="/#order">order ahead</a>, grab the warm bowl at 13324 E Sprague Ave, Suite 101, and eat something that respects both the season and your afternoon. Decision made once, benefits daily.</p>
+      <p>Food habits stick when you remove the morning negotiation. If your commute runs anywhere near E Sprague in Spokane Valley, the play is simple: <a href="/#order">order ahead</a>, grab the warm bowl at 13316 E Sprague Ave, Suite 101, and eat something that respects both the season and your afternoon. Decision made once, benefits daily.</p>
     `,
   },
 
@@ -576,7 +576,7 @@ export const POSTS = [
       <blockquote>Seasonal eating isn't a trend here; it's just what the Inland Northwest serves up. August was berries. October is apples. Your bowl can follow the same calendar.</blockquote>
 
       <h2>Where the bowl comes in</h2>
-      <p>Green Bluff runs on cider and donuts, and we would never argue with one warm donut. But if the crew is hungry-hungry on the drive home, the route south drops you near Spokane Valley fast. Stop at Everbowl, 13324 E Sprague Ave, Suite 101, and keep the harvest theme going: a <a href="/#menu">Whatever Bowl</a> lets the kids build their own (apples pair absurdly well with peanut butter and granola over a vanilla base), the <a href="/#menu">Nutty Butty</a> is basically autumn in a cup, and a warm <a href="/#menu">Hot Oats</a> with cinnamon tastes like the orchard you just left. Picking apples all morning, then eating something built from real fruit — that's a consistent day.</p>
+      <p>Green Bluff runs on cider and donuts, and we would never argue with one warm donut. But if the crew is hungry-hungry on the drive home, the route south drops you near Spokane Valley fast. Stop at Everbowl, 13316 E Sprague Ave, Suite 101, and keep the harvest theme going: a <a href="/#menu">Whatever Bowl</a> lets the kids build their own (apples pair absurdly well with peanut butter and granola over a vanilla base), the <a href="/#menu">Nutty Butty</a> is basically autumn in a cup, and a warm <a href="/#menu">Hot Oats</a> with cinnamon tastes like the orchard you just left. Picking apples all morning, then eating something built from real fruit — that's a consistent day.</p>
 
       <h2>Make it a season, not a day</h2>
       <p>The Bluff turns over week by week through October — apples early, pumpkins and squash as Halloween closes in, and the tasting rooms and cideries humming all month. One visit is tradition. Two is a habit we endorse.</p>
@@ -611,7 +611,7 @@ export const POSTS = [
       <blockquote>Rule of thumb: drink your fuel when the workout is ahead of you, chew your fuel when it's behind you.</blockquote>
 
       <h2>The in-between cases</h2>
-      <p>Early-morning training on an empty stomach? Half a smoothie before, bowl after. Two-a-days? Smoothie between sessions, real meal at night. Just here because it's Saturday? Order whatever sounds good — that's allowed too. We're at 13324 E Sprague Ave, Suite 101 in Spokane Valley, with <a href="/#order">online ordering</a> timed well for the post-gym window. Either way it's the same real fruit — the only question is whether today calls for a straw or a spoon.</p>
+      <p>Early-morning training on an empty stomach? Half a smoothie before, bowl after. Two-a-days? Smoothie between sessions, real meal at night. Just here because it's Saturday? Order whatever sounds good — that's allowed too. We're at 13316 E Sprague Ave, Suite 101 in Spokane Valley, with <a href="/#order">online ordering</a> timed well for the post-gym window. Either way it's the same real fruit — the only question is whether today calls for a straw or a spoon.</p>
     `,
   },
 
@@ -638,7 +638,7 @@ export const POSTS = [
       <blockquote>You don't need a training plan. You need a loop you can do without thinking, close enough to use daily. Everything else is bonus.</blockquote>
 
       <h2>Our favorite loop (biased, but correct)</h2>
-      <p>Everbowl sits at 13324 E Sprague Ave, Suite 101 — a few minutes from the trail corridor. Which sets up what we'd argue is the ideal Spokane Valley lunch hour: pick up a bowl, walk a mile of the Appleway while the food settles, loop back. You get sunshine (or at least daylight — this is October), a couple thousand steps, and the post-meal walk your glucose curve wanted anyway. A <a href="/#menu">Berry Boost</a> or a <a href="/#toast">Classic Avocado Toast</a> travels well; a <a href="/#smoothies">Pitaya Paradise</a> walks even better, one hand free.</p>
+      <p>Everbowl sits at 13316 E Sprague Ave, Suite 101 — a few minutes from the trail corridor. Which sets up what we'd argue is the ideal Spokane Valley lunch hour: pick up a bowl, walk a mile of the Appleway while the food settles, loop back. You get sunshine (or at least daylight — this is October), a couple thousand steps, and the post-meal walk your glucose curve wanted anyway. A <a href="/#menu">Berry Boost</a> or a <a href="/#toast">Classic Avocado Toast</a> travels well; a <a href="/#smoothies">Pitaya Paradise</a> walks even better, one hand free.</p>
 
       <h2>October is the trail's best month</h2>
       <p>Summer bakes this corridor and January ices it, but right now the Appleway is in its prime — crisp air, turning trees along the path, and enough daylight at lunch to use it. The fancy hikes can have your weekends. Give the boring trail your weekdays, and it'll quietly out-perform everything else you do this fall.</p>
@@ -678,7 +678,7 @@ export const POSTS = [
       <p>Whole-food protein brings passengers — fiber, minerals, healthy fats — that scoops don't. Powders are a fine tool for hitting targets on busy days, not a foundation. And no, within sane intakes, higher protein does not damage healthy kidneys; that myth has been studied to death.</p>
 
       <h2>The Spokane Valley version of the plan</h2>
-      <p>Figure your daily target once (bodyweight in pounds × 0.7 is a decent middle-ground shortcut in grams). Then build repeatable slots: eggs or oats-plus-nut-butter at home, a protein-boosted bowl from 13324 E Sprague Ave, Suite 101 after the gym, normal dinner. Consistency with a decent number beats perfection with an ambitious one — every single week.</p>
+      <p>Figure your daily target once (bodyweight in pounds × 0.7 is a decent middle-ground shortcut in grams). Then build repeatable slots: eggs or oats-plus-nut-butter at home, a protein-boosted bowl from 13316 E Sprague Ave, Suite 101 after the gym, normal dinner. Consistency with a decent number beats perfection with an ambitious one — every single week.</p>
     `,
   },
 
@@ -713,7 +713,7 @@ export const POSTS = [
       <p>Vitamin D is one piece of a pattern that works against you from October on: less light, less movement, heavier food, worse sleep. The counter-pattern is boring and effective — morning daylight on your face, movement most days, and colorful plants on purpose when the landscape stops providing color. That last one is where we're useful: a <a href="/#menu">Berry Boost</a> or <a href="/#menu">Blue Lagoon</a> in October delivers the same anthocyanin-dense fruit as it did in July, no sunshine required.</p>
 
       <h2>Set the habit before the dark lands</h2>
-      <p>The clocks fall back in early November and the real gray settles in after that. Build the routine now — light, movement, fruit, maybe that doctor's appointment — and swing by 13324 E Sprague Ave, Suite 101 when the routine needs to taste like summer. The season is coming either way; arriving prepared is the whole game.</p>
+      <p>The clocks fall back in early November and the real gray settles in after that. Build the routine now — light, movement, fruit, maybe that doctor's appointment — and swing by 13316 E Sprague Ave, Suite 101 when the routine needs to taste like summer. The season is coming either way; arriving prepared is the whole game.</p>
     `,
   },
 
@@ -748,7 +748,7 @@ export const POSTS = [
       </ul>
 
       <h2>Our counter, your protocol</h2>
-      <p>At 13324 E Sprague Ave, Suite 101 the caffeine menu runs from straight cold brew to cinnamon or cacao cold-foam versions to matcha, iced or blended. Pick the tool, time it like you mean it, and let the fruit side of the menu handle the actual fuel.</p>
+      <p>At 13316 E Sprague Ave, Suite 101 the caffeine menu runs from straight cold brew to cinnamon or cacao cold-foam versions to matcha, iced or blended. Pick the tool, time it like you mean it, and let the fruit side of the menu handle the actual fuel.</p>
     `,
   },
 
@@ -775,7 +775,7 @@ export const POSTS = [
       <blockquote>A five-mile loop with a thousand feet of gain burns on the order of 600 to 900 calories. That is not a problem. That is an opportunity.</blockquote>
 
       <h2>Fueling the backyard epic</h2>
-      <p>Short local hikes trick people into fueling badly — no snacks, no water, "it's just the Dishman Hills." Two hours of climbing is two hours of climbing. Eat something real beforehand (a <a href="/#toast">PB Crunch Toast</a> holds up), carry water even in cool weather, and plan the refuel like you would for a mountain. The Iller Creek trailhead to our door at 13324 E Sprague Ave, Suite 101 is about ten minutes — the <a href="/#menu">Everbowl</a> with its granola-banana-berry build is the classic closer, and a <a href="/#menu">Mango Majic</a> tastes very good indeed with trail dust still on your shoes.</p>
+      <p>Short local hikes trick people into fueling badly — no snacks, no water, "it's just the Dishman Hills." Two hours of climbing is two hours of climbing. Eat something real beforehand (a <a href="/#toast">PB Crunch Toast</a> holds up), carry water even in cool weather, and plan the refuel like you would for a mountain. The Iller Creek trailhead to our door at 13316 E Sprague Ave, Suite 101 is about ten minutes — the <a href="/#menu">Everbowl</a> with its granola-banana-berry build is the classic closer, and a <a href="/#menu">Mango Majic</a> tastes very good indeed with trail dust still on your shoes.</p>
 
       <h2>Why this month</h2>
       <p>The larch on the high ground go gold mid-month, the rattlesnakes have called it a season, and the summer dust has settled into perfect tread. The Dishman Hills wait all year to look like this. They're a five-minute drive from most of the Valley — the only excuse left is the couch.</p>
@@ -813,7 +813,7 @@ export const POSTS = [
       </ul>
 
       <h2>Go gently if you're starting low</h2>
-      <p>Jumping from 15 to 35 grams overnight ends badly for everyone in the room. Add a serving every few days, drink water, and let your gut hire staff for the new workload. A bowl from 13324 E Sprague Ave, Suite 101 a few times a week is a genuinely pleasant way to run the ramp — your microbes cannot tell the difference between wellness and dessert, and honestly, neither should you.</p>
+      <p>Jumping from 15 to 35 grams overnight ends badly for everyone in the room. Add a serving every few days, drink water, and let your gut hire staff for the new workload. A bowl from 13316 E Sprague Ave, Suite 101 a few times a week is a genuinely pleasant way to run the ramp — your microbes cannot tell the difference between wellness and dessert, and honestly, neither should you.</p>
     `,
   },
   {
@@ -839,7 +839,7 @@ export const POSTS = [
       <blockquote>Cold-weather exercise quietly burns more than people expect — your body spends extra energy just holding temperature. The appetite that shows up an hour later is real biology, not weak will.</blockquote>
 
       <h2>Plan the hunger, don't ambush yourself</h2>
-      <p>The classic Riverside mistake: a crisp two-hour morning on the trails, then a drive home through fast-food corridor with zero plan. Beat the ambush by deciding before you park. From Bowl and Pitcher back to Spokane Valley is about twenty minutes — right in the post-exercise window where carbs restock best. At 13324 E Sprague Ave, Suite 101, the <a href="/#menu">Blue Lagoon</a> does hydration and carbs in one cold bowl, and the <a href="/#menu">Perfect Date</a> — cacao, peanut butter, dates — eats like a reward while still being made of actual food. Kids who survived the swinging bridge get a <a href="/#menu">Kids Bowl</a>; that's the rule.</p>
+      <p>The classic Riverside mistake: a crisp two-hour morning on the trails, then a drive home through fast-food corridor with zero plan. Beat the ambush by deciding before you park. From Bowl and Pitcher back to Spokane Valley is about twenty minutes — right in the post-exercise window where carbs restock best. At 13316 E Sprague Ave, Suite 101, the <a href="/#menu">Blue Lagoon</a> does hydration and carbs in one cold bowl, and the <a href="/#menu">Perfect Date</a> — cacao, peanut butter, dates — eats like a reward while still being made of actual food. Kids who survived the swinging bridge get a <a href="/#menu">Kids Bowl</a>; that's the rule.</p>
 
       <h2>The season won't hold</h2>
       <p>The cottonwood gold runs roughly two to three weeks, usually peaking mid-month before a windstorm ends the show overnight. November at Bowl and Pitcher is beautiful in a grayer, lonelier way — but this exact version, gold on black rock over green water, is an October-only screening. Catch it.</p>
@@ -869,7 +869,7 @@ export const POSTS = [
       <blockquote>Think of avocado toast as the fats-and-fiber half of breakfast. Pair it with a protein half, and the whole thing suddenly works like a meal.</blockquote>
 
       <h2>How we build ours</h2>
-      <p>Our <a href="/#toast">Classic Avocado Toast</a> is artisan rustic bread, house-made avocado spread, everything seasoning, chili flakes, and honey — sweet-heat on cool mornings is correct. The <a href="/#toast">Bruschetta Avocado Toast</a> swaps in marinated tomatoes, basil, and balsamic for the savory crowd. For the complete-breakfast move, pair either with a <a href="/#smoothies">PB Cacao Dream</a> or a protein-boosted <a href="/#smoothies">Whatever Smoothie</a> — toast for fat and fiber, smoothie for protein and fruit. That pairing covers every macro and still gets you out the door of 13324 E Sprague Ave, Suite 101 in five minutes.</p>
+      <p>Our <a href="/#toast">Classic Avocado Toast</a> is artisan rustic bread, house-made avocado spread, everything seasoning, chili flakes, and honey — sweet-heat on cool mornings is correct. The <a href="/#toast">Bruschetta Avocado Toast</a> swaps in marinated tomatoes, basil, and balsamic for the savory crowd. For the complete-breakfast move, pair either with a <a href="/#smoothies">PB Cacao Dream</a> or a protein-boosted <a href="/#smoothies">Whatever Smoothie</a> — toast for fat and fiber, smoothie for protein and fruit. That pairing covers every macro and still gets you out the door of 13316 E Sprague Ave, Suite 101 in five minutes.</p>
 
       <h2>Permission granted</h2>
       <p>Eat the toast. It was never the reason anyone couldn't buy a house, and it remains one of the easiest ways to put real fats, real fiber, and real pleasure on the same plate before 9 a.m. Some punchlines age into good advice.</p>
@@ -905,7 +905,7 @@ export const POSTS = [
       <blockquote>Immunity isn't boosted; it's maintained. The maintenance diet looks suspiciously like just eating well, every day, especially when you're busy and cold.</blockquote>
 
       <h2>The cold-snap order</h2>
-      <p>Build for C, zinc, and fiber at once: a <a href="/#menu">Mango Majic</a> stacks mango, pineapple, strawberry, and kiwi — a legitimate vitamin C parade. The <a href="/#menu">Nutty Butty</a> brings zinc-carrying nuts, seeds, and oats, and if the morning is genuinely bitter, warm <a href="/#menu">Hot Oats</a> with berries splits the difference. We're at 13324 E Sprague Ave, Suite 101, and yes — <a href="/#order">ordering ahead</a> so you're not standing in the cold is a wellness practice too.</p>
+      <p>Build for C, zinc, and fiber at once: a <a href="/#menu">Mango Majic</a> stacks mango, pineapple, strawberry, and kiwi — a legitimate vitamin C parade. The <a href="/#menu">Nutty Butty</a> brings zinc-carrying nuts, seeds, and oats, and if the morning is genuinely bitter, warm <a href="/#menu">Hot Oats</a> with berries splits the difference. We're at 13316 E Sprague Ave, Suite 101, and yes — <a href="/#order">ordering ahead</a> so you're not standing in the cold is a wellness practice too.</p>
 
       <h2>Play the long season</h2>
       <p>This is week one of a five-month indoor season. The habits you set during the first cold snap — fruit daily, protein steady, sleep defended — are the ones that are still protecting you in February. Start now; February you says thanks.</p>
@@ -935,7 +935,7 @@ export const POSTS = [
       <blockquote>Base season rule: most miles easy, fueled enough to recover, consistent enough to compound. Heroic depleted runs in October buy you nothing in May.</blockquote>
 
       <h2>After the run</h2>
-      <p>The recovery formula doesn't change with the thermometer — carbs to restock, protein to repair, fluid to replace what the dry air stole. What changes is the craving: cold-weather runners want substance. A <a href="/#menu">PB Everbowl</a> with a protein add covers all three jobs; runners coming off long efforts do well with the <a href="/#menu">Pitayum</a>, where the double fruit base piles up carbs fast. We're at 13324 E Sprague Ave, Suite 101 — close enough to the Appleway and Centennial corridors to be a legitimate finish line.</p>
+      <p>The recovery formula doesn't change with the thermometer — carbs to restock, protein to repair, fluid to replace what the dry air stole. What changes is the craving: cold-weather runners want substance. A <a href="/#menu">PB Everbowl</a> with a protein add covers all three jobs; runners coming off long efforts do well with the <a href="/#menu">Pitayum</a>, where the double fruit base piles up carbs fast. We're at 13316 E Sprague Ave, Suite 101 — close enough to the Appleway and Centennial corridors to be a legitimate finish line.</p>
 
       <h2>Where to run this month</h2>
       <p>The Centennial Trail along the river is prime at sunrise; the Appleway Trail is the flat, lit, plowed-sidewalk-adjacent weekday option; Riverside State Park is the weekend treat. Rotate all three, keep four runs a week through the fall, and spring-you arrives at the Bloomsday start line already fit instead of starting from the couch in March. October is where good Mays are made.</p>
@@ -960,7 +960,7 @@ export const POSTS = [
       <p>The meal-prep that fails is six identical containers of chicken and rice that everyone hates by Tuesday. The version that works is components: a grain, a protein, washed fruit, and grab-able extras that mix and match all week. Twenty minutes on Sunday — a pot of oats, hard-boiled eggs, cut fruit — covers most breakfast and snack emergencies before they start.</p>
 
       <h2>The freezer trick: base pints</h2>
-      <p>Here's the one regulars ask about after seeing them in the case: Everbowl sells its superfood bases as <strong>take-home pints</strong> — açaí, pitaya, cacao wow, vanilla, blue majic, coco love, mango, and whatever limited flavor is running. They live in your freezer and scoop like sorbet, which means a five-minute homemade bowl any night: scoop the base, top from the fruit you prepped Sunday, raid the granola jar. It's the weeknight version of what we build at the counter — ask about them in store at 13324 E Sprague Ave, Suite 101, or grab a couple with your next <a href="/#order">online order</a> pickup.</p>
+      <p>Here's the one regulars ask about after seeing them in the case: Everbowl sells its superfood bases as <strong>take-home pints</strong> — açaí, pitaya, cacao wow, vanilla, blue majic, coco love, mango, and whatever limited flavor is running. They live in your freezer and scoop like sorbet, which means a five-minute homemade bowl any night: scoop the base, top from the fruit you prepped Sunday, raid the granola jar. It's the weeknight version of what we build at the counter — ask about them in store at 13316 E Sprague Ave, Suite 101, or grab a couple with your next <a href="/#order">online order</a> pickup.</p>
 
       <blockquote>The honest goal of meal prep isn't perfect eating. It's making the good option take five minutes so the 6:45 p.m. decision stops being a negotiation.</blockquote>
 
@@ -1001,7 +1001,7 @@ export const POSTS = [
       <p>Almost nothing — faintly sweet, faintly mineral. In practice it takes on whatever it's blended with, which is why it plays so well under pineapple and coconut in the <a href="/#menu">Pina Coolada</a>-style builds and alongside mango in the <a href="/#smoothies">Evergreen</a> smoothie. You're there for the color and the pigment; the fruit does the flavor.</p>
 
       <h2>Try the blue</h2>
-      <p>If you've been ordering the same açaí build since summer (respect), October's a fine month to try the other end of the color spectrum — the <a href="/#menu">Blue Lagoon</a> with pitaya, coco love, chia, and that phycocyanin blue is the menu's best-looking argument. We're at 13324 E Sprague Ave, Suite 101 in Spokane Valley. Bring sunglasses; the bowl doesn't dim.</p>
+      <p>If you've been ordering the same açaí build since summer (respect), October's a fine month to try the other end of the color spectrum — the <a href="/#menu">Blue Lagoon</a> with pitaya, coco love, chia, and that phycocyanin blue is the menu's best-looking argument. We're at 13316 E Sprague Ave, Suite 101 in Spokane Valley. Bring sunglasses; the bowl doesn't dim.</p>
     `,
   },
 
@@ -1033,7 +1033,7 @@ export const POSTS = [
       <blockquote>The best post-game food is the one a tired kid will actually eat. Cold, fruity, and slightly fun beats nutritionally perfect and refused.</blockquote>
 
       <h2>The post-game move</h2>
-      <p>This is where we admit our bias and earn it: a bowl is close to ideal post-game food — cold, hydrating, carb-forward, with fruit sugars that restock young legs and toppings that make it feel like a treat instead of a protocol. The <a href="/#menu">Kids Bowl</a> exists precisely for this (two bases, two fruits, right-sized), big siblings graduate to the <a href="/#menu">Everbowl</a>, and a <a href="/#smoothies">Nanaberry Bliss</a> handles the kid who's "not hungry" but will absolutely drink a smoothie. Tournament Saturdays at the HUB, we're ten minutes down the road at 13324 E Sprague Ave, Suite 101 — <a href="/#order">order ahead</a> between brackets and the team snack is solved.</p>
+      <p>This is where we admit our bias and earn it: a bowl is close to ideal post-game food — cold, hydrating, carb-forward, with fruit sugars that restock young legs and toppings that make it feel like a treat instead of a protocol. The <a href="/#menu">Kids Bowl</a> exists precisely for this (two bases, two fruits, right-sized), big siblings graduate to the <a href="/#menu">Everbowl</a>, and a <a href="/#smoothies">Nanaberry Bliss</a> handles the kid who's "not hungry" but will absolutely drink a smoothie. Tournament Saturdays at the HUB, we're ten minutes down the road at 13316 E Sprague Ave, Suite 101 — <a href="/#order">order ahead</a> between brackets and the team snack is solved.</p>
 
       <h2>The long game</h2>
       <p>What young athletes mostly need is what they always needed: consistent meals, real food around activity, water, and sleep. Model it casually, keep the good options easy, and skip the pressure — the kid who learns that eating well feels good plays better in November and eats better at 30.</p>
@@ -1066,7 +1066,7 @@ export const POSTS = [
       <blockquote>The strongest nutrition finding of the past fifty years stays boring: people who eat lots of varied, minimally processed plants do better. Everything else is a footnote to that.</blockquote>
 
       <h2>So what do we stand behind?</h2>
-      <p>The claims that survive the filter: açaí and berries genuinely are among the most polyphenol-dense common fruits. Chia and oats genuinely deliver meaningful fiber. Nuts and seeds genuinely carry healthy fats and minerals. A <a href="/#menu">Berry Boost</a> is genuinely eight-plus plant species in a cup. What we won't tell you: that any bowl detoxes, cures, or boosts anything into the stratosphere. A bowl from 13324 E Sprague Ave, Suite 101 is a dense, convenient serving of real plants that tastes like a milkshake's responsible cousin. That's the whole honest pitch — and honestly, it's enough.</p>
+      <p>The claims that survive the filter: açaí and berries genuinely are among the most polyphenol-dense common fruits. Chia and oats genuinely deliver meaningful fiber. Nuts and seeds genuinely carry healthy fats and minerals. A <a href="/#menu">Berry Boost</a> is genuinely eight-plus plant species in a cup. What we won't tell you: that any bowl detoxes, cures, or boosts anything into the stratosphere. A bowl from 13316 E Sprague Ave, Suite 101 is a dense, convenient serving of real plants that tastes like a milkshake's responsible cousin. That's the whole honest pitch — and honestly, it's enough.</p>
 
       <h2>Eat the pattern</h2>
       <p>Spend your skepticism on labels and your appetite on plants — a <a href="/#menu">Whatever Bowl</a> with maximum variety is a better bet than any single miracle ingredient, here or anywhere. The super part was never one food. It's the habit.</p>
@@ -1103,7 +1103,7 @@ export const POSTS = [
       </ul>
 
       <h2>The October protocol</h2>
-      <p>Morning light outside, movement during daylight, last caffeine by early afternoon, dinner on the early side, screens dim after. Swing by 13324 E Sprague Ave, Suite 101 for the daytime fuel half of the equation — then let Spokane's longest nights of the year do what they were always going to do: put you to bed early, finally, gloriously, on time.</p>
+      <p>Morning light outside, movement during daylight, last caffeine by early afternoon, dinner on the early side, screens dim after. Swing by 13316 E Sprague Ave, Suite 101 for the daytime fuel half of the equation — then let Spokane's longest nights of the year do what they were always going to do: put you to bed early, finally, gloriously, on time.</p>
     `,
   },
 
@@ -1135,7 +1135,7 @@ export const POSTS = [
       <p>The fall feeling is mostly warmth plus spice plus sweetness — and you can assemble it from real parts. Warm <a href="/#menu">Hot Oats</a> with banana, cinnamon, and peanut butter is the complete autumn experience with actual staying power. A <a href="/#smoothies">PB Cacao Dream</a> covers the dessert-adjacent craving with real food macros. And fruit-forward sweetness — dates, banana, honey in sane amounts — reads as indulgent while still bringing fiber to the party.</p>
 
       <h2>Season responsibly</h2>
-      <p>Enjoy the lattes you truly love, skip the ones you drink on autopilot, and let the daily default be something that earns its coziness — we'll be at 13324 E Sprague Ave, Suite 101 with the cinnamon ready. Fall flavors are a two-month residency. Make the rotation count.</p>
+      <p>Enjoy the lattes you truly love, skip the ones you drink on autopilot, and let the daily default be something that earns its coziness — we'll be at 13316 E Sprague Ave, Suite 101 with the cinnamon ready. Fall flavors are a two-month residency. Make the rotation count.</p>
     `,
   },
   {
@@ -1162,7 +1162,7 @@ export const POSTS = [
 
 <p>The after matters most, though. The classic recovery window advice — some protein and carbohydrate within an hour or two of finishing — holds up well for longer endurance efforts. Something like our <a href="/#smoothies">smoothies</a> covers both at once: fruit for glycogen replacement, and options with protein if you want the rebuild covered too. If you finished a longer ride and want to actually chew your recovery, an acai or pitaya bowl from the <a href="/#menu">bowl menu</a> with granola, banana, and peanut butter is carbohydrate, protein, and fat in roughly the proportions a depleted rider wants.</p>
 
-<p>We are at 13324 E Sprague Ave, Suite 101, Spokane Valley — about a five-minute pedal south of the trail corridor near Mirabeau, which makes us a reasonable final waypoint before you load the bike back on the rack. Riders in cleats welcome; the floor has survived worse.</p>
+<p>We are at 13316 E Sprague Ave, Suite 101, Spokane Valley — about a five-minute pedal south of the trail corridor near Mirabeau, which makes us a reasonable final waypoint before you load the bike back on the rack. Riders in cleats welcome; the floor has survived worse.</p>
 
 <p>One last October note: daylight is shrinking fast. By late month, sunset lands before 6pm, so afternoon rides need lights and a realistic turnaround time. Front and rear lights, something reflective, and a vest layer you can peel off mid-ride will carry you comfortably to the end of the season.</p>
 
@@ -1196,7 +1196,7 @@ export const POSTS = [
 
 <p>The good news hiding in all of this: anti-inflammatory eating is not a restrictive protocol. It is mostly additive. More berries, more greens, more nuts and seeds, more fish if you eat it, more olive oil. You crowd out the pro-inflammatory stuff by filling up on the good stuff first — which is a far more sustainable psychology than a list of forbidden foods.</p>
 
-<p>We keep the berry-forward end of that pattern stocked daily at 13324 E Sprague Ave, Suite 101, Spokane Valley. Come build a bowl that your inflammatory markers — and more importantly, your taste buds — will approve of.</p>
+<p>We keep the berry-forward end of that pattern stocked daily at 13316 E Sprague Ave, Suite 101, Spokane Valley. Come build a bowl that your inflammatory markers — and more importantly, your taste buds — will approve of.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1228,7 +1228,7 @@ export const POSTS = [
 
 <p>The broader lesson peanut butter teaches is a good one for navigating nutrition generally: boring and proven beats novel and marketed, most of the time. The foods that have quietly fed athletes and schoolkids for generations usually have the track record the new stuff is still trying to earn.</p>
 
-<p>Come pay your respects at 13324 E Sprague Ave, Suite 101, Spokane Valley — the drizzle is waiting.</p>
+<p>Come pay your respects at 13316 E Sprague Ave, Suite 101, Spokane Valley — the drizzle is waiting.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1256,7 +1256,7 @@ export const POSTS = [
 
 <p>That pre-hike slot is where something from our <a href="/#menu">bowl menu</a> fits naturally: fruit and granola over an acai or pitaya base digests easily and delivers exactly the quick-access carbohydrate the first climb will ask for. Bring water and a snack for the saddle, then handle recovery on the way home — a protein-inclusive <a href="/#smoothies">smoothie</a> covers the rebuild without requiring you to cook while tired, which nobody does well.</p>
 
-<p>We are at 13324 E Sprague Ave, Suite 101, Spokane Valley — about twelve minutes from the Liberty Lake trailhead, which makes us either the staging breakfast or the finish line, depending on which direction your day runs.</p>
+<p>We are at 13316 E Sprague Ave, Suite 101, Spokane Valley — about twelve minutes from the Liberty Lake trailhead, which makes us either the staging breakfast or the finish line, depending on which direction your day runs.</p>
 
 <p>If the full loop sounds like too much, the lower out-and-back to the cedar grove is a gentle 3 miles round trip and genuinely lovely in fall light — a good option for kids or visiting relatives who want the postcard without the saddle climb. Either version, October is the month to go. The larches will not wait.</p>
 
@@ -1288,7 +1288,7 @@ export const POSTS = [
 
 <p>There is also the practical angle: your training does not stop in winter, so your recovery nutrition should not either. Gym sessions, ski conditioning, winter running — all of it still ends with the same muscles asking for the same carbohydrate and protein, and a <a href="/#smoothies">smoothie</a> delivers that regardless of what the parking lot thermometer claims.</p>
 
-<p>So no — not weird. Come see us at 13324 E Sprague Ave, Suite 101, Spokane Valley, where the bowls stay cold, the welcome stays warm, and nobody will judge you for wearing a parka while eating one. Several of us do it too.</p>
+<p>So no — not weird. Come see us at 13316 E Sprague Ave, Suite 101, Spokane Valley, where the bowls stay cold, the welcome stays warm, and nobody will judge you for wearing a parka while eating one. Several of us do it too.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1318,7 +1318,7 @@ export const POSTS = [
 
 <p>Come ski season, the fueling chapter changes: cold blunts appetite and thirst while altitude and exertion raise your actual needs, so the skiers who feel strong at 3pm are the ones who ate and drank on a schedule, not a feeling. Build the habit now, during dryland, and it will be automatic by the time the chairs start loading.</p>
 
-<p>We are at 13324 E Sprague Ave, Suite 101, Spokane Valley — conveniently on the way home from basically every trailhead you will dryland on, and directly on the route to Silver and Lookout when the snow finally arrives. Pre-season legs are built in October. Come fuel the building.</p>
+<p>We are at 13316 E Sprague Ave, Suite 101, Spokane Valley — conveniently on the way home from basically every trailhead you will dryland on, and directly on the route to Silver and Lookout when the snow finally arrives. Pre-season legs are built in October. Come fuel the building.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1348,7 +1348,7 @@ export const POSTS = [
 
 <p>If you are studying in Spokane Valley or commuting past us on Sprague, we make a reasonable study stop: an acai bowl from the <a href="/#menu">menu</a> is fruit, fiber, granola, and steady energy without the crash; the <a href="/#toast">avocado toast</a> adds fat and fiber for the long-haul sessions; and a <a href="/#smoothies">smoothie</a> travels well to the library. Flash cards welcome at our tables — we have hosted plenty.</p>
 
-<p>Good luck out there. Eat like your GPA depends on it, because the evidence says it is at least a little true. Find us at 13324 E Sprague Ave, Suite 101, Spokane Valley.</p>
+<p>Good luck out there. Eat like your GPA depends on it, because the evidence says it is at least a little true. Find us at 13316 E Sprague Ave, Suite 101, Spokane Valley.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1378,7 +1378,7 @@ export const POSTS = [
 
 <p>In practice, a rest day meal from our <a href="/#menu">menu</a> does the job neatly: a bowl with a protein-forward topping build, or a <a href="/#smoothies">smoothie</a> with protein alongside whatever else your day includes. Same nutrients as a training day, just pointed at construction instead of exertion. Our <a href="/#toast">avocado toast</a> earns its place here too — fat and fiber for a day that runs at a lower burn.</p>
 
-<p>Rest well, eat normally, and let the adaptation you already paid for actually get built. We are at 13324 E Sprague Ave, Suite 101, Spokane Valley, seven days a week — because recovery does not check your training calendar.</p>
+<p>Rest well, eat normally, and let the adaptation you already paid for actually get built. We are at 13316 E Sprague Ave, Suite 101, Spokane Valley, seven days a week — because recovery does not check your training calendar.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1406,7 +1406,7 @@ export const POSTS = [
 
 <p>The gray season is when this quietly falls apart for most of us. Appetite drifts toward beige — bread, pasta, potatoes, the carbohydrate comfort file — and the produce drawer becomes a place where good intentions go soft. The fix is not willpower; it is making the colorful option the convenient one. Frozen berries count fully (flash-freezing preserves the pigments nicely). Pre-cut produce counts. And yes, a bowl someone else builds for you counts completely.</p>
 
-<p>This is, admittedly, the part where we note that color is our entire aesthetic. A pitaya base with mango, kiwi, and blueberries from our <a href="/#menu">menu</a> covers four color families before you have added a topping, and the <a href="/#smoothies">smoothie</a> lineup drinks the same spectrum. We did not design the menu around the phytonutrient-variety literature, but it worked out that way, and in late October the brightest-colored thing in Spokane Valley may well be sitting in our serving window at 13324 E Sprague Ave, Suite 101.</p>
+<p>This is, admittedly, the part where we note that color is our entire aesthetic. A pitaya base with mango, kiwi, and blueberries from our <a href="/#menu">menu</a> covers four color families before you have added a topping, and the <a href="/#smoothies">smoothie</a> lineup drinks the same spectrum. We did not design the menu around the phytonutrient-variety literature, but it worked out that way, and in late October the brightest-colored thing in Spokane Valley may well be sitting in our serving window at 13316 E Sprague Ave, Suite 101.</p>
 
 <p>Consider it seasonal counterprogramming. The sky can do what it wants; your bowl does not have to match.</p>
 
@@ -1438,7 +1438,7 @@ export const POSTS = [
 
 <p>And when the family is ready for something bright that is not fun-sized, that is rather our department. A trip to the <a href="/#menu">bowl menu</a> makes a nice November 1st reset — fruit still delivers sweetness, just packaged with the fiber and nutrients candy skips — and the <a href="/#smoothies">smoothies</a> are an easy sell to kids still riding the sugar-neutral philosophy. No lecture included, we promise.</p>
 
-<p>Happy Halloween from the crew at 13324 E Sprague Ave, Suite 101, Spokane Valley. May your porch pumpkins survive and your candy negotiations stay peaceful.</p>
+<p>Happy Halloween from the crew at 13316 E Sprague Ave, Suite 101, Spokane Valley. May your porch pumpkins survive and your candy negotiations stay peaceful.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -1479,7 +1479,7 @@ export const POSTS = [
 
       <p>None of this is about forcing positivity through a gray Tuesday — some mornings in November just feel heavier here, and that's normal. But small, repeatable habits (regular meals, a little morning light, real food with color in it) genuinely help more than people expect, and they're a lot easier to keep up than a resolution.</p>
 
-      <p>If today's extra hour went straight into snoozing the alarm, that's a fair trade. Swing by <a href="/#location">13324 E Sprague Ave, Suite 101</a> on the way into the new schedule, or place an <a href="/#order">order online</a> before you lose the light — either way, consider it the first small win of the dark half of the year.</p>
+      <p>If today's extra hour went straight into snoozing the alarm, that's a fair trade. Swing by <a href="/#location">13316 E Sprague Ave, Suite 101</a> on the way into the new schedule, or place an <a href="/#order">order online</a> before you lose the light — either way, consider it the first small win of the dark half of the year.</p>
     `,
   },
 
@@ -1524,7 +1524,7 @@ export const POSTS = [
       <p>A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the three things your body is asking for right after a race: carbohydrate to restock glycogen, protein and healthy fat to start repair, and real fruit to replace some of what the cold air pulled out of you. It's also just genuinely satisfying in a way that takes the edge off "I could eat an entire turkey by myself" before you've even gotten home to carve one.</p>
 
       <h2>Make it a Turkey Trot tradition</h2>
-      <p>Plenty of Inland Northwest families already treat the trot as the unofficial start of Thanksgiving — pile the kids and grandparents into costumes, do the 5K (or the fun walk, no shame in that distance), and then regroup. Make the stop at Everbowl part of that tradition: we're at 13324 E Sprague Ave, Suite 101 in Spokane Valley, open and ready for the post-race rush, or <a href="/#order">order ahead online</a> so your bowl is ready the second your group crosses the finish line and makes the short drive over.</p>
+      <p>Plenty of Inland Northwest families already treat the trot as the unofficial start of Thanksgiving — pile the kids and grandparents into costumes, do the 5K (or the fun walk, no shame in that distance), and then regroup. Make the stop at Everbowl part of that tradition: we're at 13316 E Sprague Ave, Suite 101 in Spokane Valley, open and ready for the post-race rush, or <a href="/#order">order ahead online</a> so your bowl is ready the second your group crosses the finish line and makes the short drive over.</p>
 
       <h2>The bottom line</h2>
       <p>A Turkey Trot is a genuinely great way to earn the day's indulgence instead of dreading it. Fuel light and fast before the start, rehydrate deliberately in the cold, and give your body a real recovery bowl afterward — then go eat the turkey with a clear conscience and an actual appetite instead of a stomach already full of stress-eaten bagel.</p>
@@ -1571,7 +1571,7 @@ export const POSTS = [
       <p>If you're after something closer to a drink, a smoothie still beats juice on this front — blending keeps the fiber suspended in the drink instead of straining it out, so a <a href="/#smoothies">Glow Up</a> smoothie carries real fruit fiber along for the ride even though it comes through a straw.</p>
 
       <h2>Make the Bluff trip a full-circle day</h2>
-      <p>None of this is an argument against a cup of warm cider at Green Bluff — go enjoy it, that's what October is for around here. It's just a good excuse to balance the day: pick apples, sip cider at the orchard, and then make the short drive south into Spokane Valley and stop at Everbowl, 13324 E Sprague Ave, Suite 101, for something built from whole fruit on the way home. <a href="/#order">Order ahead online</a> so it's ready when your group rolls in, apple-picking tired and ready for a bowl that puts the fiber back where the press took it out.</p>
+      <p>None of this is an argument against a cup of warm cider at Green Bluff — go enjoy it, that's what October is for around here. It's just a good excuse to balance the day: pick apples, sip cider at the orchard, and then make the short drive south into Spokane Valley and stop at Everbowl, 13316 E Sprague Ave, Suite 101, for something built from whole fruit on the way home. <a href="/#order">Order ahead online</a> so it's ready when your group rolls in, apple-picking tired and ready for a bowl that puts the fiber back where the press took it out.</p>
 
       <h2>The bottom line</h2>
       <p>Cider and whole fruit aren't competitors — they're just different tools. One is a seasonal treat best enjoyed in a cup at the orchard. The other is the steady, fiber-forward choice your gut and your blood sugar notice on an ordinary Tuesday. Knowing the difference just means you get to enjoy both on purpose instead of by accident.</p>
@@ -1619,7 +1619,7 @@ export const POSTS = [
       <h2>The week after matters more than the day itself</h2>
       <p>One meal, even a genuinely huge one, doesn't undo months of normal eating, and it doesn't need to be "corrected" with restriction the next morning. What actually shapes how you feel through the rest of the darkening Inland Northwest winter is what you do most days — not the one Thursday everyone eats more than usual on purpose. If Friday morning finds you wanting something that feels lighter and more like your normal routine, that's exactly the move, not a punishment lap.</p>
 
-      <p>Stop by Everbowl at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley any morning this week, or <a href="/#order">order online</a> ahead of the holiday rush — we're open through the busy stretch for anyone who wants one steady, no-guilt meal in the middle of all the feasting and family logistics.</p>
+      <p>Stop by Everbowl at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley any morning this week, or <a href="/#order">order online</a> ahead of the holiday rush — we're open through the busy stretch for anyone who wants one steady, no-guilt meal in the middle of all the feasting and family logistics.</p>
 
       <h2>The bottom line</h2>
       <p>Thanksgiving week goes a lot smoother with real meals on the normal days and zero moral weight attached to the big one. Eat regularly, move how you like, let the feast be the feast, and keep one easy, balanced option — a bowl or a smoothie — in your back pocket for the mornings that don't leave room for anything else.</p>
@@ -1652,7 +1652,7 @@ export const POSTS = [
       <p>You want something that digests fast and doesn't sit heavy while you're folding yourself around a boulder problem. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie — banana, strawberry, and açaí blended smooth — covers real carbohydrate and a little potassium without the bulk of a full meal. Drink it in the car on the twenty-minute drive up from Spokane Valley and you'll be topped off by the time you're chalking up at the first boulder.</p>
 
       <h2>After you climb</h2>
-      <p>Forearms that feel like they've been through a workout have, in fact, been through a workout, and they rebuild the same way any other muscle does: with protein and carbohydrate in the hours afterward. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, and granola — gives you both in one sitting, and it's a far better finish to a climbing day than whatever's left in your car's cupholder. Loop back down Division, through the Valley, and the drive from Minnehaha to our door at 13324 E Sprague Ave, Suite 101 is about 25 minutes — enough time to talk through which problem you're coming back for next time.</p>
+      <p>Forearms that feel like they've been through a workout have, in fact, been through a workout, and they rebuild the same way any other muscle does: with protein and carbohydrate in the hours afterward. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, and granola — gives you both in one sitting, and it's a far better finish to a climbing day than whatever's left in your car's cupholder. Loop back down Division, through the Valley, and the drive from Minnehaha to our door at 13316 E Sprague Ave, Suite 101 is about 25 minutes — enough time to talk through which problem you're coming back for next time.</p>
 
       <h2>When the rock finally goes away</h2>
       <p>Once the November rain sets in for good, outdoor climbing around Spokane mostly shuts down until spring. That's when local climbers move indoors to Wild Walls Climbing Gym downtown, which keeps grip strength and technique sharp through the gray months without needing dry rock. If you're building a climbing habit rather than just chasing one good weekend, scouting the indoor gym now — before you actually need it — means you're not starting from zero when the season flips.</p>
@@ -1696,7 +1696,7 @@ export const POSTS = [
       <p>By the time everyone's back in the car with pumpkins, gourds, and a bag of Green Bluff apples in the trunk, it's usually early afternoon, lunch is overdue, and patience is thin. This is exactly the window where a real meal — not more snacks from the diaper bag — resets the day. Green Bluff sits north of Spokane, and the drive back down through town toward Spokane Valley is a natural spot to stop rather than push through a hangry last twenty minutes home.</p>
 
       <h2>Make the Valley your stop on the way back</h2>
-      <p>Everbowl is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the route back from the Bluff to work as a real lunch stop rather than a detour. A build-your-own bowl or a smoothie for the kids is a fast, no-fuss way to turn "we're all starving and cranky" into an actual meal, and it beats scrounging through fast-food drive-through lines on a Saturday when half the Valley had the same idea you did. If the patch trip runs long and you'd rather keep moving, <a href="/#order">order ahead online</a> so it's ready when you pull up.</p>
+      <p>Everbowl is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the route back from the Bluff to work as a real lunch stop rather than a detour. A build-your-own bowl or a smoothie for the kids is a fast, no-fuss way to turn "we're all starving and cranky" into an actual meal, and it beats scrounging through fast-food drive-through lines on a Saturday when half the Valley had the same idea you did. If the patch trip runs long and you'd rather keep moving, <a href="/#order">order ahead online</a> so it's ready when you pull up.</p>
 
       <h2>The bottom line</h2>
       <p>Green Bluff's pumpkin patches and corn mazes are worth the drive every October, and the cider donuts are worth eating. Just don't let them be the only thing anyone eats before a morning of hay rides and maze-wandering. A real breakfast beforehand, something easy to sip in the car, and a proper meal on the way home turn a good family morning into one that doesn't end in a parking-lot meltdown.</p>
@@ -1735,7 +1735,7 @@ export const POSTS = [
       <p>Anyone who's done a GSL meet morning knows the schedule: an early alarm, a cold thermos of coffee, bleacher seats or a folding chair, and a full morning before anyone's eaten a real meal. It's worth fueling yourself with the same logic you're using for your runner — something that travels well and doesn't require a sit-down breakfast nobody has time for before a 7:45 start.</p>
 
       <h2>Make the stop before or after part of the routine</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a short drive from Plantes Ferry and an easy stop whether you're grabbing a smoothie for the ride over or a bowl for the whole team after results are posted. Meet mornings move fast, so if you know your start time, <a href="/#order">order ahead online</a> and swing by without losing your spot in the parking scramble. A few teams have started making a post-meet bowl run a standing tradition — it's a low-effort way to celebrate a good race or shake off a rough one.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a short drive from Plantes Ferry and an easy stop whether you're grabbing a smoothie for the ride over or a bowl for the whole team after results are posted. Meet mornings move fast, so if you know your start time, <a href="/#order">order ahead online</a> and swing by without losing your spot in the parking scramble. A few teams have started making a post-meet bowl run a standing tradition — it's a low-effort way to celebrate a good race or shake off a rough one.</p>
 
       <h2>The bottom line</h2>
       <p>Cross country season at Plantes Ferry is one of the best fall traditions in Spokane Valley, and the fueling part of it doesn't need to be complicated. Something light and familiar before the gun, protein and carbs within the hour after, and real hydration throughout — that's the whole plan. Everything else is just enjoying a crisp October morning watching kids run hard on a course in your own backyard.</p>
@@ -1772,7 +1772,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make it a loop that ends in the Valley</h2>
-      <p>Finch Arboretum sits on the west side of Spokane, so a walk there pairs naturally with a drive back east on I-90 toward home. Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the route back that it makes sense as the stop that ends the outing rather than a special trip of its own. If you know your timing, <a href="/#order">order ahead online</a> so bowls and smoothies are ready the moment you pull in, no standing around after a walk that was supposed to be the easy part of the day.</p>
+      <p>Finch Arboretum sits on the west side of Spokane, so a walk there pairs naturally with a drive back east on I-90 toward home. Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the route back that it makes sense as the stop that ends the outing rather than a special trip of its own. If you know your timing, <a href="/#order">order ahead online</a> so bowls and smoothies are ready the moment you pull in, no standing around after a walk that was supposed to be the easy part of the day.</p>
 
       <h2>The bottom line</h2>
       <p>Not every fall outing needs to be a trailhead and a water bottle. Finch Arboretum gives Spokane families real October color on paths flat enough for everyone in the group, and a short, simple fueling plan — something warm before, something light after — is all it takes to make the whole afternoon easy. Loop the drive home through Spokane Valley and let Everbowl close out the day.</p>
@@ -1804,7 +1804,7 @@ export const POSTS = [
       <p>For the fans staying local — and there are a lot of them, since Kraziness in the Kennel streams and clips spread across Spokane the next morning either way — a watch party at home or with friends in Spokane Valley is its own kind of game night. Skip the chip bowl as the only food on the table and build the spread around something with actual substance: an <a href="/#menu">Everbowl</a> or two split a few ways covers real fruit, granola, and protein without anyone having to cook, and a round of <a href="/#sips">Cacao Ice Blended Coffee</a> works as the fun, caffeinated drink that still beats a gas-station energy drink for a night that runs past most people's usual bedtime.</p>
 
       <h2>After the final buzzer</h2>
-      <p>Whether you're walking back to the dorms, driving home from the Kennel, or just clicking off the stream after the dunk contest, a late-night crash is common after a few hours of noise and adrenaline. Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, and it's an easy stop on the way home from campus or anywhere else around town if you time it before close. <a href="/#order">Order ahead online</a> so it's ready when you pull in — a far better way to close out a Zags night than whatever's still open on the drive-through strip.</p>
+      <p>Whether you're walking back to the dorms, driving home from the Kennel, or just clicking off the stream after the dunk contest, a late-night crash is common after a few hours of noise and adrenaline. Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, and it's an easy stop on the way home from campus or anywhere else around town if you time it before close. <a href="/#order">Order ahead online</a> so it's ready when you pull in — a far better way to close out a Zags night than whatever's still open on the drive-through strip.</p>
 
       <h2>A few ways to make game-night fueling easy</h2>
       <ul>
@@ -1844,7 +1844,7 @@ export const POSTS = [
       <p>There's nothing wrong with grabbing a treat once you're inside the gates — it's part of the night. The mistake is treating sugar as the entire dinner plan, which is how most people end up crashing somewhere around the third haunted house, cold and suddenly exhausted with no real fuel behind the shaking-off-the-scare adrenaline. A better pattern is simple: eat something with actual protein and carbs before you go, treat yourself to one thing once you're there, and don't let a funnel cake be the only calories between lunch and midnight.</p>
 
       <h2>The drive home is where it falls apart</h2>
-      <p>By the time Scarywood lets out, it's late, everyone's cold, and the easiest decision in the world is drive-through food on the way back down US-95. It works, but it's also the point in the night when a better option is barely any further out of the way. Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close to the route back from Athol and open late enough on weekend nights to make it a real stop, not a detour. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbs a body actually wants after hours on its feet, and it tastes a lot better at 10pm than another bag of fast food does.</p>
+      <p>By the time Scarywood lets out, it's late, everyone's cold, and the easiest decision in the world is drive-through food on the way back down US-95. It works, but it's also the point in the night when a better option is barely any further out of the way. Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close to the route back from Athol and open late enough on weekend nights to make it a real stop, not a detour. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbs a body actually wants after hours on its feet, and it tastes a lot better at 10pm than another bag of fast food does.</p>
 
       <h2>A few ways to make haunt-night fueling easy</h2>
       <ul>
@@ -1885,7 +1885,7 @@ export const POSTS = [
       <p>The biggest mistake riders make once the weather cools is treating hydration like a summer-only problem. You're still sweating under a helmet and gloves, you're still breathing harder on the climbs, and 50-degree air just makes it easier to ignore. Bring water on the bike the same way you would in August, and don't let a cool day convince you that one bottle is plenty for a two-hour loop.</p>
 
       <h2>After the ride: real recovery, not just a snack</h2>
-      <p>Once you're back at the truck with dirt on your shins and that particular kind of good-tired that a technical ride leaves you with, the next hour matters. A bowl with real protein and carbohydrate — the <a href="/#menu">PB Everbowl</a> or the <a href="/#menu">Everbowl</a> itself, açaí with banana, granola, and a nut butter — covers glycogen refill and muscle repair a lot better than whatever's left in your jersey pocket. Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick drive back from the Beacon Hill trailheads, and <a href="/#order">ordering ahead online</a> means it's ready by the time you've racked the bike and changed out of your riding shoes.</p>
+      <p>Once you're back at the truck with dirt on your shins and that particular kind of good-tired that a technical ride leaves you with, the next hour matters. A bowl with real protein and carbohydrate — the <a href="/#menu">PB Everbowl</a> or the <a href="/#menu">Everbowl</a> itself, açaí with banana, granola, and a nut butter — covers glycogen refill and muscle repair a lot better than whatever's left in your jersey pocket. Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick drive back from the Beacon Hill trailheads, and <a href="/#order">ordering ahead online</a> means it's ready by the time you've racked the bike and changed out of your riding shoes.</p>
 
       <h2>A few ways to make fall MTB fueling easy</h2>
       <ul>
@@ -1926,7 +1926,7 @@ export const POSTS = [
       <p>Since this is the kind of hike you can fold into a normal afternoon, the easiest fix is routing through Everbowl Spokane on the way. A <a href="/#smoothies">Nanaberry Bliss</a> — banana, strawberry, açaí — gives you real carbohydrate that digests fast and doesn't sit heavy on a climb, which beats grabbing something out of a gas station cooler on the way past Sullivan. If you're making it an evening hike and want a little lift for the last light of the day, an <a href="/#sips">Iced Matcha</a> covers steady caffeine without the crash that hits halfway up the meadow.</p>
 
       <h2>The payoff at the top, and the stop after</h2>
-      <p>The summit view is the reason people keep coming back — a wide, open look at the Valley, the Spokane River corridor, and on a clear fall evening, the kind of light that makes the whole short trip worth it. Once you're back at the car, though, is when the hike actually gets paid for. A loop like this, done after a full day of work, leaves you more depleted than the modest mileage suggests, and a real bowl does more for how you feel that evening than whatever's left in the pantry. Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the Antoine Peak trailhead that it's a natural stop on the way home rather than a detour, and a <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbohydrate your legs are asking for.</p>
+      <p>The summit view is the reason people keep coming back — a wide, open look at the Valley, the Spokane River corridor, and on a clear fall evening, the kind of light that makes the whole short trip worth it. Once you're back at the car, though, is when the hike actually gets paid for. A loop like this, done after a full day of work, leaves you more depleted than the modest mileage suggests, and a real bowl does more for how you feel that evening than whatever's left in the pantry. Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to the Antoine Peak trailhead that it's a natural stop on the way home rather than a detour, and a <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbohydrate your legs are asking for.</p>
 
       <h2>A few ways to make it an easy habit</h2>
       <ul>
@@ -1970,7 +1970,7 @@ export const POSTS = [
       <p>Not every extra day off is scenic. For plenty of people, the second Monday of October is the day the gutters finally get cleared, the garden beds get put to rest before winter, or the garage gets reorganized before it's too cold to want to. That kind of physical work on and off a ladder for a few hours adds up just as much as a hike does, and it's just as easy to shortchange because it doesn't feel like "exercise." Treat it the same way — real food before you start, water within reach, and a proper meal once you're done rather than finishing the day on crackers because you're too tired to cook.</p>
 
       <h2>Make the stop part of the day, not an afterthought</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, easy to fold into either version of the day — a stop on the way out if you're heading toward the river or up to Coeur d'Alene, or a reward on the way home once the yard work's done. If your plans are loose enough that you don't know exactly when you'll want it, <a href="/#order">ordering ahead online</a> means you're not standing around waiting once you've decided you're hungry.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, easy to fold into either version of the day — a stop on the way out if you're heading toward the river or up to Coeur d'Alene, or a reward on the way home once the yard work's done. If your plans are loose enough that you don't know exactly when you'll want it, <a href="/#order">ordering ahead online</a> means you're not standing around waiting once you've decided you're hungry.</p>
 
       <h2>A few ways to actually use the day off</h2>
       <ul>
@@ -2011,7 +2011,7 @@ export const POSTS = [
       <p>Indoor running can feel easier because there's no wind, no hills to speak of, and the pace is set for you — but a controlled, consistent pace and zero elevation change usually means a tempo run or set of intervals is more honest on a treadmill than people expect. The muscles don't know the difference between a hard effort indoors and one on the Centennial Trail; they still need to refuel the same way. A bowl with real protein and carbohydrate matters just as much after a gym session as after a trail run, even though it can feel less "earned" when you never left the building.</p>
 
       <h2>Make the gym-to-bowl stop part of the routine</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to most of the Valley's gyms that it folds naturally into a morning routine rather than adding a detour. After a treadmill session, a <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbs your legs are asking for, and it's a lot more satisfying at 7 a.m. than talking yourself into a protein bar from the gym vending machine. If you're trying to get in and out before work, <a href="/#order">ordering ahead online</a> means it's ready by the time you've showered and changed.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to most of the Valley's gyms that it folds naturally into a morning routine rather than adding a detour. After a treadmill session, a <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers the protein and carbs your legs are asking for, and it's a lot more satisfying at 7 a.m. than talking yourself into a protein bar from the gym vending machine. If you're trying to get in and out before work, <a href="/#order">ordering ahead online</a> means it's ready by the time you've showered and changed.</p>
 
       <h2>A few ways to protect the base through the transition</h2>
       <ul>
@@ -2055,7 +2055,7 @@ export const POSTS = [
       <p>A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, granola — covers real carbohydrate and protein in one order, which is exactly what a finish line and a drive home doesn't always offer. If you're more in the mood to sip than chew after 13 or 26 miles on your feet, a <a href="/#sips">Strawberry Lemonade</a> replaces fluid and a little sugar fast, and works well alongside a smaller bowl if you're not ready for a full meal right away. Either way, don't skip the window just because you're exhausted — a short walk and some stretching can wait a few more minutes; refueling shouldn't.</p>
 
       <h2>Make Everbowl part of race weekend</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop before the race for a calm, familiar breakfast, or after for recovery once you've got your medal and your legs back under you. If you know your schedule is going to be tight around wave starts or finish-line crowds, <a href="/#order">ordering ahead online</a> means your bowl or smoothie is ready whenever you actually get there, instead of one more line to stand in on a day that already has plenty of them.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop before the race for a calm, familiar breakfast, or after for recovery once you've got your medal and your legs back under you. If you know your schedule is going to be tight around wave starts or finish-line crowds, <a href="/#order">ordering ahead online</a> means your bowl or smoothie is ready whenever you actually get there, instead of one more line to stand in on a day that already has plenty of them.</p>
 
       <h2>A simple race-weekend fueling plan</h2>
       <ul>
@@ -2099,7 +2099,7 @@ export const POSTS = [
       <p>Two or three hours of standing and walking in cold air is a bigger ask on your body's energy stores than it feels like in the moment, and the drive back into Spokane Valley is the natural point to refuel rather than waiting until you're home and the hunger hits hard. A <a href="/#menu">Chia Pudding Bowl</a> is a good match for this specific outing — it's already made, doesn't need a spoon fight with frozen toppings, and the chia's fiber and slow-digesting carbs hold you over if lunch is still a while off. If you want something heartier, the <a href="/#menu">Everbowl</a> covers real carbohydrate and a cold-weather mood boost in one order.</p>
 
       <h2>Make it part of the loop, not an afterthought</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to Cheney that stopping on the way out or the way back barely adds to the drive. If you're heading out before the shop opens, <a href="/#order">order ahead online</a> the night before so a smoothie's waiting the moment you're back in the car, hands still cold from holding binoculars.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to Cheney that stopping on the way out or the way back barely adds to the drive. If you're heading out before the shop opens, <a href="/#order">order ahead online</a> the night before so a smoothie's waiting the moment you're back in the car, hands still cold from holding binoculars.</p>
 
       <h2>A simple Turnbull fueling plan</h2>
       <ul>
@@ -2138,7 +2138,7 @@ export const POSTS = [
       <p>If you've got a player heading to practice or a game, the two-to-three-hour window before kickoff calls for carbohydrate that digests easily — not a heavy, fatty meal that sits like a brick through warmups. A smoothie works better here than a big plate of food: the <a href="/#smoothies">Nanaberry Bliss</a> brings banana and strawberry for fast-digesting fuel without the stomach weight of a sit-down dinner. Save the protein push for afterward, once the adrenaline's worn off and muscles actually need the repair work. A <a href="/#menu">PB Everbowl</a> after the final whistle — peanut butter, banana, granola — covers protein and carbohydrate in one order, and it beats the gas station run most players end up making on the drive home instead.</p>
 
       <h2>For the stands: something that survives bleacher seating</h2>
-      <p>Parents and student sections have a different problem: nothing to eat that isn't a hot dog. The fix is simple — stop by Everbowl Spokane at <a href="/#location">13324 E Sprague Ave, Suite 101</a> on the way to the stadium, not after. A <a href="/#menu">Chia Pudding Bowl</a> travels well in a car cupholder-adjacent tray and doesn't need a spoon fight once it's cold, which matters when you're eating it one-handed while cheering on third down. If you'd rather sip than eat in the stands, a hot <a href="/#sips">Iced Matcha</a> swapped for its warm version, or a <a href="/#sips">Cacao Ice Blended Coffee</a> earlier in the evening, gives you caffeine and a little steadiness through a long, cold second half without the sugar crash a hot chocolate leaves you with by the fourth quarter.</p>
+      <p>Parents and student sections have a different problem: nothing to eat that isn't a hot dog. The fix is simple — stop by Everbowl Spokane at <a href="/#location">13316 E Sprague Ave, Suite 101</a> on the way to the stadium, not after. A <a href="/#menu">Chia Pudding Bowl</a> travels well in a car cupholder-adjacent tray and doesn't need a spoon fight once it's cold, which matters when you're eating it one-handed while cheering on third down. If you'd rather sip than eat in the stands, a hot <a href="/#sips">Iced Matcha</a> swapped for its warm version, or a <a href="/#sips">Cacao Ice Blended Coffee</a> earlier in the evening, gives you caffeine and a little steadiness through a long, cold second half without the sugar crash a hot chocolate leaves you with by the fourth quarter.</p>
 
       <h2>Beat the line, not just the clock</h2>
       <p>Everyone in Spokane Valley has the same idea at the same time on a Friday — leave work or school, grab something, get to the stadium before the lot fills. That means the five minutes before a CV or University kickoff are the worst possible time to be waiting on a to-go order. <a href="/#order">Order ahead online</a> earlier in the afternoon and swing by on your actual route to the game; it's the difference between rolling up to the gate with time to find parking and missing the coin toss because you were still waiting on a bowl.</p>
@@ -2189,7 +2189,7 @@ export const POSTS = [
       <p>The instinct the next morning is usually more caffeine and maybe a greasy breakfast. A better move is protein and real fruit sugar, which does more to settle a rough morning than caffeine alone — coffee can make dehydration headaches worse before it makes them better. A <a href="/#menu">Berry Boost</a> bowl brings antioxidant-rich berries and real carbohydrate without the grease, and a <a href="/#sips">Cold Brew</a> on the side covers the caffeine without skipping the food that should come with it. Both are a quick stop on the way into a Saturday that still has plans, rather than a wasted day on the couch.</p>
 
       <h2>Make Everbowl part of the plan, not an afterthought</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to fit into an Oktoberfest day whether you're fueling up before heading into town or resetting the morning after. If your weekend is already packed with taproom stops, <a href="/#order">order ahead online</a> so the pre-game bowl or the next-morning smoothie is ready the moment you want it, no waiting around while the rest of the day gets away from you.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to fit into an Oktoberfest day whether you're fueling up before heading into town or resetting the morning after. If your weekend is already packed with taproom stops, <a href="/#order">order ahead online</a> so the pre-game bowl or the next-morning smoothie is ready the moment you want it, no waiting around while the rest of the day gets away from you.</p>
 
       <h2>A simple beer-garden plan</h2>
       <ul>
@@ -2230,7 +2230,7 @@ export const POSTS = [
       <p>It's tempting to bring only coffee or hot cocoa on a cool-weather boat day, and there's nothing wrong with either — but plain water still matters, maybe more than usual, since cold air makes people underestimate how much they're losing to wind and dry conditions. Pack a bottle. If the cruise has a snack bar, treat it as a backup, not the plan; festival-boat food tends to be salty and short on anything that actually sustains you through a two-hour ride.</p>
 
       <h2>After you dock: refuel before the drive home</h2>
-      <p>By the time you're back on the boardwalk in downtown Coeur d'Alene, cold air and a few hours on your feet usually mean you're hungrier than you expected — and the 45-minute drive back to Spokane Valley is a bad time to realize that. Make <a href="/#location">Everbowl Spokane at 13324 E Sprague Ave, Suite 101</a> your last stop before you're officially off duty for the day. A <a href="/#menu">Nutty Butty</a> bowl or a <a href="/#sips">Cacao Ice Blended Coffee</a> covers both the real food and the caffeine boost without needing a sit-down dinner first.</p>
+      <p>By the time you're back on the boardwalk in downtown Coeur d'Alene, cold air and a few hours on your feet usually mean you're hungrier than you expected — and the 45-minute drive back to Spokane Valley is a bad time to realize that. Make <a href="/#location">Everbowl Spokane at 13316 E Sprague Ave, Suite 101</a> your last stop before you're officially off duty for the day. A <a href="/#menu">Nutty Butty</a> bowl or a <a href="/#sips">Cacao Ice Blended Coffee</a> covers both the real food and the caffeine boost without needing a sit-down dinner first.</p>
 
       <h2>Make it easy on a busy fall Saturday</h2>
       <p>Fall weekends in the Inland Northwest fill up fast between cruise tickets, kids' sports, and everything else October throws at a calendar. If your morning is already tight, <a href="/#order">order ahead online</a> so your pre-cruise bowl is ready the second you swing through Spokane Valley on the way to Coeur d'Alene — no standing in line while the clock runs down to departure time.</p>
@@ -2277,7 +2277,7 @@ export const POSTS = [
       <p>If you've only had pitaya buried under granola, nut butter, and five toppings, you've mostly tasted the toppings. To actually notice the fruit, try it simpler: the Pitayum keeps the base fruit-forward with coco love and pineapple instead of burying it, and the Blue Lagoon pairs it with blue majik and chia for a build that leans on color and texture more than a pile of add-ons. Either way, you're tasting the fruit itself, not just what's on top of it.</p>
 
       <h2>Come try it in Spokane Valley</h2>
-      <p>You don't need a tropical vacation to try dragon fruit — just a stop at <a href="/#location">Everbowl Spokane at 13324 E Sprague Ave, Suite 101</a>. If your week is already full, <a href="/#order">order ahead online</a> and a Pitayum or Pitaya Paradise will be ready when you swing through. It's a small, easy way to eat something genuinely good for you on a week when the rest of the produce aisle isn't offering much.</p>
+      <p>You don't need a tropical vacation to try dragon fruit — just a stop at <a href="/#location">Everbowl Spokane at 13316 E Sprague Ave, Suite 101</a>. If your week is already full, <a href="/#order">order ahead online</a> and a Pitayum or Pitaya Paradise will be ready when you swing through. It's a small, easy way to eat something genuinely good for you on a week when the rest of the produce aisle isn't offering much.</p>
 
       <h2>The short version</h2>
       <ul>
@@ -2318,7 +2318,7 @@ export const POSTS = [
       <p>By the time the leaves are bagged, the gutters are clear, and the mower is put away for the season, you've put in a legitimate day of physical labor — sore shoulders and a tired lower back included. That's worth treating like you would after any hard workout: protein and real carbohydrate within an hour or two, not just whatever's easiest to microwave once you've showered. A <a href="/#menu">PB Everbowl</a> covers both with peanut butter, banana, and granola on an açaí base, and it's a lot more satisfying after a cold afternoon outside than another bag of chips on the couch.</p>
 
       <h2>Make the Valley stop part of the plan</h2>
-      <p>If your Saturday yard-work list runs long, build a stop at <a href="/#location">Everbowl Spokane at 13324 E Sprague Ave, Suite 101</a> into the day rather than treating it as an afterthought — grab a bowl on the way to the hardware store for more lawn bags, or make it the reward once the driveway is finally clear. Running short on time between raking and everything else the weekend holds? <a href="/#order">Order ahead online</a> so it's ready the moment you pull in, leaf bits still stuck to your jacket.</p>
+      <p>If your Saturday yard-work list runs long, build a stop at <a href="/#location">Everbowl Spokane at 13316 E Sprague Ave, Suite 101</a> into the day rather than treating it as an afterthought — grab a bowl on the way to the hardware store for more lawn bags, or make it the reward once the driveway is finally clear. Running short on time between raking and everything else the weekend holds? <a href="/#order">Order ahead online</a> so it's ready the moment you pull in, leaf bits still stuck to your jacket.</p>
 
       <h2>A simple fall yard-work day plan</h2>
       <ul>
@@ -2353,7 +2353,7 @@ export const POSTS = [
       <blockquote>You don't need a pre-game feast. You need something real in your stomach before the anthem, not just whatever's left in the car console.</blockquote>
 
       <h2>Before puck drop: eat on the way, not after you park</h2>
-      <p>The smartest move on a game night is building Everbowl into the route instead of treating dinner as an afterthought once you're already circling for parking near the Arena. A stop at <a href="/#location">Everbowl Spokane at 13324 E Sprague Ave, Suite 101</a> on your way across town gives you a real meal before the lot fills up and the lines start — a <a href="/#menu">Full Moon</a> bowl brings dark berries and granola for sustained energy through a long sit on arena seating, while a <a href="/#smoothies">PB Cacao Dream</a> smoothie is easy to drink in the car and still delivers protein and real fruit instead of just caffeine.</p>
+      <p>The smartest move on a game night is building Everbowl into the route instead of treating dinner as an afterthought once you're already circling for parking near the Arena. A stop at <a href="/#location">Everbowl Spokane at 13316 E Sprague Ave, Suite 101</a> on your way across town gives you a real meal before the lot fills up and the lines start — a <a href="/#menu">Full Moon</a> bowl brings dark berries and granola for sustained energy through a long sit on arena seating, while a <a href="/#smoothies">PB Cacao Dream</a> smoothie is easy to drink in the car and still delivers protein and real fruit instead of just caffeine.</p>
 
       <h2>Beating the pre-game rush</h2>
       <p>Everyone heading to a Chiefs game has the same fifteen-minute window in mind, which means the counter gets busy right as puck drop approaches. <a href="/#order">Order ahead online</a> earlier in the afternoon and pick it up on your actual drive downtown — it's the difference between eating a real meal at a table for five minutes and eating cold fries out of a bag at your seat because the concession line never moved.</p>
@@ -2410,7 +2410,7 @@ export const POSTS = [
 <p>Even with mud and ice creeping in, clear cold mornings are still worth a loop around the Appleway Trail or a flatter walk through Mirabeau Point before the ground fully locks up. Layer up, treat it as the bonus it is, and let the indoor sessions carry the rest of the load. The point isn't choosing one or the other — it's not letting a few gray weeks erase the base that got built all fall.</p>
 
 <h2>The bottom line</h2>
-<p>The weeks between the last good hike and the first good ski day are the ones that decide whether opening day feels strong or starts from scratch. Keep moving indoors, keep the protein and carbs consistent through the darker schedule, and build a stop at 13324 E Sprague Ave, Suite 101, Spokane Valley into the routine — in person after a gym session, or ordered ahead online when daylight (and time) are both running short.</p>
+<p>The weeks between the last good hike and the first good ski day are the ones that decide whether opening day feels strong or starts from scratch. Keep moving indoors, keep the protein and carbs consistent through the darker schedule, and build a stop at 13316 E Sprague Ave, Suite 101, Spokane Valley into the routine — in person after a gym session, or ordered ahead online when daylight (and time) are both running short.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -2446,7 +2446,7 @@ export const POSTS = [
 <p>By the time you've hauled a new-to-you pair of skis or a box of boots back to the car, you've put in real work, and the recovery window matters just as much as it would after a trail day. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, granola, and banana — covers both the protein to recover from a few hours of lifting and carrying, and the carbohydrate to replace what a cold morning standing outside actually burned. It's a better reset than the drive-through on the way home, and it tastes like a reward for scoring a deal instead of a consolation prize.</p>
 
 <h2>The bottom line</h2>
-<p>Ski swap weekend is one of the best deals in the Inland Northwest if you plan for the morning it actually is — cold, long, and more physical than people expect. Everbowl Spokane at <a href="/#location">13324 E Sprague Ave, Suite 101</a> is just minutes from the fairgrounds in Spokane Valley, so swing by for a warm bowl or sip before you get in line, or order ahead online for a <a href="/#order">pickup</a> on the way home once the gear is loaded up.</p>
+<p>Ski swap weekend is one of the best deals in the Inland Northwest if you plan for the morning it actually is — cold, long, and more physical than people expect. Everbowl Spokane at <a href="/#location">13316 E Sprague Ave, Suite 101</a> is just minutes from the fairgrounds in Spokane Valley, so swing by for a warm bowl or sip before you get in line, or order ahead online for a <a href="/#order">pickup</a> on the way home once the gear is loaded up.</p>
 
 <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>`,
   },
@@ -2489,7 +2489,7 @@ export const POSTS = [
 <p>If you spent the weekend raking leaves off your own lawn — or anyone else's — treat the after-effects like you would any other outdoor exposure: rinse off, change clothes if you were really in it, and don't skip rehydrating just because it wasn't technically a workout. Breathing mold spores for an hour while you bag leaves taxes your system even if your legs aren't sore afterward.</p>
 
 <h2>Stop by the Valley on your way through the gray</h2>
-<p>Everbowl Spokane is right at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop whether you're coming from a Centennial Trail walk through the fallen leaves or just need something real after a sneezy afternoon indoors. Build a bowl around the anti-inflammatory basics above, grab a smoothie to go, or <a href="/#order">order ahead online</a> and skip the line on a day when standing around sounds like the last thing you want to do.</p>
+<p>Everbowl Spokane is right at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop whether you're coming from a Centennial Trail walk through the fallen leaves or just need something real after a sneezy afternoon indoors. Build a bowl around the anti-inflammatory basics above, grab a smoothie to go, or <a href="/#order">order ahead online</a> and skip the line on a day when standing around sounds like the last thing you want to do.</p>
 
 <h2>The bottom line</h2>
 <p>Ragweed's exit and mold's entrance overlap just enough in the Inland Northwest that a lot of people never get a clean break between them. You can't fix that with a bowl, but keeping hydration and antioxidant-rich food in the rotation through this transition is a genuinely useful, low-effort thing to control while everything outside is out of your hands.</p>
@@ -2535,7 +2535,7 @@ export const POSTS = [
 <p>For the root vegetables and greens you're bringing in from the garden, lean into them the same week — a diet already heavy in colorful produce only gets better with fresh carrots, beets, and kale added on top, and there's something satisfying about eating your own harvest alongside a bowl built from someone else's.</p>
 
 <h2>Stop by the Valley shop on your way in from the yard</h2>
-<p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop whether you're coming straight from a dirt-covered garden teardown or just need a real meal after a long outdoor Saturday. Grab a bowl to eat on the patio while your hands warm back up, or <a href="/#order">order ahead online</a> so it's ready the moment you walk in, muddy boots and all.</p>
+<p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop whether you're coming straight from a dirt-covered garden teardown or just need a real meal after a long outdoor Saturday. Grab a bowl to eat on the patio while your hands warm back up, or <a href="/#order">order ahead online</a> so it's ready the moment you walk in, muddy boots and all.</p>
 
 <h2>The bottom line</h2>
 <p>First frost isn't a tragedy — it's just the Inland Northwest's annual reminder that outdoor season has a deadline. Get the tender crops in, let the hardy ones sweeten up a little longer, and treat the work of closing down your garden with the same fueling respect you'd give any other hard afternoon outside.</p>
@@ -2583,7 +2583,7 @@ export const POSTS = [
 <p>Whether the day ends with a tag filled or just a long walk back to the truck, the hours of hiking, glassing, and hauling gear add up to a real physical workload — treat the end of the day like the end of any long hike. Protein and carbs together help your body recover faster than coffee and adrenaline alone, and the <a href="/#menu">PB Everbowl</a> covers both in a form that actually tastes good after a cold day outside.</p>
 
 <h2>Stop by the Valley before or after the hunt</h2>
-<p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, right on the way to a lot of the routes out toward North Idaho and the Palouse. <a href="/#order">Order ahead online</a> the night before so a warm bowl is ready when you swing by before sunrise, or stop in after you're back down the mountain for a real meal instead of whatever's left in the truck.</p>
+<p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, right on the way to a lot of the routes out toward North Idaho and the Palouse. <a href="/#order">Order ahead online</a> the night before so a warm bowl is ready when you swing by before sunrise, or stop in after you're back down the mountain for a real meal instead of whatever's left in the truck.</p>
 
 <h2>The bottom line</h2>
 <p>Opening weekend and the weeks that follow are a genuine Inland Northwest tradition, and the hunters who feel sharp by mid-morning are usually the ones who ate something real before they left the house, not just the ones who got the earliest start. Fuel the 4 a.m. alarm like you would any other long day outside, and the rest of the hunt takes care of itself.</p>
@@ -2623,7 +2623,7 @@ export const POSTS = [
 <blockquote>The tailgates that are still having fun in the fourth quarter are usually the ones who ate something real before the first whistle, not just the ones who got there earliest.</blockquote>
 
 <h2>Order ahead, then head out Highway 904</h2>
-<p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop on the way out to Cheney for an early kickoff. A <a href="/#toast">Bruschetta Avocado Toast</a> is substantial enough to actually hold you through pre-game setup, pairing fiber and healthy fat in a way that a bag of chips never will. For something to sip on the drive, an <a href="/#sips">Ice Blended Matcha</a> brings steady, jitter-free caffeine instead of the sugar spike of a gas-station energy drink — a real advantage when you're standing in a parking lot for three hours before kickoff. If the group is splitting up a cooler run, <a href="/#order">order ahead online</a> so your food is ready when you swing by, instead of adding a wait to an already early morning.</p>
+<p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop on the way out to Cheney for an early kickoff. A <a href="/#toast">Bruschetta Avocado Toast</a> is substantial enough to actually hold you through pre-game setup, pairing fiber and healthy fat in a way that a bag of chips never will. For something to sip on the drive, an <a href="/#sips">Ice Blended Matcha</a> brings steady, jitter-free caffeine instead of the sugar spike of a gas-station energy drink — a real advantage when you're standing in a parking lot for three hours before kickoff. If the group is splitting up a cooler run, <a href="/#order">order ahead online</a> so your food is ready when you swing by, instead of adding a wait to an already early morning.</p>
 
 <p>For halftime or the drive home, a <a href="/#sips">Dragon Fruit Lemonade</a> is a genuinely refreshing reset after a few hours in the sun or the cold — real fruit instead of another can from the cooler, and bright enough to feel like a treat without the crash that follows a second soda.</p>
 
@@ -2668,7 +2668,7 @@ export const POSTS = [
 <blockquote>The families still having fun by the last block are usually the ones who ate a real dinner before the first doorbell, not the ones who tried to outlast the candy on an empty stomach.</blockquote>
 
 <h2>A Valley-friendly Halloween dinner plan</h2>
-<p>Everbowl Spokane is a quick stop at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley on the way home from school or work, before costumes go on. A <a href="/#menu">PB Everbowl</a> gives kids real protein and fiber from peanut butter, granola, and banana in a bowl that still feels like a treat — an easy way to get a genuine meal into a kid who's already thinking about candy instead of dinner. For parents handing out candy from the driveway all evening or walking the whole loop, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is fast enough to drink in the car between the store and the first house, and substantial enough to actually count as dinner rather than a snack squeezed in between errands.</p>
+<p>Everbowl Spokane is a quick stop at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley on the way home from school or work, before costumes go on. A <a href="/#menu">PB Everbowl</a> gives kids real protein and fiber from peanut butter, granola, and banana in a bowl that still feels like a treat — an easy way to get a genuine meal into a kid who's already thinking about candy instead of dinner. For parents handing out candy from the driveway all evening or walking the whole loop, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is fast enough to drink in the car between the store and the first house, and substantial enough to actually count as dinner rather than a snack squeezed in between errands.</p>
 
 <p>If you're organizing the family's whole pre-Halloween week — costume shopping, pumpkin carving, a Green Bluff pumpkin run before the patches close for the season — <a href="/#order">order ahead online</a> so dinner is ready the moment you walk in, instead of adding one more stop to an already packed October evening.</p>
 
@@ -2716,7 +2716,7 @@ export const POSTS = [
 <blockquote>The anglers who fish well into the afternoon are rarely the ones with the best gear — they're the ones who ate like the day was going to be long before it actually felt long.</blockquote>
 
 <h2>Fuel the drive, not just the fishing</h2>
-<p>Everbowl Spokane opens early enough to be the last real stop before Highway 12 takes over, right at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley. A bowl of <a href="/#menu">Hot Oats</a> is the single best pre-dawn order on the menu for this trip specifically — warm, filling, and built to hold you through a long cold morning without the sugar crash a drive-thru pastry gives you an hour south of town. Pair it with a <a href="/#sips">Cacao Ice Blended Coffee</a> for the drive itself; it's real caffeine with enough substance to actually function as part of breakfast, not just a jolt that wears off before you've even rigged a rod.</p>
+<p>Everbowl Spokane opens early enough to be the last real stop before Highway 12 takes over, right at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley. A bowl of <a href="/#menu">Hot Oats</a> is the single best pre-dawn order on the menu for this trip specifically — warm, filling, and built to hold you through a long cold morning without the sugar crash a drive-thru pastry gives you an hour south of town. Pair it with a <a href="/#sips">Cacao Ice Blended Coffee</a> for the drive itself; it's real caffeine with enough substance to actually function as part of breakfast, not just a jolt that wears off before you've even rigged a rod.</p>
 
 <p>If you're loading a boat or packing a drift-boat cooler the night before, <a href="/#order">order ahead online</a> so breakfast is sitting ready at 4:30 a.m. instead of one more thing slowing down a departure that's already earlier than anyone wants.</p>
 
@@ -2766,7 +2766,7 @@ export const POSTS = [
 <blockquote>The difference between a miserable 45 minutes outside and an actually enjoyable one is almost never the sky. It's whether you ate, dressed, and hydrated like the plan was real.</blockquote>
 
 <h2>Fuel before you head out, not after you're already cold</h2>
-<p>Stop at Everbowl Spokane on the way out of town, right at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, and build a dinner that actually lasts. The <a href="/#menu">Full Moon</a> bowl is the obvious — if slightly ironic — order for a meteor-shower night: a bright moon actually washes out fainter meteors, so the darkest, moonless stretches are the best viewing, and a bowl named for the one thing you're hoping stays out of the way makes for a good excuse either way. Pair it with a warm <a href="/#sips">Cacao Ice Blended Coffee</a> for the drive out; it carries real caffeine alongside enough substance to function like a second course, not just a jolt that fades before the shower peaks.</p>
+<p>Stop at Everbowl Spokane on the way out of town, right at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, and build a dinner that actually lasts. The <a href="/#menu">Full Moon</a> bowl is the obvious — if slightly ironic — order for a meteor-shower night: a bright moon actually washes out fainter meteors, so the darkest, moonless stretches are the best viewing, and a bowl named for the one thing you're hoping stays out of the way makes for a good excuse either way. Pair it with a warm <a href="/#sips">Cacao Ice Blended Coffee</a> for the drive out; it carries real caffeine alongside enough substance to function like a second course, not just a jolt that fades before the shower peaks.</p>
 
 <p>Headed out with a group or kids who'll want a thermos each, <a href="/#order">order ahead online</a> so everyone's bowl and drink are ready before you load the car and lose the light.</p>
 
@@ -2814,7 +2814,7 @@ export const POSTS = [
 <blockquote>The players who are still moving well in the final game of the night usually aren't the fittest ones in the gym — they're the ones who actually ate something real on the way in.</blockquote>
 
 <h2>The fast pre-game stop that actually works</h2>
-<p>Everbowl Spokane sits right at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to swing by on the way from work to the HUB or the Y without burning the only free half hour you have. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie is built for exactly this: real banana and berries for quick-digesting carbohydrate, blended smooth so it won't sit heavy once you're sprinting the baseline or diving for a ball. If you've got a little more time before warm-up, the <a href="/#menu">Berry Boost</a> bowl adds antioxidants and a bit more substance without tipping into "too full to move."</p>
+<p>Everbowl Spokane sits right at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to swing by on the way from work to the HUB or the Y without burning the only free half hour you have. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie is built for exactly this: real banana and berries for quick-digesting carbohydrate, blended smooth so it won't sit heavy once you're sprinting the baseline or diving for a ball. If you've got a little more time before warm-up, the <a href="/#menu">Berry Boost</a> bowl adds antioxidants and a bit more substance without tipping into "too full to move."</p>
 
 <p>Running from a meeting straight to the gym with zero minutes to spare, <a href="/#order">order ahead online</a> so your smoothie's ready to grab on the way through rather than waiting in line while your warm-up window disappears.</p>
 
@@ -2862,7 +2862,7 @@ export const POSTS = [
 <blockquote>Think of food as supporting the system that does the work, not as a substitute for the shot that actually trains it.</blockquote>
 
 <h2>A sensible stop before or after your appointment</h2>
-<p>If your flu shot is on the calendar this week — or you're one of the many people who gets it done on a lunch break at a Spokane Valley pharmacy — Everbowl is a two-minute detour from most routes along Sprague. The shop sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a>, and a <a href="/#menu">Blue Lagoon</a> bowl, built around pitaya and butterfly pea, leans into exactly the vitamin C and antioxidant combination worth having more of this time of year. If you'd rather sip something on the way to or from the appointment, the <a href="/#smoothies">Pitaya Paradise</a> smoothie covers the same ground without needing a spoon.</p>
+<p>If your flu shot is on the calendar this week — or you're one of the many people who gets it done on a lunch break at a Spokane Valley pharmacy — Everbowl is a two-minute detour from most routes along Sprague. The shop sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a>, and a <a href="/#menu">Blue Lagoon</a> bowl, built around pitaya and butterfly pea, leans into exactly the vitamin C and antioxidant combination worth having more of this time of year. If you'd rather sip something on the way to or from the appointment, the <a href="/#smoothies">Pitaya Paradise</a> smoothie covers the same ground without needing a spoon.</p>
 
 <p>Setting up a whole family's worth of flu shots at once — kids after school, a partner on their way home — <a href="/#order">order ahead online</a> so bowls and smoothies are ready the moment everyone regroups, rather than making a hungry crowd wait at the counter.</p>
 
@@ -2910,7 +2910,7 @@ export const POSTS = [
 
 <p>That's the logic behind building a fall routine around real ingredients instead of powder add-ins. A <a href="/#menu">Chia Pudding Bowl</a> brings plant protein, fiber, and omega-3s that support the same connective tissue collagen marketing targets, and it pairs well with berries for the vitamin C piece. If you want the warm, cozy, cooler-weather version of the trend without the upsell, our <a href="/#sips">PB Protein Ice Blended Coffee</a> blends real coffee with a complete protein base — no isolated peptide needed to call it a protein drink.</p>
 
-<p>Either way, it's a quick stop on Sprague Ave: Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, between most routes to work or the gym. Grabbing something on the way means you're not standing at a coffee stand deciding whether a mystery scoop is worth the extra charge — you already know what's in the cup. Mornings get busier as the days get shorter, so if you want it ready when you walk in, <a href="/#order">order ahead online</a> and skip the line.</p>
+<p>Either way, it's a quick stop on Sprague Ave: Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, between most routes to work or the gym. Grabbing something on the way means you're not standing at a coffee stand deciding whether a mystery scoop is worth the extra charge — you already know what's in the cup. Mornings get busier as the days get shorter, so if you want it ready when you walk in, <a href="/#order">order ahead online</a> and skip the line.</p>
 
 <h2>So should you skip collagen add-ins entirely?</h2>
 <p>Not necessarily — if you enjoy it and it fits your budget, a modest daily dose isn't harmful for most healthy adults. The point isn't to villainize the ingredient; it's to stop treating it as a shortcut that replaces the basics. Vitamin C-rich fruit, a real protein source, and consistent sleep do more for skin and joints over a season than any single scoop will, trend or not.</p>
@@ -2957,7 +2957,7 @@ export const POSTS = [
 
 <p>For the coffee itself, swap the syrup-heavy seasonal special for our <a href="/#sips">Cacao Ice Blended Coffee</a> — real coffee blended with cacao for a rich, cold-weather-appropriate drink that doesn't rely on a flavor pump to taste like fall. It's proof the "cozy" flavor people want this time of year doesn't have to come with 50 grams of sugar attached.</p>
 
-<p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop whether you're running errands on Sprague or picking kids up from school as the afternoons get shorter. Busy week? <a href="/#order">Order ahead online</a> and grab a genuinely fall-flavored bowl or drink without waiting in a seasonal-menu line.</p>
+<p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy stop whether you're running errands on Sprague or picking kids up from school as the afternoons get shorter. Busy week? <a href="/#order">Order ahead online</a> and grab a genuinely fall-flavored bowl or drink without waiting in a seasonal-menu line.</p>
 
 <h2>So is pumpkin spice "bad"?</h2>
 <p>Not inherently — an occasional seasonal treat is fine for most people, and nobody needs to feel guilty about enjoying a tradition that shows up once a year. The point is just knowing what you're actually drinking: a sugar-and-spice flavor experience, not a vegetable-forward health drink. If you want the actual nutrition that pumpkin itself offers — fiber, vitamin A, potassium — you're better off eating roasted pumpkin or squash from this month's harvest than looking for it in a seasonal cup.</p>
@@ -3002,7 +3002,7 @@ export const POSTS = [
 
 <p>If you're driving instead of riding, a smoothie is the easier call — something you can drink one-handed on Highway 195 south of Spokane. Our <a href="/#smoothies">Nanaberry Bliss</a> smoothie covers fruit and a steady carbohydrate base without feeling heavy, and it travels in a cupholder better than almost anything else on the menu. Either way, round it out with water, not just coffee, since the drive and the walk up the butte both add up over a full day outdoors.</p>
 
-<p>The easiest way to handle all of this is to make Everbowl Spokane your actual first stop, not an afterthought. We're at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which sits conveniently close to the routes most people take toward Highway 195 and Colfax. If you're leaving before the shop opens its doors to a line, <a href="/#order">order ahead online</a> the night before and pick it up on your way out of town — one less stop between you and the first overlook.</p>
+<p>The easiest way to handle all of this is to make Everbowl Spokane your actual first stop, not an afterthought. We're at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which sits conveniently close to the routes most people take toward Highway 195 and Colfax. If you're leaving before the shop opens its doors to a line, <a href="/#order">order ahead online</a> the night before and pick it up on your way out of town — one less stop between you and the first overlook.</p>
 
 <h2>Timing the drive around the light</h2>
 <p>Late October days are short, and the Palouse's best photo light tends to hit mid-morning and again in the hour before sunset, with harsher flat light in between. A lot of visitors make the mistake of leaving too late, fueling with something quick and sugary on the way out the door, and running out of energy right as the light gets good again in the afternoon. Eating something substantial before you leave — rather than planning to "grab something" once you're out there — is what actually lets you stay out until that second light window instead of heading home early and hungry.</p>
@@ -3048,7 +3048,7 @@ export const POSTS = [
 
 <p>For bowl fans, the <a href="/#menu">Nutty Butty</a> and <a href="/#menu">Full Moon</a> both travel well in a to-go container if you're bringing something to a friend's watch party instead of eating at home — just ask for it packed to go and it'll hold up fine for the drive across town. And if the game's got you needing a late-night pick-me-up through a tight finish, our <a href="/#sips">Cacao Ice Blended Coffee</a> splits the difference between dessert and caffeine without the crash that a gas-station energy drink brings.</p>
 
-<p>Make Everbowl Spokane your stop on the way to tip-off. We're at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to swing by on your way home from work before the pregame coverage even starts. Running short on time on a weeknight? <a href="/#order">Order ahead online</a> and skip straight to pickup so you're on the couch, not in line, when the ball goes up.</p>
+<p>Make Everbowl Spokane your stop on the way to tip-off. We're at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to swing by on your way home from work before the pregame coverage even starts. Running short on time on a weeknight? <a href="/#order">Order ahead online</a> and skip straight to pickup so you're on the couch, not in line, when the ball goes up.</p>
 
 <h2>Building a better watch party spread</h2>
 <p>If you're hosting, the easiest move is pairing your usual chips-and-dip table with a couple of bowls or smoothies people can actually treat like a meal. It turns game night from "snacks only" into something that holds people over properly, and it gives the non-chip-eaters in your group something real to reach for. Early-season games are also a good gut check on your own habits before the deep winter slate — Mt. Spokane and Schweitzer open soon too, and the same "fuel before you need it" instinct carries straight over to ski days once the snow shows up.</p>
@@ -3095,7 +3095,7 @@ export const POSTS = [
 <p>If your winterizing list has you running between the tire shop, the hardware store, and the grocery store all before lunch, a smoothie is the better move than a sit-down meal you don't have time for. Our <a href="/#smoothies">Nanaberry Bliss</a> smoothie travels fine in a cupholder between stops and still delivers real fruit and fiber instead of just sugar and caffeine, which matters when the rest of the day is running on quick decisions.</p>
 
 <h2>Make the stop part of the route, not a detour</h2>
-<p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to most of the auto parts stores and garages along Sprague and Pines that it fits naturally into a winterizing-day loop rather than adding one more stop out of the way. If your Saturday starts earlier than you'd like, <a href="/#order">order ahead online</a> the night before so your Hot Oats or smoothie is ready the moment you walk in, rather than waiting in a line while the clock on your other errands keeps running.</p>
+<p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to most of the auto parts stores and garages along Sprague and Pines that it fits naturally into a winterizing-day loop rather than adding one more stop out of the way. If your Saturday starts earlier than you'd like, <a href="/#order">order ahead online</a> the night before so your Hot Oats or smoothie is ready the moment you walk in, rather than waiting in a line while the clock on your other errands keeps running.</p>
 
 <h2>The habit that outlasts the checklist</h2>
 <p>Winterizing the car is a one-day project with a clear finish line — once the tires are swapped and the scraper's in the glovebox, you're done until spring. Eating well through a Spokane winter doesn't work that way; it's the thing you have to keep choosing on every short, cold, low-daylight day between now and March. Using winterizing Saturday as the reset point is a decent trick: if you can get through that one errand-heavy day without defaulting to gas-station food, you've already proven the harder days ahead are manageable too.</p>
@@ -3140,7 +3140,7 @@ export const POSTS = [
       <p>Our <a href="/#menu">Hot Oats</a> bowl is built for exactly this kind of morning — warm rolled oats, banana, and a swirl of peanut butter give you slower-digesting carbohydrate and a little protein that actually holds up through standing around in the cold, instead of the quick crash you get from a pastry on the way out the door. If the family's in a hurry, our <a href="/#menu">Perfect Date bowl</a> travels well and still gives kids and adults real fruit and fiber instead of just sugar. Pair either one with a hot <a href="/#sips">Iced Matcha</a> swapped for its warm version, or a Cold Brew for the adults who need the caffeine more than the kids need the chocolate.</p>
 
       <h2>Make the thank-you stop part of the route</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop on the way into downtown for the parade or on the way back out afterward — especially if your family's loop runs along Sprague toward Liberty Lake or back toward the valley from Fairchild's events. If the morning is tight, <a href="/#order">order ahead online</a> so breakfast is ready the moment you walk in rather than adding another wait to an already packed schedule. It's a small thing, but a warm bowl in hand before a cold parade morning is one less thing to manage.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop on the way into downtown for the parade or on the way back out afterward — especially if your family's loop runs along Sprague toward Liberty Lake or back toward the valley from Fairchild's events. If the morning is tight, <a href="/#order">order ahead online</a> so breakfast is ready the moment you walk in rather than adding another wait to an already packed schedule. It's a small thing, but a warm bowl in hand before a cold parade morning is one less thing to manage.</p>
 
       <h2>After the parade: resetting, not rewarding</h2>
       <p>By the time the parade wraps and everyone's back in the car, it's tempting to treat the rest of the day as a free pass — but a cold morning of standing and walking plus a skipped lunch usually means everyone's more tired than they realize. A simple reset works better than a big reward meal: real food, something warm, and a few minutes to sit down before the rest of the weekend's plans take over. If your family's Veterans Day tradition includes visiting a grandparent who served or stopping by a local VFW event, building in one unhurried stop for food first tends to make the rest of the day go smoother for everyone, especially the kids.</p>
@@ -3184,7 +3184,7 @@ export const POSTS = [
       <p>Our <a href="/#smoothies">Pitaya Paradise</a> smoothie is built exactly for this kind of day — it's cold, portable, and sippable one-handed while you're checking IDs or signing people in, with real fruit and fiber instead of a sugar rush that fades in an hour. If you've got five minutes to sit at a table between voters, our <a href="/#menu">Everbowl</a> gives you açaí, granola, and fruit with enough staying power to carry you from an early shift start through a packed afternoon without needing a second food stop. Both travel well in a cooler bag if you're setting up at a precinct or vote center for the day.</p>
 
       <h2>Make it part of your route, not an extra errand</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which puts it on the way for a lot of Valley precincts, the county elections office, and volunteers working Sprague-corridor neighborhoods. If your shift starts early, <a href="/#order">order ahead online</a> the night before or first thing in the morning so breakfast is ready the second you walk in — no standing in line waiting on a blender when you've got a shift to get to. Grabbing a smoothie or a bowl on your way to a 6:45 a.m. check-in is a much better start than whatever's left in the break room by the time you get there.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which puts it on the way for a lot of Valley precincts, the county elections office, and volunteers working Sprague-corridor neighborhoods. If your shift starts early, <a href="/#order">order ahead online</a> the night before or first thing in the morning so breakfast is ready the second you walk in — no standing in line waiting on a blender when you've got a shift to get to. Grabbing a smoothie or a bowl on your way to a 6:45 a.m. check-in is a much better start than whatever's left in the break room by the time you get there.</p>
 
       <h2>Pace yourself through the afternoon lull</h2>
       <p>Most election workers describe the same pattern: a steady morning, a quiet midday lull, and then a surge after work lets out around 5 or 6 p.m. that doesn't slow down until close. That lull is the moment to eat something real, not push through on coffee alone, because the evening rush is when you actually need steady energy and a clear head for signature checks or long lines. A second stop for a smoothie or a quick bowl mid-afternoon tends to make the last few hours of a shift feel far more manageable than trying to run the whole day on an early breakfast.</p>
@@ -3228,7 +3228,7 @@ export const POSTS = [
       <p>If you're the parent signed up to bring snacks this time, a tray of mini <a href="/#menu">Everbowl</a> or <a href="/#menu">Chia Pudding Bowl</a> cups — made ahead and portioned into small cups with lids — travels better than you'd expect to a field, a gym, or whoever's backyard is hosting, and it tends to disappear just as fast as the cupcakes because kids genuinely like açaí and granola. For a bigger team, a round of <a href="/#smoothies">Nanaberry Bliss</a> smoothies ordered ahead in a tray of cups gives you real fruit and fiber that both kids and the parents standing around afterward will actually drink. Either one is a better note to end a season on than a sugar crash in the car.</p>
 
       <h2>Make the pickup part of the plan</h2>
-      <p>Everbowl Spokane is right at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop between a Saturday morning game at one of the valley's rec fields and whatever backyard or park shelter is hosting the party afterward. If you're the one bringing food this week, <a href="/#order">order ahead online</a> so a tray of smoothies or bowl cups is ready to grab on your way, rather than trying to assemble something from three different grocery store aisles the morning of. It's one less thing to coordinate during an already busy final week of the season.</p>
+      <p>Everbowl Spokane is right at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop between a Saturday morning game at one of the valley's rec fields and whatever backyard or park shelter is hosting the party afterward. If you're the one bringing food this week, <a href="/#order">order ahead online</a> so a tray of smoothies or bowl cups is ready to grab on your way, rather than trying to assemble something from three different grocery store aisles the morning of. It's one less thing to coordinate during an already busy final week of the season.</p>
 
       <h2>It's still a celebration — just a smarter one</h2>
       <p>Nobody's suggesting you show up with a clipboard and a lecture about added sugar at a nine-year-old's soccer party. The medals, the team photo, the inside jokes from a season of carpools — that's the actual point, and it should stay fun. The easy win is just making sure one or two things on the table give kids real fuel instead of everything being the same kind of empty-calorie treat, so the ride home doesn't end in a meltdown and the season ends on a good note instead of a sugar crash.</p>
@@ -3269,7 +3269,7 @@ export const POSTS = [
       <blockquote>The best festival fuel is the kind you forget you ate — something that holds you over for hours without needing a refill every time the music stops.</blockquote>
 
       <h2>Fuel up before you find parking</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop if you're coming from the Valley or driving in from Coeur d'Alene before heading downtown for the festival. A <a href="/#menu">Berry Boost</a> bowl loaded with açaí, granola, and real fruit gives you a mix of fiber and slow-digesting carbs that holds steadier than a pastry and a coffee, and it won't leave you crashing halfway through the first set. If you're in a hurry to find parking near The Bing, order ahead and the bowl's ready when you walk in.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it an easy stop if you're coming from the Valley or driving in from Coeur d'Alene before heading downtown for the festival. A <a href="/#menu">Berry Boost</a> bowl loaded with açaí, granola, and real fruit gives you a mix of fiber and slow-digesting carbs that holds steadier than a pastry and a coffee, and it won't leave you crashing halfway through the first set. If you're in a hurry to find parking near The Bing, order ahead and the bowl's ready when you walk in.</p>
 
       <h2>Pack something for the lull between sets</h2>
       <p>Folk festivals run in waves — a packed room for a popular act, then a quieter stretch while the next workshop sets up. That lull is the right time to eat, not scroll your phone in the lobby. A <a href="/#smoothies">Pitaya Paradise</a> smoothie travels well in a to-go cup and gives you real hydration plus natural sugars that won't spike and crash the way a vending machine candy bar will. If you're staying for the full weekend and know you'll want an afternoon pick-me-up, grabbing a <a href="/#sips">Cold Brew</a> or an <a href="/#sips">Iced Matcha</a> on your way out the door in the morning is a smarter bet than relying on festival coffee alone to get you through a second day of dancing.</p>
@@ -3313,7 +3313,7 @@ export const POSTS = [
       <blockquote>The goal isn't to eat perfectly on a travel day. It's to have one solid thing in your system before you hit security, so the rest of the day doesn't run on vending-machine sugar.</blockquote>
 
       <h2>Fuel up before you even get to the airport</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it a smart stop on your way toward GEG if your route takes you along Sprague or I-90 before the airport exit. A <a href="/#menu">Blue Lagoon</a> or <a href="/#menu">PB Everbowl</a> gives you real fruit, fiber, and protein in one sitting — the kind of combination that holds steady through a security line and a delayed boarding call, instead of leaving you hunting for a $9 bag of trail mix at the gate. Since bowls don't travel well through security with a spoon in hand, eat it before you go rather than trying to pack it.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which makes it a smart stop on your way toward GEG if your route takes you along Sprague or I-90 before the airport exit. A <a href="/#menu">Blue Lagoon</a> or <a href="/#menu">PB Everbowl</a> gives you real fruit, fiber, and protein in one sitting — the kind of combination that holds steady through a security line and a delayed boarding call, instead of leaving you hunting for a $9 bag of trail mix at the gate. Since bowls don't travel well through security with a spoon in hand, eat it before you go rather than trying to pack it.</p>
 
       <h2>What to grab for the actual flight</h2>
       <p>If you need something that travels better than a bowl, order ahead and grab a <a href="/#smoothies">Nanaberry Bliss</a> or <a href="/#smoothies">Glow Up</a> smoothie in a lidded cup on your way out the door. Both are liquid enough to drink down before the TSA checkpoint (liquids over 3.4 oz won't make it through security, so finish it beforehand or treat it as your pre-security fuel) and they give you real hydration plus fruit sugars that sit better than a candy bar from the newsstand. If your flight's early, a quick stop for an <a href="/#sips">Iced Matcha</a> or <a href="/#sips">Cold Brew</a> on the way is a steadier wake-up than a giant gas-station energy drink, especially if you're also trying to adjust to an earlier alarm for a holiday-week flight.</p>
@@ -3357,7 +3357,7 @@ export const POSTS = [
       <p>Palisades Park sits about 20 minutes from Spokane Valley via I-90, which makes a stop at Everbowl on the way out a realistic part of the plan rather than a detour. A <a href="/#menu">Chia Pudding Bowl</a> — chia, almond milk, and fruit — digests slowly and gives you steady energy through a couple of hours on exposed, windy terrain, without the quick spike-and-crash of something sugary grabbed on the way out of the Valley.</p>
 
       <h2>The stop after the rim trail</h2>
-      <p>Once you're back at the car with cold hands and a legitimate appetite, the drive back through Spokane Valley to <a href="/#location">13324 E Sprague Ave, Suite 101</a> is a natural close to the loop. A <a href="/#smoothies">Glow Up</a> smoothie — spinach, pineapple, mango — rehydrates fast and replaces some of what an afternoon of wind and basalt dust takes out of you, without sitting as heavy as a full meal if you're headed straight into evening plans. If you'd rather sit down with something more substantial, swap in a full bowl off the <a href="/#menu">menu</a> instead.</p>
+      <p>Once you're back at the car with cold hands and a legitimate appetite, the drive back through Spokane Valley to <a href="/#location">13316 E Sprague Ave, Suite 101</a> is a natural close to the loop. A <a href="/#smoothies">Glow Up</a> smoothie — spinach, pineapple, mango — rehydrates fast and replaces some of what an afternoon of wind and basalt dust takes out of you, without sitting as heavy as a full meal if you're headed straight into evening plans. If you'd rather sit down with something more substantial, swap in a full bowl off the <a href="/#menu">menu</a> instead.</p>
 
       <h2>A few notes before you go</h2>
       <ul>
@@ -3416,7 +3416,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the stop part of the new routine</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for a lot of commutes that are about to start and end in the dark for the next several months. Building a quick stop there into your week — matcha on the way in, a bowl on the way home — is a small, repeatable anchor while your schedule adjusts to the new light pattern. It won't undo the time change, but it gives your body a couple of steady, predictable inputs while the sun figures out the rest.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for a lot of commutes that are about to start and end in the dark for the next several months. Building a quick stop there into your week — matcha on the way in, a bowl on the way home — is a small, repeatable anchor while your schedule adjusts to the new light pattern. It won't undo the time change, but it gives your body a couple of steady, predictable inputs while the sun figures out the rest.</p>
 
       <h2>The bottom line</h2>
       <p>The hour you gain this weekend gets paid back with weeks of earlier dark. You can't control the sunset, but you can control morning light exposure, caffeine timing, and whether breakfast is actually built to hold you — and all three make the transition noticeably easier. Stop by Everbowl Spokane and let the next few weeks of adjustment be a little less rough.</p>`,
@@ -3460,7 +3460,7 @@ export const POSTS = [
       <p>At Everbowl Spokane, raw cacao is the backbone of the <a href="/#menu">Full Moon</a> bowl, where it brings a rich, brownie-like flavor without the sugar load of an actual candy bar. If you want it as a drink instead of a bowl — closer, in spirit, to how it was originally consumed — the <a href="/#sips">Cacao Ice Blended Coffee</a> blends real cacao with cold brew for something that tastes a lot more like dessert than its nutrition panel suggests.</p>
 
       <h2>Make it part of the week</h2>
-      <p>You don't need an altar or a tradition to appreciate what's in the bowl, but if you're already noticing the marigolds and sugar skulls around Spokane Valley this weekend, it's a good excuse to actually taste the ingredient behind so much of it. Swing by Everbowl Spokane at <a href="/#location">13324 E Sprague Ave, Suite 101</a> and order a Full Moon bowl or a Cacao Ice Blended Coffee in person, or skip the line and <a href="/#order">place your order online</a> ahead of time.</p>
+      <p>You don't need an altar or a tradition to appreciate what's in the bowl, but if you're already noticing the marigolds and sugar skulls around Spokane Valley this weekend, it's a good excuse to actually taste the ingredient behind so much of it. Swing by Everbowl Spokane at <a href="/#location">13316 E Sprague Ave, Suite 101</a> and order a Full Moon bowl or a Cacao Ice Blended Coffee in person, or skip the line and <a href="/#order">place your order online</a> ahead of time.</p>
 
       <h2>The bottom line</h2>
       <p>Cacao's reputation as a "superfood" isn't a recent marketing invention — it's closer to a rediscovery of what Mesoamerican cultures already knew and treated with real ceremony for thousands of years. This Día de los Muertos weekend, the connection between tradition and what's actually good for you is closer than it looks. Taste it for yourself at Everbowl Spokane.</p>`,
@@ -3506,7 +3506,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the stop part of the weekend</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop whether you're fueling up before Friday's office party, grabbing something on the way to Garland District Saturday night, or resetting Sunday morning before the week starts again. It's not candy, and that's rather the point this particular weekend.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop whether you're fueling up before Friday's office party, grabbing something on the way to Garland District Saturday night, or resetting Sunday morning before the week starts again. It's not candy, and that's rather the point this particular weekend.</p>
 
       <h2>The bottom line</h2>
       <p>A three-day Halloween weekend asks more of your actual meals than a single night of trick-or-treating ever did. Eat real food before the costume contest, before the party, and before the Garland District walk, then let Sunday be an easy, gentle reset. Everbowl Spokane can cover all three stops.</p>
@@ -3554,7 +3554,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the stop part of the routine</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for a lot of the drop-offs, practices, and commutes that are about to get a lot darker before they get any lighter. A Chia Pudding Bowl on the way out the door, or Hot Oats on the mornings that call for something warm, is a small, repeatable habit that does not ask anything extra of a month that is already asking a lot.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for a lot of the drop-offs, practices, and commutes that are about to get a lot darker before they get any lighter. A Chia Pudding Bowl on the way out the door, or Hot Oats on the mornings that call for something warm, is a small, repeatable habit that does not ask anything extra of a month that is already asking a lot.</p>
 
       <h2>The bottom line</h2>
       <p>Chia pudding is not a trendy superfood trick — it is a genuinely practical breakfast built around a seed that happens to be unusually high in fiber and omega-3s, and it gets better, not worse, the longer it sits. That makes it one of the few breakfasts actually suited to a busy November morning. Stop by Everbowl Spokane and let it do the planning for you.</p>
@@ -3603,7 +3603,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the stop part of the plan</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop on the way to or from whatever's left of your fall routine, and a good place to start building the one that carries you into winter. A Berry Boost on the way out the door or a PB Cacao Dream on a slow afternoon isn't a whole new plan. It's just one habit, kept.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop on the way to or from whatever's left of your fall routine, and a good place to start building the one that carries you into winter. A Berry Boost on the way out the door or a PB Cacao Dream on a slow afternoon isn't a whole new plan. It's just one habit, kept.</p>
 
       <h2>The bottom line</h2>
       <p>October ends today, and the habits that matter most going into an Inland Northwest winter are rarely the dramatic ones — they're the one or two ordinary routines you actually keep. Pick one, make it easy on yourself, and let Spokane Valley's short, dark stretch be a little less rough because of it.</p>
@@ -3652,7 +3652,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the stop part of the route</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy detour whether you're headed toward a church-lot trunk-or-treat or looping back home before the evening walk starts. Grab bowls on the way out the door, or place an order ahead so it's ready the moment you need a buffer between "lunch" and "basically all candy."</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, an easy detour whether you're headed toward a church-lot trunk-or-treat or looping back home before the evening walk starts. Grab bowls on the way out the door, or place an order ahead so it's ready the moment you need a buffer between "lunch" and "basically all candy."</p>
 
       <h2>The bottom line</h2>
       <p>A Saturday Halloween means more hours of costumed activity than a typical weeknight trick-or-treat, split across a daytime trunk-or-treat and an evening neighborhood loop for a lot of Spokane Valley families. Eating a real meal before you leave and keeping a non-candy snack on hand between stops is a small bit of planning that keeps the whole day fun instead of ending in a parking-lot meltdown — yours or theirs.</p>
@@ -3700,7 +3700,7 @@ export const POSTS = [
       <p>If you're the one hosting, don't let party prep become the reason you skip your own dinner. Order ahead for pickup before guests arrive — a <a href="/#smoothies">PB Cacao Dream</a> smoothie is fast enough to drink while you're setting out plates, and substantial enough that you're not running on crackers and stress by the time the doorbell starts going. Hosting a Friendsgiving is its own small workout between setup, cleanup, and standing the whole night, so treat it like one.</p>
 
       <h2>Stop by the Valley on your way to the party</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, easy to swing by on the way home from work before a Friendsgiving that evening. <a href="/#order">Order ahead online</a> so your bowls are ready to transfer into a serving dish the second you walk in the door — no prep time lost, no dish to wash beforehand, and one less thing on a week that's already full of group texts about who's bringing the rolls.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, easy to swing by on the way home from work before a Friendsgiving that evening. <a href="/#order">Order ahead online</a> so your bowls are ready to transfer into a serving dish the second you walk in the door — no prep time lost, no dish to wash beforehand, and one less thing on a week that's already full of group texts about who's bringing the rolls.</p>
 
       <h2>The bottom line</h2>
       <p>Friendsgiving season in Spokane Valley runs the whole first half of November, and the easiest way to show up prepared is to stop treating it like a cooking assignment. A chia pudding toppings bar travels well, needs no oven, and gives your group something colorful next to all the beige. Build it around real Everbowl bowls, order ahead so hosting doesn't eat your own dinner, and let the group text be about scheduling instead of who forgot the stuffing again.</p>
@@ -3745,7 +3745,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the Valley shop part of the route</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a short detour from Mirabeau Point whether you're heading to CenterPlace or looping back from it. Swing by before you head in to grab something you can eat in the car, or place an order ahead so it's ready the second your bazaar run wraps up and the only thing left to unload is bags full of gifts.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a short detour from Mirabeau Point whether you're heading to CenterPlace or looping back from it. Swing by before you head in to grab something you can eat in the car, or place an order ahead so it's ready the second your bazaar run wraps up and the only thing left to unload is bags full of gifts.</p>
 
       <h2>The bottom line</h2>
       <p>Holiday craft bazaar season at CenterPlace and around Spokane Valley runs for weeks, and a good vendor-hopping morning is more physically draining than it looks — standing, walking, and decision-making all add up. Eat something real before you go, keep water on hand through a long browse, and plan a stop for the Valley shop on either end of the trip so the gift list gets shorter without your energy running out first.</p>
@@ -3790,7 +3790,7 @@ export const POSTS = [
       </ul>
 
       <h2>Make the Valley shop the reward</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to swing by once the driveway's clear and the car's defrosted. Order ahead on your drive in so a warm bowl or smoothie is ready the moment you walk through the door — a small reward for a morning that started with a shovel instead of an alarm clock snooze.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to swing by once the driveway's clear and the car's defrosted. Order ahead on your drive in so a warm bowl or smoothie is ready the moment you walk through the door — a small reward for a morning that started with a shovel instead of an alarm clock snooze.</p>
 
       <h2>The bottom line</h2>
       <p>The first real snowfall of the season always seems to catch Spokane Valley a little off guard, turning an ordinary morning into unplanned manual labor in the cold. Eat something real before you head outside, dress for the exertion as much as the temperature, and plan a stop at the Valley shop once the driveway's clear so the rest of your morning actually feels like a reward instead of a recovery.</p>
@@ -3834,11 +3834,11 @@ export const POSTS = [
         <li><strong>Before a windy forecast:</strong> Soak a batch of chia pudding or grab a <a href="/#order">pre-ordered</a> Chia Pudding Bowl so something real is ready cold.</li>
         <li><strong>Charge small things early:</strong> Phone, a backup battery, and a flashlight — done before the wind picks up, not during.</li>
         <li><strong>Keep the fridge closed:</strong> Every open-door check during an outage shortens how long your food stays cold.</li>
-        <li><strong>If the power's out at dinnertime:</strong> Everbowl Spokane at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley runs on its own power, so a stop there solves the meal without a single pot or pan.</li>
+        <li><strong>If the power's out at dinnertime:</strong> Everbowl Spokane at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley runs on its own power, so a stop there solves the meal without a single pot or pan.</li>
       </ul>
 
       <h2>Visit us before — or during — the next windy stretch</h2>
-      <p>You don't need to overhaul your pantry to be ready for a fall windstorm. A little chia pudding in the fridge, a charged phone, and knowing that a real meal is five minutes away at <a href="/#location">13324 E Sprague Ave, Suite 101</a> covers most of what an ordinary Inland Northwest outage throws at you. <a href="/#order">Order ahead online</a> on a day the forecast looks rough, so if the lights do flicker, dinner is already handled.</p>
+      <p>You don't need to overhaul your pantry to be ready for a fall windstorm. A little chia pudding in the fridge, a charged phone, and knowing that a real meal is five minutes away at <a href="/#location">13316 E Sprague Ave, Suite 101</a> covers most of what an ordinary Inland Northwest outage throws at you. <a href="/#order">Order ahead online</a> on a day the forecast looks rough, so if the lights do flicker, dinner is already handled.</p>
 
       <h2>The bottom line</h2>
       <p>Windy fall weather is just part of living in the Inland Northwest, and the occasional outage that comes with it doesn't have to mean a bad meal on top of a bad evening. Keep a few no-cook, real-food basics on hand, and let the Valley shop cover the rest when your own kitchen is temporarily out of commission.</p>
@@ -3884,7 +3884,7 @@ export const POSTS = [
       <p>And if the day stays simple — pajamas, a movie, nowhere to be — that's a fine way to spend a school holiday too. The goal isn't to fill the day with activity, it's just to make sure nobody's running on crackers and goldfish by 2pm.</p>
 
       <h2>Make the Valley shop part of the day</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop whether you're heading out for the day or just need to break up a long one at home. <a href="/#order">Order ahead online</a> so breakfast or lunch is ready the moment you and the kids walk in, no cooking required on a day that's already off-schedule for everyone.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — an easy stop whether you're heading out for the day or just need to break up a long one at home. <a href="/#order">Order ahead online</a> so breakfast or lunch is ready the moment you and the kids walk in, no cooking required on a day that's already off-schedule for everyone.</p>
 
       <h2>The bottom line</h2>
       <p>A midweek school holiday is a nice break, but it's also the easiest kind of day for real meals to quietly disappear. Pick two or three anchor points, lean on something that's already built and balanced, and let the Valley shop cover the gaps so the day off actually feels restful instead of chaotic.</p>
@@ -3929,7 +3929,7 @@ export const POSTS = [
       <p>The simplest way to keep any of this consistent is to make the "good" choice also the easy one. A <a href="/#menu">Chia Pudding Bowl</a> is a make-ahead, fiber-and-omega-3-rich option that's ready before you are on a dark, slow-moving morning — no stove, no decision fatigue. On the days you need something you can drink on the walk out the door, an <a href="/#smoothies">Evergreen smoothie</a> packs greens and real fruit into five minutes, which beats skipping breakfast entirely because the kitchen felt like too much before 7am.</p>
 
       <h2>Make the Valley shop your bright spot</h2>
-      <p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, and it's a genuinely easy stop to build into a short-daylight routine — on the way to work while it's still dark out, or as a midday reset when the gray outside starts to drag on you. <a href="/#order">Order ahead online</a> so a Chia Pudding Bowl or Evergreen smoothie is ready the moment you walk in, no extra decision required on a morning that already feels like it started at midnight.</p>
+      <p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, and it's a genuinely easy stop to build into a short-daylight routine — on the way to work while it's still dark out, or as a midday reset when the gray outside starts to drag on you. <a href="/#order">Order ahead online</a> so a Chia Pudding Bowl or Evergreen smoothie is ready the moment you walk in, no extra decision required on a morning that already feels like it started at midnight.</p>
 
       <h2>The bottom line</h2>
       <p>The sun isn't giving Spokane Valley any favors for the next few months, and that's just the deal every November through January. Keep meals regular, lean on real food with some omega-3s and fiber in it, and pair it with light when you can get it. It won't change how early the sun sets, but it makes a real difference in how steady you feel while you wait for it to come back.</p>
@@ -3973,7 +3973,7 @@ export const POSTS = [
       <p>This is exactly the gap a quick stop at Everbowl Spokane is built for. A <a href="/#smoothies">Nanaberry Bliss smoothie</a> is easy to drink in the car on the way from school to the locker room, giving a tryout-ready athlete real fruit energy without sitting heavy through a full practice. After the final whistle, a <a href="/#menu">PB Everbowl</a> brings peanut butter protein and real carbohydrate together in one bowl — a legitimate recovery meal, not just a snack, for a kid who still has homework ahead of them.</p>
 
       <h2>Build it into the family routine</h2>
-      <p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to Central Valley, University, and West Valley that it fits naturally into a practice-night loop without adding a detour. On the busiest nights, <a href="/#order">order ahead online</a> so it's ready the moment your athlete gets in the car — one less decision on a day that's already full of them.</p>
+      <p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to Central Valley, University, and West Valley that it fits naturally into a practice-night loop without adding a detour. On the busiest nights, <a href="/#order">order ahead online</a> so it's ready the moment your athlete gets in the car — one less decision on a day that's already full of them.</p>
 
       <h2>The bottom line</h2>
       <p>Winter tryout season asks a lot of young athletes in a short window: new coaches, new expectations, and real physical load layered on top of a full school day. Food isn't going to make the cut list or the lineup, but a kid who's actually fueled shows up to the gym with more in the tank — and that's worth building a simple, repeatable routine around before the season gets any busier.</p>
@@ -4018,7 +4018,7 @@ export const POSTS = [
 <p>A sorting shift is real physical work, even if it doesn't feel like a workout in the moment. A <a href="/#smoothies">Pitaya Paradise</a> smoothie afterward is an easy way to rehydrate and refuel with real fruit and fiber, especially if the shift ran through what would've been a meal. It's also a simple way to say thanks to yourself (or a group of fellow volunteers) without a sit-down meal that nobody has time for between a shift and the rest of a Saturday.</p>
 
 <h2>Make it part of the route</h2>
-<p>Everbowl Spokane sits at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, which puts it on the way for a lot of Sprague-corridor volunteers heading to or from a food drive drop-off, a church collection event, or a Second Harvest shift. If you're coordinating a group — a workplace team, a youth group, a school class — consider building a stop in on both ends: fuel up before the shift, then regroup with a bowl or smoothie after as a small, well-earned thank-you for a few hours of genuinely good work.</p>
+<p>Everbowl Spokane sits at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, which puts it on the way for a lot of Sprague-corridor volunteers heading to or from a food drive drop-off, a church collection event, or a Second Harvest shift. If you're coordinating a group — a workplace team, a youth group, a school class — consider building a stop in on both ends: fuel up before the shift, then regroup with a bowl or smoothie after as a small, well-earned thank-you for a few hours of genuinely good work.</p>
 
 <h2>The bottom line</h2>
 <p>Food drive season is one of the better things about November in the Inland Northwest, and it runs on volunteers who show up to lift, sort, and pack for hours at a stretch. Treating that shift like the physical work it actually is — with real food before and after — makes it easier to keep showing up through the whole season, not just for one Saturday.</p>
@@ -4066,7 +4066,7 @@ export const POSTS = [
 <p>None of this makes fruit "bad" or means you need to fear carbohydrates — whole fruit's fiber is exactly why it behaves differently in your body than fruit juice or candy, even though both are sugar on a label. And none of it applies the same way if you're managing diagnosed diabetes or prediabetes, where individualized guidance from your doctor or a registered dietitian matters far more than a blog post. For most people without a diagnosis, this is simply a useful way to think about why some breakfasts hold you steady through a Spokane Valley morning and others leave you hunting for a second coffee by 10.</p>
 
 <h2>Make it part of your morning</h2>
-<p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for most Sprague-corridor commutes. If mornings are tight, <a href="/#order">order ahead online</a> so a fiber-and-protein-forward bowl or smoothie is ready before you're even out the door — the easiest way to actually follow through on a steadier breakfast instead of just meaning to.</p>
+<p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, on the way for most Sprague-corridor commutes. If mornings are tight, <a href="/#order">order ahead online</a> so a fiber-and-protein-forward bowl or smoothie is ready before you're even out the door — the easiest way to actually follow through on a steadier breakfast instead of just meaning to.</p>
 
 <h2>The bottom line</h2>
 <p>American Diabetes Month is a good prompt to think about blood sugar even if you're not managing a diagnosis — not with fear, but with a simple habit: pair your morning carbohydrate with fiber, protein, or fat, and the slow rise you get in return tends to carry you a lot further than a fast one does.</p>
@@ -4113,7 +4113,7 @@ export const POSTS = [
 <p>Lodge food at any of the three mountains tends toward fast and greasy, which is fine occasionally but not a great base for an afternoon that still has several runs left in it. If you can, pack something with real substance for the base lodge — even half a bowl eaten cold holds up better than a basket of fries for keeping your legs steady on the last few laps before the lifts close.</p>
 
 <h2>Build the habit before opening day</h2>
-<p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to the I-90 corridor that it's a realistic stop on the way to Silver Mountain or across to Schweitzer, not just a nice idea. <a href="/#order">Order ahead online</a> on a morning when you're trying to beat traffic to the pass, and picking up a Full Moon bowl or a Cacao Ice Blended Coffee adds a couple of minutes, not twenty.</p>
+<p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — close enough to the I-90 corridor that it's a realistic stop on the way to Silver Mountain or across to Schweitzer, not just a nice idea. <a href="/#order">Order ahead online</a> on a morning when you're trying to beat traffic to the pass, and picking up a Full Moon bowl or a Cacao Ice Blended Coffee adds a couple of minutes, not twenty.</p>
 
 <h2>The bottom line</h2>
 <p>Ski season in the Inland Northwest rewards people who treat a mountain day like the all-day effort it actually is. Eat real food before you go, hydrate even though it's cold, and have a plan for the lodge instead of hoping the vending machine comes through — your legs on run twelve will thank you.</p>
@@ -4156,7 +4156,7 @@ export const POSTS = [
 <p>This is where pitaya earns its spot. It's not citrus, but it carries a similar vitamin C and hydration profile in a hot-pink, antioxidant-dense package — and it's the base of two of the easiest vitamin-C-forward orders on the menu. The <a href="/#menu">Blue Lagoon</a> bowl layers pitaya with granola, banana, and berries for real staying power, protein, and fiber alongside the vitamin C — a legitimate breakfast, not a snack. If you'd rather sip it, the <a href="/#sips">Strawberry Lemonade</a> leans straight into the citrus-adjacent brightness with real lemon and strawberry, and it's an easy grab-and-go for a short, cold-but-not-yet-snowy Spokane Valley afternoon.</p>
 
 <h2>Make it a habit before the holidays crowd it out</h2>
-<p>November has a way of filling up fast — Thanksgiving planning, shorter daylight, colder commutes — and the first thing to slip is usually the simple stuff like actually eating enough fruit. Building a quick citrus-adjacent order into your week now, before the holiday stretch gets busier, is an easier habit to keep than trying to start one cold in late December. Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop on the way to or from work along Sprague Ave, and if your morning is already tight, <a href="/#order">ordering ahead online</a> means a Blue Lagoon bowl or a Strawberry Lemonade is ready when you walk in instead of eating into your commute.</p>
+<p>November has a way of filling up fast — Thanksgiving planning, shorter daylight, colder commutes — and the first thing to slip is usually the simple stuff like actually eating enough fruit. Building a quick citrus-adjacent order into your week now, before the holiday stretch gets busier, is an easier habit to keep than trying to start one cold in late December. Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop on the way to or from work along Sprague Ave, and if your morning is already tight, <a href="/#order">ordering ahead online</a> means a Blue Lagoon bowl or a Strawberry Lemonade is ready when you walk in instead of eating into your commute.</p>
 
 <h2>The bottom line</h2>
 <p>Citrus season isn't just a grocery-store display — it's one of the better-timed produce windows of the whole year for the Inland Northwest, arriving right as local fruit disappears and cold-and-flu season ramps up. Eat the orange. Better yet, pair that same vitamin C with real protein and fiber in a bowl or a sip, and you've turned a seasonal coincidence into an actual habit.</p>`,
@@ -4206,7 +4206,7 @@ export const POSTS = [
 <p>Pack a refillable bottle and actually use it at the lodge between runs — don't wait until you're thirsty, since by the time you notice, the blunted winter thirst response means you're already behind. A good habit: drink something every time you stop for a lift line longer than a couple minutes. It costs you nothing and keeps the afternoon from unraveling the way mornings on the mountain rarely do.</p>
 
 <h2>Stop by on your way to the hill</h2>
-<p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to I-90 that a stop for a Pitaya Paradise and a Cold Brew adds a couple of minutes to the drive, not twenty. <a href="/#order">Order ahead online</a> on an early opening-day morning and skip the line entirely.</p>
+<p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, close enough to I-90 that a stop for a Pitaya Paradise and a Cold Brew adds a couple of minutes to the drive, not twenty. <a href="/#order">Order ahead online</a> on an early opening-day morning and skip the line entirely.</p>
 
 <h2>The bottom line</h2>
 <p>Cold weather doesn't cancel dehydration — it just hides it better. Drink before you're thirsty, lean on a fruit-based smoothie instead of relying on memory to drink enough water, and your legs (and your mood on the drive home) will hold up a lot further into the day.</p>
@@ -4253,7 +4253,7 @@ export const POSTS = [
 <p>A long aerobic effort in the cold leaves most people colder, hungrier, and more depleted than a shorter burst of hard exercise would. This is where warm, substantial food earns its place over something cold and light. A <a href="/#menu">Hot Oats</a> bowl — warm, gluten-free, and genuinely filling — is built for exactly this moment: carbohydrate to restock what you burned, warmth to counter a couple hours in single-digit wind chill, and enough substance that it actually replaces a meal instead of just tiding you over.</p>
 
 <h2>Make the stop part of the plan</h2>
-<p>The drive down from Mt. Spokane State Park runs right past Spokane Valley, which makes <a href="/#location">13324 E Sprague Ave, Suite 101</a> an easy stop on the way home rather than a detour. <a href="/#order">Order ahead online</a> so a Hot Oats bowl or a Full Moon is ready by the time you've changed out of wet boots and back into regular shoes.</p>
+<p>The drive down from Mt. Spokane State Park runs right past Spokane Valley, which makes <a href="/#location">13316 E Sprague Ave, Suite 101</a> an easy stop on the way home rather than a detour. <a href="/#order">Order ahead online</a> so a Hot Oats bowl or a Full Moon is ready by the time you've changed out of wet boots and back into regular shoes.</p>
 
 <h2>The bottom line</h2>
 <p>Mt. Spokane State Park's Nordic and snowshoe trails are a genuinely good winter workout precisely because they don't feel as extreme as downhill skiing — which is exactly why they're easy to under-fuel for. Eat something with real substance before you go, carry a little fuel for longer outings, and plan on warm, carbohydrate-rich food afterward instead of skipping straight to dinner three hours later.</p>
@@ -4302,7 +4302,7 @@ export const POSTS = [
 <p>The broader point of Movember — prostate and testicular cancer awareness, mental health, suicide prevention — deserves more than a nutrition blog post can cover, and this isn't medical advice. But the campaign's real success is getting men to pay attention to their health in small, regular ways instead of ignoring it until something forces the issue. Eating a real meal instead of skipping breakfast is about as low-stakes a place to start as there is.</p>
 
 <h2>Stop in and make it easy</h2>
-<p>Everbowl Spokane is at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop whether you're headed to work, the gym, or just trying to break a drive-through habit this month. <a href="/#order">Order ahead online</a> and a PB Everbowl or PB Cacao Dream smoothie is ready when you walk in — no extra willpower required.</p>
+<p>Everbowl Spokane is at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley, a quick stop whether you're headed to work, the gym, or just trying to break a drive-through habit this month. <a href="/#order">Order ahead online</a> and a PB Everbowl or PB Cacao Dream smoothie is ready when you walk in — no extra willpower required.</p>
 
 <h2>The bottom line</h2>
 <p>You don't need a Movember mustache to take part in what the month is actually about. Pick one meal, make it protein-forward, and keep doing it past November 30th. Small, boring, repeatable habits are the ones that actually move the needle on men's health.</p>
@@ -4336,7 +4336,7 @@ export const POSTS = [
 <p>The fix isn't complicated. Starting the day with real protein and fiber instead of just caffeine, and having a plan for a midday refuel, keeps your energy and patience steadier through hour four than hour one — which matters when hour four is also when the best parking spots and gift ideas tend to show up.</p>
 
 <h2>Make Everbowl part of the shop-small route</h2>
-<p>Everbowl Spokane is a small, locally run business itself, sitting at <a href="/#location">13324 E Sprague Ave, Suite 101</a> in Spokane Valley — which makes it a natural stop on the same loop as the boutiques and gift shops you're already supporting that day. Start the morning with a <a href="/#menu">Perfect Date Bowl</a>, acai blended with dates and almond butter and topped with granola and coconut, for lasting energy that doesn't spike and crash the way a pastry-case muffin will. If you'd rather carry something in one hand while you browse, a <a href="/#smoothies">Pitaya Paradise</a> smoothie — dragon fruit, banana, and strawberry — travels easily between stores and still delivers real fruit and fiber instead of sugar-water.</p>
+<p>Everbowl Spokane is a small, locally run business itself, sitting at <a href="/#location">13316 E Sprague Ave, Suite 101</a> in Spokane Valley — which makes it a natural stop on the same loop as the boutiques and gift shops you're already supporting that day. Start the morning with a <a href="/#menu">Perfect Date Bowl</a>, acai blended with dates and almond butter and topped with granola and coconut, for lasting energy that doesn't spike and crash the way a pastry-case muffin will. If you'd rather carry something in one hand while you browse, a <a href="/#smoothies">Pitaya Paradise</a> smoothie — dragon fruit, banana, and strawberry — travels easily between stores and still delivers real fruit and fiber instead of sugar-water.</p>
 
 <blockquote>Shopping small works the same way eating well does: it's not one big gesture, it's a string of small, deliberate choices that add up by the end of the day.</blockquote>
 
@@ -4384,7 +4384,7 @@ export const POSTS = [
 <p>The fix is the same one that works for any long, low-activity wait: show up with a real plan for food instead of leaving it to whatever's closest when you get hungry.</p>
 
 <h2>Build the wait into your order-ahead routine</h2>
-<p>Most tire shops along Sprague will text or call when your car is ready, which means you don't actually have to sit in the waiting room the whole time. <a href="/#order">Order ahead online</a> for an Everbowl Spokane pickup timed to when you drop off the car, walk the few minutes over to <a href="/#location">13324 E Sprague Ave, Suite 101</a>, and you've turned dead waiting-room time into an actual break instead of a slog. A <a href="/#menu">Hot Oats bowl</a> — warm, filling, and built for a cold morning — beats the vending machine by every measure, and it holds you over far longer than coffee alone through whatever the rest of winterizing day throws at you.</p>
+<p>Most tire shops along Sprague will text or call when your car is ready, which means you don't actually have to sit in the waiting room the whole time. <a href="/#order">Order ahead online</a> for an Everbowl Spokane pickup timed to when you drop off the car, walk the few minutes over to <a href="/#location">13316 E Sprague Ave, Suite 101</a>, and you've turned dead waiting-room time into an actual break instead of a slog. A <a href="/#menu">Hot Oats bowl</a> — warm, filling, and built for a cold morning — beats the vending machine by every measure, and it holds you over far longer than coffee alone through whatever the rest of winterizing day throws at you.</p>
 
 <p>If the shop is one you can't walk away from, or the forecast has you standing in the cold lot instead, a <a href="/#sips">Cacao Ice Blended Coffee</a> does double duty: real caffeine for the wait, plus enough actual food — cacao, banana, protein — to function as a legitimate small meal rather than just a hot drink to hold.</p>
 
@@ -4435,7 +4435,7 @@ export const POSTS = [
 <h2>Fuel the trip, not just the skating</h2>
 <p>Riverfront Park sits across town from Spokane Valley, which means a Skate Ribbon night is usually part of a bigger evening — dinner downtown, a drive in from the Valley, maybe a stop for the kids on the way home. That's a good reason to build Everbowl Spokane into the route rather than treating it as a separate errand. Grab a <a href="/#smoothies">PB Cacao Dream</a> smoothie — cacao, peanut butter, banana, and almond milk — on your way out of Spokane Valley before the drive downtown, and you've got real protein and slow-burning carbs on board before you ever put on a skate.</p>
 
-<p>Coming back the other direction, a <a href="/#sips">Cacao Ice Blended Coffee</a> does double duty: genuine caffeine for the drive home, plus enough actual food in it — cacao, banana, protein — to work as a real post-skate snack instead of just a hot drink to warm your hands on. Both are available to <a href="/#order">order ahead online</a>, so the stop at <a href="/#location">13324 E Sprague Ave, Suite 101</a> adds minutes, not a detour, on either end of the night.</p>
+<p>Coming back the other direction, a <a href="/#sips">Cacao Ice Blended Coffee</a> does double duty: genuine caffeine for the drive home, plus enough actual food in it — cacao, banana, protein — to work as a real post-skate snack instead of just a hot drink to warm your hands on. Both are available to <a href="/#order">order ahead online</a>, so the stop at <a href="/#location">13316 E Sprague Ave, Suite 101</a> adds minutes, not a detour, on either end of the night.</p>
 
 <h2>A simple plan for Skate Ribbon nights</h2>
 <ul>
@@ -4493,7 +4493,7 @@ export const POSTS = [
 </ul>
 
 <h2>Everbowl Spokane is an easy stop on a slow-fog morning</h2>
-<p>Inversion mornings tend to make everything feel a little slower, which is exactly when a quick, real breakfast matters most. Everbowl Spokane sits on the Sprague Ave corridor at 13324 E Sprague Ave, Suite 101, right in the middle of the Spokane Valley commute, making it an easy stop whether you're driving through fog on the way to work or waiting for the hills to clear before a weekend errand run. <a href="/#order">Order ahead online</a> and the stop costs you a couple of minutes, not a detour.</p>
+<p>Inversion mornings tend to make everything feel a little slower, which is exactly when a quick, real breakfast matters most. Everbowl Spokane sits on the Sprague Ave corridor at 13316 E Sprague Ave, Suite 101, right in the middle of the Spokane Valley commute, making it an easy stop whether you're driving through fog on the way to work or waiting for the hills to clear before a weekend errand run. <a href="/#order">Order ahead online</a> and the stop costs you a couple of minutes, not a detour.</p>
 
 <h2>The bottom line</h2>
 <p>Spokane Valley's mid-November inversions are a genuine local quirk — fog trapped low while the hills above sit in sunshine — and they're easy to blame for feeling tired without realizing eating and hydration are the actual lever you can pull. Warm up with real food, drink water even when you don't feel like it, and let Everbowl Spokane handle the fuel on a slow, gray morning. The sun usually breaks through by afternoon; there's no reason to wait that long to feel like yourself.</p>
@@ -4536,7 +4536,7 @@ export const POSTS = [
       <p>Short, dark November days in Spokane Valley make this easier to let slip. When the drive home from work is already dark by 5pm, it's tempting to treat dinner as another task to clear rather than something worth sitting down for. A five-minute reset — even standing at a counter — costs you almost nothing and tends to leave you steadier than inhaling food while doing three other things.</p>
 
       <h2>A practical bowl to practice on</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a genuinely good place to try this because the food is built in visible layers — you can actually see what you're eating instead of grabbing something wrapped and anonymous. Order a <a href="/#menu">Perfect Date</a> bowl and take the first three bites slowly: the cold açaí base, the chewy dates, the crunch of granola on top. Or if you're moving fast between errands, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie still gives you a moment to actually taste something — banana, berries, almond milk — instead of just swallowing calories on the way to the next stop.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is a genuinely good place to try this because the food is built in visible layers — you can actually see what you're eating instead of grabbing something wrapped and anonymous. Order a <a href="/#menu">Perfect Date</a> bowl and take the first three bites slowly: the cold açaí base, the chewy dates, the crunch of granola on top. Or if you're moving fast between errands, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie still gives you a moment to actually taste something — banana, berries, almond milk — instead of just swallowing calories on the way to the next stop.</p>
 
       <ol>
         <li><strong>Before you order:</strong> ask yourself honestly if you're hungry, and order what sounds good rather than what you think you "should" get.</li>
@@ -4583,7 +4583,7 @@ export const POSTS = [
       </ul>
 
       <h2>Where Everbowl fits into a soup-season week</h2>
-      <p>At Everbowl Spokane, 13324 E Sprague Ave, Suite 101 in Spokane Valley, the move this time of year isn't to replace Thursday's chili night — it's to anchor the meals around it. A <a href="/#menu">Nutty Butty</a> bowl at lunch, with peanut butter, banana, and granola layered over the açaí base, gives you real protein and fiber well before dinner even starts, so a smaller, saner bowl of stew at night is genuinely satisfying instead of a second attempt at getting full. If mornings are the rushed part of your day, a <a href="/#smoothies">PB Cacao Dream</a> smoothie covers the same ground in five minutes flat — protein, healthy fat, and a cacao flavor that fits the cold-weather mood without needing a stove.</p>
+      <p>At Everbowl Spokane, 13316 E Sprague Ave, Suite 101 in Spokane Valley, the move this time of year isn't to replace Thursday's chili night — it's to anchor the meals around it. A <a href="/#menu">Nutty Butty</a> bowl at lunch, with peanut butter, banana, and granola layered over the açaí base, gives you real protein and fiber well before dinner even starts, so a smaller, saner bowl of stew at night is genuinely satisfying instead of a second attempt at getting full. If mornings are the rushed part of your day, a <a href="/#smoothies">PB Cacao Dream</a> smoothie covers the same ground in five minutes flat — protein, healthy fat, and a cacao flavor that fits the cold-weather mood without needing a stove.</p>
 
       <blockquote>You don't need to out-discipline soup season. You just need one or two meals in the day that are already doing the work, so the comfort food at dinner gets to just be comfort food.</blockquote>
 
@@ -4637,7 +4637,7 @@ export const POSTS = [
       <blockquote>You can't control what's on someone else's dessert table. You can control what you ate at 8am, and that decision does more for how the evening goes than any amount of willpower at the buffet.</blockquote>
 
       <h2>Where Everbowl fits into a busy December week</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of week. A <a href="/#menu">Berry Boost</a> bowl before a work party gives you real fruit, fiber, and a protein boost without needing a sit-down meal — it's cold, fast, and genuinely filling. On mornings when you know a cookie exchange is waiting at 7pm, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie at breakfast is an easy five-minute way to start the day with protein and produce instead of just coffee and a granola bar on the way out the door.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of week. A <a href="/#menu">Berry Boost</a> bowl before a work party gives you real fruit, fiber, and a protein boost without needing a sit-down meal — it's cold, fast, and genuinely filling. On mornings when you know a cookie exchange is waiting at 7pm, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie at breakfast is an easy five-minute way to start the day with protein and produce instead of just coffee and a granola bar on the way out the door.</p>
 
       <ol>
         <li><strong>Before a party:</strong> eat something with real protein in the hours beforehand, even if it's small.</li>
@@ -4687,7 +4687,7 @@ export const POSTS = [
       </ul>
 
       <h2>Where Everbowl fits into a hosting day in Spokane Valley</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of morning. A <a href="/#menu">PB Everbowl</a> gives you real protein, fruit, and peanut butter in a bowl you can eat standing at the counter between basting the turkey and peeling potatoes — no dishes, no prep, no decisions. If the afternoon lull hits and you need a lift without reaching for another slice of pie before dinner's even served, a <a href="/#sips">Cold Brew with Peanut Butter Cold Foam</a> does the job without derailing the meal you're about to sit down to.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of morning. A <a href="/#menu">PB Everbowl</a> gives you real protein, fruit, and peanut butter in a bowl you can eat standing at the counter between basting the turkey and peeling potatoes — no dishes, no prep, no decisions. If the afternoon lull hits and you need a lift without reaching for another slice of pie before dinner's even served, a <a href="/#sips">Cold Brew with Peanut Butter Cold Foam</a> does the job without derailing the meal you're about to sit down to.</p>
 
       <h2>Let someone else handle one meal</h2>
       <p>Hosting is already a full day of feeding other people. Letting one of your own meals today be something you didn't have to cook isn't cutting corners — it's the one part of the day you get to make easy on purpose. Everbowl Spokane's Sprague Ave shop is <a href="/#location">opening soon</a>; check the location page for updates, and keep the PB Everbowl and Cold Brew in mind for the next time you're the one running the kitchen.</p>
@@ -4736,7 +4736,7 @@ export const POSTS = [
       <blockquote>The goal isn't to eat perfectly on Black Friday. It's to not let an empty stomach make the decisions for you by 2pm.</blockquote>
 
       <h2>Where Everbowl fits into the day</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is close enough to the mall corridor to work as an easy stop before, between, or after the shopping grind. A classic <a href="/#menu">Everbowl</a> — açaí, granola, banana, strawberry, and blueberry — gives you real fruit and fiber in a bowl you can eat in a few minutes without sitting down for a full meal. If you're running on an early alarm and need the caffeine to match, a <a href="/#sips">Cold Brew</a> is a straightforward way to wake up without a sugar-loaded specialty drink weighing you down for the rest of the day.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is close enough to the mall corridor to work as an easy stop before, between, or after the shopping grind. A classic <a href="/#menu">Everbowl</a> — açaí, granola, banana, strawberry, and blueberry — gives you real fruit and fiber in a bowl you can eat in a few minutes without sitting down for a full meal. If you're running on an early alarm and need the caffeine to match, a <a href="/#sips">Cold Brew</a> is a straightforward way to wake up without a sugar-loaded specialty drink weighing you down for the rest of the day.</p>
 
       <h2>Pace yourself like it's a long errand, not a sprint</h2>
       <p>Treat Black Friday more like a long day of yard work than a race. The people who make it to the car at the end of the day without a headache and a bad mood are usually the ones who ate on a schedule, not the ones who powered through on adrenaline and a parking-lot churro. Build in a real stop, let your feet rest for ten minutes, and get back out there once you've actually refueled.</p>
@@ -4786,7 +4786,7 @@ export const POSTS = [
       <blockquote>A day spent sitting still can still leave you running on empty by dinner. The couch doesn't ask much of your body, but skipped meals and nonstop coffee will still catch up with you.</blockquote>
 
       <h2>Where Everbowl fits into a Cyber Monday afternoon</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is an easy way to break up a day of clicking through deals. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie makes a fast, real breakfast you can drink one-handed while you finish checking out a cart, without derailing your morning the way skipping straight to coffee does. When the early-afternoon slump hits and another cup of plain coffee isn't going to cut it, a <a href="/#sips">PB Protein Ice Blended Coffee</a> gives you caffeine and actual protein at the same time, which does a lot more for your energy than a fourth refill of black coffee.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is an easy way to break up a day of clicking through deals. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie makes a fast, real breakfast you can drink one-handed while you finish checking out a cart, without derailing your morning the way skipping straight to coffee does. When the early-afternoon slump hits and another cup of plain coffee isn't going to cut it, a <a href="/#sips">PB Protein Ice Blended Coffee</a> gives you caffeine and actual protein at the same time, which does a lot more for your energy than a fourth refill of black coffee.</p>
 
       <h2>Give yourself a reason to actually stand up</h2>
       <p>If nothing else, treat a meal break as the thing that gets you off the couch. Step into another room, eat without the laptop screen in front of you, and let your eyes and your back get a few minutes away from the shopping cart. You'll come back to the deals with a clearer head, and you'll be a lot more likely to notice you already have three of the same item in your cart from three different sites.</p>
@@ -4834,7 +4834,7 @@ export const POSTS = [
       <blockquote>You're not undoing Thanksgiving dinner. You're just giving your body one ordinary day of real food before Monday asks something of you again.</blockquote>
 
       <h2>Where Everbowl fits into the reset</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of day — real fruit, a cold blend, and nothing that requires turning on the oven after a week of using it nonstop. The <a href="/#menu">Berry Boost</a> bowl layers açaí, strawberry, blueberry, and goji berry over chia pudding, which is a straightforward way to get color and fiber back into a meal without any effort of your own. If you'd rather sip something on the way to tackle the last of the holiday errands, a <a href="/#smoothies">Glow Up</a> smoothie — mango, pineapple, and apple juice — is fast, cold, and doesn't ask you to sit down anywhere.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of day — real fruit, a cold blend, and nothing that requires turning on the oven after a week of using it nonstop. The <a href="/#menu">Berry Boost</a> bowl layers açaí, strawberry, blueberry, and goji berry over chia pudding, which is a straightforward way to get color and fiber back into a meal without any effort of your own. If you'd rather sip something on the way to tackle the last of the holiday errands, a <a href="/#smoothies">Glow Up</a> smoothie — mango, pineapple, and apple juice — is fast, cold, and doesn't ask you to sit down anywhere.</p>
 
       <h2>Let Giving Tuesday be the actual turning point</h2>
       <p>If Sunday still feels like holiday leftovers, that's fine — Giving Tuesday lands this week, and it's a reasonable mental marker for "the shopping stretch is over, normal life resumes." Use it as your line in the sand. You don't need to hit it perfectly; you just need Monday's meals to look more like a Tuesday in October than a Thursday in November.</p>
@@ -4885,7 +4885,7 @@ export const POSTS = [
       </ol>
 
       <h2>Make it a Spokane Valley stop, not just a pass-through</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop on the way out to Coeur d'Alene or on the way back through town. Order ahead through <a href="/#order">online ordering</a> so the Hot Oats and smoothies are ready right as you're loading everyone into the car, or swing by after the lights for something cold and bright to close out the night. Check the <a href="/#location">location page</a> for current hours before you build your route around it.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop on the way out to Coeur d'Alene or on the way back through town. Order ahead through <a href="/#order">online ordering</a> so the Hot Oats and smoothies are ready right as you're loading everyone into the car, or swing by after the lights for something cold and bright to close out the night. Check the <a href="/#location">location page</a> for current hours before you build your route around it.</p>
 
       <h2>The bottom line</h2>
       <p>Holiday lights season in the Inland Northwest is genuinely worth the drive, whether you stay in downtown Spokane or head down to Coeur d'Alene for the cruise. Treat it like any other cold-weather outing: eat something real before you leave, bring something for the drive, and don't let "it's just lights" talk you out of planning food the way you would for a hike. Everyone enjoys the display more when nobody's running on an empty tank by the second stop.</p>
@@ -4930,7 +4930,7 @@ export const POSTS = [
       <blockquote>Giving Tuesday asks something of your time and your effort, the same way a workout or a long shift does. It deserves the same basic respect of showing up fed, not just showing up willing.</blockquote>
 
       <h2>Make Everbowl part of the plan, not an afterthought</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits close to a lot of the Sprague-corridor routes volunteers already use to reach donation drop-offs, school collection tables, and church-run drives. If your shift starts early, <a href="/#order">order ahead online</a> so a bowl or smoothie is ready the moment you're out the door, rather than hoping the break room has something decent. If you're coordinating a group — a workplace team doing a group volunteer shift, a youth group running a drive — consider building in a stop on both ends: fuel up before, and regroup with something cold and real afterward as a small, well-earned thank-you for the work.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, sits close to a lot of the Sprague-corridor routes volunteers already use to reach donation drop-offs, school collection tables, and church-run drives. If your shift starts early, <a href="/#order">order ahead online</a> so a bowl or smoothie is ready the moment you're out the door, rather than hoping the break room has something decent. If you're coordinating a group — a workplace team doing a group volunteer shift, a youth group running a drive — consider building in a stop on both ends: fuel up before, and regroup with something cold and real afterward as a small, well-earned thank-you for the work.</p>
 
       <h2>Giving Tuesday is a good excuse, not an obligation</h2>
       <p>Not every household has a volunteer shift lined up, and that's fine — Giving Tuesday works just as well as a quieter day of writing a donation, picking a local cause, or simply being a little more generous with time toward a neighbor. Whatever shape it takes for your family, the same logic applies: a day built around giving something of yourself is still a day, and it still runs better on real food than on whatever's closest when you finally sit down.</p>
@@ -4983,7 +4983,7 @@ export const POSTS = [
       <blockquote>A tree-cutting trip is a winter hike wearing a holiday costume. Treat the fueling the same way you would any other cold, active morning outside.</blockquote>
 
       <h2>Make Everbowl the bookend, not an afterthought</h2>
-      <p>Everbowl Spokane's Sprague Ave shop, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop if your route runs through the valley on the way out toward the Colville National Forest's southern districts or back from the Idaho Panhandle side near Coeur d'Alene. <a href="/#order">Order ahead online</a> so a Hot Oats bowl is ready right as you're loading the saw and tarp into the car, or plan a stop on the way home once the tree's strapped to the roof and everyone's ready for something real. The Sprague Ave location is <a href="/#location">opening soon</a> — check the location page for the latest update before you build a stop into your route.</p>
+      <p>Everbowl Spokane's Sprague Ave shop, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is a natural stop if your route runs through the valley on the way out toward the Colville National Forest's southern districts or back from the Idaho Panhandle side near Coeur d'Alene. <a href="/#order">Order ahead online</a> so a Hot Oats bowl is ready right as you're loading the saw and tarp into the car, or plan a stop on the way home once the tree's strapped to the roof and everyone's ready for something real. The Sprague Ave location is <a href="/#location">opening soon</a> — check the location page for the latest update before you build a stop into your route.</p>
 
       <h2>Keep the trip simple</h2>
       <p>You don't need special gear beyond what the permit requires — a saw, something to haul the tree, and warm layers. Bring snacks for the car, but don't let snacks replace an actual breakfast before you go. A cold, physical morning in the snow is more fun, and less miserable, when nobody in your group is running on an empty stomach by the time you've found the tree.</p>
@@ -5026,7 +5026,7 @@ export const POSTS = [
       <blockquote>The solstice isn't the day to white-knuckle through. It's the day daylight starts working in your favor again — eat like you're planning to notice the difference.</blockquote>
 
       <h2>Where Everbowl fits into the darkest morning of the year</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of morning. A <a href="/#menu">Hot Oats</a> bowl is warm, real, and holds its energy far longer than a pastry grabbed on the way out the door into the dark — a genuinely useful thing on a morning when the sun isn't up to help you wake up. If the short daylight hours have you reaching for a second or third cup of plain coffee by early afternoon, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you caffeine and real cacao in one cold, easy order instead of another empty refill. <a href="/#order">Order ahead online</a> so it's ready before you head out into the dark commute, and check the <a href="/#location">location page</a> for current hours this time of year.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is built for exactly this kind of morning. A <a href="/#menu">Hot Oats</a> bowl is warm, real, and holds its energy far longer than a pastry grabbed on the way out the door into the dark — a genuinely useful thing on a morning when the sun isn't up to help you wake up. If the short daylight hours have you reaching for a second or third cup of plain coffee by early afternoon, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you caffeine and real cacao in one cold, easy order instead of another empty refill. <a href="/#order">Order ahead online</a> so it's ready before you head out into the dark commute, and check the <a href="/#location">location page</a> for current hours this time of year.</p>
 
       <ol>
         <li><strong>Before sunrise:</strong> eat something warm and real — oats, protein, fruit — rather than coffee alone.</li>
@@ -5074,7 +5074,7 @@ export const POSTS = [
       <blockquote>You don't need to out-discipline December. You just need one real meal under the cookies so they're a bonus, not the whole day.</blockquote>
 
       <h2>Two Everbowl picks built for exactly this</h2>
-      <p>This is where Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, earns its keep during cookie season. The <a href="/#menu">Chia Pudding Bowl</a> is a make-ahead, protein-and-fiber base you can eat before heading into a day of office treats — it holds you steady in a way a plain pastry never will. On the days when the treat table has already won and you want something that still feels a little indulgent but actually does some work for you, the <a href="/#smoothies">PB Cacao Dream</a> smoothie is the move: peanut butter and cacao give it a genuinely dessert-like flavor, with real protein behind it instead of just sugar. Stop in before a cookie exchange, or <a href="/#order">order ahead online</a> so it's ready between errands.</p>
+      <p>This is where Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, earns its keep during cookie season. The <a href="/#menu">Chia Pudding Bowl</a> is a make-ahead, protein-and-fiber base you can eat before heading into a day of office treats — it holds you steady in a way a plain pastry never will. On the days when the treat table has already won and you want something that still feels a little indulgent but actually does some work for you, the <a href="/#smoothies">PB Cacao Dream</a> smoothie is the move: peanut butter and cacao give it a genuinely dessert-like flavor, with real protein behind it instead of just sugar. Stop in before a cookie exchange, or <a href="/#order">order ahead online</a> so it's ready between errands.</p>
 
       <ol>
         <li><strong>Before the office treat table:</strong> eat something with protein first, even something small — it changes how the rest of the day goes.</li>
@@ -5122,7 +5122,7 @@ export const POSTS = [
       <blockquote>You don't need a perfect Christmas Eve diet. You need one real thing in your stomach before the marathon starts, so the cookie plates stay a bonus instead of the only thing holding you up.</blockquote>
 
       <h2>Two Everbowl orders built for a two-day relay</h2>
-      <p>This is exactly the kind of schedule Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is built for. Before the first stop of the day — whether that's an early service or the drive to the in-laws' — a <a href="/#toast">Classic Avocado Toast</a> is quick, real food you can eat in a few minutes and that actually holds you through a long gap before the next meal. If your morning is more rushed than sit-down, a <a href="/#smoothies">Pitaya Paradise</a> smoothie travels well in the car between Spokane Valley and wherever the day's second stop is, and it gives you real fruit and protein instead of whatever's left in the glovebox. Swing by on the 24th before the relay starts, or <a href="/#order">order ahead online</a> so it's ready and you're not waiting around on a day that's already tightly scheduled. Check the <a href="/#location">location page</a> for Christmas week hours, since they shift from the normal schedule.</p>
+      <p>This is exactly the kind of schedule Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is built for. Before the first stop of the day — whether that's an early service or the drive to the in-laws' — a <a href="/#toast">Classic Avocado Toast</a> is quick, real food you can eat in a few minutes and that actually holds you through a long gap before the next meal. If your morning is more rushed than sit-down, a <a href="/#smoothies">Pitaya Paradise</a> smoothie travels well in the car between Spokane Valley and wherever the day's second stop is, and it gives you real fruit and protein instead of whatever's left in the glovebox. Swing by on the 24th before the relay starts, or <a href="/#order">order ahead online</a> so it's ready and you're not waiting around on a day that's already tightly scheduled. Check the <a href="/#location">location page</a> for Christmas week hours, since they shift from the normal schedule.</p>
 
       <ol>
         <li><strong>Before the first stop:</strong> eat something with real protein, even if it's quick — it changes how stop three and four feel.</li>
@@ -5170,7 +5170,7 @@ export const POSTS = [
       <blockquote>You don't need to eat perfectly before a Farragut trip. You need something with real protein and lasting energy in you before you're an hour from the nearest real meal, so the cold doesn't catch you running on empty.</blockquote>
 
       <h2>Fueling the trip through Everbowl Spokane Valley</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits right on the way out of town toward Coeur d'Alene and Bayview, which makes it an easy last stop before the drive gets long. Before a sledding run or a cold trailhead start, a <a href="/#menu">Nutty Butty</a> bowl gives you real protein and lasting energy in a form that's easy to sit down and eat in ten minutes, not a snack you're still picking at an hour later. If you're loading the car and want something easier to hand someone while they're getting bundled up, a <a href="/#smoothies">PB Cacao Dream</a> smoothie travels well and gives you real protein and energy instead of just caffeine and sugar. Either way, <a href="/#order">order ahead online</a> so it's ready when you swing through, and check the <a href="/#location">location page</a> for current winter hours before you head out early.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, sits right on the way out of town toward Coeur d'Alene and Bayview, which makes it an easy last stop before the drive gets long. Before a sledding run or a cold trailhead start, a <a href="/#menu">Nutty Butty</a> bowl gives you real protein and lasting energy in a form that's easy to sit down and eat in ten minutes, not a snack you're still picking at an hour later. If you're loading the car and want something easier to hand someone while they're getting bundled up, a <a href="/#smoothies">PB Cacao Dream</a> smoothie travels well and gives you real protein and energy instead of just caffeine and sugar. Either way, <a href="/#order">order ahead online</a> so it's ready when you swing through, and check the <a href="/#location">location page</a> for current winter hours before you head out early.</p>
 
       <ol>
         <li><strong>Before you leave Spokane Valley:</strong> eat something with real protein — a Nutty Butty bowl or a PB Cacao Dream smoothie both work.</li>
@@ -5218,7 +5218,7 @@ export const POSTS = [
       <blockquote>You don't need to eat a full dinner at a normal hour on New Year's Eve. You need one real meal somewhere in the early evening, so the long stretch after it isn't running on crackers and champagne alone.</blockquote>
 
       <h2>Two Everbowl orders for a night with no normal dinner hour</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is an easy stop on the way to wherever your night is actually happening. Before the early countdown with the kids, or before you head out to a friend's place, a <a href="/#menu">Berry Boost</a> bowl gives you real fruit, fiber, and protein in a sit-down meal that actually holds through a long night, instead of thinning out by 10pm like a plate of crackers does. If the plan is a later night and you need something to help you stay sharp without just running on sugar, a <a href="/#sips">Cold Brew</a> from Everbowl is a straightforward way to get a lift without relying on the champagne to carry you to midnight. Either way, <a href="/#order">order ahead online</a> so it's ready before the evening gets going, and check the <a href="/#location">location page</a> for New Year's Eve hours, since they're almost always shortened.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is an easy stop on the way to wherever your night is actually happening. Before the early countdown with the kids, or before you head out to a friend's place, a <a href="/#menu">Berry Boost</a> bowl gives you real fruit, fiber, and protein in a sit-down meal that actually holds through a long night, instead of thinning out by 10pm like a plate of crackers does. If the plan is a later night and you need something to help you stay sharp without just running on sugar, a <a href="/#sips">Cold Brew</a> from Everbowl is a straightforward way to get a lift without relying on the champagne to carry you to midnight. Either way, <a href="/#order">order ahead online</a> so it's ready before the evening gets going, and check the <a href="/#location">location page</a> for New Year's Eve hours, since they're almost always shortened.</p>
 
       <ol>
         <li><strong>Early evening, before the first celebration:</strong> eat a real meal with protein — a Berry Boost bowl works well here.</li>
@@ -5266,7 +5266,7 @@ export const POSTS = [
       <blockquote>You don't need a perfect diet during finals week. You need food that holds steady for a few hours, so your focus doesn't fall apart halfway through the exam you studied hardest for.</blockquote>
 
       <h2>Two Everbowl orders built for a library night</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, is a quick stop between the library and home, or an easy online order to pick up on the way to campus. If you need caffeine that doesn't come with a crash, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you real coffee alongside cacao instead of another can of pure sugar and caffeine. If you've got a long study block ahead and no time for a sit-down meal, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie packs real fruit and protein into something you can drink one-handed while you keep reading notes. Either way, <a href="/#order">order ahead online</a> so it's ready between classes, and check the <a href="/#location">location page</a> for hours during finals week.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, is a quick stop between the library and home, or an easy online order to pick up on the way to campus. If you need caffeine that doesn't come with a crash, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you real coffee alongside cacao instead of another can of pure sugar and caffeine. If you've got a long study block ahead and no time for a sit-down meal, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie packs real fruit and protein into something you can drink one-handed while you keep reading notes. Either way, <a href="/#order">order ahead online</a> so it's ready between classes, and check the <a href="/#location">location page</a> for hours during finals week.</p>
 
       <ol>
         <li><strong>Before a long study block:</strong> a Nanaberry Bliss smoothie for real fruit and protein you can drink while you work.</li>
@@ -5314,7 +5314,7 @@ export const POSTS = [
       <blockquote>You don't need a pre-ski feast on a weeknight. You need something with real protein in you before the lift starts turning, so the last hour under the lights doesn't feel like survival mode.</blockquote>
 
       <h2>Two Everbowl orders built for a short ski window</h2>
-      <p>Everbowl Spokane, at 13324 E Sprague Ave, Suite 101 in Spokane Valley, sits close enough to the route north that it's an easy stop between work and the mountain. On your way out, a <a href="/#menu">PB Everbowl</a> gives you real protein and lasting energy in a sit-down format you can eat in ten minutes flat — fast enough to not eat into your drive time, substantial enough to actually hold through two or three hours in the cold. If you want something warm waiting for the drive back down, a <a href="/#sips">Cinnamon Ice Blended Coffee</a> is a genuinely good reward after a night session, with real coffee and cacao instead of just sugar and caffeine. Either way, <a href="/#order">order ahead online</a> so it's ready right as you're leaving work, and check the <a href="/#location">location page</a> for hours before you build it into a weeknight run.</p>
+      <p>Everbowl Spokane, at 13316 E Sprague Ave, Suite 101 in Spokane Valley, sits close enough to the route north that it's an easy stop between work and the mountain. On your way out, a <a href="/#menu">PB Everbowl</a> gives you real protein and lasting energy in a sit-down format you can eat in ten minutes flat — fast enough to not eat into your drive time, substantial enough to actually hold through two or three hours in the cold. If you want something warm waiting for the drive back down, a <a href="/#sips">Cinnamon Ice Blended Coffee</a> is a genuinely good reward after a night session, with real coffee and cacao instead of just sugar and caffeine. Either way, <a href="/#order">order ahead online</a> so it's ready right as you're leaving work, and check the <a href="/#location">location page</a> for hours before you build it into a weeknight run.</p>
 
       <ol>
         <li><strong>Leaving work:</strong> eat something with real protein before you drive north — a PB Everbowl works well on a tight schedule.</li>
@@ -5356,7 +5356,7 @@ export const POSTS = [
       </ul>
 
       <h2>A fast, kid-friendly plan that still holds up</h2>
-      <p>Everbowl Spokane Valley, at 13324 E Sprague Ave, Suite 101, is an easy stop on the way to CenterPlace or the mall, and it's built for exactly this kind of rushed, everyone-in-the-car-seats-already morning. A <a href="/#menu">Chia Pudding Bowl</a> is naturally sweet, easy for younger kids to spoon through in the car, and brings real fiber and slow-digesting energy instead of a sugar spike before you've even found parking. Pair it with a <a href="/#smoothies">Pitaya Paradise</a> smoothie — bright pink, genuinely fun for a kid who's already in a holiday mood, and an easy way to sneak in fruit and hydration without a fight.</p>
+      <p>Everbowl Spokane Valley, at 13316 E Sprague Ave, Suite 101, is an easy stop on the way to CenterPlace or the mall, and it's built for exactly this kind of rushed, everyone-in-the-car-seats-already morning. A <a href="/#menu">Chia Pudding Bowl</a> is naturally sweet, easy for younger kids to spoon through in the car, and brings real fiber and slow-digesting energy instead of a sugar spike before you've even found parking. Pair it with a <a href="/#smoothies">Pitaya Paradise</a> smoothie — bright pink, genuinely fun for a kid who's already in a holiday mood, and an easy way to sneak in fruit and hydration without a fight.</p>
 
       <blockquote>You don't need to skip the candy cane at the Santa line. You just need something real in everyone's stomach before you get there, so the holiday magic doesn't collapse into a hangry meltdown at the front of the photo line.</blockquote>
 
@@ -5405,7 +5405,7 @@ export const POSTS = [
       </ul>
 
       <h2>A simple fix: anchor the day with one or two real stops</h2>
-      <p>You don't need to recreate a school lunch schedule at home. You just need one or two real food moments that aren't grazing, so the day has at least some structure even when the roads don't. Everbowl Spokane Valley, at 13324 E Sprague Ave, Suite 101, is an easy mid-morning or early-afternoon stop if the roads have cleared enough to drive, or an easy pickup order to grab once you're already out shoveling the driveway. A <a href="/#menu">Chia Pudding Bowl</a> gives kids something naturally sweet with real fiber and slow-digesting energy — a genuinely better fit after an hour of sledding than another handful of crackers. Pair it with a <a href="/#smoothies">Nanaberry Bliss</a> smoothie, which reads more like a treat than a chore to drink, and quietly covers fruit and hydration that kids bundled in snow gear often skip without noticing they're thirsty.</p>
+      <p>You don't need to recreate a school lunch schedule at home. You just need one or two real food moments that aren't grazing, so the day has at least some structure even when the roads don't. Everbowl Spokane Valley, at 13316 E Sprague Ave, Suite 101, is an easy mid-morning or early-afternoon stop if the roads have cleared enough to drive, or an easy pickup order to grab once you're already out shoveling the driveway. A <a href="/#menu">Chia Pudding Bowl</a> gives kids something naturally sweet with real fiber and slow-digesting energy — a genuinely better fit after an hour of sledding than another handful of crackers. Pair it with a <a href="/#smoothies">Nanaberry Bliss</a> smoothie, which reads more like a treat than a chore to drink, and quietly covers fruit and hydration that kids bundled in snow gear often skip without noticing they're thirsty.</p>
 
       <blockquote>A snow day doesn't need a strict meal plan. It just needs one or two real stops in the day that aren't grazing, so energy doesn't crash right as the sledding gets good again.</blockquote>
 
