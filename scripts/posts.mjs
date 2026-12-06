@@ -5478,4 +5478,57 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "new-year-nutrition-goals-spokane-valley",
+    title: "New Year, Real Fuel: Setting Nutrition Goals That Survive a Spokane Winter",
+    description:
+      "Most resolutions fail by mid-January. Here's a more durable way to set nutrition goals for a short, dark Spokane Valley winter — built around habits, not willpower.",
+    category: "Health",
+    date: "2026-12-06",
+    readMins: 5,
+    image: "/blog-img/duo-pb-cacao-dream--pb-everbowl.jpg",
+    imageAlt: "PB Everbowl and PB Cacao Dream smoothie from Everbowl Spokane Valley",
+    keywords: [
+      "new year nutrition goals spokane",
+      "healthy resolutions spokane valley",
+      "winter nutrition habits inland northwest",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every January, a familiar pattern plays out across Spokane Valley: a wave of ambitious resolutions, a few strong weeks, and then a slow slide back to old habits right around the time the Christmas lights come down and the days are still painfully short. That's not a willpower problem. It's a design problem. Most New Year nutrition goals are built for a version of life that doesn't match a real Inland Northwest winter — one with sunset before 4:30pm, icy sidewalks that make the usual walk or run harder to pull off, and a stretch of gray weeks between the holidays and the first hint of spring. A goal that ignores all of that is set up to fail before January even ends.</p>
+
+      <h2>Why resolutions quietly fall apart by mid-January</h2>
+      <p>Most nutrition resolutions collapse for the same few reasons, and none of them are really about motivation.</p>
+      <ul>
+        <li><strong>They're too big and too sudden.</strong> Overhauling every meal on January 1st works for about two weeks before it feels unsustainable.</li>
+        <li><strong>They don't account for short, dark days.</strong> Low light and cold temperatures genuinely sap energy and motivation — a goal that assumes you'll have the same drive as a June morning is starting from a false premise.</li>
+        <li><strong>They have no fallback plan.</strong> One missed day turns into a missed week when there's no simple, no-cooking-required option to fall back on.</li>
+      </ul>
+
+      <h2>Pick one target, not five</h2>
+      <p>A nutrition goal that survives February is almost always narrower than the one people start with. Instead of "eat healthier," pick one measurable habit you can repeat without much thought: a protein target at breakfast, a vegetable at lunch, or a consistent time you eat your first meal. Sports dietitians commonly point to roughly 20–30 grams of protein per meal as a reasonable target for most active adults — not a rigid rule, but a useful number to build a habit around. Pick the one that's actually missing from your current routine, not the one that sounds most impressive.</p>
+
+      <blockquote>A resolution you can repeat on a dark, 28-degree Tuesday in February is worth more than one that only works on a motivated January 1st morning.</blockquote>
+
+      <h2>Build in a no-effort option for the hard days</h2>
+      <p>The habit that survives winter is the one with the lowest barrier on your worst day — the morning it's still dark at 7am, the car needs scraping, and cooking a real breakfast feels like one more thing. That's exactly where a stop at Everbowl Spokane Valley, at 13316 E Sprague Ave, earns its place in a sustainable plan. The <a href="/#menu">PB Everbowl</a> is built around açaí, peanut butter, banana, and granola, landing a real protein number without a single dish to wash. If you'd rather drink your breakfast on the way out the door, the <a href="/#smoothies">PB Cacao Dream smoothie</a> blends peanut butter and cacao into something that covers the same protein-forward goal in a cup you can hold in one hand on an icy walk to the car.</p>
+
+      <h2>Use a build-your-own bowl to keep the goal from going stale</h2>
+      <p>One reason resolutions fade by February is sheer repetition — the same "healthy breakfast" every day starts to feel like a chore. The build-your-own <a href="/#menu">Whatever Bowl</a> solves that by letting you keep the same underlying goal (protein, real fruit, less added sugar) while changing the combination daily: swap bases, toppings, and fruit without re-deciding what "healthy" means each morning. That flexibility is often what keeps a goal alive past the point where rigid meal plans usually break down.</p>
+
+      <ol>
+        <li><strong>Pick one measurable target</strong> — a protein number, a vegetable, or a consistent meal time — instead of an entire overhaul.</li>
+        <li><strong>Name your lowest-effort backup</strong> for the darkest, coldest mornings, before you need it.</li>
+        <li><strong>Build in variety</strong> through a build-your-own option so the goal doesn't go stale by week three.</li>
+      </ol>
+
+      <h2>Make the habit easy to repeat</h2>
+      <p><a href="/#order">Order ahead online</a> on mornings when scraping ice off the windshield already ate your spare ten minutes, and let <a href="/#order">Everbowl Rewards</a> turn each visit into progress you can actually see, which helps a habit stick longer than vague good intentions do. Check the <a href="/#location">location page</a> for current hours before a stop, since winter hours can shift around the holidays. None of this requires a dramatic January 1st reset — it just requires one repeatable target and one easy fallback for the mornings Spokane winter makes hard.</p>
+
+      <h2>The bottom line</h2>
+      <p>The resolutions that make it to March aren't the most ambitious ones — they're the ones designed for an actual Spokane Valley winter, with its short days and icy mornings already factored in. Pick one target, build in a no-effort option, and let a <a href="/#menu">PB Everbowl</a> or <a href="/#smoothies">PB Cacao Dream smoothie</a> carry you through the mornings when cooking isn't going to happen. That's a goal built to survive February, not just January 1st.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
