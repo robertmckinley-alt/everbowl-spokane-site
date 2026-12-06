@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "grand-coulee-dam-visitor-center-december",
+    title: "A December Visit to Grand Coulee Dam’s Rotor-Shaped Visitor Center",
+    description: "Explore the free visitor center, look for the building’s generator-inspired design, and save two Everbowl picks for a future Spokane Valley stop.",
+    category: "Inland Northwest",
+    date: "2026-12-06",
+    readMins: 4,
+    image: "/blog-img/grand-coulee-visitor-center-steven-pavlov-2016.webp",
+    imageAlt: "Grand Coulee Dam Visitor Center’s curved concrete exterior and recessed windows above a grassy slope",
+    keywords: ["Grand Coulee Dam Visitor Center", "Grand Coulee Dam December hours", "Marcel Breuer", "Columbia River history", "Oats Bowl", "Glow Up smoothie"],
+    disclaimer: "Check the Bureau of Reclamation, current road conditions, and Everbowl Spokane Valley’s location page before setting out.",
+    body: `
+      <p>Start your December visit to Grand Coulee Dam by looking at the visitor center itself. Architect Marcel Breuer designed the round concrete building to resemble a generator rotor, the part of a generator that turns. Once you see the repeating windows following the curve, it’s hard to look at the building the same way. Inside, the exhibits explain what the dam does and how it changed life along this stretch of the Columbia River.</p>
+      <h2>Begin with the building, then follow the water</h2>
+      <p>The <a href="https://www.usbr.gov/pn/grandcoulee/visit/gcvc.html">Bureau of Reclamation’s visitor center guide</a> dates the building to the late 1970s, when the dam’s power facilities were expanding. In the photograph above, the windows sit deep in the concrete, with the same pattern repeating around the curve. Pause on the approach and see how much of the curve you can take in before the building turns out of sight.</p>
+      <p>Inside, the Bureau’s <a href="https://www.usbr.gov/pn/grandcoulee/visit/exhibits/index.html">exhibit guide</a> gives you three jobs to look for as you read the displays: generating electricity, supplying irrigation water, and helping control floods. Pick one and trace where the water goes. If you’re going with kids, ask them to explain one of those jobs back to you using a diagram or label they found. Then go back to the idea behind the building: what turns inside a generator, and what makes it turn?</p>
+      <h2>Hear how the river changed for local communities</h2>
+      <p>Make time for the Bureau’s <a href="https://www.usbr.gov/pn/grandcoulee/visit/exhibits/ourstories/index.html">Our Stories exhibit</a>. Its companion page has recordings and transcripts from six Colville tribal members on the changes that came with construction. Start with the segment on Kettle Falls. The Bureau’s <a href="https://www.usbr.gov/pn/grandcoulee/history/cultural/index.html">cultural history</a> describes the falls as a major gathering place for salmon fishing and trade before the dam. Listening to an account gives you a person’s experience alongside the engineering timeline.</p>
+      <p>There’s also a way to continue that part of the visit from home. The <a href="https://ucut.org/project/salmon-reintroduction-upstream-of-chief-joseph-and-grand-coulee-dams/">Upper Columbia United Tribes’ salmon project</a> explains why tribal communities are working to bring salmon back to waters upstream. If you started the visit by following where water goes, try following the route a fish would have taken. That’s a different way to read the same river map.</p>
+      <h2>Plan around the indoor exhibits</h2>
+      <p>The visitor center is free and accessible. The Bureau lists daily hours of 8:30 a.m. to 5 p.m. Pacific, with closures on Christmas Day and New Year’s Day. The <a href="https://www.usbr.gov/pn/grandcoulee/visit/docs/20260311_GC_Visitor_Center_Hours_508.pdf">2026 visitor schedule</a> puts the seasonal laser show and guided plant tours in the warmer months. Use the visitor center as your destination and call <a href="tel:+15096339265">509-633-9265</a> to confirm any changes for your date.</p>
+      <p>Check the <a href="https://wsdot.com/Travel/Real-time/Map/">WSDOT travel map</a> before driving. A daytime arrival leaves room to see the building in daylight and spend time with the exhibits before closing.</p>
+      <h2>Two Everbowl picks for another day on East Sprague</h2>
+      <p>Look for the <a href="/#your-way">Oats Bowl</a> in the Whatever Bowl section of the menu. For a drink with fruit, the <a href="/#smoothies">Glow Up smoothie</a> blends mango, pineapple, and apple juice. As of December 6, the <a href="/#location">Everbowl Spokane Valley location page</a> shows 13316 E. Sprague Ave. and lists the shop as opening soon. Check there for an opening update before making a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Grand_Coulee_Dam_Visitor_Center,_looking_southwest.jpg">Grand Coulee Dam Visitor Center, looking southwest</a> (October 2016), © <a href="https://commons.wikimedia.org/wiki/User:Senapa">Steven Pavlov</a>, via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "george-flett-ledger-art-spokane-mac",
     title: "A December Look at George Flett’s Ledger Art in Spokane",
     description: "See George Flett’s exhibition at the Northwest Museum of Arts & Culture, learn what to look for on a ledger page, and save two Everbowl menu picks.",
