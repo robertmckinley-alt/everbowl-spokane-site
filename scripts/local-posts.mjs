@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "kootenai-refuge-december-birdwatching",
+    title: "Where to Look for Birds at Kootenai National Wildlife Refuge in December",
+    description: "Start at the refuge’s spotting scopes near Bonners Ferry, learn how freezing ponds change where birds gather, and save two Everbowl menu picks.",
+    category: "North Idaho",
+    date: "2026-12-07",
+    readMins: 4,
+    image: "/blog-img/kootenai-refuge-carlene-hardt-2023.webp",
+    imageAlt: "Open grassland, a stand of trees, and distant mountains at Kootenai National Wildlife Refuge under a summer sky",
+    keywords: ["Kootenai National Wildlife Refuge", "Bonners Ferry winter birdwatching", "Kootenai River waterfowl", "Berry Boost", "Cold Brew + Cacao Cold Foam"],
+    disclaimer: "Check refuge access, current road conditions, and Everbowl Spokane Valley’s location page before traveling.",
+    body: `
+      <p>Start a December birdwatching visit to <a href="https://www.fws.gov/locations/kootenai-national-wildlife-refuge">Kootenai National Wildlife Refuge</a> with a few quiet minutes at the headquarters kiosk. The refuge is near Bonners Ferry, Idaho, where wetlands, fields, and the Kootenai River sit below the Selkirk Mountains. Cold weather changes where birds gather. On a first visit, pay attention to where water stays open and what moves between the water and the fields.</p>
+      <h2>Use the spotting scopes at headquarters</h2>
+      <p>The <a href="https://www.fws.gov/locations/kootenai-national-wildlife-refuge/wildlife-watching">U.S. Fish &amp; Wildlife Service’s wildlife-watching guide</a> lists two spotting scopes at the headquarters kiosk, with views of Greenwing, Snipe, and Redhead ponds. Start by scanning the near edge of a pond, then work across the far bank. Bring binoculars if you have them. They make it easier to keep following a bird when it lifts off or moves beyond the kiosk scopes’ field of view.</p>
+      <p>If you’re new to birdwatching, try jotting down just three things about one bird: how big it looks, where it’s sitting, and what it does when you watch it for a minute. A bird that dives out of sight gives you a different clue from one that tips forward at the surface. Leave room in your notes for an uncertain identification and compare your description with the refuge’s checklist later.</p>
+      <h2>See how freezing ponds shift the action</h2>
+      <p>The refuge’s <a href="https://doifwsnextprod.prod.acquia-sites.com/sites/default/files/2026-10/kootenai-watchable-wildlife-2026.pdf">Watchable Wildlife Checklist</a> explains that many ponds typically freeze by late November. In December, waterfowl tend to shift to open stretches of the Kootenai River and continue feeding in refuge fields. The guide also describes bald eagles foraging near concentrations of waterfowl around the last open water. Think of those as places to look. What you see will depend on conditions and where the birds are that day.</p>
+      <p>When the ponds look quiet, use a marked overlook to check a wider area. The refuge names the gazebo at Cascade Pond and overlooks along the county road as places for wildlife viewing. Stay at designated stops and use binoculars from there so you can watch the birds from a distance. The photograph above shows the refuge in June. If you return in another season, compare the same parts of the landscape to see what changed.</p>
+      <h2>Plan for daylight and check road access</h2>
+      <p>The refuge lists its headquarters at 287 Westside Road, Bonners Ferry. It’s free to visit from sunrise to sunset. The headquarters office has separate weekday hours and can close when staff are unavailable. The <a href="https://www.fws.gov/locations/kootenai-national-wildlife-refuge/auto-tour">refuge’s auto-tour guide</a> notes that winter or unsafe conditions can close that route to vehicles. Start with the kiosk and use the auto route only if posted access and conditions allow.</p>
+      <p>The refuge issued a <a href="https://www.fws.gov/story/2026-06/county-road-work-impacting-access-kootenai-nwr">Riverside Road construction notice</a> in 2026. It described access to headquarters through the picnic-area parking lot during the work. For the latest approach and parking information, call the refuge at <a href="tel:+12082673888">208-267-3888</a> and check <a href="https://itd.idaho.gov/travel/">Idaho 511</a> for the drive.</p>
+      <h2>Two Everbowl picks for a future Valley stop</h2>
+      <p>For another outing, save the <a href="/#menu">Berry Boost bowl</a>, which pairs açaí and chia pudding with banana, strawberry, blueberry, and goji berry. The drinks menu lists <a href="/#sips">Cold Brew + Cacao Cold Foam</a> as a separate coffee pick. As of December 7, the <a href="/#location">Everbowl Spokane Valley location page</a> shows 13216 E. Sprague Ave. and lists the shop as opening soon. Check the page for an opening update before planning that stop.</p>
+      <p><small><a href="https://www.fws.gov/media/kootenai-nwr-scenic-view-0">Kootenai National Wildlife Refuge scenic view</a> (June 2023) by Carlene Hardt, U.S. Fish &amp; Wildlife Service. Public domain.</small></p>
+    `
+  },
+  {
     slug: "grand-coulee-dam-visitor-center-december",
     title: "A December Visit to Grand Coulee Dam’s Rotor-Shaped Visitor Center",
     description: "Explore the free visitor center, look for the building’s generator-inspired design, and save two Everbowl picks for a future Spokane Valley stop.",
