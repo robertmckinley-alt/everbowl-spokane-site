@@ -5580,4 +5580,53 @@ export const POSTS = [
       <p>Moving indoors for the next few months doesn't have to cost Spokane Valley athletes the training base they're trying to protect. Fuel the session the same way you would outside, treat recovery as non-negotiable even when the workout felt less dramatic under gym lights, and let a quick stop at Everbowl handle both ends of the routine. Ski season is the reward for staying consistent through the gray, indoor weeks in between.</p>
     `,
   },
+
+  {
+    slug: "eggnog-decoded-whats-actually-in-the-glass",
+    title: "Eggnog, Decoded: What's Actually in the Glass This December",
+    description:
+      "A honest look at what's in a cup of traditional eggnog — sugar, fat, and protein — plus two protein-forward Everbowl drinks that still feel like a holiday treat.",
+    category: "Nutrition",
+    date: "2026-12-07",
+    readMins: 5,
+    image: "/blog-img/duo-pb-cacao-dream--pb-protein-ice-blended-coffee.jpg",
+    imageAlt: "PB Cacao Dream smoothie and PB Protein Ice Blended Coffee from Everbowl",
+    keywords: [
+      "eggnog nutrition",
+      "holiday drinks sugar",
+      "protein smoothie spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Eggnog shows up everywhere in the Inland Northwest this time of year — at office parties, at the tree lot, in the dairy aisle at the grocery store on the way home from a long day. It's genuinely one of the more nostalgic flavors of the season, and there's nothing wrong with enjoying a glass. But it's worth knowing what's actually in that glass before you're three cups deep at a holiday party, because eggnog is a lot richer than most people register while they're drinking it.</p>
+
+      <h2>What's actually in a cup of eggnog</h2>
+      <p>Traditional eggnog is built from milk or cream, eggs, sugar, and usually a dose of nutmeg or cinnamon on top. That base means it's genuinely carrying some nutrition — eggs and dairy both contribute real protein, along with calcium and a handful of vitamins. The tradeoff is the rest of the carton. A single cup of a typical store-bought eggnog runs somewhere in the neighborhood of 300 calories, with a sizable share of that coming from saturated fat and added sugar, and only a modest 7 to 8 grams of protein for all those calories. It's less a protein drink than a dessert that happens to contain protein.</p>
+      <ul>
+        <li><strong>Protein:</strong> a real but modest amount — roughly similar to a glass of whole milk, just with a lot more sugar and fat riding along with it.</li>
+        <li><strong>Added sugar:</strong> often the single biggest contributor to the calorie count, especially in the flavored or "extra creamy" versions on store shelves.</li>
+        <li><strong>Fat:</strong> mostly saturated, from the cream and egg yolks — not inherently bad in moderation, but easy to underestimate by the second cup.</li>
+      </ul>
+
+      <blockquote>Eggnog isn't a health food or a villain — it's a dessert in a cup, and treating it that way makes it a lot easier to enjoy without feeling bad about it afterward.</blockquote>
+
+      <h2>Why this matters more in December than any other month</h2>
+      <p>The problem with eggnog rarely shows up on its own. It shows up stacked on top of cookie exchanges, office treat tables, and a Christmas dinner that's already dessert-heavy, which is exactly the kind of month where a lot of small, sweet extras add up without anyone noticing until early January. None of that is a reason to skip the eggnog at your work party. It's a reason to be intentional about where your protein and real fuel are coming from on the days you know a sweet drink or two is already on the calendar.</p>
+
+      <h2>A protein-forward alternative that still feels like a treat</h2>
+      <p>This is where Everbowl Spokane, at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, can genuinely help without asking you to give anything up. A <a href="/#smoothies">PB Cacao Dream</a> smoothie leans into the same rich, dessert-like flavor eggnog is going for — peanut butter and cacao blended thick and cold — but it's built around real protein instead of sugar and cream doing most of the work. If you'd rather sip something warm on a cold December afternoon, a <a href="/#sips">PB Protein Ice Blended Coffee</a> delivers coffee's usual pick-me-up alongside a genuine protein number, which makes it a smarter stand-in for an afternoon treat than a flavored latte or a second cup of nog. Both are easy to grab through <a href="/#order">online ordering</a> on the way to or from a party, and the full <a href="/#menu">menu</a> has more options if neither fits what you're craving.</p>
+
+      <ol>
+        <li><strong>Enjoy the eggnog at the party.</strong> It's a seasonal treat, not something to avoid out of guilt.</li>
+        <li><strong>Make your other drinks of the day count.</strong> A PB Cacao Dream or PB Protein Ice Blended Coffee covers real protein instead of adding more sugar on top.</li>
+        <li><strong>Watch the stacking, not the single glass.</strong> One cup of nog at one party is nothing. Three sweet drinks across one busy December day is what actually adds up.</li>
+        <li><strong>Keep solid food protein in the mix too.</strong> A sweet drink is easier to enjoy guilt-free when it isn't also your only source of protein that day.</li>
+      </ol>
+
+      <h2>The honest bottom line</h2>
+      <p>Eggnog isn't something to fear, and no single holiday drink is going to undo a year of reasonably good habits. The goal isn't cutting it out — it's knowing roughly what you're drinking, and making sure the other cups you reach for in a sugar-heavy month are doing some real nutritional work. A PB Cacao Dream smoothie or a PB Protein Ice Blended Coffee from Everbowl Spokane Valley can be that drink: rich enough to feel like a holiday treat, built well enough to actually hold you over.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
