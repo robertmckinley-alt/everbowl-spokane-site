@@ -5531,4 +5531,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "cabin-fever-cardio-indoor-training-fuel-spokane-valley",
+    title: "Cabin-Fever Cardio: Fueling Indoor Training Through Spokane's Deep Winter",
+    description:
+      "Mt. Spokane and Schweitzer are open, but most weekday cardio has moved indoors. How to fuel treadmill, bike, and weight-room sessions through the Valley's darkest stretch.",
+    category: "Fitness & Recovery",
+    date: "2026-12-07",
+    readMins: 5,
+    image: "/blog-img/duo-pb-everbowl--pb-protein-ice-blended-coffee.jpg",
+    imageAlt: "PB Everbowl and PB Protein Ice Blended Coffee from Everbowl Spokane Valley",
+    keywords: [
+      "indoor training nutrition spokane",
+      "winter workout fuel spokane valley",
+      "cabin fever cardio inland northwest",
+      "gym training winter spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>By the first full week of December, the Inland Northwest has mostly made its choice for you. Mt. Spokane and Schweitzer are running lifts, Silver Mountain isn't far behind, and that's a great deal if weekends mean skis or a board. But weekdays are a different story. Sunset is sliding in before 4:30pm, the Centennial Trail and Appleway Trail are icy enough to make an easy jog a genuine ankle risk, and most of the cardio and strength work that used to happen outside has quietly relocated to a gym floor under fluorescent lights. That's not a downgrade — it's just a different training environment, and it comes with its own fueling questions.</p>
+
+      <h2>Indoor training doesn't lower the bar, it just changes the clock</h2>
+      <p>One thing that genuinely shifts when a workout moves indoors is timing. An outdoor run or ride in summer often happens on momentum — you're up, you're out the door, breakfast gets figured out afterward. A December gym session usually means more lead time: scraping the windshield, driving over, warming up on a machine instead of just starting to move. That extra runway is exactly where a lot of people either skip fuel entirely or grab whatever's closest, and neither one serves a real effort on the bike or in the weight room.</p>
+
+      <blockquote>Cabin fever doesn't make the workout easier. It just moves it indoors and adds a drive.</blockquote>
+
+      <h2>Before the session: enough to move, not enough to sit heavy</h2>
+      <p>Treadmill intervals, a spin class, or a weight session at 6am all want roughly the same thing beforehand: some quick carbohydrate and a little caffeine, without a full meal sitting in your stomach while you're working. A <a href="/#sips">PB Protein Ice Blended Coffee</a> covers both ends of that — real coffee for the alertness a dark December morning demands, plus peanut butter protein blended in so you're not running on empty by minute twenty. It's also simply more appealing than forcing down solid food before sunrise, which matters more than people admit when the alternative is skipping breakfast altogether.</p>
+
+      <h2>After the session: the part people shortchange in winter</h2>
+      <p>Here's the pattern worth watching for: outdoor summer workouts tend to end with an obvious reward — a cold smoothie after a hot trail run feels earned. An indoor December session can feel less dramatic, even when the effort was identical, and that quietly leads people to skip the recovery meal they'd never skip in July. The muscles don't know the difference. A hard set of intervals on a treadmill belt demands the same protein and carbohydrate refuel as the same effort on pavement in June.</p>
+      <p>That's where a stop at Everbowl Spokane Valley, at <a href="/#location">13316 E Sprague Ave</a>, earns its spot in a winter training routine. The <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, and granola — lands a real protein number alongside fast-digesting carbs, and it's cold enough to feel like a legitimate reward even when the thermometer outside says otherwise. If mornings are tight, <a href="/#order">order ahead online</a> on the drive over so it's ready by the time you've showered and changed.</p>
+
+      <h2>A few ways to keep the routine from slipping</h2>
+      <ul>
+        <li><strong>Pack the gym bag the night before.</strong> Decision fatigue is worse in the dark, and one less choice at 5:45am keeps the habit alive.</li>
+        <li><strong>Don't skip fuel just because the gym is five minutes away.</strong> Proximity doesn't change what a hard effort costs your body.</li>
+        <li><strong>Keep caffeine timing consistent.</strong> A blended coffee with protein an hour before a session works better as a routine than an occasional treat.</li>
+        <li><strong>Treat an indoor PR the same as an outdoor one.</strong> The effort and the recovery it earns don't change because the scenery didn't.</li>
+        <li><strong>Save a weekend slot for the mountain.</strong> Weekday gym work and a Saturday run at Mt. Spokane or Schweitzer complement each other instead of competing.</li>
+      </ul>
+
+      <h2>Variety keeps cabin fever from winning</h2>
+      <p>Part of what makes December training routines fall apart isn't the cold — it's monotony. The same treadmill loop every weekday for ten weeks gets old fast. Rotating in a strength day, a spin class, or even a few flights of stairs at home breaks that up, and pairing each type of session with the same two reliable fuel stops (a <a href="/#sips">PB Protein Ice Blended Coffee</a> before, a <a href="/#menu">PB Everbowl</a> after) means you're not also relearning your nutrition every time the workout changes.</p>
+
+      <h2>The bottom line</h2>
+      <p>Moving indoors for the next few months doesn't have to cost Spokane Valley athletes the training base they're trying to protect. Fuel the session the same way you would outside, treat recovery as non-negotiable even when the workout felt less dramatic under gym lights, and let a quick stop at Everbowl handle both ends of the routine. Ski season is the reward for staying consistent through the gray, indoor weeks in between.</p>
+    `,
+  },
 ];
