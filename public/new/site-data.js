@@ -245,8 +245,8 @@ window.EVERBOWL_SITE_DATA = {
     "smoothieLarge": "$10.99"
   },
   "location": {
-    "address": "13316 E. Sprague Ave, Spokane Valley, WA 99216",
-    "line1": "13316 E. Sprague Ave",
+    "address": "13216 E. Sprague Ave, Spokane Valley, WA 99216",
+    "line1": "13216 E. Sprague Ave",
     "line2": "Spokane Valley, WA 99216",
     "hours": [
       {
@@ -262,9 +262,9 @@ window.EVERBOWL_SITE_DATA = {
         "hours": "9:00 AM - 6:00 PM"
       }
     ],
-    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=13316+E+Sprague+Ave+Spokane+Valley+WA+99216",
-    "mapsEmbed": "https://www.google.com/maps?saddr=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&daddr=13316+E+Sprague+Ave+Spokane+Valley+WA&dirflg=w&output=embed",
-    "parkingMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&destination=13316+E+Sprague+Ave+Spokane+Valley+WA&travelmode=walking",
+    "mapsUrl": "https://www.google.com/maps/search/?api=1&query=13216+E+Sprague+Ave+Spokane+Valley+WA+99216",
+    "mapsEmbed": "https://www.google.com/maps?saddr=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&daddr=13216+E+Sprague+Ave+Spokane+Valley+WA&dirflg=w&output=embed",
+    "parkingMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&destination=13216+E+Sprague+Ave+Spokane+Valley+WA&travelmode=walking",
     "phonePlaceholder": "Phone details to be confirmed",
     "sourcePhone": "(509) 555-0142",
     "hoursLabel": "Listed hours",
@@ -435,7 +435,7 @@ window.EVERBOWL_SITE_DATA = {
           },
           {
             "label": "Directions",
-            "href": "https://www.google.com/maps/search/?api=1&query=13316+E+Sprague+Ave+Spokane+Valley+WA+99216"
+            "href": "https://www.google.com/maps/search/?api=1&query=13216+E+Sprague+Ave+Spokane+Valley+WA+99216"
           },
           {
             "label": "Phone details to be confirmed",
