@@ -5629,4 +5629,48 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "geminid-meteor-shower-farragut-dark-sky-fuel",
+    title: "Geminid Meteor Shower Season: A Dark-Sky Night Trip to Farragut State Park",
+    description:
+      "Mid-December's Geminid meteor shower is one of the year's best, and Farragut State Park's dark skies near Coeur d'Alene are a prime spot to watch it — here's how to fuel the cold night out.",
+    category: "Local Events",
+    date: "2026-12-08",
+    readMins: 5,
+    image: "/new/assets/brand/full-moon.webp",
+    imageAlt: "Full Moon bowl from Everbowl Spokane Valley",
+    keywords: [
+      "geminid meteor shower spokane",
+      "farragut state park stargazing",
+      "dark sky park idaho",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every mid-December, long after the ski resorts have opened and the holiday lights have gone up around Spokane and Coeur d'Alene, one of the best shows of the year happens overhead and costs nothing to watch. The Geminid meteor shower peaks in the second week of December, and it's widely considered the most reliable, highest-output meteor shower of the entire year — often outproducing the more famous Perseids of August. The catch is that you need real darkness to see it well, and that's exactly what makes Farragut State Park, on the southern tip of Lake Pend Oreille near Bayview, worth the drive from Spokane Valley.</p>
+
+      <h2>Why Farragut is the move for this one</h2>
+      <p>Farragut sits far enough from Spokane's and Coeur d'Alene's light domes, and far enough from the highway corridor, that its night skies are genuinely dark by Inland Northwest standards — the kind of place where the Milky Way is visible to the naked eye on a clear, moonless night. The park has leaned into that reputation over the past few years, promoting itself as a dark-sky destination and hosting ranger-led stargazing programs through the off-season. You don't need a telescope or any astronomy background to get something out of a night there. The Geminids are an unaided-eye shower — the whole point is to find an open patch of sky, let your eyes adjust for 20 minutes, and watch.</p>
+
+      <h2>What to actually expect</h2>
+      <p>The Geminids radiate from a point near the constellation Gemini, but you don't need to find Gemini to see them — the meteors streak across wide swaths of sky in every direction. Under good dark-sky conditions, patient viewers can see dozens of meteors an hour around the shower's peak, with activity picking up noticeably after 9 or 10pm and building toward its best window after midnight, when Gemini climbs higher overhead. You don't need the exact peak date to get a good show, either — the days just before and after it still produce a steady trickle of meteors, which matters if your group's schedule or Idaho's notoriously unpredictable December weather doesn't cooperate with one specific night.</p>
+
+      <ul>
+        <li><strong>Dress for standing still, not hiking.</strong> Stargazing means being stationary in December cold for an hour or more — pack warmer than you think you need to, with a blanket or ground pad to lie back on.</li>
+        <li><strong>Give your eyes time.</strong> Keep phone screens and flashlights off (or switched to red light) for at least 15–20 minutes before you expect to see much. Headlights and phone screens reset your night vision instantly.</li>
+        <li><strong>Check the park's winter hours and road conditions before you go.</strong> Farragut stays open through winter, but some interior roads and facilities scale back, and an early-December storm can mean packed snow on the access roads — plan for a careful drive, not a fast one.</li>
+      </ul>
+
+      <h2>Fueling the drive out and the ride home</h2>
+      <p>It's roughly an hour and a half from Spokane Valley to Farragut, which puts a stop at Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, right on the way out of town before the drive north. A <a href="/#menu">Full Moon bowl</a> is the obvious pick for the occasion — açaí, granola, and fruit make for a genuinely good pre-trip dinner that won't leave you sluggish while you're lying on a cold ground pad waiting for meteors. If you'd rather sip something warm for the drive, a <a href="/#sips">PB Protein Ice Blended Coffee</a> doubles as caffeine for the late night and a real protein number, which beats a gas-station energy drink for actually feeling decent at 11pm in the cold.</p>
+
+      <p>On the way back, or the next morning if you're staying over in Coeur d'Alene, grab something easy that doesn't require cooking after a late night. A <a href="/#menu">Chia Pudding Bowl</a> or a <a href="/#toast">Classic Avocado Toast</a> ordered ahead through <a href="/#order">online ordering</a> means breakfast is ready before you've finished thawing out, which matters more than usual after a night spent standing around in December air.</p>
+
+      <h2>Making a full evening of it</h2>
+      <p>If driving an hour and a half each way for one night feels like a lot, consider pairing it with an overnight in Coeur d'Alene or Bayview, or simply treating it as a longer evening trip rather than a quick errand — bring a thermos, a couple of chairs, and give yourself at least 90 minutes under the sky before calling it. Kids tend to do better with a specific plan (count meteors together, see who spots the first one) than an open-ended "look up" instruction, and a warm, filling dinner beforehand makes the cold a lot more tolerable for everyone in the car.</p>
+
+      <p>The Geminids will be back next December, but a clear, calm night in the Inland Northwest in winter is never guaranteed, so it's worth taking the shot when the forecast cooperates. Fuel up at Everbowl Spokane Valley on the way out, dress warmer than feels necessary, and give your eyes time to adjust once you're there — the rest takes care of itself.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
