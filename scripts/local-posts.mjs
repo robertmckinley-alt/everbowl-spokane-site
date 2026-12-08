@@ -1,5 +1,31 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-snowfest-post-street-snow-countdown",
+    title: "Catch the Snowfall Countdown on Spokane’s Post Street",
+    description: "Plan a December 12 visit to Snowfest for a costume contest, live music, and a made-for-the-block snowfall, with two Everbowl picks for a future Valley stop.",
+    category: "Spokane Area",
+    date: "2026-12-08",
+    readMins: 4,
+    image: "/blog-img/spokane-post-street-river-park-square-2021.webp",
+    imageAlt: "Post Street after dark with a glass skywalk and blue lights on the trees outside River Park Square in Spokane",
+    keywords: ["Snowfest 2026 Spokane", "Great Snow Summoning", "Festival Street on Post", "December in Spokane", "Perfect Date", "Cold Brew + Cinnamon Cold Foam"],
+    disclaimer: "Check Downtown Spokane Partnership’s schedule, transportation updates, and Everbowl Spokane Valley’s location page before setting out.",
+    body: `
+      <p>If you have time for one part of <a href="https://downtownspokane.org/event/snowfest/">Snowfest</a>, make it the countdown on Post Street. Downtown Spokane Partnership has scheduled a community sing-along and a snowfall made with snow machines for Saturday, December 12, 2026. The public street party runs from 1 to 8 p.m. Pacific at 110 N. Post St., on the block between Main and Riverside avenues. The countdown has its own half-hour slot, so you can plan a short visit around it.</p>
+      <h2>Arrive before the 5:30 p.m. sing-along</h2>
+      <p>The organizer lists the Great Snow Summoning from 5:30 to 6 p.m. Pacific. It starts with DJ Pablove leading a holiday sing-along before the crowd counts down. If you’re meeting friends or bringing kids, pick a corner of the block as a meeting point before you head into the crowd. Leave enough time to find each other and see where the program is set up.</p>
+      <p>For a longer evening, the schedule lists Nu Jack City after 6 p.m., along with dancing and another round of snowfall. If your group wants a quieter outing, the first part of the afternoon has seasonal music and photo opportunities. You can see the block in daylight and head home before the evening program.</p>
+      <h2>Come early for the costume contest</h2>
+      <p>The Santa Crawl costume contest is scheduled to start at 3:30 p.m. The organizer lists three categories: a classic Santa look, creative ski attire, and a group costume. If you want to take part, check the event page or ask the organizer at the event how to enter. If you’re watching with friends, see how many different versions of ski gear turn up in the same block.</p>
+      <p>From 4 to 5:30 p.m., the schedule puts live music by Jerry Lee Raines alongside games, trivia, and sing-alongs. Downtown Spokane Partnership’s <a href="https://downtownspokane.org/downtown-kicks-off-a-merry-magical-holiday-season-saturday-november-21/">holiday announcement</a> lists family activities and nonalcoholic drinks. Since the event is outdoors, dress for the time you expect to spend standing on Post Street. Gloves are worth bringing if you plan to keep a phone out for photos.</p>
+      <h2>Find the block before you leave</h2>
+      <p>Use the Main-to-Riverside block of North Post Street as your destination. The photo above shows the Post Street side of River Park Square on a December evening in 2021. The skywalk gives you a landmark as you approach from Main. If you’re taking the bus, use <a href="https://www.spokanetransit.com/plan-your-trip/">Spokane Transit’s trip planner</a> and check its <a href="https://www.spokanetransit.com/alerts/">service alerts</a> for the ride into downtown and the trip home. If you’re driving, use the <a href="https://my.spokanecity.org/streets/notices/">city’s street notices</a> for current restrictions.</p>
+      <h2>Save two picks for a future Spokane Valley visit</h2>
+      <p>Try the <a href="/#menu">Perfect Date bowl</a> if you like cacao, peanut butter, banana, blueberry, and dates with granola. Look for <a href="/#sips">Cold Brew + Cinnamon Cold Foam</a> in the drinks section if you’re in the mood for coffee. As of December 8, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13216 E. Sprague Ave. as opening soon. Check the page for an opening update before planning a stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:RiverParkSquareMallPostStreet.jpg">Post Street by River Park Square</a> (December 2021) by T85cr1ft19m1n via Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "kootenai-refuge-december-birdwatching",
     title: "Where to Look for Birds at Kootenai National Wildlife Refuge in December",
     description: "Start at the refuge’s spotting scopes near Bonners Ferry, learn how freezing ponds change where birds gather, and save two Everbowl menu picks.",
