@@ -5673,4 +5673,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "winter-dry-air-hydration-spokane-valley-december",
+    title: "Winter Air, Dry Skin: Why Hydration Still Matters in a Spokane Valley December",
+    description:
+      "Furnaces and dry mountain air quietly dehydrate the Inland Northwest all winter. Here's why it sneaks up on you in December, plus how Everbowl's smoothies and bowls help you stay ahead of it.",
+    category: "Health",
+    date: "2026-12-08",
+    readMins: 5,
+    image: "/new/assets/brand/nanaberry-bliss.webp",
+    imageAlt: "Nanaberry Bliss smoothie from Everbowl Spokane Valley",
+    keywords: [
+      "winter hydration spokane",
+      "dry skin winter inland northwest",
+      "smoothie hydration",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Nobody in Spokane Valley reaches for a water bottle the way they do in July. It's 30 degrees out, the humidity feels nonexistent, and drinking something cold is the last thing on your mind. But that instinct is exactly backwards for this time of year. Inland Northwest winters are dry in a way that sneaks past most people — low outdoor humidity combined with a furnace running nonstop indoors pulls moisture out of your body and your skin all day long, and because you're not sweating or sunburned the way you would be in summer, you don't get the usual signals that you're running low.</p>
+
+      <h2>Why winter dehydration is so easy to miss</h2>
+      <p>Thirst is a surprisingly late warning system, and cold weather dulls it further — your body's thirst response is measurably less sensitive in cold temperatures than in heat, even when fluid losses are similar. Add in the fact that forced-air heat in Spokane Valley homes and offices often runs relative humidity down into the teens or twenties, and you've got a quiet, steady drain that most people never connect to how they're feeling. The usual suspects — afternoon headaches, dry or cracking skin and lips, that "can't quite wake up" fog on a gray December day — are frequently just plain old under-hydration wearing a winter costume.</p>
+
+      <ul>
+        <li><strong>Dry, heated indoor air</strong> pulls moisture from skin and airways faster than most people realize, especially overnight with the furnace cycling.</li>
+        <li><strong>Reduced thirst cues</strong> mean you can be meaningfully behind on fluids before your body flags it.</li>
+        <li><strong>Hot drinks everywhere</strong> — cocoa, cider, coffee — feel hydrating because they're warm, but caffeine and sugar-heavy versions don't do the same job as water or real fruit.</li>
+      </ul>
+
+      <blockquote>Winter dehydration doesn't look like summer dehydration. It looks like dry skin, a dull headache, and feeling tired for no obvious reason — which is exactly why it's so easy to blame on "just being winter."</blockquote>
+
+      <h2>Skin takes the hit first</h2>
+      <p>If your hands, knuckles, or lips have been cracking more than usual since the furnace kicked on, that's not purely a lotion problem. Skin is one of the first places dehydration shows up, because your body prioritizes fluid for its core systems over its outer layer. A good moisturizer helps from the outside, but it can't fully compensate for a body that isn't taking in enough fluid and nutrients from the inside. Layering both — lotion on your hands, real hydration in your routine — works a lot better than either alone.</p>
+
+      <h2>A cold-weather case for cold, fruit-based fuel</h2>
+      <p>This is where a smoothie earns its place even in December. Fruit itself is largely water, and a cold-blended smoothie delivers fluid, fiber, and real nutrients in one sitting — a different job than a mug of cocoa, and honestly a more useful one if hydration is the goal. At Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is an easy daily habit to build: banana and berries blended cold, genuinely hydrating, and a lot more interesting than remembering to refill a water bottle. If you want something to sip slower through the afternoon, a <a href="/#sips">Dragon Fruit Lemonade</a> covers the same fluid ground with a brighter, more refreshing flavor than another cup of coffee.</p>
+
+      <ol>
+        <li><strong>Don't wait to feel thirsty.</strong> In winter, thirst shows up later than the actual deficit does — build fluids into your routine instead of waiting for the signal.</li>
+        <li><strong>Count fruit-based drinks toward your total.</strong> A smoothie isn't "extra" — it's a legitimate, enjoyable way to hit your fluid and nutrient goals on a cold day.</li>
+        <li><strong>Run a humidifier if you can.</strong> It won't replace drinking enough, but it takes some of the load off your skin and airways overnight.</li>
+        <li><strong>Treat dry skin as a signal, not just an annoyance.</strong> If lotion alone isn't fixing it, your hydration habits are worth a second look.</li>
+      </ol>
+
+      <h2>Make it part of the December routine</h2>
+      <p>December in Spokane Valley is already full of errands, holiday events, and short, gray days — nobody needs one more complicated habit to track. The easier move is to fold hydration into something you're already doing: swing by Everbowl on the way to or from the mall, the ski hill, or the office, grab a <a href="/#smoothies">smoothie</a>, or <a href="/#order">order ahead online</a> so it's ready when you walk in. The full <a href="/#menu">menu</a> has plenty of cold, fruit-forward options if a smoothie isn't what you're craving. Staying hydrated through a dry Inland Northwest winter doesn't take a lifestyle overhaul — it just takes remembering that "not thirsty" and "well hydrated" aren't the same thing this time of year.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
