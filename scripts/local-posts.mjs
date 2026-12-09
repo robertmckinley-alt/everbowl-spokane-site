@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "kirkman-house-victorian-christmas-walla-walla",
+    title: "A Victorian Christmas Inside Walla Walla’s Kirkman House",
+    description: "Visit Kirkman House Museum’s free December 12 open house, see how the family’s rooms changed over time, and save two Everbowl picks.",
+    category: "Inland Northwest",
+    date: "2026-12-09",
+    readMins: 4,
+    image: "/blog-img/walla-walla-kirkman-house-phbludwig.webp",
+    imageAlt: "The red-brick Kirkman House in Walla Walla with two white bay windows, a columned entrance, and shade trees",
+    keywords: ["Kirkman House Museum", "Victorian Christmas Walla Walla", "December 12 open house", "Victorian Italianate house", "Nutty Butty", "Cold Brew + PB Cold Foam"],
+    disclaimer: "Check Kirkman House Museum’s event listing, current road conditions, and Everbowl Spokane Valley’s location page before setting out.",
+    body: `
+      <p>At Walla Walla’s Kirkman House, the front parlor has held more than one kind of celebration. In 1894, Fanny Kirkman married Allen Reynolds there. This Saturday, December 12, 2026, the museum opens the house to the public for its <a href="https://www.kirkmanhousemuseum.org/events-exhibits/christmas-2025-pr8t3">Victorian Christmas</a> open house. Come for the decorations and carolers, then give yourself time to look at the rooms where the family entertained and lived.</p>
+      <h2>Visit between 10 a.m. and 2 p.m.</h2>
+      <p>The <a href="https://www.kirkmanhousemuseum.org/">museum</a> lists the free open house from 10 a.m. to 2 p.m. Pacific at 214 N. Colville St. It plans tours, period costumes, holiday music, living-history characters, visits with Santa, and light refreshments. If music or Santa is the main reason you’re going, check with the museum before traveling for any updates on when those parts of the program will take place.</p>
+      <p>The regular fall visiting season ends December 13, before the museum’s winter break. If you’re making the drive from the Spokane area, check the <a href="https://wsdot.com/Travel/Real-time/Map/">WSDOT travel map</a> first and plan to arrive with time to see the house before closing. The museum lists street parking on Colville and Cherry streets. For questions about step-free entry or which rooms are included in the tour, call <a href="tel:+15095294373">509-529-4373</a>.</p>
+      <h2>Look for a house built to receive guests</h2>
+      <p>From the sidewalk, start with the two bay windows and the rows of brackets under the roof. The museum’s <a href="https://www.kirkmanhousemuseum.org/house">history of the house</a> dates its construction to 1879–1880 and identifies it as Victorian Italianate. It also notes that the brick came from Weston, Oregon. The white trim makes the bays and window arches stand out from the red brick, even when you’re looking from across the street.</p>
+      <p>Inside, ask a volunteer which room served as the front parlor and how its use differed from that of the dining room. The museum records that the family added a larger dining room and kitchen in 1890. You can picture the practical reason for those spaces while people are gathered for the open house: food has to be prepared and served somewhere, and a group needs room to sit and talk.</p>
+      <p>Give one room a second look after you’ve taken in the decorations. Look at how the furniture is arranged, how much daylight reaches the room, and what you can see from its windows. If you’re with children, ask them which spot they’d choose for telling a story or listening to music. Their answer can start a conversation about how a room’s layout shapes what people do there.</p>
+      <h2>Read a letter after the visit</h2>
+      <p>The museum publishes transcriptions of <a href="https://www.kirkmanhousemuseum.org/the-kirkman-letters">letters William Kirkman wrote to his parents</a> from 1853 to 1870. The originals are held at Whitman College. Pick one letter and see what he thought his family should know about his life far from home. The letters predate the Walla Walla house and give you another way to get to know a person whose name appears on the museum door.</p>
+      <h2>Two menu picks for a future Spokane Valley stop</h2>
+      <p>Save the <a href="/#menu">Nutty Butty bowl</a> if you like vanilla, oats, banana, and strawberry with nut butters and cinnamon. The drinks menu also lists <a href="/#sips">Cold Brew + PB Cold Foam</a>. As of December 9, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13216 E. Sprague Ave. as opening soon. Check there before planning a separate visit.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Kirkman_House.JPG">Kirkman House exterior</a> by Phbludwig via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-snowfest-post-street-snow-countdown",
     title: "Catch the Snowfall Countdown on Spokane’s Post Street",
     description: "Plan a December 12 visit to Snowfest for a costume contest, live music, and a made-for-the-block snowfall, with two Everbowl picks for a future Valley stop.",
