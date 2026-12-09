@@ -5722,4 +5722,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "gingerbread-house-night-spokane-valley-family-fuel",
+    title: "Gingerbread House Night: Fueling a Family Decorating Tradition Without the Sugar Crash",
+    description:
+      "Gumdrops, frosting, and a card table covered in candy — gingerbread house night is a Spokane Valley December favorite. Here's how to keep everyone fed, not just sugared up.",
+    category: "Family",
+    date: "2026-12-09",
+    readMins: 5,
+    image: "/new/assets/brand/blue-lagoon.webp",
+    imageAlt: "Blue Lagoon bowl from Everbowl Spokane Valley",
+    keywords: [
+      "gingerbread house night spokane valley",
+      "family holiday activity fuel",
+      "healthy holiday baking snack",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Somewhere between the first box of graham crackers and the third bag of gumdrops, gingerbread house night in a Spokane Valley kitchen stops being a craft project and turns into a full-contact sport. Royal icing dries on the table, candy canes snap in half, somebody's roof collapses right before the "finished" photo, and in the middle of all of it, nobody has actually eaten dinner. It's one of the best low-key family traditions of December — and one of the easiest nights to accidentally let a meal quietly disappear into a pile of frosting and Skittles.</p>
+
+      <h2>Why the night gets hangry fast</h2>
+      <p>Decorating takes longer than anyone plans for, and it happens shoulder-to-shoulder with an open candy stash. Kids graze on gumdrops and frosting the whole time, which means a steady trickle of sugar with almost nothing to slow it down — no protein, no fiber, nothing that keeps blood sugar level. An hour in, you've got sticky fingers, a sugar high wearing off, and at least one meltdown over a crooked gingerbread wall. None of that is really about the gingerbread. It's about running an entire evening on candy instead of food.</p>
+
+      <ul>
+        <li><strong>Grazing on decorations</strong> adds up to real sugar intake without anyone noticing, since it never looks like "a dessert."</li>
+        <li><strong>Skipped dinner</strong> is common — the project starts right around mealtime and nobody wants to stop to cook.</li>
+        <li><strong>Sugar crashes mid-build</strong> show up as crankiness, tears over small mistakes, and sudden exhaustion once the last gumdrop goes on.</li>
+      </ul>
+
+      <blockquote>The goal isn't a sugar-free gingerbread house — that's not the point of the tradition. It's making sure a real meal happens somewhere around the glitter and frosting, so the candy is a fun extra instead of the only thing anyone ate that night.</blockquote>
+
+      <h2>Eat first, decorate second</h2>
+      <p>The simplest fix is also the most boring one: feed everyone before the kits come out, not after. A meal with real protein and fiber in it blunts the candy-grazing effect, because kids who've already eaten tend to nibble a gumdrop or two instead of quietly working through the whole bag while nobody's watching. It doesn't need to be fancy or require extra cooking on an already busy night — it just needs to happen before the icing bags get opened.</p>
+
+      <h2>A quick pickup that works on a packed December evening</h2>
+      <p>This is exactly the kind of night where a stop at Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, earns its keep. A <a href="/#menu">Nutty Butty</a> bowl — peanut butter, granola, banana, and açaí — gives kids real protein and fiber in a format that still feels like a treat, so they're not walking straight from a "fun" dinner into a "fun" candy table expecting the same sugar rush twice. For the adults supervising the icing bags and sweeping up sprinkles afterward, a <a href="/#menu">Blue Lagoon</a> bowl or a <a href="/#sips">Iced Matcha</a> covers steady energy without the jitters of another cup of coffee at 6 p.m. <a href="/#order">Order ahead online</a> on the way home from school or work and the food is ready before the gingerbread kits even hit the table.</p>
+
+      <ol>
+        <li><strong>Feed everyone before the kits come out.</strong> A real meal first means less mindless grazing on decorations later.</li>
+        <li><strong>Pour the candy into small bowls, not the whole bag.</strong> A visible limit on the table keeps "a little taste" from becoming the main course.</li>
+        <li><strong>Keep water or milk on the table.</strong> It's an easy habit to lose track of when hands are busy and attention is on the roofline.</li>
+        <li><strong>Let the candy be the candy.</strong> One sugar-heavy project night isn't a problem — it's the nights that skip real food entirely that add up.</li>
+      </ol>
+
+      <h2>A tradition worth keeping easy</h2>
+      <p>Gingerbread house night survives in Spokane Valley families for a reason — it's cheap, it's hands-on, and it doesn't need a screen. The only thing worth protecting is the actual dinner that tends to get skipped in the rush to get the kits open. Swing through Everbowl beforehand, grab something off the <a href="/#smoothies">smoothie</a> or bowl menu that everyone will actually eat, and let the gumdrops and frosting be the fun part of the evening instead of the only part. The roof will probably still collapse. That's part of the tradition too.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
