@@ -5771,4 +5771,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "last-minute-holiday-shopping-spokane-valley-mall-fuel",
+    title: "Mall Marathon: Fueling a Day of Last-Minute Holiday Shopping in Spokane Valley",
+    description:
+      "With Christmas closing in, Spokane Valley Mall and the Sprague Ave corridor get packed fast. Here's how to fuel a full day of last-minute holiday shopping.",
+    category: "Local Events",
+    date: "2026-12-10",
+    readMins: 5,
+    image: "/new/assets/brand/everbowl.webp",
+    imageAlt: "Everbowl bowl from Everbowl Spokane Valley",
+    keywords: [
+      "spokane valley mall shopping fuel",
+      "last minute holiday shopping spokane",
+      "everbowl spokane valley",
+      "holiday shopping energy snacks",
+      "spokane valley december errands",
+    ],
+    body: `
+      <p>Two weeks out from Christmas, the parking lot at Spokane Valley Mall starts filling up by late morning and doesn't really let go until closing. Add in the stores strung along the rest of the Sprague Ave corridor, and a "quick run to grab a few things" turns into a multi-stop, multi-hour slog through crowded aisles, long checkout lines, and a food court that's either packed or picked over by the time you get there. It's one of the most physically draining errands of the year, and it rarely gets treated like one.</p>
+
+      <h2>Shopping is a workout nobody trains for</h2>
+      <p>A few hours of mall walking adds up to real mileage — weaving through crowds, backtracking for a forgotten size, carrying bags that get heavier with every store. It's low-intensity but long-duration, closer to a hike than an errand, and most people do it on a rushed breakfast or none at all because the whole day feels too chaotic to stop and eat properly. By early afternoon that shows up as the specific kind of tired that makes you snap at a slow checkout line or buy the first thing you see instead of the gift you actually meant to find.</p>
+
+      <ul>
+        <li><strong>Skipped meals</strong> are the norm on a shopping day that starts early and runs long with no real plan for food.</li>
+        <li><strong>Food court decision fatigue</strong> hits hardest when you're already drained from choosing gifts all day — nobody wants to make one more decision.</li>
+        <li><strong>Dehydration</strong> sneaks in fast in a warm, dry mall after a cold walk across the parking lot, especially if coffee is the only thing you've had.</li>
+      </ul>
+
+      <blockquote>The goal isn't to turn holiday shopping into a wellness routine. It's making sure one real meal and some water happen somewhere in the middle of the list, so the day ends with gifts bought instead of a headache and a fast-food bag on the passenger seat.</blockquote>
+
+      <h2>Fuel before the first stop, not after the last one</h2>
+      <p>The easiest fix is starting the day with something that actually holds you over, instead of coffee and good intentions. Everbowl Spokane Valley sits right on the Sprague Ave corridor near the mall, which makes it an easy first or last stop rather than a detour out of the way. A <a href="/#menu">PB Everbowl</a> — açaí, peanut butter, banana, and granola — gives you real protein and carbohydrate before you start logging mall miles, so the 2 p.m. crash doesn't hit while you're still three stores from the car.</p>
+
+      <h2>A midday reset that doesn't cost you a parking spot</h2>
+      <p>If stopping for a full sit-down meal mid-shop feels like too much of a break, <a href="/#order">order ahead online</a> before you leave the house and swing through on your way between stores — the food is ready when you walk in, no line, no lost parking spot. A <a href="/#smoothies">Glow Up</a> smoothie travels well in a cup holder or a free hand full of bags and gives you real fruit and greens without slowing the day down. If what you actually need is a jolt to get through the last stretch of the list, a <a href="/#sips">Cold Brew</a> covers that without the sugar crash a food-court soda brings along with it.</p>
+
+      <ol>
+        <li><strong>Eat something real before you park.</strong> A rushed coffee isn't a breakfast, no matter how the morning looks.</li>
+        <li><strong>Order ahead for a mid-shop stop.</strong> Skipping the line keeps the whole day moving instead of adding one more wait.</li>
+        <li><strong>Carry water, not just a shopping bag.</strong> Mall air is dry and warm, and it's easy to go hours without noticing you're thirsty.</li>
+        <li><strong>Build in one real sit-down break.</strong> Even ten minutes off your feet resets the day more than it costs you in time.</li>
+      </ol>
+
+      <h2>Finish the list, not just the day</h2>
+      <p>Last-minute holiday shopping in Spokane Valley isn't going anywhere — the lots will stay full and the lines will stay long right up until Christmas Eve. What's actually in your control is whether you run the day on a real meal or on vending-machine defaults. Stop by Everbowl at <a href="/#location">13216 E Sprague Ave</a> on the way in or on the way out, and the rest of the list gets a lot easier to finish.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
