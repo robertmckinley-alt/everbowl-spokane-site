@@ -1,5 +1,31 @@
 export const LOCAL_POSTS = [
   {
+    slug: "coolin-priest-lake-santa-mailbox",
+    title: "Mail a Letter to Santa at Coolin’s Historic General Store",
+    description: "Bring a letter to the Leonard Paul Store during Christmas in Coolin, learn about the village’s early general store and schoolhouse, and save two Everbowl picks.",
+    category: "North Idaho",
+    date: "2026-12-10",
+    readMins: 4,
+    image: "/blog-img/coolin-leonard-paul-store-pecky-cox-2020.webp",
+    imageAlt: "An elevated view of the Leonard Paul Store beside Bayview Drive and wooded slopes in Coolin, Idaho",
+    keywords: ["Christmas in Coolin", "Priest Lake Winter Wonderland", "Leonard Paul Store", "Santa’s mailbox", "Kids Bowl", "Strawberry Lemonade"],
+    disclaimer: "Check the Priest Lake Chamber’s calendar, current road conditions, and Everbowl Spokane Valley’s location page before traveling.",
+    body: `
+      <p>Give kids a letter to carry into Coolin’s Leonard Paul Store, and a quick holiday stop turns into an errand they get to do themselves. The <a href="https://priestlake.org/events/leonard-paul-store-events-at-the-inn-at-priest-lake-priest-lake-winter-wonderland/?occurrence=2026-12-12&amp;time=1797066000">Priest Lake Chamber of Commerce lists Santa’s mailbox</a> at the store on Saturday, December 12, 2026. It’s part of Christmas in Coolin at the south end of Priest Lake.</p>
+      <h2>Write the letter before leaving home</h2>
+      <p>Start with a sheet of paper and let each child decide what belongs in the letter. A drawing works for a child who’s still learning to write. An older sibling can help put a story into words or address the envelope. If the letter turns into a list, ask for one extra line about something they liked doing this year. That’s often the part worth keeping a copy of.</p>
+      <p>The Chamber lists the store as open from 9 a.m. to 6 p.m. Pacific that Saturday. The <a href="https://idaholiquor.com/wp-content/uploads/2025/02/locations-directory-2-3.pdf#page=17">state directory</a> gives the address as 341 Bayview Drive, Coolin. Bring the letter to the mailbox and check with the store for any day-of changes.</p>
+      <h2>Look back at the general store and schoolhouse</h2>
+      <p>Leonard Paul opened his first general store on this site in 1906, according to the <a href="https://www.priestlakemuseum.org/wp-content/uploads/2020/08/HistoricCoolinWalkingTour.pdf">Priest Lake Museum’s historic Coolin walking guide</a>. It supplied people homesteading, mining, trapping, and visiting the lake. The <a href="https://www.lib.uidaho.edu/digital/priestlake/items/priestlake176.html">University of Idaho’s archival photograph</a>, dated to about 1913, shows Paul standing at the far left outside his store. Pull it up before the trip and let kids compare the old storefront with the building in the color photograph above.</p>
+      <p>The walking guide also describes Coolin’s one-room school. It opened in 1916 for grades one through eight, and the building began serving as a community center in 1950. That history gives the Chamber’s <a href="https://priestlake.org/events/priest-lake-winter-wonderland-2/?occurrence=2026-12-12&amp;time=1797069600">Santa’s Secret Shop at the Coolin Civic Center</a> a little more context. The shop is listed from 10 a.m. to 3 p.m. Pacific. If your family wants a second stop, check the listing before you count on it.</p>
+      <h2>Plan the visit around the mailbox</h2>
+      <p>The <a href="https://priestlake.org/events/priest-lake-winter-wonderlands-christmas-in-coolin-around-the-lake-weekend-3/">Chamber’s main December 12 listing</a> gives 10 a.m. to 5 p.m. Pacific for Christmas in Coolin and activities around the lake. Individual venues post their own hours. Pick the mailbox as your main stop, then use the calendar to see what fits the time you have. For the drive to Priest Lake, check <a href="https://itd.idaho.gov/travel/">Idaho Transportation Department’s travel page</a> for road conditions.</p>
+      <h2>Two menu picks for another family outing</h2>
+      <p>Save the <a href="/#your-way">Kids Bowl</a> from the Whatever Bowl section for a future Spokane Valley visit. For a separate drink, look for <a href="/#sips">Strawberry Lemonade</a> in the lemonade lineup. As of December 10, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13216 E. Sprague Ave. as opening soon. Check there before planning that stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Coolin,_Idaho%27s_unique_Leonard_Paul_Store_Photo_P._Cox.jpg">Leonard Paul Store in Coolin</a> (2020) by Pecky Cox via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "kirkman-house-victorian-christmas-walla-walla",
     title: "A Victorian Christmas Inside Walla Walla’s Kirkman House",
     description: "Visit Kirkman House Museum’s free December 12 open house, see how the family’s rooms changed over time, and save two Everbowl picks.",
