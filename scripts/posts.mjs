@@ -5821,4 +5821,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "white-elephant-secret-santa-office-party-fuel-spokane-valley",
+    title: "White Elephant Season: Fueling Spokane Valley's Office Party Week",
+    description:
+      "Mid-December means a run of office white elephant and Secret Santa parties across Spokane Valley. Here's how to actually eat well through a week stacked with potluck tables and dessert trays.",
+    category: "Local Events",
+    date: "2026-12-11",
+    readMins: 5,
+    image: "/new/assets/brand/mango-majic.webp",
+    imageAlt: "Mango Majic bowl from Everbowl Spokane Valley",
+    keywords: [
+      "office holiday party spokane valley",
+      "white elephant party food",
+      "secret santa party spokane",
+      "everbowl spokane valley",
+      "december potluck season",
+    ],
+    body: `
+      <p>Mid-December is when Spokane Valley's office calendars fill up with white elephant exchanges, Secret Santa reveals, and the occasional ugly-sweater potluck squeezed in before everyone scatters for the holidays. It's a fun stretch of the year, but it's also a genuinely tricky one to eat through — most of these parties run on a conference-room table of chips, a sheet cake, and whatever someone grabbed from the grocery store deli on the way in. None of that is a meal, and a week with three or four of these back to back adds up fast.</p>
+
+      <h2>Why office party week is harder than it looks</h2>
+      <p>A single holiday potluck isn't a problem. The issue is density: when your team's white elephant lands the same week as your partner's Secret Santa reveal and a client's holiday open house, you're suddenly grazing on party food for several days straight instead of eating normal meals around one or two events. Skipping lunch "because there'll be food at the party" is the most common mistake — it just means you show up hungry to a table with nothing but crackers and queso, and you overcorrect from there.</p>
+      <ul>
+        <li><strong>Grazing replaces real meals</strong> when several parties land in the same week, leaving you running on snacks instead of actual food.</li>
+        <li><strong>Showing up hungry</strong> to a dessert-heavy table almost always backfires — you eat more of the wrong things, faster.</li>
+        <li><strong>Afternoon parties</strong> especially tend to be all sugar and caffeine, with nothing that actually holds you over until dinner.</li>
+      </ul>
+
+      <blockquote>You don't need to skip the cookie tray at your own office party. You need one real meal in you before you walk in, so the party food is a bonus instead of the only thing you've eaten since breakfast.</blockquote>
+
+      <h2>Eat before the party, not instead of lunch</h2>
+      <p>The simplest fix is treating "there's a party today" as a reason to eat a real lunch earlier, not a reason to skip one. Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is close enough to most of the Valley's office parks to work as a quick stop before an afternoon gift exchange. A <a href="/#menu">Mango Majic</a> bowl — mango, pineapple, and banana over a fruit base — gives you real fruit and fiber without the heaviness of a big lunch, which matters when you've still got a dessert table waiting for you in an hour. If mornings are the tight part of your week, <a href="/#order">order ahead online</a> so it's ready between meetings instead of adding a wait to an already packed day.</p>
+
+      <h2>A mid-afternoon reset that isn't just caffeine</h2>
+      <p>If your party lands at 3pm and the only thing on offer is coffee and cake, a drink that gives you something besides sugar makes a real difference. An <a href="/#sips">Iced Matcha</a> covers steady, jitter-free caffeine for the stretch of the workday that's left after the party winds down, without the crash that a second slice of sheet cake brings an hour later. It travels fine back to your desk, too, if you're ducking out of the party early to finish the day.</p>
+
+      <ol>
+        <li><strong>Eat a real lunch on party days</strong> — don't bank on the potluck table covering an actual meal.</li>
+        <li><strong>Pick one treat at the party and actually enjoy it</strong>, rather than grazing the whole table out of boredom during the gift reveal.</li>
+        <li><strong>Watch the week, not just the day.</strong> Three parties in five days is a lot of dessert-table grazing — balance it out with normal meals in between.</li>
+        <li><strong>Bring water to your desk.</strong> Office parties run warm and dry, and punch or soda doesn't count toward staying hydrated.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>White elephant and Secret Santa season in Spokane Valley is supposed to be fun, not something to brace for. Eating a real meal before the party, picking one dessert you actually want instead of grazing the whole table, and balancing the week out with normal food in between is enough to get through a stacked December calendar without feeling run down by New Year's. Stop by Everbowl Spokane Valley before your next office party, or check the <a href="/#menu">full menu</a> for something that'll actually hold you over.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
