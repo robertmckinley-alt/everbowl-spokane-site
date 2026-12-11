@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-fox-holiday-pops-jazz",
+    title: "Listen for the Swing at Spokane Symphony’s Holiday Pops",
+    description: "Choose a December 12 or 13 Holiday Pops performance at the Fox, listen for what changes in a familiar tune, and save two Everbowl picks.",
+    category: "Spokane Area",
+    date: "2026-12-11",
+    readMins: 4,
+    image: "/blog-img/spokane-fox-balcony-walter-smith-2008.webp",
+    imageAlt: "View from the balcony of Spokane’s Fox Theater toward the stage, with its ornate Art Deco ceiling and gold-toned walls",
+    keywords: ["Spokane Symphony Holiday Pops", "Jazzy Winter Wonderland", "Fox Theater Spokane", "Spokane December concerts", "Full Moon", "Ice Blended Matcha"],
+    disclaimer: "Check the Fox Theater’s ticket page and Everbowl Spokane Valley’s location page before planning your visits.",
+    body: `
+      <p>Pick a holiday tune you know well on the way to the Fox. When you hear a familiar melody at <a href="https://foxtheaterspokane.org/event/holiday-pops-jazzy-winter-wonderland/">Holiday Pops: Jazzy Winter Wonderland</a>, see what the Spokane Symphony does with it. You may recognize the tune before you recognize the rhythm. The December 12 and 13 program brings a guest jazz vocalist, the Spokane Symphony Chorale, and the orchestra together under conductor Morihiko Nakahara, with a holiday sing-along on the program.</p>
+      <h2>Follow the melody as it changes hands</h2>
+      <p>Start with the part you could hum. Listen for what happens underneath it. A quieter accompaniment can bring a voice forward, and a shift in the rhythm can make a familiar line feel different. When the melody moves from a singer to an instrument or the other way around, notice whether the new voice stretches the same notes, clips them short, or leaves a little more space between them.</p>
+      <p>When the chorale comes in, listen for how the sound changes with more voices. You can focus on just one thing at a time, such as the rhythm behind the tune or the way a phrase ends. If you’re going with kids, ask each person to remember a moment with a sound they liked. Compare answers afterward and see whether you picked the same part.</p>
+      <p>To listen for swing, try keeping a quiet beat with your foot and notice where the singer places the words against it. A syllable might land just ahead of the beat or hang back behind it. When the audience joins in, try listening for the rhythm the orchestra keeps underneath the voices.</p>
+      <h2>Look up before the concert begins</h2>
+      <p>The <a href="https://foxtheaterspokane.org/history/">Fox Theater’s history</a> traces the building to 1931, when it opened as a movie theater designed by Robert Reamer. It reopened in 2007 after restoration and is now the orchestra’s home. The restoration uncovered and renewed Art Deco murals and decorative painting that had been obscured over the years.</p>
+      <p>The original theater had an orchestra pit, dressing rooms, and a full-height stage to handle live performances as well as films. The venue’s history makes those details easier to spot. From your seat, look at how the frame around the stage pulls your eyes forward, then see where the decorations extend out into the room.</p>
+      <p>The balcony photograph above shows the stage framed by matching decorative forms and a patterned ceiling. Once you’re in your seat, follow the ceiling toward the stage and look at how the details on the two sides echo each other. You can do this while you’re waiting for the conductor to come out.</p>
+      <h2>Pick the evening show or Sunday matinee</h2>
+      <p>The <a href="https://secure.foxtheaterspokane.org/1649/1650">Saturday, December 12 performance</a> starts at 7:30 p.m. Pacific, with doors at 6:30 p.m. The <a href="https://secure.foxtheaterspokane.org/1649/1651">Sunday, December 13 matinee</a> starts at 3 p.m., with doors at 2 p.m. The Fox at 1001 W. Sprague Ave. requires a ticket for each person, including children. The event listing advertises $25 youth tickets. Check current seat availability, prices, and accessible seating when you book.</p>
+      <p>The theater’s <a href="https://foxtheaterspokane.org/plan-your-visit/">visitor guide</a> has driving directions and nearby bus stops. If you need help choosing accessible seats or finding your entrance, call the box office at <a href="tel:+15096241200">509-624-1200</a>. The venue’s ticket page says outside food and drinks are prohibited, so plan any food stop separately from the concert.</p>
+      <h2>Two menu picks for a future Spokane Valley visit</h2>
+      <p>Save the <a href="/#menu">Full Moon bowl</a> if you like vanilla and cacao bases with granola, fruit, peanut butter, and cacao nibs. The drinks menu also lists <a href="/#sips">Ice Blended Matcha</a>. As of December 11, the <a href="/#location">Everbowl Spokane Valley location page</a> lists the shop at 13216 E. Sprague Ave. as opening soon. Check there before planning a stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:SpokaneFoxTheaterBalcony.jpg">Fox Theater balcony view</a> (September 2008) by Walter Smith via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "coolin-priest-lake-santa-mailbox",
     title: "Mail a Letter to Santa at Coolin’s Historic General Store",
     description: "Bring a letter to the Leonard Paul Store during Christmas in Coolin, learn about the village’s early general store and schoolhouse, and save two Everbowl picks.",
