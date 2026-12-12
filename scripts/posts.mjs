@@ -5920,4 +5920,56 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "christmas-bird-count-fueling-spokane-valley",
+    title: "Christmas Bird Count Season: Fueling a Cold Morning of Citizen-Science Birding",
+    description:
+      "The National Audubon Society's Christmas Bird Count runs December 14 through January 5. Here's how to fuel a long, cold, standing-still morning of counting birds in the Inland Northwest.",
+    category: "Spokane & Movement",
+    date: "2026-12-12",
+    readMins: 5,
+    image: "/blog-img/duo-oats-whatever-bowl--pb-everbowl.jpg",
+    imageAlt: "Hot Oats bowl and PB Everbowl from Everbowl Spokane Valley",
+    keywords: [
+      "christmas bird count spokane",
+      "audubon christmas bird count",
+      "winter birding spokane valley",
+      "everbowl spokane valley",
+      "coeur d'alene birding",
+    ],
+    body: `
+      <p>Every December 14 through January 5, local Audubon chapters across the country — including ones covering Spokane and the Coeur d'Alene area — organize Christmas Bird Count days, a tradition that's been running since the year 1900. Volunteers split into teams, claim a slice of a designated circle, and spend a full morning (sometimes a full day) counting every bird they can identify by sight or call. It's genuinely useful science: more than a century of these counts is one of the longest-running citizen-science datasets on the continent. It's also a much bigger physical ask than it sounds like from the couch.</p>
+
+      <h2>Why standing still in the cold is harder than it looks</h2>
+      <p>A Christmas Bird Count doesn't involve much walking compared to a hike — a lot of it is standing or sitting quietly at a feeder, a wetland edge, or a tree line, waiting and watching. That's exactly what makes it a sneaky-hard way to spend a winter morning. Moving generates body heat; standing still in 20-degree Inland Northwest air for an hour at a stretch does not, and a body that isn't actively working still burns through calories trying to stay warm.</p>
+      <ul>
+        <li><strong>Stillness cools you faster than movement.</strong> A count team posted up at a quiet spot loses heat the whole time they're not walking, which most people don't plan for.</li>
+        <li><strong>Pre-dawn starts are common.</strong> Many count circles start before or at first light, when temperatures are at their lowest point of the day.</li>
+        <li><strong>It runs long.</strong> A half-day or full-day count means hours between real meals, often with nothing more than a thermos of coffee to show for it.</li>
+      </ul>
+
+      <blockquote>The birds don't care if you're cold and hungry — they'll show up on their own schedule. Your job is to still be alert and warm enough to actually count them when they do.</blockquote>
+
+      <h2>Fuel before the pre-dawn meetup</h2>
+      <p>Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, opens early enough to work as a stop before most count-circle meetup times. A bowl of <a href="/#menu">Hot Oats</a> — warm, gluten-free, and genuinely filling — gives you slow-burning energy that holds up through a stationary morning in the cold, which a quick granola bar in the car just doesn't do. If your count circle starts before the shop opens, <a href="/#order">order ahead online</a> the night before so a warm breakfast isn't the thing standing between you and getting out the door on time.</p>
+
+      <h2>Hand-warming caffeine that's also actual food</h2>
+      <p>A thermos of black coffee keeps your hands occupied, but it doesn't do much for the calorie deficit a cold, stationary morning runs up. A <a href="/#sips">Cacao Ice Blended Coffee</a> solves both problems at once — real caffeine plus banana and cacao blended in, so it functions as a small meal instead of just a hot cup to hold. It travels well in a car cupholder between count stops, which matters when your team is moving from one segment of the circle to the next.</p>
+
+      <ol>
+        <li><strong>Eat something warm before a pre-dawn meetup</strong> — don't count on the count itself to wake you up or warm you up.</li>
+        <li><strong>Treat standing still as real cold exposure.</strong> Layer like you're not moving much, because for long stretches, you're not.</li>
+        <li><strong>Bring a thermos with substance,</strong> not just black coffee, if your circle runs a full morning or longer.</li>
+        <li><strong>Refuel with protein afterward.</strong> A cold morning of quiet watching is more depleting than it feels like in the moment.</li>
+      </ol>
+
+      <h2>A real meal when the count wraps up</h2>
+      <p>Once your team has tallied the last chickadee and junco and headed back to the cars, a <a href="/#menu">PB Everbowl</a> — peanut butter, banana, and granola over an açaí base — is a solid way to close out a morning that's run on cold air and adrenaline since before sunrise. It's the kind of real protein-and-carb combination that a count day actually calls for, and it's an easy stop in Spokane Valley whether your circle covers the city side or runs out toward the Coeur d'Alene area.</p>
+
+      <h2>The bottom line</h2>
+      <p>The Christmas Bird Count is one of the Inland Northwest's quieter December traditions — no crowds, no lights, just volunteers and binoculars logging what's actually out there in the cold. It's also easy to under-fuel, since so much of it is standing still rather than working hard. Eat something warm before you head out, bring food with real substance for the long stretch in between, and stop by Everbowl Spokane Valley afterward for the <a href="/#menu">full menu</a> to properly close out the morning.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
