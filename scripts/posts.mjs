@@ -5871,4 +5871,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "hanukkah-final-night-family-fuel-spokane-valley",
+    title: "Eight Nights, One Family Table: Fueling Hanukkah's Final Night in Spokane Valley",
+    description:
+      "Hanukkah 2026 runs December 4-12, and tonight is the eighth and final candle. Here's how to fuel a Festival of Lights celebration without running on latkes and sufganiyot alone.",
+    category: "Local Events",
+    date: "2026-12-12",
+    readMins: 5,
+    image: "/new/assets/brand/chia-pudding-whatever-bowl.webp",
+    imageAlt: "Chia Pudding Bowl from Everbowl Spokane Valley",
+    keywords: [
+      "hanukkah spokane valley",
+      "festival of lights spokane",
+      "hanukkah 2026",
+      "everbowl spokane valley",
+      "jewish holiday food spokane",
+    ],
+    body: `
+      <p>Hanukkah 2026 began at sundown on December 4 and comes to a close tonight, December 12, with the eighth and final candle lit. For Spokane Valley and Coeur d'Alene families celebrating the Festival of Lights, that's eight nights of menorahs in the window, dreidel games at the table, and a kitchen that's been frying latkes and sufganiyot on and off for over a week. It's a genuinely festive run — and also a stretch where real food tends to get crowded out by fried and sugared traditions that are delicious in small doses but not built to be the whole meal, night after night.</p>
+
+      <h2>Why the eighth night sneaks up on you</h2>
+      <p>The oil-based foods are the whole point of Hanukkah — that's the story the holiday is telling, and nobody needs to skip the latkes. The issue is cumulative: one night of potato pancakes and jelly donuts is a treat, but eight nights in a row, stacked on top of regular daily meals, school and work schedules, and whatever other December gatherings are already on the calendar, adds up to a week where it's easy to eat almost nothing that isn't fried, fast, or frosted.</p>
+      <ul>
+        <li><strong>Fried foods front-load the evening.</strong> Latkes and sufganiyot are rich and filling in the moment, but they don't carry the same steady energy as a meal with real protein and fiber.</li>
+        <li><strong>Eight nights is a long run.</strong> A single celebration doesn't throw off your week; a full week of them can, especially with kids who are also out of their normal school routine around winter break.</li>
+        <li><strong>By the last night, everyone's tired.</strong> Night eight often means a bigger gathering and a later one — exactly when a real meal beforehand matters most.</li>
+      </ul>
+
+      <blockquote>You don't need to change what's on the table for Hanukkah. You need one real meal in you before the candles are lit, so the latkes are the celebration, not the only thing you've eaten since lunch.</blockquote>
+
+      <h2>A real meal before tonight's candle-lighting</h2>
+      <p>Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is an easy stop on the way to tonight's gathering — whether you're hosting or heading to someone else's table. A <a href="/#menu">Chia Pudding Bowl</a> gives you fiber and slow-digesting energy that holds up through a long evening of candles, songs, and a late dinner, without competing with the oil-fried foods still to come. If the day got away from you, <a href="/#order">order ahead online</a> so it's ready to grab on the way, instead of adding a stop to an already full last night of the holiday.</p>
+
+      <h2>Something warm for a cold Inland Northwest evening</h2>
+      <p>Hanukkah's final night this year falls in the thick of a Spokane Valley December — short daylight, cold air, and probably snow on the ground outside the window where the menorah sits. A <a href="/#sips">Cold Brew</a> with cinnamon foam is a nice way to warm up a chilly drive between stops, and it gives you steady caffeine instead of the sugar-and-caffeine combination of a mug of hot cocoa on top of an evening of fried dough. For kids who've been up past their bedtime eight nights running, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is an easy way to get real fruit into a day that's otherwise been mostly latkes and chocolate coins.</p>
+
+      <ol>
+        <li><strong>Eat a real meal before tonight's gathering</strong> — don't let the latkes be the first food of the evening.</li>
+        <li><strong>Enjoy the traditional foods on purpose</strong>, rather than grazing on them out of habit over eight straight nights.</li>
+        <li><strong>Balance the week, not just the night.</strong> If this is night eight of eight, your body's been running on fried food and sugar for over a week — a lighter day tomorrow helps more than skipping tonight's celebration ever would.</li>
+        <li><strong>Keep the kids hydrated.</strong> Dry winter air plus a late night plus powdered-sugar donuts is a combination that benefits from real water, not just another cup of cocoa.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Eight nights of Hanukkah in Spokane Valley is a lot to celebrate well, and that's exactly why it's worth protecting with one real meal before tonight's candles. Stop by Everbowl Spokane Valley on the way to your family's table, or check the <a href="/#menu">full menu</a> for something that'll actually carry you through a late, latke-filled evening. Happy Hanukkah from everyone at Everbowl.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];

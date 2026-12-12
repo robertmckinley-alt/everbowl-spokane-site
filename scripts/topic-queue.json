@@ -659,6 +659,13 @@
       "category": "Family",
       "season": "December",
       "angle": "Gingerbread house decorating as a Spokane Valley family tradition; keeping a real meal in the mix before an evening of candy-grazing and frosting; feature Nutty Butty bowl + Blue Lagoon bowl + Iced Matcha; Sprague Ave store/order tie-in. (Original topic written outside the queue order because the next queued topic, February cacao/heart-health, doesn't fit a December publish date; all queued December topics have already been used for their season.)"
+    },
+    {
+      "used": true,
+      "title": "Eight Nights, One Family Table: Fueling Hanukkah's Final Night in Spokane Valley",
+      "category": "Local Events",
+      "season": "December",
+      "angle": "Hanukkah 2026 runs Dec 4-12, with tonight (Dec 12) the eighth and final candle; fueling a week of latke- and sufganiyot-heavy family celebrations without skipping real meals; feature Chia Pudding Bowl + Cold Brew + Nanaberry Bliss smoothie; Sprague Ave store/order tie-in. (Original topic written outside the queue order because the next queued topic, February cacao/heart-health, doesn't fit December, and no queued 'any'/December topic remained unused. Also note: node scripts/pick-image.mjs currently offers 8 'unused' real-location images, but all 8 -- farragut-state-park-entrance-tony-webster.jpg, fort-sherman-chapel-carol-highsmith.jpg, fort-spokane-day-use-nps.jpg, garland-theater-spokane-2016.jpg, palouse-falls-david-lee-2010.jpg, ritzville-carnegie-library-carol-highsmith-2018.jpg, walla-walla-wheat-harvest-russell-lee-1941.jpg, wallace-railroad-depot-warren-lemay-2023.jpg -- are already used by scripts/local-posts.mjs (the Journal system), which pick-image.mjs does not check against. The real-photo pool is effectively exhausted site-wide; used an unused /new/assets/brand/ product photo (chia-pudding-whatever-bowl.webp) instead, the same fallback the Dec 4 Mt. Spokane post used. Fresh real location photos should be added to public/blog-img/, or pick-image.mjs should be updated to also check scripts/local-posts.mjs's image usage.)"
     }
   ]
 }
