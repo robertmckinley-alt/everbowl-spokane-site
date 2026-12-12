@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spalding-visitor-center-nez-perce-winter",
+    title: "Start With the Film at Spalding’s Nez Perce Visitor Center",
+    description: "Make a December visit to the Spalding Visitor Center near Lewiston for Of One Heart, museum exhibits, and two Everbowl picks to save for Spokane Valley.",
+    category: "Inland Northwest",
+    date: "2026-12-12",
+    readMins: 4,
+    image: "/blog-img/spalding-visitor-center-snow-nps.webp",
+    imageAlt: "The entrance to the Spalding Visitor Center with snow covering the ground",
+    keywords: ["Spalding Visitor Center", "Nez Perce National Historical Park", "Of One Heart", "December day trips near Lewiston", "Mango Majic", "PB Cacao Dream"],
+    disclaimer: "Check National Park Service alerts, road conditions, and Everbowl Spokane Valley’s location page before planning your visits.",
+    body: `
+      <p>On a December trip through the Clearwater Valley, start at the <a href="https://www.nps.gov/nepe/planyourvisit/nez-perce-nhp-visitor-center.htm">Spalding Visitor Center</a> near Lewiston, Idaho. Ask at the desk when you can see <em>Of One Heart</em>, the Nez Perce National Historical Park film. Starting with the film gives you places and stories to look for in the museum afterward. The visitor center shows it year-round, and <a href="https://www.nps.gov/nepe/planyourvisit/fees.htm">admission is free</a>.</p>
+      <h2>Watch <em>Of One Heart</em>, then pick up a map</h2>
+      <p>The <a href="https://www.nps.gov/nepe/learn/education/rangerguided.htm">park’s education guide</a> lists the film at 23 minutes. It starts with oral traditions and moves through Nez Perce history, including U.S. expansion and the war of 1877. As you watch, listen for one place name you can remember. Ask at the desk whether you can find it on a park map. That gives you a way to connect what you heard in the film to the rivers, valleys, and towns you see on the drive.</p>
+      <p>The <a href="https://home.nps.gov/nepe/planyourvisit/maps.htm">park’s map and downloadable brochure</a> cover 38 sites across Idaho, Montana, Oregon, and Washington. Find Spalding beside the Clearwater River, then zoom out far enough to see how far the other sites stretch. If you recognize a town from a previous trip, open the map entry nearest it and see what happened there. Save the brochure before leaving home if you’d like to read it on the way.</p>
+      <p>The <a href="https://www.nps.gov/nepe/planyourvisit/accessibility.htm">park’s accessibility guide</a> lists open captions and audio description for the film, plus accessible exhibits, parking, and restrooms at Spalding. If you need help with a screening or want to check the setup before you travel, call the visitor center at <a href="tel:+12088437009">208-843-7009</a>. Leave time after the film to walk through the exhibits at your own pace.</p>
+      <h2>Spend a little longer with one exhibit</h2>
+      <p>The National Park Service <a href="https://home.nps.gov/nepe/learn/news/nez-perce-national-historical-park-to-celebrate-new-exhibits.htm">introduced redesigned exhibits in 2024</a> that connect the Nimíipuu homeland and history with life today. Pick one display that catches your attention and read its full label. See whether it names a person or place you heard in the film. If that connection leaves you with a question, bring it to the desk and ask where you can learn more.</p>
+      <p>With kids, ask about the <a href="https://www.nps.gov/nepe/planyourvisit/basicinfo.htm">Junior Ranger program</a> when you arrive. Give them time to choose something in the museum they want the rest of the family to see. Ask them what caught their eye before you read the label together. Back at home, the <a href="https://nezperce.org/about/history/">Nez Perce Tribe’s history page</a> is a place to continue the visit through the Tribe’s own account. Its <a href="https://nezperce.org/about/">overview of the Tribe today</a> connects that history with a sovereign nation whose traditions continue in the present.</p>
+      <h2>Plan around the December hours</h2>
+      <p>The <a href="https://www.nps.gov/nepe/planyourvisit/hours.htm">National Park Service’s December schedule</a> lists the center open Tuesday through Saturday, 8:30 a.m. to 4 p.m. Pacific. Sunday and Monday are closed, along with December 24, 25, and 31 and January 1, 2027. Saturday, December 19 falls within regular hours. Check <a href="https://www.nps.gov/nepe/planyourvisit/conditions.htm">park alerts</a> before you set out, especially if you are building a day trip around the film.</p>
+      <p>Use <strong>39063 U.S. Highway 95, Lapwai, Idaho</strong> for the visitor center. Pull up the address before leaving and save it on your phone. The park reports spotty cell reception in the area and lists public Wi-Fi at the center. Check <a href="https://itd.idaho.gov/travel/">Idaho 511</a> for current road conditions, and give yourself enough time before closing to see both the film and the museum. If you’re driving from Spokane, check the road reports for both directions before heading out. The entrance photo above is from the park archive, so use those reports for current conditions.</p>
+      <h2>Two menu picks for a future Spokane Valley stop</h2>
+      <p>Save the <a href="https://everbowlspokane.com/#menu">Mango Majic bowl</a> if you’re in the mood for fruit and crunch. The menu lists mango and Blue Majic bases under granola, pineapple, strawberry, kiwi, and coconut. If you prefer a smoothie, the <a href="https://everbowlspokane.com/#smoothies">PB Cacao Dream</a> blends Cacao Wow, banana, cacao nibs, peanut butter, and almond milk. As of December 12, the <a href="https://everbowlspokane.com/#location">Everbowl Spokane Valley site</a> lists its Sprague Avenue shop as opening soon. Check the location page for an update before planning a separate stop.</p>
+      <p><small><a href="https://www.nps.gov/nepe/learn/news/explore-the-winter-night-sky-in-2019.htm">Archival winter photograph of the Spalding Visitor Center</a> by the National Park Service, public domain. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-fox-holiday-pops-jazz",
     title: "Listen for the Swing at Spokane Symphony’s Holiday Pops",
     description: "Choose a December 12 or 13 Holiday Pops performance at the Fox, listen for what changes in a familiar tune, and save two Everbowl picks.",
