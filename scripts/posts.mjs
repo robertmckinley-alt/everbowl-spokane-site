@@ -5972,4 +5972,55 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "winter-break-kids-fuel-spokane-valley",
+    title: "Winter Break Begins: Keeping Spokane Valley Kids Fed and Moving for Two Weeks Off",
+    description:
+      "School lets out for two weeks across the Valley soon. Here's how to keep kids fed, hydrated, and moving once the cafeteria schedule disappears and the couch starts winning.",
+    category: "Family",
+    date: "2026-12-13",
+    readMins: 5,
+    image: "/blog-img/duo-nanaberry-bliss--oats-whatever-bowl.jpg",
+    imageAlt: "Nanaberry Bliss and Oats Whatever Bowl from Everbowl",
+    keywords: [
+      "winter break spokane valley",
+      "kids out of school december",
+      "spokane valley family meals",
+      "everbowl spokane valley",
+      "winter break activities inland northwest",
+    ],
+    body: `
+      <p>Central Valley, East Valley, West Valley — doesn't matter which district a Spokane Valley family belongs to, the calendar is converging on the same thing: roughly two weeks with no school at all. For parents, that's a welcome pause from the morning scramble. It's also a quiet disruption to two meals a day that the school cafeteria normally just handled without anyone thinking about it. Winter break is a genuinely good stretch — sledding, cousins, new toys, sleeping in — but it's also the two weeks of the year when kids' eating and activity patterns get the least structure, right in the middle of the coldest, darkest weeks on the calendar.</p>
+
+      <h2>What actually changes once school lets out</h2>
+      <p>It's not just that kids are home more. It's that three or four built-in checkpoints disappear at once — breakfast before the bus, a set lunch period, recess, and a predictable bedtime tied to an alarm clock. Without those anchors, days drift. Some mornings start at 7am because a sibling is loud; others don't really start until 10. Some afternoons are two hours of sledding at a nearby hill; others are six hours of a screen and a bag of chips within arm's reach. None of that is a parenting failure — it's just what happens when the schedule that used to do the work for you goes away for two weeks.</p>
+      <ul>
+        <li><strong>No cafeteria lunch or breakfast.</strong> Whatever kids eat on a school day, most of it was decided and served by someone else. On break, that job lands back on the house.</li>
+        <li><strong>Activity swings hard, both directions.</strong> A sledding afternoon burns real energy fast; a movie-marathon day burns almost none, and the appetite doesn't always track the difference.</li>
+        <li><strong>Grazing fills the gap.</strong> Without a lunch bell, snacking on whatever's closest becomes the default meal plan, and it's rarely the thing that actually holds a kid over.</li>
+        <li><strong>Holiday treats are everywhere.</strong> Cookie trays, candy canes, and leftover party food from the last few weeks of December don't exactly disappear once break starts — they're often the only food within reach.</li>
+      </ul>
+
+      <blockquote>Winter break doesn't need a strict schedule to feel less chaotic. It just needs one or two real food stops in the day that aren't grazing, so energy doesn't crash right when the sledding hill or the cousins show up.</blockquote>
+
+      <h2>A low-effort plan that actually holds up</h2>
+      <p>You don't need to recreate a school cafeteria at home for two weeks. A couple of anchor meals, built around real fruit and protein instead of whatever's open in the pantry, does most of the work. That's exactly where a stop at Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, earns its keep — it's a fast, no-cooking-required way to cover an actual meal in the middle of a day that otherwise has none planned. A <a href="/#menu">Chia Pudding Bowl</a> is a genuinely good fit for kids on break: naturally sweet, real fiber, and slow-digesting energy that reads more like a treat than a chore, which matters when you're competing with a plate of cookies for their attention.</p>
+      <p>For the mornings that start late and need to move fast — a sledding trip, a drive to see family, a last-minute errand before the house fills up with relatives — a <a href="/#smoothies">Nanaberry Bliss</a> smoothie travels well in the cupholder and gets real banana, strawberry, and açaí into kids who would otherwise skip breakfast entirely once the school-day urgency is gone. Both are easy to <a href="/#order">order ahead online</a> on the way out the door, which matters a lot more during break, when "out the door" happens on nobody's predictable timetable.</p>
+
+      <h2>Keep movement in the mix, not just food</h2>
+      <p>The eating side is only half of it. Kids who were getting recess, PE, and a walk to and from the bus five days a week lose all three at once over break, and it's easy for days to tip almost entirely sedentary once the weather turns genuinely cold. It doesn't take much to counter that — a sledding hour at a nearby park, a walk around the neighborhood to look at lights, or just kicking kids outside for twenty minutes between movies. The goal isn't a structured workout; it's just making sure at least one stretch of the day involves moving instead of sitting, which also happens to make the next real meal land a lot better.</p>
+
+      <ol>
+        <li><strong>Pick one or two anchor meal times a day,</strong> even if everything else about the schedule is loose.</li>
+        <li><strong>Keep something better than crackers within reach</strong> for the grazing that's going to happen anyway.</li>
+        <li><strong>Build in a short burst of outside time most days,</strong> even in the cold — it changes appetite and mood more than people expect.</li>
+        <li><strong>Let a quick Everbowl run be the easy answer</strong> on the days nobody feels like deciding what's for lunch.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Two weeks without school structure is a genuinely great break for Spokane Valley kids, and it doesn't need to turn into two weeks of candy-tray grazing and screen marathons to still feel like one. A couple of real anchor meals, a little outside time most days, and an easy stop at Everbowl Spokane Valley on the days the kitchen just isn't happening — that's enough structure to keep everyone fed and functional until the bus routes start back up. Check the full <a href="/#menu">menu</a> for more options that hold up to a house full of kids who are, for once, not in any hurry to be anywhere.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
