@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "coeur-dalene-seed-library-winter-garden-planning",
+    title: "Plan a Spring Garden at Coeur d’Alene’s Seed Library",
+    description: "Visit Coeur d’Alene’s seed library in December, choose a crop for the space you have, and save two garden-inspired Everbowl picks for Spokane Valley.",
+    category: "North Idaho",
+    date: "2026-12-13",
+    readMins: 4,
+    image: "/blog-img/coeur-dalene-library-antony-22-2018.webp",
+    imageAlt: "The brick exterior of the Coeur d’Alene Public Library across its front lawn",
+    keywords: ["Coeur d’Alene seed library", "North Idaho winter activities", "spring garden planning", "Kootenai County gardening", "Bruschetta Avocado Toast", "Evergreen smoothie"],
+    disclaimer: "Check the library’s holiday hours and seed availability, and confirm Everbowl Spokane Valley’s opening status before planning a stop.",
+    body: `
+      <p>Bring one measurement to the <a href="https://cdalibrary.org/services/seed-library-service/">Coeur d’Alene Public Seed Library</a> this December. It could be the width of your sunniest planter or the length of a bed you want to grow in next spring. That gives you something to work with as you look through the library’s vegetable, herb, and flower seeds. The service is open to everyone in the North Idaho area during regular library hours, and you can check out seeds without a library card.</p>
+      <h2>Choose for the space you already have</h2>
+      <p>Take a photo of the spot or draw it on a piece of paper before you leave. Mark the side that gets the most direct sun and note how easy it is to reach with a watering can. If you know where a railing or fence casts a shadow, mark that too. Those details help narrow down what to look for at the seed drawers, especially if you’re planning a container garden for the first time.</p>
+      <p>Ask staff where to find the seed collection and see what is available that day. For each variety you’re considering, look for the space it needs, its days to maturity, and whether the packet calls for sowing outdoors or starting indoors. If you want herbs for the kitchen, start with something you already reach for. If you want vegetables, pick one you like eating and have room to grow. A couple of well-chosen packets give you plenty to plan.</p>
+      <h2>Use the local growing season to read the packet</h2>
+      <p>The <a href="https://www.uidaho.edu/extension/publications/bul-0965">University of Idaho Extension’s spring planting guide</a> groups vegetables by their tolerance for cool conditions. Its <a href="https://www.uidaho.edu/-/media/uidaho-responsive/files/extension/county/kootenai/gardening/starting-plants-from-seed.pdf?la=en">Kootenai County seed-starting guide</a> explains how to work back from a likely last frost when a crop needs time indoors. A packet of seeds is a good reason to make a calendar now. Use the guide and the packet to work out when each job belongs on it.</p>
+      <p>Peas and tomatoes make a useful comparison if you’re new to this. Peas are a cool-season crop commonly sown outdoors. Tomatoes need warmer conditions and can get an indoor start before transplanting. Keep each variety’s instructions with your sketch and write down the local conditions you’ll want to check when spring arrives. A sunny yard in town and a shaded spot at a higher elevation can warm up at different rates.</p>
+      <p>If two packets are for the same crop, compare the days to maturity and check when that count begins. The <a href="https://www.uidaho.edu/-/media/UIdaho-Responsive/Files/Extension/county/Kootenai/gardening/vegetable/planning-and-managing-a-vegetable-garden.pdf">Extension’s Kootenai County garden planning guide</a> recommends considering shorter-maturing varieties for the local growing season. Then check the full-grown size. A shorter wait can be helpful, but the plant still needs to fit the spot you measured. Write both details down now so the reason you chose the packet is still clear when you pull it out in spring.</p>
+      <p>With kids, let them draw one container and choose what they’d like to try growing in it. Read the seed label together and have them write the name on a plant marker for spring. The library also accepts seed returns. If saving seed interests your family, start with the <a href="https://cdalibrary.org/services/seed-library-service/">resources the library links to</a> and ask staff what they accept before bringing anything back.</p>
+      <h2>Check the December hours before visiting</h2>
+      <p>The library is at <strong>702 E. Front Ave., Coeur d’Alene</strong>. Its <a href="https://cdalibrary.org/location-hours-contact/">official hours page</a> lists weekdays from 9 a.m. to 7 p.m., Saturday from 10 a.m. to 5 p.m., and Sunday from noon to 5 p.m. Pacific. The library lists closures on December 24, 25, and 31, 2026, and January 1, 2027. Call <a href="tel:+12087692315">208-769-2315</a> before you drive over if you’re looking for a particular kind of seed.</p>
+      <h2>Save two menu picks for Spokane Valley</h2>
+      <p>If your seed choices have you thinking about tomato and basil season, save the <a href="https://everbowlspokane.com/#toast">Bruschetta Avocado Toast</a>, with avocado spread, marinated tomatoes, basil, and balsamic glaze. The <a href="https://everbowlspokane.com/#smoothies">Evergreen smoothie</a> pairs spinach with Blue Majic, Coco Love, mango, pineapple, and apple juice. As of December 13, Everbowl Spokane Valley’s local site lists the shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> for an opening update before planning a separate visit.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Coeur_d%27Alene_Public_Library_2018.jpg">Coeur d’Alene Public Library exterior</a> (2018) by Antony-22 via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spalding-visitor-center-nez-perce-winter",
     title: "Start With the Film at Spalding’s Nez Perce Visitor Center",
     description: "Make a December visit to the Spalding Visitor Center near Lewiston for Of One Heart, museum exhibits, and two Everbowl picks to save for Spokane Valley.",
