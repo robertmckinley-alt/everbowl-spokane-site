@@ -6123,4 +6123,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "toys-for-tots-sprague-avenue-errand-spokane-valley",
+    title: "Toys for Tots Season: Fueling a Quick Errand for a Good Cause on Sprague Avenue",
+    description:
+      "Toys for Tots collection season is in full swing across Spokane Valley. Here's how to fuel a cold toy-shopping and drop-off errand on Sprague Avenue without running on empty.",
+    category: "Local Events",
+    date: "2026-12-14",
+    readMins: 5,
+    image: "/blog-img/duo-nutty-butty--oats-whatever-bowl.jpg",
+    imageAlt: "Nutty Butty bowl and Hot Oats from Everbowl Spokane Valley",
+    keywords: [
+      "toys for tots spokane valley",
+      "holiday toy drive spokane",
+      "sprague avenue errands",
+      "spokane valley holiday giving",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every December, Marine Corps Reserve Toys for Tots collection bins show up across Spokane Valley, and one of the local drop-off points sits just a few minutes from us on East Sprague Avenue. It's an easy errand to mean to do and then put off for three weeks straight — grab a toy, drive it over, done — until suddenly it's the last weekend before the bins close out for the season and you're doing it in a hurry between everything else December already has going on.</p>
+
+      <h2>A small errand that's more tiring than it looks</h2>
+      <p>Picking up one unwrapped toy sounds like nothing, but the actual version of the errand rarely stays that simple. It's a crowded store aisle at Spokane Valley Mall or Target with everyone else doing the same last-minute shopping, a cold parking lot walk in both directions, and then a second stop across town to actually drop the toy in the bin before you can call it done. String that together with everything else on a Sunday afternoon's list, and a ten-minute errand turns into an hour of standing, carrying, and driving in December cold — the same low-grade physical drain as any other cold-weather task, just dressed up as a quick favor.</p>
+      <ul>
+        <li><strong>Standing in line twice,</strong> once to pay and once to idle at the drop-off, adds up to real time on your feet in winter clothes.</li>
+        <li><strong>Carrying bags and boxes</strong> across an icy parking lot is its own small workout, especially with a toddler also in tow.</li>
+        <li><strong>Cold air blunts your thirst and hunger cues,</strong> so an errand run that eats an hour can leave you more drained than it felt like in the moment.</li>
+      </ul>
+
+      <blockquote>Giving doesn't need to come with a hangry drive home. A little real food before the errand makes the whole thing feel like a good deed instead of a chore you're grinding through.</blockquote>
+
+      <h2>Fuel the errand, not just the gift</h2>
+      <p>Everbowl Spokane Valley sits at <a href="/#location">13216 E Sprague Ave</a> — close enough to most Sprague Avenue collection sites that a stop here adds minutes, not a detour, on your way to drop off a toy. Before you head out into the cold and the crowded aisles, a bowl of our <a href="/#menu">Hot Oats</a> gives you something warm and filling that actually holds through an hour of errands, instead of the gas-station candy bar that sounds fine at the register and leaves you shaky by the second store. It's certified gluten free, and you can build it with banana, cinnamon, and a little peanut butter for real staying power on a gray afternoon.</p>
+      <p>If you're running the errand with kids in the car, a <a href="/#menu">Nutty Butty</a> bowl travels well as a reward for the ones who helped pick out the toy, and it's real protein and fruit instead of another holiday cookie. Both are easy to <a href="/#order">order ahead online</a>, so the stop fits into the same loop as the toy run rather than becoming a separate trip you have to talk yourself into making.</p>
+
+      <h2>A simple plan for toy-drive season</h2>
+      <p>You don't need to overthink an errand this small, but a little structure makes it painless.</p>
+      <ol>
+        <li><strong>Eat something warm before you go,</strong> especially on a genuinely cold Spokane Valley afternoon — standing and carrying burns more energy than browsing a store feels like it should.</li>
+        <li><strong>Pick the toy first, then route your drop-off</strong> around whatever else is already on your list, so you're not making a special trip just for the bin.</li>
+        <li><strong>Bring the kids if you can.</strong> Picking out a gift for another kid is a good, concrete way for them to understand what the season is actually about.</li>
+        <li><strong>Stop by Everbowl on the way</strong> and let the errand end with something that feels like a treat, not just a task crossed off.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>A Toys for Tots drop-off is one of the easiest good deeds the Inland Northwest offers all December, and it doesn't have to leave you running on fumes to get it done. Fuel up at Everbowl Spokane Valley before or after your stop on Sprague Avenue, and check the full <a href="/#menu">menu</a> for whatever sounds good on your way out the door.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
