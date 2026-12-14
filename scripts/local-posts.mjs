@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-valley-library-december-drop-in-chess",
+    title: "Play a First Game at Spokane Valley Library’s Drop-In Chess",
+    description: "Try an all-ages chess session at Spokane Valley Library on December 19, bring a simple warm-up for beginners, and save two Everbowl menu picks.",
+    category: "Spokane Area",
+    date: "2026-12-14",
+    readMins: 4,
+    image: "/blog-img/spokane-valley-city-hall-howpper-2018.webp",
+    imageAlt: "Spokane Valley City Hall on East Sprague Avenue, near the library where the chess session takes place",
+    keywords: ["Spokane Valley Library Drop-In Chess", "Blitz and Blunders", "December 19 Spokane Valley", "winter family activities Spokane Valley", "Pitayum", "Cold Brew + Cacao Cold Foam"],
+    disclaimer: "Check the library’s event listing for schedule updates and the Everbowl Spokane Valley location page before planning a stop.",
+    body: `
+      <p>Pack a chess set if you have one, or come ready to try a board at the library. <a href="https://scld.libcal.com/event/17570797">Spokane Valley Library’s December Drop-In Chess</a> takes place on Saturday, December 19, from 10 a.m. to 3 p.m. Pacific. The indoor session is open to all ages and skill levels. The host, local social chess club <a href="https://www.blitzandblunders.org/events/https/wwwblitzandblundersorg/events-b8a8j">Blitz &amp; Blunders</a>, says some sets will be available and welcomes players to bring their own.</p>
+      <h2>Bring one question to your first board</h2>
+      <p>If you know how a few pieces move, that’s enough to have a question ready. Maybe you want to see what the knight can do, or you keep forgetting where the king and queen go at the start. Tell a player you’re new and ask whether they want to play an untimed game. If there’s a game in progress, watch a few moves quietly and save any questions until the players finish.</p>
+      <p>Want to try something at home before Saturday? Put a rook and a knight near the middle of an otherwise empty board. Take turns pointing out a square each piece could reach. The rook moves along a row or column. The knight moves two squares along one axis and one along the other. Then put another piece beside each one and try again. The knight can jump over pieces, while the rook’s path has to be clear. The <a href="https://handbook.fide.com/chapter/E012023">international chess rules</a> have a board diagram and a section on how each piece moves.</p>
+      <p>For a first full game, agree on whether either player wants help during play. One beginner may prefer a quiet game and a quick review afterward. Another may like to pause when an unfamiliar move comes up. If you’ve come with a child who has just learned a piece, ask them to show you where it could move before you start. Explaining a move lets them do some of the teaching.</p>
+      <h2>Leave with one position to try again</h2>
+      <p>Pick a moment you want to replay. It could be a move that surprised you, a piece you forgot to protect, or an early position where you had several choices. After the game, ask your partner whether they remember it. Set it back up together if you can, then try one different move and see what changes. You can take that idea home for the next time you have a board out during winter break.</p>
+      <p>If you’re bringing your own set, count the pieces before you pack it and put a note with your name inside the box. A folding board is easy to carry, and having a set with you gives you another option if the library’s boards are in use. Leave yourself time before the session ends so you can play without having to rush out midgame.</p>
+      <h2>Go to the library on North Herald Road</h2>
+      <p>The event is in the Diane E. Zahand Community Room at <a href="https://www.scld.org/locations/spokane-valley/">Spokane Valley Library, 22 N. Herald Rd.</a> The library lists regular Saturday hours of 9 a.m. to 6 p.m., with chess running from 10 a.m. to 3 p.m. The branch is at the southwest corner of the <a href="https://www.spokanevalleywa.gov/529/Balfour-Park-Expansion-Project">Balfour Park block</a> at East Sprague Avenue and North Herald Road. The photo shows City Hall nearby on Sprague. Use the library address for the event. Call <a href="tel:+15098938400">509-893-8400</a> for help finding the room.</p>
+      <p>If you’re meeting a friend, share the branch address and pick a time when both of you can stay for a game. If you’re taking the bus, enter the library address and your Saturday arrival time in <a href="https://www.spokanetransit.com/plan-your-trip/">Spokane Transit’s trip planner</a>. Check the return trip while you have the planner open so you know how much time you have at the board.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>The <a href="https://everbowlspokane.com/#menu">Pitayum bowl</a> has açaí, pitaya, and Coco Love with granola, banana, pineapple, kiwi, and coconut. If you’re leaning toward coffee, the drinks menu lists <a href="https://everbowlspokane.com/#sips">Cold Brew + Cacao Cold Foam</a>. As of December 14, Everbowl Spokane Valley’s site lists the shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> for an update before planning a separate visit.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Spokane_Valley_City_Hall.jpg">Spokane Valley City Hall</a> (2018) by Howpper via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "coeur-dalene-seed-library-winter-garden-planning",
     title: "Plan a Spring Garden at Coeur d’Alene’s Seed Library",
     description: "Visit Coeur d’Alene’s seed library in December, choose a crop for the space you have, and save two garden-inspired Everbowl picks for Spokane Valley.",
