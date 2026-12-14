@@ -6073,4 +6073,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "nutcracker-season-fox-theater-family-fuel-spokane-valley",
+    title: "Nutcracker Season at the Fox: Fueling a Family Night at the Ballet",
+    description:
+      "Nutcracker season fills downtown Spokane's Fox Theater every December. Here's how to fuel a two-hour family show night without the pre-curtain dinner scramble.",
+    category: "Local Events",
+    date: "2026-12-14",
+    readMins: 5,
+    image: "/new/assets/brand/classic-avocado-toast.webp",
+    imageAlt: "Classic Avocado Toast from Everbowl Spokane Valley, a quick pre-show dinner",
+    keywords: [
+      "nutcracker spokane fuel",
+      "fox theater spokane family night",
+      "spokane symphony nutcracker",
+      "holiday theater season spokane valley",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every December, downtown Spokane's Martin Woldson Theater at the Fox fills up with tulle, tiny dress shoes, and a lobby full of families trying to find their seats before the house lights go down. Between the Spokane Symphony's annual Nutcracker, school and studio productions around the Valley, and the touring holiday ballets that swing through town, this is the month a lot of Inland Northwest families get dressed up and sit still for two hours straight — which sounds easy until you're the one managing dinner, a fussy costume, and a 7:00 curtain on a weeknight.</p>
+
+      <h2>Why theater night trips up dinner more than people expect</h2>
+      <p>A show night has a schedule nothing else in December really matches, and it works against a normal dinner on a few fronts at once.</p>
+      <ul>
+        <li><strong>The curtain doesn't move for traffic.</strong> Parking downtown and finding seats eats the buffer you were counting on for a sit-down dinner first.</li>
+        <li><strong>Nice clothes and bowl spoons don't mix.</strong> Nobody wants to explain an açaí stain on the dress that was only supposed to survive one photo in the lobby.</li>
+        <li><strong>Two hours is a long sit on an empty stomach,</strong> especially for kids who normally eat dinner well before 7pm.</li>
+        <li><strong>Intermission concessions are pricey and sugar-heavy,</strong> which is a rough base for the second act when everyone's already past their normal bedtime.</li>
+      </ul>
+
+      <blockquote>The goal for theater night isn't a full sit-down dinner before the show. It's something real in everyone's stomach by curtain that won't end up on the costume.</blockquote>
+
+      <h2>Two easy stops before the curtain</h2>
+      <p>This is where a quick detour through Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, earns its keep on a night that's already tight on time. A <a href="/#toast">Classic Avocado Toast</a> is a genuinely good pre-show call — real food, fast to eat, and nothing that drips or splatters the way a loaded bowl can in a car seat or on a lap in good clothes. It's enough to carry most people comfortably through a two-act show without the heavy, sleepy feeling a bigger meal right before curtain can bring on.</p>
+      <p>For the ride downtown, or for kids who need something in a cup rather than on a plate, a <a href="/#sips">Strawberry Lemonade</a> travels clean in a cupholder and doesn't come with the stain risk of a smoothie sipped in the dark on the way to the parking garage. If the adults in the group need a little more help making it through a late weeknight show, swap in a <a href="/#sips">PB Protein Ice Blended Coffee</a> instead — real caffeine and protein, not just sugar, for the drive home after a 9:30 final bow. Either one is easy to <a href="/#order">order ahead online</a> so it's ready on your way out of the Valley, not something you're waiting on while the clock runs down to curtain.</p>
+
+      <h2>A simple plan for show night</h2>
+      <p>None of this requires overhauling the evening — just shifting a couple of small decisions earlier.</p>
+      <ol>
+        <li><strong>Eat before you dress the kids,</strong> not after — it's a lot easier to avoid a stain on play clothes than on the show outfit.</li>
+        <li><strong>Pick food that travels clean</strong> if you're eating on the way rather than at home first.</li>
+        <li><strong>Order ahead</strong> if you're tight on time between work, parking, and the curtain.</li>
+        <li><strong>Plan something small for intermission</strong> only if you have to — a real pre-show meal makes the concession stand optional instead of necessary.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Nutcracker season and the rest of December's theater nights are one of the nicer traditions the Inland Northwest has going for it, and they don't have to come with a stressful dinner scramble beforehand. Swing by Everbowl Spokane Valley on your way downtown, grab something that won't end up on the costume, and let the only drama of the night happen on stage. Check the full <a href="/#menu">menu</a> for more options that fit a tight pre-show schedule.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
