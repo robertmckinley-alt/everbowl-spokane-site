@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "pullman-depot-train-car-holiday-bazaar",
+    title: "Shop a Holiday Bazaar Inside Pullman’s Train Cars",
+    description: "Visit Pullman’s December 19 Train Car Holiday Bazaar, see how the old depot served passengers and freight, and save two Everbowl picks for Spokane Valley.",
+    category: "Inland Northwest",
+    date: "2026-12-15",
+    readMins: 4,
+    image: "/blog-img/pullman-main-street-spicypepper999-2023.webp",
+    imageAlt: "Looking east down Main Street in downtown Pullman, with trees and storefronts on both sides",
+    keywords: ["Pullman Train Car Holiday Bazaar", "Pullman Depot Heritage Center", "Palouse December events", "Northern Pacific Railway Depot", "Oats Bowl", "Ice Blended Strawberry Matcha"],
+    disclaimer: "Check the depot’s event information and Everbowl Spokane Valley’s location page before planning your visits.",
+    body: `
+      <p>Take your December gift list to Pullman’s old railroad depot, where the stalls are inside train cars. The <a href="https://business.pullmanchamber.com/events/details/train-car-holiday-bazaar-12-19-2026-16645">Train Car Holiday Bazaar</a> runs from <strong>1 to 4 p.m. Pacific on Saturday, December 19</strong>, at the Pullman Depot Heritage Center. Admission is free. The listing says local crafters and depot volunteers are making gifts and sweet treats, with proceeds supporting the center’s events, displays, and restoration.</p>
+      <h2>Look for the train cars from Whitman Street</h2>
+      <p>The bazaar is listed at <strong>330 N. Grand Ave., Suite H, Pullman</strong>. The <a href="https://www.pullmandepot.org/">depot’s visitor information</a> directs visitors to the Whitman Street parking area for the easiest access. The <a href="https://www.nwpb.org/community-events/event/at-the-depot-train-car-holiday-bazaar-12-11-2026-20-27-31">depot’s community calendar listing</a> specifies that the bazaar is in the train cars. If you need step-free access or want to know more about the layout, contact the depot before you go so you can plan your arrival.</p>
+      <p>The photo above shows Main Street in downtown Pullman. Use the depot address for the bazaar and share it with anyone meeting you there. If you’re going as a group, pick a meeting time outside the cars. That way everyone can browse at their own pace and find each other easily afterward.</p>
+      <p>If you’re driving from Spokane Valley, check the <a href="https://wsdot.com/Travel/Real-time/Map/">Washington State Department of Transportation travel map</a> for the route both ways. The bazaar ends at 4 p.m., so plan your arrival around how much time you want inside and check the return drive before you leave Pullman.</p>
+      <h2>Look at how the old station handled a busy day</h2>
+      <p>The <a href="https://www.whitmancountyhistoricalsociety.org/locations">Whitman County Historical Society</a> traces Northern Pacific service in Pullman to 1887. The current brick depot opened in March 1917. The society bought the property in 2018 to preserve it. As you approach, look at the roof over the old platform and imagine how passengers would have waited there on a cold afternoon.</p>
+      <p>The <a href="https://npgallery.nps.gov/GetAsset/f42dabbf-beb0-4f1a-b1fb-b87c3ff543d0">National Register nomination</a> identifies the south end as the covered passenger platform and the north end as the freight room. See if you can tell them apart from the public walkway. The big square columns supported a roof over the passenger area. The freight end had a raised loading platform. If you’re visiting with kids, ask where they’d wait for a train and where they’d send a heavy box.</p>
+      <p>The nomination also traces the Northern Pacific passenger route from Spokane through Pullman to Lewiston. Freight trains carried goods on the same corridor, and the depot handled packages and mail. If you drove through a Palouse town on your way to the bazaar, look it up in the nomination when you get home. Rosalia, Oakesdale, Garfield, and Palouse all had stops on the line. You can trace much of the old route through places that still show up on a road map.</p>
+      <p>While you browse, ask a volunteer which part of the depot they’re working on now. A question about a window, a roof detail, or a car can tell you what it takes to keep a railroad building in use long after passenger service ended. The venue also lists the Depot Freight Room open Saturdays from 1 to 4 p.m. Check with staff at the bazaar if you’d like to see it on the same visit.</p>
+      <h2>Bring a short list and time to browse</h2>
+      <p>Pick one or two people you’re shopping for before you arrive. Think about what they would use or enjoy, then ask the maker how an item was made or what’s in a treat. The mix of crafts and food is part of the point of the visit. If you’re helping kids choose a gift, give them a budget and let them tell you who they have in mind. One thoughtful purchase can be enough for the afternoon.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>If you’re saving ideas for a Spokane Valley visit, the <a href="https://everbowlspokane.com/#menu">Oats Bowl</a> is listed with the Whatever Bowls, and <a href="https://everbowlspokane.com/#sips">Ice Blended Strawberry Matcha</a> is in the matcha section of the drinks menu. As of December 15, Everbowl Spokane Valley’s site lists the shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> for an opening update before planning a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Pullman_WA_Main_Street_May_2023.jpg">Main Street in Pullman, May 2023</a> by Spicypepper999 via Wikimedia Commons, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-valley-library-december-drop-in-chess",
     title: "Play a First Game at Spokane Valley Library’s Drop-In Chess",
     description: "Try an all-ages chess session at Spokane Valley Library on December 19, bring a simple warm-up for beginners, and save two Everbowl menu picks.",
