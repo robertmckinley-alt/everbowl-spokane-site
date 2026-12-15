@@ -6221,4 +6221,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "balfour-park-christmas-tree-lights-spokane-valley",
+    title: "Balfour Park's Christmas Tree Is Still Lit This Month: A Free Family Stop in Spokane Valley",
+    description:
+      "Spokane Valley's Celebration of Lights tree at Balfour Park stays lit through December. Here's how to turn a free evening walk into a real family outing, fueled right.",
+    category: "Local Events",
+    date: "2026-12-15",
+    readMins: 5,
+    image: "/blog-img/duo-full-moon--ice-blended-matcha.jpg",
+    imageAlt: "Full Moon bowl and Ice Blended Matcha from Everbowl Spokane Valley",
+    keywords: [
+      "balfour park spokane valley",
+      "spokane valley christmas tree lighting",
+      "free holiday things to do spokane valley",
+      "celebration of lights spokane valley",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Spokane Valley kicked off the season with its annual Celebration of Lights earlier this month, and the big tree the city lit at Balfour Park — right at the corner of Sprague Avenue and Herald Road, next to City Hall and the Spokane Valley Library — doesn't come down the morning after. It stays lit through the rest of December, which makes it one of the easiest free outings in the Valley right now: no tickets, no drive out to Coeur d'Alene or downtown Spokane, just a lit-up park a few minutes from wherever you already are on Sprague.</p>
+
+      <p>It's the kind of outing that's easy to forget about once the opening-night hype fades, which is exactly why it's worth a second visit. A weeknight walk around Balfour Park with the tree lit and the library windows glowing is a genuinely nice, low-effort way to get kids outside and off screens for twenty minutes without planning an entire evening around it.</p>
+
+      <h2>Why a "free and easy" outing still needs a plan</h2>
+      <p>The thing about a stop this simple is that it's easy to underestimate. It's just a short walk around a park — except it's also December in Spokane Valley, which means standing around in 30-something-degree air admiring lights, which is colder and more tiring than it sounds, especially with kids who want to stop at every display.</p>
+      <ul>
+        <li><strong>Standing still in the cold burns more energy than walking does,</strong> and most of this outing is standing still looking up at a tree.</li>
+        <li><strong>"We'll just go look at lights" tends to turn into an hour</strong> once kids start picking favorite ornaments and asking to walk the loop twice.</li>
+        <li><strong>A free outing with no concession stand</strong> means there's no backup plan if everyone gets hungry or cold halfway through — unlike a ticketed event with vendors built in.</li>
+      </ul>
+
+      <blockquote>You don't need to build a whole evening around a park visit. You need ten minutes of real food before you go, so a free, easy outing doesn't end with a cranky kid asking to go home before you've even seen the whole loop.</blockquote>
+
+      <h2>Make it a real stop, not just a drive-by</h2>
+      <p>Everbowl Spokane Valley sits at <a href="/#location">13216 E Sprague Ave</a>, a short drive down the same Sprague corridor as Balfour Park — close enough to make this a genuine two-stop evening instead of two separate trips. Grab something warm before you head over: a <a href="/#menu">Full Moon</a> bowl brings cacao, banana, and peanut butter together into something that reads more like dessert than dinner, which fits a lights-looking evening perfectly, while still giving kids real fruit and protein instead of just candy canes from the car's cupholder.</p>
+      <p>For the adults doing the driving and the walking, a warm version of the <a href="/#sips">Ice Blended Matcha</a> is an easy way to hold a hot drink through a cold loop around the park without the sugar crash a to-go hot cocoa usually brings by the time you're back in the car. If you're coming straight from work or school pickup and don't have time to sit down, <a href="/#order">order ahead online</a> so the stop adds five minutes to your drive instead of twenty.</p>
+
+      <h2>A simple plan for a Balfour Park evening</h2>
+      <ol>
+        <li><strong>Check the weather and dress for standing still,</strong> not for walking — it's colder than a normal errand because you're not generating much body heat.</li>
+        <li><strong>Eat or drink something warm before you go,</strong> so the cold doesn't feel worse than it is and nobody's running on an empty stomach by the second loop.</li>
+        <li><strong>Go on a weeknight if you can.</strong> Balfour Park is quieter than a ticketed light show, and a weeknight visit means no crowds and no parking hunt near City Hall or the library.</li>
+        <li><strong>Make Everbowl the bookend,</strong> either right before you head over or on the way home, so the outing has a warm, easy landing spot either way.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Not every December outing needs to be a ticketed event or a drive to Coeur d'Alene. Balfour Park's tree is already lit, it's already free, and it's already a few minutes from the rest of your night. Fuel up at Everbowl Spokane Valley before or after your loop around the park, and check the full <a href="/#menu">menu</a> for whatever sounds good on a cold Spokane Valley evening.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
