@@ -6172,4 +6172,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "winter-concert-night-school-holiday-program-spokane-valley",
+    title: "Winter Concert Night: Fueling Spokane Valley Families Before the School Holiday Program",
+    description:
+      "December's school band, choir, and holiday concerts pack a lot into one weeknight. Here's how Spokane Valley families can fuel the rush from pickup to the auditorium seat.",
+    category: "Family",
+    date: "2026-12-15",
+    readMins: 5,
+    image: "/new/assets/brand/kids-bowl.webp",
+    imageAlt: "Kids Bowl from Everbowl Spokane Valley",
+    keywords: [
+      "school winter concert spokane valley",
+      "holiday concert dinner spokane",
+      "spokane valley family dinner before concert",
+      "winter break school events spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>December in Spokane Valley means every elementary, middle, and high school in the Central Valley and East Valley districts is running its winter band, choir, or holiday program within about a two-week stretch. The night usually looks the same no matter which school: pickup runs late, there's a costume or dress shirt to find, and somewhere between homework and hair-combing, dinner quietly falls off the list. Everyone ends up in an auditorium seat at 6:45 running on a granola bar and hope.</p>
+
+      <h2>Why concert nights are harder than they look</h2>
+      <p>A single winter concert isn't a big ask on its own. The problem is where it sits in the calendar — wedged between a full school day, after-school pickup, early darkness, and whatever else December has already put on the family schedule that week. Add a chilly walk from the parking lot and the fact that nobody wants to eat a full meal five minutes before their kid walks on stage, and "we'll just grab something after" becomes the plan by default. That plan usually means everyone is hungry, a little cold, and short-tempered by intermission.</p>
+      <ul>
+        <li><strong>Pickup-to-curtain windows are tight,</strong> often 90 minutes or less once you factor in instrument cases, costume changes, and finding parking near the school.</li>
+        <li><strong>Kids performing are often too nervous to eat a big meal right before,</strong> which means a heavy dinner gets skipped and a hungry kid gets handed a trumpet.</li>
+        <li><strong>Sitting still in a warm, crowded auditorium on an empty stomach</strong> makes the whole 45 minutes feel longer than it is, for parents and siblings alike.</li>
+      </ul>
+
+      <blockquote>You don't need a sit-down dinner before a 20-minute choir set. You need something fast, real, and easy to eat in the car without ending up on the good shirt.</blockquote>
+
+      <h2>A pre-concert plan that actually works on a school night</h2>
+      <p>Everbowl Spokane Valley sits at <a href="/#location">13216 E Sprague Ave</a>, which makes it an easy stop between school pickup and curtain time for families heading to venues along Sprague, Sullivan, or anywhere else in the Valley. The move that saves the night is <a href="/#order">ordering ahead online</a> for pickup, so you're not standing in line while the clock runs down — swing in, grab it, and go straight to the parking lot you were already heading toward.</p>
+      <p>For the kid about to perform, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is the easy call — cold, fast to drink in the car, and light enough that it won't sit heavy under nerves or a dress shirt. For parents and younger siblings who have more time to actually eat, the <a href="/#toast">Classic Avocado Toast</a> is real food that travels better than it sounds, and it's substantial enough to carry you through a night that doesn't end until bedtime routines are done an hour later than usual.</p>
+
+      <h2>Make concert night boring in the best way</h2>
+      <p>None of this has to be complicated. A little routine turns a stressful weeknight into a predictable one.</p>
+      <ol>
+        <li><strong>Order ahead the afternoon of the concert,</strong> so pickup becomes "swing by Everbowl" instead of one more decision made at 5:45.</li>
+        <li><strong>Keep the performer's pre-show food light,</strong> something cold and easy to sip beats a heavy dinner right before they're on stage.</li>
+        <li><strong>Feed everyone else something real,</strong> not just vending machine candy from the lobby, so the whole family makes it to the drive home without a meltdown.</li>
+        <li><strong>Build in ten extra minutes</strong> for parking near the school — December concert nights always draw a fuller lot than you expect.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Winter concert season is one of the genuinely nice parts of December in Spokane Valley — kids proud of what they practiced, grandparents in folding chairs, a gym or auditorium a little too warm from all the coats. It goes a lot smoother when nobody's running on empty to get there. Stop by Everbowl Spokane Valley on the way, and check the full <a href="/#menu">menu</a> for whatever fits your family's schedule that night.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
