@@ -6319,4 +6319,55 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "farragut-state-park-pre-christmas-reset-spokane-valley",
+    title: "Too Much on the List? Why a Quiet Afternoon at Farragut State Park Might Help More Than Another Errand",
+    description:
+      "The week before Christmas is packed with errands, not breaks. Here's a case for trading one of them for a quiet, low-key drive to Farragut State Park — and how to fuel it.",
+    category: "Health",
+    date: "2026-12-16",
+    readMins: 5,
+    image: "/blog-img/duo-acai-base-pint--berry-boost.jpg",
+    imageAlt: "Berry Boost bowl and açaí base from Everbowl Spokane Valley",
+    keywords: [
+      "holiday stress relief spokane",
+      "farragut state park december",
+      "slow down before christmas",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Nine days out from Christmas, most Spokane Valley to-do lists aren't getting shorter — they're getting longer. Gifts, cards, parties, school programs, the last day of work before break: by the time this week is actually over, most people have run some version of the same loop a dozen times without a single stretch of unplanned, unscheduled time in between. The honest fix for a stacked week like this usually isn't finding a way to do more. It's finding one afternoon to do less.</p>
+
+      <h2>Why "doing less" is worth considering this week</h2>
+      <p>This isn't a medical claim, just a plain observation: the week before Christmas is one of the few stretches of the year where almost everyone's schedule is full of obligations and almost nobody's is full of rest. Errands pile on top of errands, meals get eaten standing up or in the car, and the only "break" most people get is the drive between stops. A short, low-stakes outing with no agenda — no gift list, no RSVP, nothing to check off — can function as a genuine reset precisely because it's the one thing on the calendar that isn't asking anything of you.</p>
+      <ul>
+        <li><strong>It doesn't need to be long.</strong> An hour away from screens and to-do lists counts, even if the whole round trip eats an afternoon.</li>
+        <li><strong>It works better with no goal attached.</strong> Not a workout, not a shopping stop, not a photo for the family group chat — just time.</li>
+        <li><strong>It's easiest to actually do when it's already on the way to something else,</strong> so it doesn't feel like one more thing competing for a slot on the calendar.</li>
+      </ul>
+
+      <h2>Why Farragut State Park fits this particular ask</h2>
+      <p>Farragut State Park sits near Bayview, Idaho, along the southern shore of Lake Pend Oreille, close enough to Spokane Valley for a half-day round trip through Coeur d'Alene. In December it's about as far from a crowded mall parking lot as this region gets — the entrance gate stays open, the old parade grounds are mostly empty on a weekday, and there's nothing scheduled there that requires planning around. You don't need a sled, skis, or a reservation. You can park near the entrance, walk the flat open ground along the lake for twenty minutes or two hours, and leave whenever you've had enough. That lack of a plan is the entire point this week.</p>
+
+      <blockquote>A break that requires its own planning rarely happens during the busiest week of the year. The ones that fit easily into a drive you're already making are the ones that actually get taken.</blockquote>
+
+      <h2>Don't let the one real meal of the day slip, either</h2>
+      <p>Stress and a packed schedule tend to do one of two things to eating: skipping meals entirely because there's no time, or grazing on whatever's closest — a candy dish at the office, a to-go cup of coffee standing in for lunch. Either pattern leaves you running on less fuel than a demanding week actually requires, which makes everything from the drive to Bayview to the next item on tomorrow's list feel harder than it needs to.</p>
+      <p>Before you head out of Spokane Valley, Everbowl at <a href="/#location">13216 E Sprague Ave</a> is an easy last stop on the way toward Coeur d'Alene and Bayview. A <a href="/#menu">Berry Boost</a> bowl — real berries, banana, and açaí — is a genuinely good fit for a quiet afternoon outside: naturally sweet, real fruit and fiber, and light enough that it won't sit heavy during a slow walk along the lake. If what you actually want is five calm minutes with a warm drink before the drive, an <a href="/#sips">Iced Matcha</a> (ask for it warm) brings steady, non-jittery energy instead of another cup of coffee layered on top of an already over-caffeinated week.</p>
+
+      <h2>A simple plan for the afternoon</h2>
+      <ol>
+        <li><strong>Pick a weekday if you can,</strong> so you're not negotiating a day already claimed by errands.</li>
+        <li><strong>Eat something real before you leave town,</strong> so hunger doesn't cut the outing short.</li>
+        <li><strong>Leave the agenda at home,</strong> including the phone, if you can stand it for an hour.</li>
+        <li><strong>Let it be short.</strong> A reset doesn't need to last all day to count.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Nobody's to-do list gets shorter because of one quiet afternoon at Farragut State Park. But the week between now and Christmas goes a lot easier with one stretch of unscheduled time in it than with none at all. Fuel up at Everbowl Spokane Valley on the way out of town, and check the full <a href="/#menu">menu</a> for whatever sounds good before the drive.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
