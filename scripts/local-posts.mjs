@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "round-lake-state-park-short-december-walk",
+    title: "Take a Short December Walk at Round Lake State Park",
+    description: "Plan a daylight stroll near Sagle, Idaho, with a simple way to look for winter changes along the shore and two Everbowl picks for Spokane Valley.",
+    category: "North Idaho",
+    date: "2026-12-16",
+    readMins: 4,
+    image: "/blog-img/round-lake-d-taylor-2015.webp",
+    imageAlt: "Tall conifers reflected in Round Lake, with reeds and lily pads along the shore in May",
+    keywords: ["Round Lake State Park", "Sagle Idaho winter walks", "Round Lake shoreline trail", "North Idaho day trips", "Blue Lagoon bowl", "Iced Strawberry Matcha"],
+    disclaimer: "Check park bulletins and current trail conditions before setting out, and confirm the Spokane Valley shop’s opening status before planning a separate visit.",
+    body: `
+      <p>Start at the day-use area of <a href="https://parksandrecreation.idaho.gov/state-park/round-lake-state-park/">Round Lake State Park</a> near Sagle, Idaho, and make the shoreline your destination. The park sits beside a 58-acre lake south of Sandpoint. In December, a short walk gives you time to look across the water, notice what’s changed in the woods, and head back while there’s daylight. The state lists both hiking and snowshoeing here, so check the trail surface before choosing how far to go.</p>
+      <h2>Pick a turnaround before you start</h2>
+      <p>Look at the <a href="https://parksandrecreation.idaho.gov/wp-content/uploads/parks/priest-lake/Round-Lake-Year-Around-Trail-2-2009.pdf">park’s posted trail map</a> before you leave the day-use area. Identify where you parked and where the signed paths reach the shore. Choose a short stretch and return on the same path. A spot where you can see the opposite bank makes a natural stopping point. If you reach your planned turnaround time before you get there, head back from where you are.</p>
+      <p>Leave room in your plan for the pace of the group. Some people will want to pause for photos and look at the trees. A child may want to stop at every bend. If you’re walking with someone who prefers a shorter route, agree on the first spot where you’ll check in about going farther. Follow posted signs for trail use and closures. If you see groomed ski tracks, keep your boots and snowshoes out of the grooves.</p>
+      <h2>Look once across the lake and once at your feet</h2>
+      <p>From a clear spot on the trail, look across to the far bank. On a calm day you may see the treeline reflected in open water. A breeze can break the reflection into narrow bands. Look closer at the shoreline for the different shapes made by stems and branches. The photograph above was taken in May 2015, so use it as a seasonal comparison. See which details you can still spot in December.</p>
+      <p>The park describes pines, hemlocks, and larches around the lake. The <a href="https://research.fs.usda.gov/feis/species-reviews/larocc">U.S. Forest Service’s western larch profile</a> explains why some conifers here can stand bare in winter. Western larch sheds its needles in fall. If you’re with kids, have them pick two trees they can see without leaving the path and describe what’s on the branches. Back at home, they can look up which local conifers keep their needles through winter.</p>
+      <h2>Start early enough to finish in daylight</h2>
+      <p>The park is at <strong>1880 Dufort Road, Sagle, Idaho</strong>. Idaho Parks and Recreation lists standard day-use hours of 7 a.m. to 10 p.m. and says park managers can adjust them. Plan a daytime visit, check the park page for bulletins, and call <a href="tel:+12082633489">208-263-3489</a> if you need current information about trail access or facilities. Drivers should check the <a href="https://parksandrecreation.idaho.gov/discounts-policies-info/">state park vehicle entry information</a> and <a href="https://itd.idaho.gov/travel">Idaho 511 road reports</a> before leaving.</p>
+      <p>If you’re coming from Spokane Valley, save the park address and make your first decision before you start the drive. Decide how late you’re comfortable starting the walk. That gives you an easy way to shorten the outing if the drive takes longer than planned. At the park, use the first view of the water as your minimum outing and add time on the trail if conditions suit your group.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>The <a href="https://everbowlspokane.com/#menu">Blue Lagoon bowl</a> pairs Blue Majic, pitaya, and Coco Love with chia pudding, strawberry, pineapple, and coconut. The drinks menu also lists <a href="https://everbowlspokane.com/#sips">Iced Strawberry Matcha</a>. As of December 16, Everbowl Spokane Valley’s site lists the shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> before planning a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Round_Lake_State_Park.jpg">Round Lake State Park, May 2015</a> by D.Taylor in Idaho via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "pullman-depot-train-car-holiday-bazaar",
     title: "Shop a Holiday Bazaar Inside Pullman’s Train Cars",
     description: "Visit Pullman’s December 19 Train Car Holiday Bazaar, see how the old depot served passengers and freight, and save two Everbowl picks for Spokane Valley.",
