@@ -6271,4 +6271,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+  {
+    slug: "hot-cocoa-bombs-decoded-december-treat-spokane-valley",
+    title: "Hot Cocoa Bombs, Decoded: What's Actually in December's Viral Treat",
+    description:
+      "An honest look at what's really inside a hot cocoa bomb — sugar, cocoa, and marshmallow — plus two Everbowl Spokane Valley picks that scratch the same craving.",
+    category: "Nutrition",
+    date: "2026-12-16",
+    readMins: 5,
+    image: "/blog-img/duo-cacao-wow-base-pint--cinnamon-ice-blended-coffee.jpg",
+    imageAlt: "Cacao Wow acai base and Cinnamon Ice Blended Coffee from Everbowl Spokane Valley",
+    keywords: [
+      "hot cocoa bombs nutrition",
+      "holiday treats sugar spokane",
+      "december sweets inland northwest",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>If you've been anywhere near a Spokane Valley grocery aisle, a holiday craft fair, or a kid's classroom gift exchange this month, you've seen them: hot cocoa bombs, the hollow chocolate spheres packed with cocoa powder and mini marshmallows that "explode" open when you drop them into a mug of hot milk. They're genuinely fun to watch melt open, which is a big part of why they've taken over December the last few years. But fun to watch and nutritionally sleepy are two different things, and it's worth knowing what's actually inside one before it becomes a nightly habit for the rest of the month.</p>
+
+      <h2>What's actually in a cocoa bomb</h2>
+      <p>Strip away the showmanship and a hot cocoa bomb is really three layers of sugar stacked on top of each other. The shell is tempered chocolate or compound chocolate coating, which is mostly sugar and fat with a little cocoa solid for flavor. Inside that shell sits a scoop of sweetened cocoa mix — itself already heavy on sugar before it ever touches milk — plus a handful of mini marshmallows, which are essentially pure sugar and gelatin. None of that is surprising once you say it out loud, but it adds up faster than people expect in a single mug.</p>
+      <ul>
+        <li><strong>Added sugar:</strong> often 20 to 30 grams or more per bomb before you've even added the milk's own sugar, which puts a single mug well into dessert territory.</li>
+        <li><strong>Protein:</strong> close to zero. Unless it's made with milk instead of water, a cocoa bomb is almost entirely sugar, fat, and flavor — there's nothing in the bomb itself doing any nutritional work.</li>
+        <li><strong>Fat:</strong> a real amount from the chocolate shell, which is part of why it feels so rich and why one is usually plenty.</li>
+      </ul>
+
+      <blockquote>A hot cocoa bomb isn't secretly healthy, and it was never trying to be. It's a dessert designed to look like a trick — which is a fine thing to enjoy once in a while, as long as you're not also telling yourself it's "just hot chocolate."</blockquote>
+
+      <h2>Why it matters more in a Spokane Valley December than any other month</h2>
+      <p>One cocoa bomb after a cold walk is nothing to think twice about. The issue is December's math: a bomb at the office party, another one the kids make you drop in their mug after sledding, a third from the craft fair gift bag, and suddenly a week has gone by with three or four extra servings of straight sugar on top of an already treat-heavy month of cookies, candy canes, and holiday dinners. None of that is a reason to skip the cocoa bomb entirely — it's a reason to be a little more deliberate about what the rest of your day's drinks and snacks are actually doing for you.</p>
+
+      <h2>A real-protein alternative that still feels like a treat</h2>
+      <p>This is where Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, can fill the same craving without the sugar-on-sugar-on-sugar stacking. A <a href="/#menu">Full Moon</a> bowl leans on cacao, banana, and peanut butter for that same rich, chocolatey comfort a cocoa bomb is going for, but it's built around real fruit and protein instead of marshmallows and cocoa mix doing all the work. If you'd rather sip something warm after a cold errand or a kids' snow day, a <a href="/#sips">Cinnamon Ice Blended Coffee</a> brings real cacao and coffee together into a drink that reads like a treat without being pure sugar in a mug. Both are easy to grab through <a href="/#order">online ordering</a> on a busy December afternoon, and the full <a href="/#menu">menu</a> has more options if neither fits what you're craving.</p>
+
+      <ol>
+        <li><strong>Let the cocoa bomb be the occasional treat it's designed to be,</strong> not an everyday mug.</li>
+        <li><strong>Watch the stacking, not the single cup.</strong> One bomb at one party is nothing; three sweet drinks spread across one December day is what actually adds up.</li>
+        <li><strong>Reach for a Full Moon bowl or a Cinnamon Ice Blended Coffee</strong> when you want that same rich, cacao-forward flavor with real nutrition behind it.</li>
+        <li><strong>Keep real food in the mix,</strong> so the sweet drinks of the season stay a bonus instead of standing in for an actual meal.</li>
+      </ol>
+
+      <h2>The honest bottom line</h2>
+      <p>Hot cocoa bombs aren't a villain, and nobody needs to feel guilty about dropping one in a mug for the kids on a snowy afternoon. They're just dessert wearing a costume, and knowing that makes it a lot easier to enjoy one without three more sneaking in behind it before New Year's. For the days you want the same rich, chocolatey comfort with something real behind it, a Full Moon bowl or a Cinnamon Ice Blended Coffee from Everbowl Spokane Valley covers the craving honestly.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
+    `,
+  },
 ];
