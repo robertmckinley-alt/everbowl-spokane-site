@@ -6419,4 +6419,50 @@ export const POSTS = [
       <p>Shipping deadlines don't wait, but a well-planned errand day doesn't have to be miserable either. Pack ahead, chain your stops, and make Everbowl Spokane Valley part of the loop instead of a separate trip. Check the full <a href="/#menu">menu</a> before you head out — whatever you grab, it beats standing in line on an empty stomach.</p>
     `,
   },
+
+  {
+    slug: "hosting-christmas-dinner-cook-fuel-spokane-valley",
+    title: "Hosting Christmas Dinner? Fuel the Cook, Not Just the Feast",
+    description:
+      "If you're cooking the big meal this Christmas, it's easy to feed everyone else and skip your own plate. A realistic plan for the host in Spokane Valley.",
+    category: "Health",
+    date: "2026-12-17",
+    readMins: 5,
+    image: "/blog-img/duo-bruschetta-avocado-toast--chia-pudding-whatever-bowl.jpg",
+    imageAlt: "Bruschetta Avocado Toast and Chia Pudding Whatever Bowl from Everbowl Spokane Valley",
+    keywords: [
+      "hosting christmas dinner spokane valley",
+      "christmas cooking day fuel",
+      "feeding the cook christmas",
+      "everbowl spokane valley",
+      "christmas day spokane valley",
+    ],
+    body: `
+      <p>If you're the one hosting this year, Christmas morning starts long before anyone opens a gift. The ham or prime rib needs its oven window, the potatoes need peeling, someone has to keep the kids occupied while you work, and the whole thing is timed backward from a dinner hour that doesn't move. Thanksgiving gets all the attention as the marathon cooking day of the year, but a hosted Christmas is its own version of the same grind — often with more dishes, more relatives in the kitchen offering to "help," and less margin, since presents, church, and extended family visits are all competing for the same few hours.</p>
+
+      <h2>The host's plate is usually the empty one</h2>
+      <p>It's a familiar pattern: you taste the gravy, steal a roll, finish someone's crust scraps, and call that breakfast. None of it adds up to an actual meal, and none of it has much protein in it. For the person managing a hot oven, sharp knives, and a kitchen full of underfoot relatives for six-plus hours, running low on fuel isn't just unpleasant — it's when people get short-tempered or genuinely careless near a stove. Whoever's doing the most physical work in the house that day is frequently the one who's eaten the least, and that math doesn't work.</p>
+
+      <blockquote>The cook is usually the first person up and the last person to sit down at their own table. That's exactly the person who needs a real breakfast, not the one who can skip it until dinner's on the table.</blockquote>
+
+      <h2>A plan that survives a full house</h2>
+      <p>You don't need to leave the kitchen to eat something real today. You need food that works with one hand, doesn't dirty another pot, and actually has protein and fiber in it instead of just butter and sugar.</p>
+      <ul>
+        <li><strong>Before the kitchen gets loud:</strong> eat something real while it's still just you and the coffee maker. Once the oven, stovetop, and a houseful of relatives are all going at once, stopping for yourself gets a lot harder.</li>
+        <li><strong>Mid-morning, once the basting and peeling are underway:</strong> have something already made and ready to grab — this is the window most hosts skip completely, usually in favor of raw cookie dough or pie filling "quality control."</li>
+        <li><strong>Right before the table's set:</strong> a quick protein-forward bite or a cold drink keeps you from being the most exhausted person at your own dinner.</li>
+      </ul>
+
+      <h2>Where Everbowl fits into a hosting day in Spokane Valley</h2>
+      <p>Everbowl Spokane, at <a href="/#location">13216 E Sprague Ave</a> in Spokane Valley, is built for exactly this kind of morning. A <a href="/#toast">Bruschetta Avocado Toast</a> — avocado spread, tomato, basil, and balsamic on artisan bread — is a real breakfast you can eat standing at the counter in under five minutes, before the first pot even hits the stove. For the stretch after that, when you can't step away again, a <a href="/#menu">Chia Pudding Whatever Bowl</a> is the smarter move than it sounds: it's made cold and ahead of time, so it's already in the fridge waiting, no extra dish to wash, and it holds you through the long middle hours of a hosting day far better than another taste of stuffing does.</p>
+      <p>Both travel well if you'd rather pick them up on the way home from an early church service or a gift-opening stop at a relative's house, and both are easy to <a href="/#order">order ahead online</a> so they're ready the moment you walk in the door with a full car and a longer list than usual.</p>
+
+      <h2>Let one meal today be easy on purpose</h2>
+      <p>Hosting is already a full day of feeding other people. Letting one of your own meals be something you didn't have to cook, plate, or clean up after isn't cutting a corner — it's the one part of the day that's allowed to be simple. Everbowl Spokane Valley is open through the holiday rush; check the <a href="/#menu">menu</a> and swing by on your way to, or in a break from, the kitchen.</p>
+
+      <p>However the table comes together this year, from everyone at Everbowl Spokane: have a good Christmas.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];
