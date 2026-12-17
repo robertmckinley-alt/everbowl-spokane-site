@@ -6370,4 +6370,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual nutrition needs.</em></p>
     `,
   },
+
+  {
+    slug: "beat-the-shipping-deadline-spokane-valley",
+    title: "Beat the Shipping Deadline: Fueling Spokane Valley's Last Rush to Mail Christmas Packages",
+    description:
+      "Ground shipping cutoffs for Christmas delivery land right about now. A practical plan for a Spokane Valley mailing errand day, plus two Everbowl picks that keep you moving.",
+    category: "Family",
+    date: "2026-12-17",
+    readMins: 5,
+    image: "/blog-img/duo-classic-avocado-toast--cold-brew-cinnamon-foam.jpg",
+    imageAlt: "Classic Avocado Toast and cinnamon cold foam cold brew from Everbowl Spokane Valley",
+    keywords: [
+      "christmas shipping deadline spokane",
+      "mail packages before christmas",
+      "spokane valley holiday errands",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Somewhere around the third week of December, every major carrier's practical cutoff for standard Christmas delivery quietly arrives — ground shipping first, then two-day, then the pricier express options as the calendar runs out. If you've got gifts to send to family outside the Inland Northwest, this is usually the window, and it tends to sneak up faster than people expect. One day you're thinking "I'll mail that next week," and the next, next week is gone and you're standing in a line at the post office with everyone else who had the same thought.</p>
+
+      <h2>Why this errand is harder than it looks</h2>
+      <p>Mailing holiday packages isn't just dropping a box on a counter. It's finding boxes that fit, digging up tape and a working pen, confirming addresses you haven't used since last Christmas, and then actually getting to a post office or shipping counter during hours that overlap with everyone else in Spokane Valley trying to do the same thing on the same few days. Lines at USPS locations and UPS Store counters both tend to stretch longest in this exact stretch before the holiday, and an errand that should take twenty minutes can eat an entire lunch break.</p>
+      <ul>
+        <li><strong>Pack the night before, not the morning of.</strong> Taping a box at the counter while people queue behind you is its own kind of stress.</li>
+        <li><strong>Call ahead or check a carrier's site for that specific day's cutoff.</strong> Ground, 2-Day, and overnight options all have different last-practical-ship dates, and they move depending on the destination.</li>
+        <li><strong>Bundle the errand with something else you already have to do,</strong> so it doesn't become its own separate trip across town.</li>
+      </ul>
+
+      <h2>Make it one trip, not three</h2>
+      <p>If your route already runs along Sprague Avenue — and for a lot of Spokane Valley, it does — this is the week to chain your stops instead of scattering them across separate days. Mail the boxes, grab the one or two gifts still missing from the list, and swing by Everbowl at <a href="/#location">13216 E Sprague Ave</a> on the way through. Treating the whole loop as one trip instead of three cuts down on the number of times you have to find parking, sit in traffic, or talk yourself back into the car in the cold.</p>
+
+      <blockquote>The errands that actually get finished this week are the ones chained to something else already on the calendar — not the ones waiting for a free hour that never quite shows up.</blockquote>
+
+      <h2>Fuel for a stand-in-line kind of day</h2>
+      <p>A shipping-counter errand usually means standing, waiting, and juggling boxes with your hands full — not exactly the moment for a sit-down meal, but still a day your body needs real food to get through. Our <a href="/#toast">Classic Avocado Toast</a> is built for exactly this: artisan rustic bread, house-made avocado spread, a little honey and chili flake, eaten in a few bites with one hand while the other holds a parcel. It's fat, fiber, and real food without needing a fork. Pair it with a <a href="/#sips">cold brew</a> — ask for the cinnamon cold foam while it's on the menu — for the kind of steady, not-jittery energy that gets you through a line that's longer than you planned for.</p>
+      <p>If you'd rather sip something on the move instead of sitting with a plate, a <a href="/#smoothies">PB Cacao Dream</a> smoothie covers protein and real fruit in a cup that fits in a cupholder between the post office and the next stop. Either way, <a href="/#order">ordering ahead online</a> means it's ready when you pull in, which matters more than usual on a day already packed with waiting around.</p>
+
+      <h2>A simple plan for shipping day</h2>
+      <ol>
+        <li><strong>Box and label everything the night before.</strong> Save the counter time for paying and dropping off, not packing.</li>
+        <li><strong>Check that day's actual cutoff</strong> for the shipping speed you need — don't assume last year's dates still apply.</li>
+        <li><strong>Chain the errand to a stop you're already making,</strong> Sprague Avenue included.</li>
+        <li><strong>Eat something real before you stand in line,</strong> so hunger isn't competing with your patience.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Shipping deadlines don't wait, but a well-planned errand day doesn't have to be miserable either. Pack ahead, chain your stops, and make Everbowl Spokane Valley part of the loop instead of a separate trip. Check the full <a href="/#menu">menu</a> before you head out — whatever you grab, it beats standing in line on an empty stomach.</p>
+    `,
+  },
 ];
