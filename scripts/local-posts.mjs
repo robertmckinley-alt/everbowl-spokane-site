@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-campbell-house-holidays-kitchen",
+    title: "Meet the Cook at Spokane’s Campbell House Holidays",
+    description: "See December holiday preparations through the eyes of the Campbell household cook, make a calling card, and save two Everbowl picks for Spokane Valley.",
+    category: "Spokane Area",
+    date: "2026-12-17",
+    readMins: 4,
+    image: "/blog-img/campbell-house-kitchen-antony-22-2018.webp",
+    imageAlt: "A white worktable and a dark stove beneath a broad hood in the Campbell House kitchen",
+    keywords: ["Campbell House Holidays 2026", "Spokane Campbell House kitchen", "Browne’s Addition holiday outings", "Northwest Museum of Arts and Culture", "PB Crunch Toast", "Cold Brew + Cinnamon Cold Foam"],
+    disclaimer: "Check the museum’s calendar for current ticket details and the Everbowl Spokane Valley location page before planning a separate stop.",
+    body: `
+      <p>At Spokane’s Campbell House this December, ask Hulda the cook what she would do first to get ready for company. The Northwest Museum of Arts &amp; Culture’s living-history program brings the Campbell household and its staff into the holiday preparations. The museum lists a scavenger hunt, a chance to make a calling card, and a cookie to take home. All four dates are on the <a href="https://www.northwestmuseum.org/exhibitions/campbell-house">Campbell House Holidays page</a>.</p>
+      <h2>Look for the work behind a holiday visit</h2>
+      <p>The kitchen photo above shows the worktable in front of a dark stove and a large hood. When you get to the house, look for the table first. Think about where you would set out a bowl, roll dough, and put a finished batch to cool. Then ask the interpreter which part of the holiday cookie preparation she can show you. You can use that conversation to compare the room with a kitchen you know.</p>
+      <p>The museum describes a household that generally employed a cook, a coachman, two maids, and a gardener. The staff had a dining room of their own, and the house had a call box to summon them when needed. If you’re exploring with kids, ask them to pick a job involved in getting a meal from the kitchen to the dining room. Then look at the rooms and doorways along the visitor route and talk about how the staff might have moved through the house. The <a href="https://www.northwestmuseum.org/exhibitions/campbell-house">museum’s household history</a> gives those details some context.</p>
+      <h2>Make a calling card for someone you’d visit</h2>
+      <p>The museum describes Grace Campbell calling on acquaintances and hosting formal dinners. The program’s calling-card activity gives you something to make while you think about how a visit began. Put your name on the card, then pick someone you would have gone to see. With children, ask what they would do today if they wanted to let that person know they had stopped by. Their answer gives you a starting point for asking an interpreter how the card was used.</p>
+      <p>If you try the scavenger hunt, give each person one find to explain afterward. Ask what it helped them notice about the house and why they might have walked past it on a regular visit. Keep an eye out for details used in everyday work, such as the way a room is lit or how close a work surface is to the stove. The photo is from 2018, so the decorations and objects on view may differ when you visit.</p>
+      <h2>Choose one of four afternoons in Browne’s Addition</h2>
+      <p>The museum lists the event for <strong>Saturday and Sunday, December 19 and 20, and Tuesday and Wednesday, December 22 and 23, 2026</strong>. Visit Spokane lists noon to 4 p.m. Pacific for both date ranges. The event is included with museum admission and is free for MAC members. Start at the main museum building at <strong>2316 W. First Ave., Spokane</strong> to check in. The museum offers tickets there and through its online calendar. See the <a href="https://www.visitspokane.com/events/type/museums-exhibits/">Visit Spokane museum calendar</a> and the <a href="https://www.northwestmuseum.org/visit/plan-your-visit">MAC visitor guide</a> for hours and access details.</p>
+      <p>The MAC identifies the historic house as having limited accessibility and lists the Carriage House Activity Center as accessible. If stairs affect your visit, call <a href="tel:+15094563931">509-456-3931</a> to ask which parts of the holiday program you can reach before purchasing tickets.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>The <a href="https://everbowlspokane.com/#toast">PB Crunch Toast</a> has crunchy peanut butter spread, banana, cacao nibs, and honey. The drinks menu lists <a href="https://everbowlspokane.com/#sips">Cold Brew + Cinnamon Cold Foam</a>. As of December 17, Everbowl Spokane Valley’s site lists its shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> for an opening update before planning a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Campbell_House_Spokane_Kitchen_2018.jpg">Campbell House kitchen, 2018</a> by Antony-22 via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "round-lake-state-park-short-december-walk",
     title: "Take a Short December Walk at Round Lake State Park",
     description: "Plan a daylight stroll near Sagle, Idaho, with a simple way to look for winter changes along the shore and two Everbowl picks for Spokane Valley.",
