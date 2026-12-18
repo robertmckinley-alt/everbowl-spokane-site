@@ -883,14 +883,6 @@ window.EVERBOWL_SPOKANE_MENU = {
           "photoUrl": "https://d1l12lvgx8sdvb.cloudfront.net/759e8722-7048-4ff1-bb1b-043a099fe741/i/20260923172657480/sm/Mango%20Base%20Pint.jpg"
         },
         {
-          "id": "passion-fruit-base-pint",
-          "name": "Passion Fruit Base Pint",
-          "description": "Take home your favorite base. Available for a limited time.",
-          "price": "9.99",
-          "sizes": [],
-          "photoUrl": null
-        },
-        {
           "id": "guava-base-pint",
           "name": "Guava Base Pint",
           "description": "Take home your favorite base. Available for a limited time.",
