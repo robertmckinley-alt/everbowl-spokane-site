@@ -6517,4 +6517,57 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "ugly-sweater-party-season-spokane-valley",
+    title: "Ugly Sweater Party Season: Eating Real Food Before the Punch Bowl Takes Over",
+    description:
+      "Ugly sweater parties are everywhere in Spokane Valley this week. Here's how to show up fed and fueled instead of running on eggnog, chips, and sugar cookies alone.",
+    category: "Local Events",
+    date: "2026-12-18",
+    readMins: 5,
+    image: "/new/assets/brand/whatever-bowl.webp",
+    imageAlt: "Build Your Own Whatever Bowl from Everbowl Spokane Valley",
+    keywords: [
+      "ugly sweater party spokane valley",
+      "holiday party food spokane",
+      "christmas party season inland northwest",
+      "everbowl spokane valley",
+      "spokane valley holiday potluck fuel",
+    ],
+    body: `
+      <p>The week before Christmas is when the ugly sweater parties finally land — the neighborhood get-together, the friend group's annual tradition, the one your kid's school parent group has been texting about since Thanksgiving. They're one of the better parts of December in Spokane Valley: low stakes, genuinely fun, and an easy excuse to see people you otherwise only wave at from the driveway. The catch is that almost nobody eats a real meal before one. You tell yourself there will be food there, and there usually is — but it's spiked punch, a vegetable tray nobody touches, and three kinds of sugar cookies, which isn't the same as dinner.</p>
+
+      <h2>Why "there'll be snacks" isn't a plan</h2>
+      <p>Party food and an actual meal are different things, and the gap between them shows up a few hours in, right around the white elephant gift swap or the ugly sweater contest voting.</p>
+      <ul>
+        <li><strong>Holiday snack tables run heavy on sugar and salt, light on protein.</strong> Fine in small amounts, not great as the only thing you've eaten since lunch.</li>
+        <li><strong>Eggnog and spiked cider hit differently on an empty stomach.</strong> A lot of "I don't feel great" at the end of a party is really just skipped dinner plus holiday drinks.</li>
+        <li><strong>Parties stretch later than planned.</strong> What looked like a two-hour stop turns into four, and nobody budgeted for that many hours on cheese cubes and candy canes.</li>
+      </ul>
+
+      <h2>Eat something real before you put the sweater on</h2>
+      <p>The fix doesn't require skipping the cookie table — it just means not arriving to the party already running on fumes. A <a href="/#menu">PB Everbowl</a> before you leave the house gives you real protein and slow-digesting carbs that will actually carry you through a few hours of mingling, unlike a handful of chips eaten standing up by the drink table. It's filling without being heavy, which matters when you're about to spend the evening holding a cup in one hand and a plate of someone else's potluck dish in the other.</p>
+      <p>Running short on time between work, wrapping gifts, and finding the actual ugliest sweater in your closet? A <a href="/#smoothies">PB Cacao Dream</a> smoothie takes five minutes to drink in the car and does the same job — banana, peanut butter, cacao, and almond milk, no plate or fork required. Either option beats showing up to a 7 p.m. party having not eaten anything substantial since your lunch break.</p>
+
+      <blockquote>A real meal before the party means you actually get to enjoy the cookie table instead of needing it to survive the evening.</blockquote>
+
+      <h2>Hosting this year? Bring something besides sugar</h2>
+      <p>If you're the one hosting or signed up to bring a dish to the potluck, the easiest contribution that won't get lost next to five desserts is something with actual substance. A topped <a href="/#menu">Chia Pudding Bowl</a> station — chia pudding, fresh fruit, granola, a few topping tins set out buffet-style — reads as festive, travels well in a cooler, and gives guests one option on the table that isn't candy, cookies, or chips. It disappears fast at parties for exactly that reason.</p>
+      <p>For the host managing the whole night solo, that's one less thing to cook from scratch between decorating and vacuuming before guests arrive. Order ahead at <a href="/#order">Everbowl Spokane Valley</a> and pick it up on your way home from the last-minute grocery run — one stop instead of two.</p>
+
+      <h2>A simple plan for party season</h2>
+      <ol>
+        <li><strong>Eat something with real protein before you leave the house,</strong> even if food is promised at the party.</li>
+        <li><strong>Pace the eggnog and spiked cider</strong> — it lands harder on an empty stomach than it will after a real meal.</li>
+        <li><strong>Bringing a dish?</strong> Add one option that isn't sugar — fruit, chia pudding, or anything with actual fiber and protein.</li>
+        <li><strong>Plan for the party to run long.</strong> A few hours of snacking adds up faster than it feels like in the moment.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Ugly sweater parties are one of the easiest, most genuinely fun traditions Spokane Valley has going this time of year — they just work better on a full stomach. Grab something real at <a href="/#location">13216 E Sprague Ave</a> before you head out, or <a href="/#order">order ahead online</a> so it's ready between wrapping presents and finding your gaudiest sweater. Check the <a href="/#menu">menu</a>, fuel up, and let the party actually be the fun part of the night instead of damage control.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];
