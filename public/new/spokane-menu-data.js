@@ -942,6 +942,9 @@ window.EVERBOWL_SPOKANE_MENU = {
   };
   // Manufacturer photos supplement items without an Incentivio product photo.
   const manufacturerPhotos = {
+    "Guava Base Pint": {"url": "https://everbowlcatering.com/site/menu/guava-pint.webp", "source": "https://everbowlcatering.com/menu"},
+    "Ube Base Pint": {"url": "https://everbowlcatering.com/site/menu/ube-pint.webp", "source": "https://everbowlcatering.com/menu"},
+    "Pineapple Base Pint": {"url": "https://everbowlcatering.com/site/menu/pineapple-pint.webp", "source": "https://everbowlcatering.com/menu"},
     "Honest Kids Apple Juice": {
       "url": "https://www.coca-cola.com/content/dam/onexp/us/en/brands/honest/refresh/products/honest-kids-product-img-apple.jpg",
       "source": "https://www.coca-cola.com/us/en/brands/honest"
