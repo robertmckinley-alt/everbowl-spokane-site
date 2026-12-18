@@ -479,3 +479,15 @@ body.counter-storefront .fs-smoothie h3{font-size:22px}
 body.counter-storefront .fs-toast>img{max-height:260px;padding:10px}
 body.counter-storefront .fs-toast-grid{row-gap:24px}
 }
+
+/* Visible, compact ordering actions. */
+body.counter-storefront a.eb-order-small{background:#dcebcf;color:#203b25;border-color:#62795a;box-shadow:0 2px 0 #a5b695;transition:background-color .15s ease,box-shadow .15s ease}
+body.counter-storefront a.eb-order-small:hover{background:#c9dfb9;color:#172e1c;box-shadow:0 3px 0 #91a67f}
+body.counter-storefront a.eb-order-small:active{transform:translateY(1px);box-shadow:none}
+/* Let each drinks panel fit its contents instead of matching the tallest group. */
+body.counter-storefront .fs-sips-layout{align-items:start}
+body.counter-storefront .fs-sips-groups{align-items:start;align-content:start;grid-auto-rows:auto}
+body.counter-storefront .fs-sips-group{align-self:start;height:auto;min-height:0}
+body.counter-storefront .fs-sips .fs-sips-group li{min-height:0;padding-block:8px}
+body.counter-storefront .fs-location-layout>div{min-width:0}
+body.counter-storefront .fs-map{min-width:0;max-width:100%}
