@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "richland-reach-museum-columbia-river-fish",
+    title: "Watch Columbia River Fish at Richland’s REACH Museum",
+    description: "Start at the live fish exhibit, look for clues about life in the Columbia River, and save two Everbowl picks for a future Spokane Valley stop.",
+    category: "Inland Northwest",
+    date: "2026-12-18",
+    readMins: 4,
+    image: "/blog-img/hanford-reach-dj-cane-2019.webp",
+    imageAlt: "The Columbia River curves through the dry landscape below the White Bluffs at the Hanford Reach",
+    keywords: ["REACH Museum Richland", "The River Protected aquarium", "Hanford Reach Columbia River", "Tri-Cities winter family outings", "Kids Bowl", "Pitaya Paradise"],
+    disclaimer: "Check the museum’s holiday hours and Everbowl Spokane Valley’s opening status before planning your visits.",
+    body: `
+      <p>On a December visit to Richland’s REACH Museum, give a fish a minute before you reach for the label. Watch whether it holds its position, makes short turns, or crosses the tank in a single sweep. Then try to match what you saw to one of the exhibit’s featured-fish tags. The live aquarium includes fish from the Columbia River and Washington lakes. You can find it in the museum’s <a href="https://visitthereach.us/galleries/the-river-protected/">The River Protected exhibit</a>.</p>
+      <h2>Start with a detail you can see</h2>
+      <p>Try following one fish with your eyes as it turns. A side view might make it easier to see where its fins sit. A view from the front can help you notice the shape of its mouth. Once you’ve seen it move, look at the labels together and see which features help you match a name to the fish. The museum describes its “Do You See Me?” tags as a way to find the featured fish.</p>
+      <p>With kids, turn it into a short drawing exercise. Have them describe where the fins sit and what the tail looks like, then remember one of those details for a sketch later. Take turns choosing the next fish to watch. If another family is at the glass, step back and look at the whole tank for a moment. You might notice a fish you missed when you were looking at one spot.</p>
+      <h2>Connect the tank to a river you can see</h2>
+      <p>The photograph above looks out from the White Bluffs over the Hanford Reach, north of the Tri-Cities. That stretch of the Columbia is one of the river’s few undammed sections in the United States. Look at the river’s bends and islands in the photo and ask where the water might move quickly or slowly. The <a href="https://www.usgs.gov/media/images/upstream-view-columbia-river-flowing-through-hanford-reach">U.S. Geological Survey’s description of the reach</a> puts the landscape in context.</p>
+      <p>The museum’s own grounds offer a different view of the Columbia. Use the <a href="https://visitthereach.us/museum-map/">museum map</a> to find the outdoor paths and river views. If the weather suits a short stop outside, compare the section you can see from the grounds with the bend in the photograph. Back inside, the museum’s <a href="https://visitthereach.us/galleries/gallery-1/">Gallery One</a> covers local plants and animals through the seasons. Look for one detail that helps explain what you noticed outside.</p>
+      <h2>Choose a day around the holiday closures</h2>
+      <p>The museum is at <strong>1943 Columbia Park Trail, Richland</strong>. Its <a href="https://visitthereach.us/plan-your-visit/">visitor guide</a> lists Tuesday through Saturday hours of 10 a.m. to 4:30 p.m. Pacific, with last admission at 4 p.m. General admission includes the permanent exhibits. The museum is closed December 24, 25, and 31, 2026, and January 1, 2027. Check its posted hours before the drive. See the official notices for <a href="https://visitthereach.us/events/museum-closed-christmas-eve-christmas-day/">Christmas</a> and <a href="https://visitthereach.us/events/museum-closed-new-years-eve-new-years-day/">New Year’s</a>.</p>
+      <p>If you’re visiting with children, leave enough time for a second look at the aquarium before you go. Ask which fish they’d show someone on a return visit and what clue they’d give so the other person could find it. The <a href="https://visitthereach.us/accessibility/">museum’s accessibility guide</a> lists wheelchair access to indoor exhibits and outdoor paths, plus loaner wheelchairs and noise-reducing headphones at the front desk.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>For a future Spokane Valley visit, the <a href="https://everbowlspokane.com/#menu">Kids Bowl</a> is listed with the Whatever Bowls. The <a href="https://everbowlspokane.com/#smoothies">Pitaya Paradise smoothie</a> has pitaya, Coco Love, strawberry, pineapple, and coconut milk. As of December 18, the Everbowl Spokane Valley site lists its shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> before planning a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Columbia_River_at_Hanford_Reach.jpg">Columbia River at Hanford Reach, June 2019</a> by DJ Cane via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-campbell-house-holidays-kitchen",
     title: "Meet the Cook at Spokane’s Campbell House Holidays",
     description: "See December holiday preparations through the eyes of the Campbell household cook, make a calling card, and save two Everbowl picks for Spokane Valley.",
