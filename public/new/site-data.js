@@ -380,8 +380,8 @@ window.EVERBOWL_SITE_DATA = {
       }
     ]
   },
-  "disclosure": "Reference pricing comes from Everbowl Mission Valley. Spokane Valley pricing and phone details are to be confirmed.",
-  "priceNote": "Source design sample prices, based on Mission Valley ordering—not verified Spokane Valley prices.",
+  "disclosure": "Spokane online menu base prices, checked December 18, 2026. Add-ons, tax and availability may vary; confirm your total when ordering.",
+  "priceNote": "Spokane online menu base prices. Add-ons and tax may apply.",
   "menuHeadings": {
     "bowls": "Piled high, blended fresh.",
     "smoothies": "Smoothies that actually move.",
