@@ -17,6 +17,14 @@
     document.querySelectorAll('.fs-footer-top>div:last-child>span').forEach(status => {
       if (/order/i.test(status.textContent)) status.replaceWith(orderLink());
     });
+    document.querySelectorAll('a[href]').forEach(link => {
+      const destination = new URL(link.href, location.href);
+      if (destination.origin === location.origin && destination.hash === '#order') {
+        link.href = SPOKANE_ORDER_URL;
+        link.target = '_blank';
+        link.rel = 'noopener noreferrer';
+      }
+    });
     const nav = document.querySelector('#full-nav');
     if (nav && !nav.querySelector('[data-spokane-order]')) {
       const link = orderLink('', 'Order online');

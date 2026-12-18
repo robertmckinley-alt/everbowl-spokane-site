@@ -121,7 +121,7 @@ function postHtml(p) {
     </header>
     <div class="post-hero"><img src="${hero}" alt="${esc(p.imageAlt || p.title)}" width="1200" height="675" /></div>
     <article>
-      ${p.body}
+      ${p.body.replace(/href=(["'])(?:https:\/\/everbowlspokane\.com\/|\/)?#order\1/g, 'href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer"')}
       ${CTA}
       <p class="disclaimer">${esc(p.disclaimer || "This article is general wellness information from Everbowl Spokane and is not medical or dietary advice. Talk to a qualified health professional about your individual needs.")}</p>
     </article>
