@@ -437,3 +437,45 @@ body.counter-storefront a.eb-order-small:focus-visible{outline:3px solid #237d38
 body.counter-storefront .fs-whatever-item>span>a.eb-order-small{display:flex}
 body.counter-storefront .fs-sip-copy>a.eb-order-small{margin-top:7px}
 body.counter-storefront .eb-order-section{align-self:center;justify-self:start}
+
+/* Compact menu cards across every product section. */
+body.counter-storefront .bv-product-photo{aspect-ratio:1.18;padding:8px}
+body.counter-storefront .bv-products{gap:18px}
+body.counter-storefront .bv-product-copy{padding:14px;gap:6px}
+body.counter-storefront .bv-product-copy>h4{font-size:clamp(20px,2vw,25px);line-height:1.12}
+body.counter-storefront .bv-product-copy>p{line-height:1.4}
+body.counter-storefront .bv-product-copy>a.eb-order-small{margin-top:4px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-photo,
+body.counter-storefront .bv-category-merchandise .bv-product-photo{height:clamp(110px,12vw,150px);aspect-ratio:auto;padding:8px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-copy,
+body.counter-storefront .bv-category-merchandise .bv-product-copy{padding:10px 12px 12px;gap:4px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-copy>h4,
+body.counter-storefront .bv-category-merchandise .bv-product-copy>h4{font-size:17px}
+body.counter-storefront .fs-feature-copy{padding:12px 12px 0}
+body.counter-storefront .fs-feature-copy h3{margin:5px 0 6px}
+body.counter-storefront .fs-feature-copy p{margin:0;line-height:1.45}
+body.counter-storefront .fs-smoothie h3{margin:12px 0 6px;font-size:24px;line-height:1.1}
+body.counter-storefront .fs-smoothie>.fs-item-prices{margin:0 0 5px}
+body.counter-storefront .fs-smoothie>p{margin:0;line-height:1.45}
+body.counter-storefront .fs-toast-title{margin-top:12px;gap:10px}
+body.counter-storefront .fs-toast-title h3{font-size:24px;line-height:1.1;margin:0}
+body.counter-storefront .fs-toast>p{margin-top:6px;line-height:1.45}
+body.counter-storefront .fs-menu-item{padding-block:16px}
+body.counter-storefront .fs-menu-item p{margin-top:5px;line-height:1.45}
+body.counter-storefront .fs-feature-copy>a.eb-order-small,
+body.counter-storefront .fs-smoothie>a.eb-order-small,
+body.counter-storefront .fs-toast>a.eb-order-small{margin-top:8px}
+body.counter-storefront .fs-sip-copy>a.eb-order-small{margin-top:3px}
+@media(max-width:620px){
+body.counter-storefront .bv-products{gap:14px}
+body.counter-storefront .bv-product-copy{padding:12px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-photo,
+body.counter-storefront .bv-category-merchandise .bv-product-photo{height:120px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-copy,
+body.counter-storefront .bv-category-merchandise .bv-product-copy{padding:10px}
+body.counter-storefront .bv-category-grab-n-go .bv-product-copy>h4,
+body.counter-storefront .bv-category-merchandise .bv-product-copy>h4{font-size:16px}
+body.counter-storefront .fs-smoothie h3{font-size:22px}
+body.counter-storefront .fs-toast>img{max-height:260px;padding:10px}
+body.counter-storefront .fs-toast-grid{row-gap:24px}
+}
