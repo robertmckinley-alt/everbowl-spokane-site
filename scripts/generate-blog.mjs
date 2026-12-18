@@ -15,7 +15,7 @@ const ROOT = path.join(__dirname, "..");
 const BLOG_DIR = path.join(ROOT, "public", "blog");
 fs.mkdirSync(BLOG_DIR, { recursive: true });
 
-const LOGO = `${SITE}/new/assets/brand/logo-white.png`;
+const LOGO = `${SITE}/new/assets/brand/logo-white-horizontal.png`;
 const THEME_DESCRIPTION = "Everbowl menu favorites and things to do around Spokane, the Inland Northwest, and North Idaho.";
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fmtDate = (iso) =>

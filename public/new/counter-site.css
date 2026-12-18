@@ -416,3 +416,12 @@ body.counter-storefront .fs-menu-title {
   font: 900 clamp(44px, 4.5vw, 72px)/.94 FSBrandon, Arial, sans-serif;
   letter-spacing: -.025em;
 }
+
+/* Keep the horizontal wordmark proportional on mobile Safari. */
+body.counter-storefront #full-header .fs-brand-logo {
+  aspect-ratio: 100 / 27;
+  height: auto;
+  object-fit: contain;
+  image-orientation: none;
+  transform: none;
+}
