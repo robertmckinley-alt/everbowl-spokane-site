@@ -942,6 +942,14 @@ window.EVERBOWL_SPOKANE_MENU = {
   };
   // Manufacturer photos supplement items without an Incentivio product photo.
   const manufacturerPhotos = {
+    "Honest Kids Apple Juice": {
+      "url": "https://www.coca-cola.com/content/dam/onexp/us/en/brands/honest/refresh/products/honest-kids-product-img-apple.jpg",
+      "source": "https://www.coca-cola.com/us/en/brands/honest"
+    },
+    "Red Bull": {
+      "url": "https://www.redbull.com/energydrink/v1/resources/storyblok/images/f/287059/870x2200/ad3b2bd89c/us_ed_250ml_energy-drink_country_rgb__cold_closed_front_com_25.png/m/686x0",
+      "source": "https://www.redbull.com/us-en/energydrink/products/red-bull-energy-drink"
+    },
     "Celsius Orange": {
       "url": "https://www.celsius.com/wp-content/uploads/2023/08/Orange-front.png",
       "source": "https://www.celsius.com/products/"
