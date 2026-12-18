@@ -425,3 +425,15 @@ body.counter-storefront #full-header .fs-brand-logo {
   image-orientation: none;
   transform: none;
 }
+
+/* Keep the padded Nanaberry source photo at the same cup scale as its neighbors. */
+body.counter-storefront .fs-smoothie-photo{width:100%;aspect-ratio:1;overflow:hidden;background:#fff;border-bottom:5px solid var(--eb-ink)}
+body.counter-storefront .fs-smoothie-photo>img{display:block;width:100%;height:100%;padding:10px;object-fit:contain;object-position:center}
+body.counter-storefront .fs-smoothie-photo-nanaberry>img{transform:scale(1.6);transform-origin:center}
+/* Compact ordering links remain distinct from the product name and price. */
+body.counter-storefront a.eb-order-small{display:inline-flex;align-items:center;justify-content:center;gap:6px;width:fit-content;max-width:100%;min-height:34px;margin-top:12px;padding:7px 11px;border:1px solid currentColor;border-radius:0;background:transparent;color:inherit;font:700 13px/1.2 FSProxima,Arial,sans-serif;letter-spacing:0;text-decoration:none;white-space:nowrap;vertical-align:middle;flex:none}
+body.counter-storefront a.eb-order-small:hover{background:#e4ecd6;color:#201f1d}
+body.counter-storefront a.eb-order-small:focus-visible{outline:3px solid #237d38;outline-offset:3px}
+body.counter-storefront .fs-whatever-item>span>a.eb-order-small{display:flex}
+body.counter-storefront .fs-sip-copy>a.eb-order-small{margin-top:7px}
+body.counter-storefront .eb-order-section{align-self:center;justify-self:start}

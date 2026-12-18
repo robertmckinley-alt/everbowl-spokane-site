@@ -25,6 +25,23 @@
         link.rel = 'noopener noreferrer';
       }
     });
+
+    document.querySelectorAll('[data-source-item-id],.fs-feature-bowl').forEach(item => {
+      if (item.querySelector('.eb-order-small')) return;
+      const name = item.dataset.sourceItemName || item.querySelector('h3,h4')?.textContent || 'this item';
+      const target = item.querySelector('.bv-product-copy,.fs-feature-copy,.fs-sip-copy')
+        || (item.matches('.fs-menu-item') ? item.querySelector(':scope > div') : null)
+        || (item.matches('.fs-whatever-item') ? item.querySelector(':scope > span') : null)
+        || item;
+      const link = orderLink('eb-order-small', 'Order ↗');
+      link.setAttribute('aria-label', 'Order ' + name + ' on the Spokane menu');
+      target.append(link);
+    });
+    document.querySelectorAll('#menu,#smoothies,#toast,#sips,.bv-category').forEach(section => {
+      const target = section.querySelector('.fs-section-intro > div:last-child') || section.querySelector('.fs-section-intro') || section.querySelector('.fs-sips-visual') || section.querySelector('.bv-category-heading > div');
+      if (!target || target.querySelector('a[href="' + SPOKANE_ORDER_URL + '"]')) return;
+      target.append(orderLink('eb-order-small eb-order-section', 'Order online ↗'));
+    });
     const nav = document.querySelector('#full-nav');
     if (nav && !nav.querySelector('[data-spokane-order]')) {
       const link = orderLink('', 'Order online');
