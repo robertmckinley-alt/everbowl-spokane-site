@@ -6465,4 +6465,56 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "garland-theater-holiday-classics-family-movie-night-spokane",
+    title: "Garland Theater's Holiday Classics: Fueling a Family Movie Night Out in Spokane",
+    description:
+      "The historic Garland Theater runs holiday classics every December. Here's how to fuel a low-key family movie night without a rushed dinner or a tub of popcorn as the main course.",
+    category: "Local Events",
+    date: "2026-12-18",
+    readMins: 5,
+    image: "/blog-img/duo-nanaberry-bliss--nutty-butty.jpg",
+    imageAlt: "Nutty Butty bowl and Nanaberry Bliss smoothie from Everbowl Spokane Valley",
+    keywords: [
+      "garland theater spokane holiday movies",
+      "spokane garland district december",
+      "family movie night spokane valley",
+      "everbowl spokane valley",
+      "spokane holiday classics screening",
+    ],
+    body: `
+      <p>One week out from Christmas, the to-do list in Spokane Valley is usually long enough that "fun" starts to feel like the thing that gets cut first. The Garland Theater, Spokane's single-screen, independently run movie house up in the Garland District, offers a pretty good antidote: a December lineup that leans on holiday classics, a ticket price that doesn't require a second mortgage, and a night out that's over in under two hours. It's one of the easiest low-key family traditions in the Inland Northwest this time of year, and it works just as well for a couple looking for a cheap date night as it does for a family with kids who are already bouncing off the walls from winter break.</p>
+
+      <h2>Why a movie night still needs an actual plan</h2>
+      <p>A trip to the Garland Theater looks simple on paper — drive up, buy tickets, sit down — but the week before Christmas rarely runs on schedule. Work wraps late, the kids need snow boots found and mittens matched, and by the time everyone's in the car, dinner has usually been quietly skipped. That's how a "quick movie" turns into a tub of popcorn standing in for an actual meal, which works fine for about forty-five minutes before someone in the third row gets cranky or a parent's blood sugar crashes somewhere around the previews.</p>
+      <ul>
+        <li><strong>Showtimes don't move for traffic on Garland Avenue.</strong> Parking and settling in eats more time than people plan for, especially on a packed December weekend.</li>
+        <li><strong>Theater snacks are built for grazing, not for dinner.</strong> Popcorn and candy are fine as a bonus, not as the only thing anyone's eaten since lunch.</li>
+        <li><strong>Winter break schedules are already loose.</strong> Without a normal dinnertime anchoring the evening, it's easy for everyone to eat late, eat little, or eat nothing until the credits roll.</li>
+      </ul>
+
+      <h2>Eat before you find a seat</h2>
+      <p>The fix is the same one that works for any evening show: eat something real before you're sitting in the dark, not after. A <a href="/#menu">Nutty Butty</a> bowl — açaí, peanut butter, almond butter, almonds, and everoats — is close enough to a full meal that it can stand in for dinner on a night that's too rushed for a sit-down plate, and it travels fine in the car on the drive up from Spokane Valley. Kids tend to go for it without a fight, which matters more than usual on a night when nobody has the patience for a food argument before the opening credits.</p>
+      <p>If the group is splitting up — some people eating dinner first, others running later — a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is the easy backup: real fruit, no utensils, done in the time it takes to find a parking spot near the theater. Either way, you walk into the Garland Theater with something in your stomach besides anticipation, which makes the popcorn an actual treat again instead of damage control.</p>
+
+      <blockquote>Theater snacks are a lot more fun when they're not also serving as the only meal you've had since breakfast.</blockquote>
+
+      <h2>After the credits roll</h2>
+      <p>A holiday classic at the Garland Theater tends to run long enough that by the time the lights come up, it's genuinely late — especially with kids who were already running on fumes going in. This is where Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, earns its spot on the way home: a <a href="/#sips">Cacao Ice Blended Coffee</a> makes a reasonable grown-up nightcap that isn't full-strength caffeine at 9 p.m., and it beats stopping somewhere for a second round of sugar on top of the candy counter. <a href="/#order">Order ahead online</a> on your way out of the theater parking lot and it's ready by the time you've made the short drive back down to Sprague.</p>
+
+      <h2>A simple plan for movie night</h2>
+      <ol>
+        <li><strong>Check the Garland Theater's current December lineup</strong> before you commit to a night, since holiday classics tend to run limited showings.</li>
+        <li><strong>Eat a real meal before you leave the house,</strong> not after you sit down.</li>
+        <li><strong>Let the popcorn and candy be a genuine treat,</strong> not a stand-in for dinner.</li>
+        <li><strong>Build in a stop on the way home</strong> if the showing runs late, so the night ends on something besides whatever's left in the car.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>A night at the Garland Theater is one of the cheapest, easiest traditions going in Spokane during the final stretch before Christmas — but it only stays easy if the eating part of the evening gets a few minutes of planning too. Fuel up with something real before the previews, let the theater snacks be a bonus instead of dinner, and swing by Everbowl Spokane Valley on the way home if the night runs late. Check the <a href="/#menu">menu</a> before you head out and make the whole evening a little less rushed.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];
