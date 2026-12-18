@@ -498,7 +498,7 @@ body.counter-storefront .fs-signature-list .fs-menu-item{display:flex;flex-direc
 body.counter-storefront .fs-signature-list .fs-signature-photo{display:block;width:100%;height:auto;aspect-ratio:1.15;object-fit:contain;background:#fff}
 body.counter-storefront .fs-signature-list .fs-menu-item>div{flex:initial;padding:12px 2px 0}
 body.counter-storefront .fs-signature-list .fs-menu-item h4{font-size:26px;line-height:1.08;margin:0 0 6px}
-body.counter-storefront .fs-signature-list .fs-price{display:block;max-width:none;text-align:left;padding:0;font-size:14px;line-height:1.4}
+body.counter-storefront .fs-signature-list .fs-menu-item .fs-price{display:block;max-width:none;text-align:left;padding:0;font-size:14px;line-height:1.4}
 body.counter-storefront .fs-signature-list .fs-menu-item p{margin:6px 0 0;font-size:15px;line-height:1.4}
 body.counter-storefront .fs-signature-list .eb-order-small{margin-top:8px}
 @media(max-width:900px){body.counter-storefront .fs-signature-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
