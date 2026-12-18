@@ -940,7 +940,30 @@ window.EVERBOWL_SPOKANE_MENU = {
     'Acai Seed Bracelet': 'assets/brand/acai-seed-bracelet.webp',
     'Coconut Bowl': 'assets/brand/coconut-bowl.webp'
   };
-  for (const group of menu.categories) for (const item of group.items) item.image = item.photoUrl || localPhotos[item.name] || null;
+  // Manufacturer photos supplement items without an Incentivio product photo.
+  const manufacturerPhotos = {
+    "Celsius Orange": {
+      "url": "https://www.celsius.com/wp-content/uploads/2023/08/Orange-front.png",
+      "source": "https://www.celsius.com/products/"
+    },
+    "Celsius Peach Vibe": {
+      "url": "https://www.celsius.com/wp-content/uploads/2023/08/Peach-Vibe-front.png",
+      "source": "https://www.celsius.com/products/"
+    },
+    "Poppi Cream Soda": {
+      "url": "https://assets.decovostatic.com/cdn-cgi/image/format=auto,metadata=copyright,width=400/static-images/poppi/poppi/pdp/cans/cream-soda.png",
+      "source": "https://www.drinkpoppi.com/products/cream-soda"
+    },
+    "Poppi Raspberry Rose": {
+      "url": "https://pepsicopartners.com/medias/300Wx300H-01tan00000CkLQuAAN.jpeg?context=bWFzdGVyfHJvb3R8MzU1Njd8aW1hZ2UvanBlZ3xhRGt3TDJoalpDOHhNVGMxT1RFMU9EZzROalF6TUM4ek1EQlhlRE13TUVoZk1ERjBZVzR3TURBd01FTnJURkYxUVVGT0xtcHdaV2N8NTViNDBiZTMxY2E1YTVkODJmNzNhNjM1Y2I5MjM4YzE2ZGEwMTA3NGEzY2M3ZjYxN2Y1YjU3NjBhNDRmZDkxYw",
+      "source": "https://pepsicopartners.com/pepsico/en/USD/PEPSICO-BRANDS/POPPI/RASPBERRY-ROSE/poppi-Raspberry-Rose/p/01tan00000CkLQuAAN"
+    }
+  };
+  for (const group of menu.categories) for (const item of group.items) {
+    const manufacturer = manufacturerPhotos[item.name];
+    item.image = item.photoUrl || localPhotos[item.name] || (manufacturer && manufacturer.url) || null;
+    if (!item.photoUrl && !localPhotos[item.name] && manufacturer) item.imageSourceUrl = manufacturer.source;
+  }
   const display = item => ({...item, ingredients: item.description});
   site.signatureBowls = category('signature-bowls').map(display);
   site.whateverBowls = category('whatever-bowls').map(display);
