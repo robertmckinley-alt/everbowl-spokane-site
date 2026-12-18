@@ -491,3 +491,15 @@ body.counter-storefront .fs-sips-group{align-self:start;height:auto;min-height:0
 body.counter-storefront .fs-sips .fs-sips-group li{min-height:0;padding-block:8px}
 body.counter-storefront .fs-location-layout>div{min-width:0}
 body.counter-storefront .fs-map{min-width:0;max-width:100%}
+
+/* Signature bowls use the large product-photo presentation. */
+body.counter-storefront .fs-signature-list{grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+body.counter-storefront .fs-signature-list .fs-menu-item{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;min-width:0;padding:0 0 16px;border-bottom:1px solid #5b7964}
+body.counter-storefront .fs-signature-list .fs-signature-photo{display:block;width:100%;height:auto;aspect-ratio:1.15;object-fit:contain;background:#fff}
+body.counter-storefront .fs-signature-list .fs-menu-item>div{flex:initial;padding:12px 2px 0}
+body.counter-storefront .fs-signature-list .fs-menu-item h4{font-size:26px;line-height:1.08;margin:0 0 6px}
+body.counter-storefront .fs-signature-list .fs-price{display:block;max-width:none;text-align:left;padding:0;font-size:14px;line-height:1.4}
+body.counter-storefront .fs-signature-list .fs-menu-item p{margin:6px 0 0;font-size:15px;line-height:1.4}
+body.counter-storefront .fs-signature-list .eb-order-small{margin-top:8px}
+@media(max-width:900px){body.counter-storefront .fs-signature-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}}
+@media(max-width:480px){body.counter-storefront .fs-signature-list{grid-template-columns:1fr;gap:22px}body.counter-storefront .fs-signature-list .fs-signature-photo{aspect-ratio:1.25}body.counter-storefront .fs-signature-list .fs-menu-item h4{font-size:27px}}
