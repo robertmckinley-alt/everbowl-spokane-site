@@ -340,7 +340,7 @@ window.EVERBOWL_SITE_DATA = {
   "rewards": {
     "title": "Eat bowls. Earn stuff.",
     "body": "Rack up points on every bowl and smoothie, score members-only perks, and get a treat on your birthday.",
-    "orderingStatus": "Online ordering opens soon",
+    "orderingStatus": "Order online",
     "rewardsStatus": "Rewards launch with the store",
     "appStatus": [
       "App Store · soon",
@@ -349,7 +349,7 @@ window.EVERBOWL_SITE_DATA = {
     "appTitle": "Order faster. Earn on every bowl.",
     "appBody": "Order ahead, skip the line, and stack Everbowl Rewards points from your phone.",
     "openingStatus": "Opening soon",
-    "sourceOrderUrl": "https://www.everbowl.com/"
+    "sourceOrderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu"
   },
   "newsletter": {
     "title": "Acaisome news, straight to your inbox.",
@@ -380,7 +380,7 @@ window.EVERBOWL_SITE_DATA = {
       }
     ]
   },
-  "disclosure": "Reference pricing comes from Everbowl Mission Valley. Spokane Valley pricing, phone and online ordering details are to be confirmed.",
+  "disclosure": "Reference pricing comes from Everbowl Mission Valley. Spokane Valley pricing and phone details are to be confirmed.",
   "priceNote": "Source design sample prices, based on Mission Valley ordering—not verified Spokane Valley prices.",
   "menuHeadings": {
     "bowls": "Piled high, blended fresh.",
@@ -455,8 +455,8 @@ window.EVERBOWL_SITE_DATA = {
             "href": "#rewards"
           },
           {
-            "label": "Order online — opening soon",
-            "placeholder": true
+            "label": "Order online",
+            "href": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu"
           },
           {
             "label": "Instagram",

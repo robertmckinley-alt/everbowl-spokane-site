@@ -28,6 +28,7 @@ const NAV = `
       <a href="/#menu">Menu</a>
       <a href="/#location">Visit</a>
       <a href="/blog/">Journal</a>
+      <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer">Order online</a>
     </div>
   </nav>`;
 
@@ -43,7 +44,7 @@ const CTA = `
   <div class="callout">
     <h3>Refuel at Everbowl Spokane Valley</h3>
     <p>Cold-blended açaí, pitaya, and smoothie bowls made to order at 13216 E Sprague Ave. Perfect after the trail, the river, or the gym.</p>
-    <a class="btn" href="/#menu">See the menu →</a>
+    <a class="btn" href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer">Order online →</a>
   </div>`;
 
 function postHtml(p) {
