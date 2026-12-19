@@ -6570,4 +6570,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "new-years-day-reset-gentle-breakfast-spokane-valley",
+    title: "New Year's Day Reset: A Gentle First Breakfast for Spokane Valley",
+    description:
+      "January 1st doesn't need to be a crash-diet starting line. Here's why a calm, real breakfast beats an extreme reset, with an easy stop in Spokane Valley.",
+    category: "Health",
+    date: "2026-12-19",
+    readMins: 5,
+    image: "/blog-img/duo-mango-majic--nutty-butty.jpg",
+    imageAlt: "Mango Majic and Nutty Butty from Everbowl",
+    keywords: [
+      "new years day breakfast spokane",
+      "healthy new years reset spokane valley",
+      "gentle new year routine inland northwest",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every January 1st, Spokane Valley fills with the same quiet pressure: wake up, drink a green juice you don't actually like, swear off sugar entirely, and sign up for a 5am workout you haven't done since last January. It's an appealing idea on December 31st and a rough plan to actually live by on January 1st, especially after a late night and a plate of whatever was still on the table at midnight. The truth is that New Year's Day isn't a starting line that demands a dramatic overhaul — it's just one ordinary, slightly tired morning that happens to come with a new number on the calendar. Treating it that way, instead of as a test you either pass or fail by noon, makes it far more likely you'll actually feel good by lunchtime instead of white-knuckling through a plan you abandon by January 3rd.</p>
+
+      <h2>Why the "extreme reset" morning usually backfires</h2>
+      <p>A hard reset on January 1st tends to fall apart for a few predictable reasons, and none of them are about lacking discipline.</p>
+      <ul>
+        <li><strong>You're running on short sleep and a late night.</strong> A body that stayed up past midnight doesn't suddenly have the energy for a juice cleanse and a long run the next morning.</li>
+        <li><strong>Skipping breakfast to "start clean" backfires by early afternoon.</strong> Showing up to the day under-fueled usually ends in overeating later, not in extra discipline.</li>
+        <li><strong>One big, rigid rule is easy to break — and once it breaks, the whole day can feel like a failure.</strong> A plan with no flexibility rarely survives contact with an actual holiday weekend.</li>
+      </ul>
+
+      <h2>A calm first breakfast does more than a dramatic one</h2>
+      <p>The version of January 1st that actually sets up a good week isn't the most extreme one — it's the one where you eat something real, with enough protein and fiber to keep you steady, and get on with your day. That's a low bar on purpose. After a late night, your body doesn't need a juice fast; it needs something that digests easily and doesn't spike and crash your energy before the Rose Bowl parade is even over.</p>
+
+      <blockquote>The best New Year's Day plan is the one gentle enough that you'd actually want to repeat it on January 2nd, and the Tuesday after that.</blockquote>
+
+      <h2>What that looks like at Everbowl Spokane Valley</h2>
+      <p>If you'd rather not cook on a holiday morning — especially one where the kitchen might still have last night's dishes in it — a stop at Everbowl, at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, covers it without any extra decisions. The <a href="/#menu">Nutty Butty bowl</a> pairs açaí with peanut butter, banana, and granola for a breakfast that's genuinely filling and easy on a stomach that didn't sleep enough, without the all-or-nothing feel of a juice-only "detox." It's real food, not a punishment for having fun the night before.</p>
+      <p>Want something you can sip slowly while you finally sit down after a busy holiday week? An <a href="/#sips">Iced Matcha</a> brings a gentler, steadier form of caffeine than a second or third cup of coffee, without the jittery crash that can make an already tired morning feel worse. Order either one ahead online if you're planning to stay in pajamas as long as possible, or make the stop part of a slow first walk of the year around the neighborhood.</p>
+
+      <h2>Three small things that matter more than one big resolution</h2>
+      <ol>
+        <li><strong>Eat a real breakfast,</strong> even a quick one, instead of starting the year under-fueled.</li>
+        <li><strong>Pick one thing you'd actually keep doing,</strong> not the most impressive-sounding resolution you can think of at midnight.</li>
+        <li><strong>Let January 1st be an ordinary day.</strong> The year doesn't need a dramatic opening scene to go well from here.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>New Year's Day works better as a gentle reset than a crash-diet starting line — especially in Spokane Valley, where it's also just a cold, short day that deserves a calm morning more than a grueling one. Grab a <a href="/#menu">Nutty Butty bowl</a> or an <a href="/#sips">Iced Matcha</a> at Everbowl, take it slow, and let the rest of the resolutions wait until you've actually had breakfast. If you're easing into bigger nutrition goals for the year, this is also the easy on-ramp to build from in the weeks ahead.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];
