@@ -1,4 +1,5 @@
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
 
 import { BroadsheetFooter } from "@/components/broadsheet/BroadsheetFooter";
 import { BroadsheetHeader } from "@/components/broadsheet/BroadsheetHeader";
@@ -222,18 +223,53 @@ export default function App({ initialPathname }: AppProps = {}) {
 
   switch (route.name) {
     case "home":
-      return <BroadsheetPage journalFeed={journalFeed} />;
+      return (
+        <>
+          <BroadsheetPage journalFeed={journalFeed} />
+          <Analytics />
+        </>
+      );
     case "journal":
-      return <JournalArchivePage feed={journalFeed} />;
+      return (
+        <>
+          <JournalArchivePage feed={journalFeed} />
+          <Analytics />
+        </>
+      );
     case "journal-article":
-      return <JournalArticlePage article={article} loading={articleLoading} />;
+      return (
+        <>
+          <JournalArticlePage article={article} loading={articleLoading} />
+          <Analytics />
+        </>
+      );
     case "careers":
-      return <CareersPage />;
+      return (
+        <>
+          <CareersPage />
+          <Analytics />
+        </>
+      );
     case "seo-page": {
       const seoPage = getSeoPageBySlug(route.slug);
-      return seoPage ? <SeoLandingPage page={seoPage} /> : <NotFoundView />;
+      return seoPage ? (
+        <>
+          <SeoLandingPage page={seoPage} />
+          <Analytics />
+        </>
+      ) : (
+        <>
+          <NotFoundView />
+          <Analytics />
+        </>
+      );
     }
     case "not-found":
-      return <NotFoundView />;
+      return (
+        <>
+          <NotFoundView />
+          <Analytics />
+        </>
+      );
   }
 }
