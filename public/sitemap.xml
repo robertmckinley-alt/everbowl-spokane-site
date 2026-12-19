@@ -117,6 +117,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://everbowlspokane.com/journal/winter-blood-drive-fuel-spokane-valley</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://everbowlspokane.com/journal/richland-reach-museum-columbia-river-fish</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
@@ -1228,6 +1234,12 @@
   </url>
   <url>
     <loc>https://everbowlspokane.com/blog/new-years-day-reset-gentle-breakfast-spokane-valley.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://everbowlspokane.com/blog/winter-blood-drive-fuel-spokane-valley.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

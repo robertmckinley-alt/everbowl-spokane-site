@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "winter-blood-drive-fuel-spokane-valley",
+      "title": "Winter Blood Shortage Season: What to Eat Before and After You Donate in Spokane Valley",
+      "category": "Health",
+      "dateLabel": "December 19, 2026",
+      "isoDate": "2026-12-19",
+      "excerpt": "December is the Inland Northwest's toughest month for blood donations. Here's how to eat smart before and after giving, with an easy refuel stop in Spokane Valley.",
+      "image": "/blog-img/acai-bowl-strawberries-wood.jpg",
+      "imageAlt": "Acai Bowl Strawberries Wood from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/blog/winter-blood-drive-fuel-spokane-valley.html",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "full-moon",
+          "name": "Full Moon",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Vanilla, Cacao Wow, granola, banana, strawberry, peanut butter, cacao nibs.",
+          "image": "/assets/menu/full-moon.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650605"
+        },
+        {
+          "id": "iced-strawberry-matcha",
+          "name": "Iced Strawberry Matcha",
+          "shortPrice": "$6.99",
+          "price": "$6.99 / $7.99",
+          "ingredients": "Layered iced matcha with real strawberry, Regular or Large.",
+          "image": "/assets/menu/iced-strawberry-matcha.png",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505dc"
+        }
+      ]
+    },
+    {
       "slug": "richland-reach-museum-columbia-river-fish",
       "title": "Watch Columbia River Fish at Richland’s REACH Museum",
       "category": "Inland Northwest",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650629"
         }
       ]
-    },
-    {
-      "slug": "spokane-campbell-house-holidays-kitchen",
-      "title": "Meet the Cook at Spokane’s Campbell House Holidays",
-      "category": "Spokane Area",
-      "dateLabel": "December 17, 2026",
-      "isoDate": "2026-12-17",
-      "excerpt": "See December holiday preparations through the eyes of the Campbell household cook, make a calling card, and save two Everbowl picks for Spokane Valley.",
-      "image": "/blog-img/campbell-house-kitchen-antony-22-2018.webp",
-      "imageAlt": "A white worktable and a dark stove beneath a broad hood in the Campbell House kitchen",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/blog/spokane-campbell-house-holidays-kitchen.html",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "cacao-ice-blended-coffee",
-          "name": "Cacao Ice Blended Coffee",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Ice blended coffee with rich cacao, Regular or Large.",
-          "image": "/assets/menu/cacao-ice-blended-coffee.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505ce"
-        },
-        {
-          "id": "acai-pint",
-          "name": "Acai Base Pint",
-          "shortPrice": "$9.99",
-          "price": "$9.99",
-          "ingredients": "Take home your favorite base.",
-          "image": "/assets/menu/acai-pint.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650634"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 186,
+  "totalCount": 187,
   "syncedDate": "2026-12-19",
   "source": "live"
 }

@@ -6620,4 +6620,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "winter-blood-drive-fuel-spokane-valley",
+    title: "Winter Blood Shortage Season: What to Eat Before and After You Donate in Spokane Valley",
+    description:
+      "December is the Inland Northwest's toughest month for blood donations. Here's how to eat smart before and after giving, with an easy refuel stop in Spokane Valley.",
+    category: "Health",
+    date: "2026-12-19",
+    readMins: 5,
+    image: "/blog-img/acai-bowl-strawberries-wood.jpg",
+    imageAlt: "Acai Bowl Strawberries Wood from Everbowl",
+    keywords: [
+      "blood drive spokane valley",
+      "what to eat before donating blood",
+      "winter blood shortage spokane",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Every December, local blood banks and the Red Cross put out the same quiet plea: donations slow way down right when hospitals need them most. Between holiday travel, icy roads keeping mobile blood drives from running at full capacity, and everyone's calendar packed with parties instead of appointments, the Inland Northwest sees a predictable winter dip in donations every single year. If you've got a blood drive on your calendar this month — at a church, a workplace, a school gym, or one of the regular community drives around Spokane Valley — a little bit of planning around what you eat before and after makes the whole appointment easier and faster to bounce back from.</p>
+
+      <h2>Before you donate: don't show up running on empty</h2>
+      <p>Donation centers consistently recommend eating a real meal in the hours before you give blood, and skipping it is the single biggest reason people feel lightheaded in the chair. A few things matter most going in:</p>
+      <ul>
+        <li><strong>Eat something substantial, not just coffee.</strong> An empty stomach combined with a pint of blood leaving your system is exactly the combination that leads to the dizzy, clammy feeling that makes people avoid their next appointment.</li>
+        <li><strong>Hydrate well beforehand.</strong> Blood volume matters, and showing up dehydrated makes the draw itself slower and the recovery rougher.</li>
+        <li><strong>Iron-containing foods help over time, not just that morning.</strong> Regular donors are routinely advised to keep iron-rich foods in their normal rotation between donations, since giving blood does draw down your iron stores.</li>
+      </ul>
+
+      <blockquote>The appointment itself takes ten minutes. Showing up fed and hydrated is what makes the rest of your day feel normal afterward.</blockquote>
+
+      <h2>A stop at Everbowl before or after your appointment</h2>
+      <p>If your drive is anywhere near Sprague Avenue, Everbowl Spokane Valley at <a href="/#location">13216 E Sprague Ave</a> is an easy way to cover both ends of the appointment without overthinking it. Before you go, the <a href="/#menu">Full Moon bowl</a> leans on real cacao for a rich, chocolatey base that pairs well with a banana and some granola — a filling, satisfying plate that's a lot more substantial than grabbing a granola bar on the way out the door. If you want something with more staying power, the <a href="/#menu">PB Everbowl</a> adds peanut butter for protein and fat that digests slower, which is exactly what you want in your system before sitting in a donation chair for twenty minutes.</p>
+      <p>Afterward, donation staff will tell you to take it easy and keep fluids up for the rest of the day, and a <a href="/#smoothies">Pitaya Paradise</a> smoothie is a genuinely good way to do that — dragon fruit, banana, and pineapple blended with real hydration and natural sugars, instead of reaching for a sugary soda because you're told your blood sugar might dip a little. Order ahead through <a href="/#order">online ordering</a> so it's ready the moment you're cleared to leave the drive, and you can be sitting down with real food within minutes instead of white-knuckling the drive home hungry.</p>
+
+      <h2>What actually helps your iron levels between donations</h2>
+      <p>You can't out-eat a blood donation in one sitting, but a steady pattern between appointments does make a real difference in how you feel and whether you're able to give again on schedule. A few honest basics:</p>
+      <ol>
+        <li><strong>Pair iron-containing foods with vitamin C.</strong> Many donation centers note that vitamin C improves how well your body absorbs iron from plant foods — a bowl topped with strawberries or a side of citrus genuinely helps more than the same meal without it.</li>
+        <li><strong>Don't rely on coffee or tea right around meals.</strong> Both can interfere with iron absorption when consumed at the same time as an iron-rich meal, so spacing them out by an hour or so is a simple, free fix.</li>
+        <li><strong>Protein matters for recovery, not just iron.</strong> Rebuilding what you donated takes more than one nutrient, and a bowl with nut butter, granola, and fruit covers more bases than a single "iron-boosting" smoothie ever could on its own.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Winter is genuinely the hardest season for blood banks in the Inland Northwest, and if you're one of the people showing up to a drive this month, eating well on both sides of the appointment is the easiest way to make sure you feel good enough to do it again next time. Swing by Everbowl Spokane Valley on <a href="/#location">Sprague Avenue</a> before or after your donation — a <a href="/#menu">Full Moon</a> or <a href="/#menu">PB Everbowl</a> beforehand, a <a href="/#smoothies">Pitaya Paradise</a> after — and you've covered both ends without any extra planning. Thank you for giving; the hospitals that depend on December's donors will be glad you did.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor, a registered dietitian, or your local blood donation center about your individual needs before donating.</em></p>
+    `,
+  },
 ];
