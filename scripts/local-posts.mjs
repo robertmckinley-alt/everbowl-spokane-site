@@ -1,5 +1,31 @@
 export const LOCAL_POSTS = [
   {
+    slug: "bonners-ferry-pearl-theater-yule-log",
+    title: "Decorate a Yule Log at Bonners Ferry’s Pearl Theater",
+    description: "Spend a December afternoon at the Pearl Theater’s free solstice gathering, decorate a log to take home, and save two Everbowl picks for Spokane Valley.",
+    category: "North Idaho",
+    date: "2026-12-19",
+    readMins: 4,
+    image: "/blog-img/bonners-ferry-downtown-ken-lund-2021.webp",
+    imageAlt: "A downtown Bonners Ferry street with brick storefronts and wooded hills in the distance",
+    keywords: ["Bonners Ferry Yule celebration 2026", "Historic Pearl Theater", "December 20 Bonners Ferry", "North Idaho winter solstice", "Mango Majic", "Cold Brew + PB Cold Foam"],
+    disclaimer: "Check the Pearl Theater’s RSVP page for updates and Everbowl Spokane Valley’s location page before planning a separate stop.",
+    body: `
+      <p>At Bonners Ferry’s Historic Pearl Theater, you can mark the turn of the season by decorating a Yule log to take home. The theater’s free Yule Celebration &amp; Potluck runs <strong>Sunday, December 20, 2026, from 1 to 4 p.m. Pacific</strong>. The venue says it will provide logs and decorations, accepts optional donations, and asks visitors to RSVP so it can plan for supplies. Check the <a href="https://www.thehistoricpearltheater.org/event-details/yule">Pearl Theater event page</a> before heading out.</p>
+      <h2>Pick a detail that says winter to you</h2>
+      <p>Before you start decorating, choose one thing about this time of year you want the log to remind you of. That could be the shape of a bare branch, a color you see just before sunset, or an afternoon spent with someone you haven’t seen in a while. Look through the available decorations and see what fits. If you’re going with kids, let them choose the first piece and tell you why it belongs there.</p>
+      <p>The local community calendar describes a decorated log to bring home, spiced wassail, and a release and renewal ritual. If you’d like to bring something to share at the potluck or have questions about ingredients and the order of activities, ask the theater before you go. The event listing gives the afternoon’s time window. See the <a href="https://sandpointonline.com/events/page/3/">community calendar</a> and the <a href="https://www.thehistoricpearltheater.org/contact">theater’s contact page</a>.</p>
+      <h2>Use the gathering to notice the change in daylight</h2>
+      <p>The actual winter solstice follows on <strong>Monday, December 21, at 12:50 p.m. Pacific</strong>. The Sunday gathering is a chance to mark it together ahead of time. If you want something to follow afterward, pick a window at home and watch where the last daylight falls over the next few weeks. You can write down what you see, or just notice when you can finish one more small thing outside before it gets dark. The date and time come from the <a href="https://aa.usno.navy.mil/calculated/seasons?dst=true&amp;tz=8&amp;tz_label=true&amp;tz_sign=-1&amp;year=2026">U.S. Naval Observatory’s 2026 seasonal table</a>.</p>
+      <h2>Find the Pearl on Ash Street</h2>
+      <p>The gathering is at <strong>7160 Ash St., Bonners Ferry</strong>. The Pearl operates in a former church a few blocks from downtown. The photograph above shows downtown Bonners Ferry in July 2021. Use the Ash Street address for the event. If you’re meeting a friend, send them the event link along with the address so they can find the RSVP. Read about the building’s reuse on the <a href="https://www.thehistoricpearltheater.org/about-us">Pearl’s history page</a> and at the <a href="https://www.idahoheritagetrust.org/projects-grants/the-historic-pearl-theater-formerly-st-anns-catholic-church/">Idaho Heritage Trust</a>.</p>
+      <p>If you’re making the drive from Spokane Valley, use the <a href="https://itd.idaho.gov/travel">Idaho Transportation Department’s road reports</a> to check conditions for the trip both ways. Build in enough time to arrive, get settled, and spend part of the afternoon decorating. Check the theater’s listing before you leave for any changes to the event.</p>
+      <h2>Save two menu picks for a future Valley stop</h2>
+      <p>The <a href="https://everbowlspokane.com/#menu">Mango Majic bowl</a> combines mango and Blue Majic with granola, pineapple, strawberry, kiwi, and coconut. The drinks menu also lists <a href="https://everbowlspokane.com/#sips">Cold Brew + PB Cold Foam</a>. As of December 19, Everbowl Spokane Valley’s site lists the shop at 13216 E. Sprague Ave. as opening soon. Check the <a href="https://everbowlspokane.com/#location">location page</a> before planning a separate stop.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Bonners_Ferry,_Idaho_(51299312778).jpg">Downtown Bonners Ferry, July 2021</a> by Ken Lund via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "richland-reach-museum-columbia-river-fish",
     title: "Watch Columbia River Fish at Richland’s REACH Museum",
     description: "Start at the live fish exhibit, look for clues about life in the Columbia River, and save two Everbowl picks for a future Spokane Valley stop.",
