@@ -10,7 +10,12 @@ import {
   OFFICIAL_ASSETS,
   STORE_INFO,
 } from "@/data/everbowl-menu";
-import type { JournalFeedPayload, JournalPairedItem } from "@/data/journal-types";
+import {
+  isContainJournalImage,
+  type JournalFeedPayload,
+  type JournalPairedItem,
+} from "@/data/journal-types";
+import { SEO_PAGES } from "@/data/seo-pages";
 import { AppLink } from "@/lib/router";
 
 interface BroadsheetPageProps {
@@ -72,7 +77,6 @@ export function BroadsheetPage({ journalFeed }: BroadsheetPageProps) {
                 alt="Two chilled Everbowl layered superfood cups topped with berries, banana, granola, and peanut butter drizzle"
                 className="bs-hero-img"
                 decoding="async"
-                fetchPriority="high"
                 src={OFFICIAL_ASSETS.heroBowls}
               />
             </div>
@@ -201,15 +205,10 @@ export function BroadsheetPage({ journalFeed }: BroadsheetPageProps) {
               </div>
             </div>
 
-            <a
-              className="bs-cta-viewfinder"
-              href={STORE_INFO.cateringUrl}
-              rel="noopener noreferrer"
-              target="_blank"
-            >
+            <AppLink className="bs-cta-viewfinder" to="/catering-spokane-valley">
               <span>Explore catering</span>
               <ArrowUpRight aria-hidden="true" size={16} strokeWidth={2.2} />
-            </a>
+            </AppLink>
           </div>
         </section>
 
@@ -238,7 +237,11 @@ export function BroadsheetPage({ journalFeed }: BroadsheetPageProps) {
                 >
                   <img
                     alt={leadJournal.imageAlt}
-                    className="bs-journal-lead-img"
+                    className={`bs-journal-lead-img${
+                      isContainJournalImage(leadJournal.image, leadJournal.imageFit)
+                        ? " is-contain"
+                        : ""
+                    }`}
                     loading="lazy"
                     src={leadJournal.image}
                   />
@@ -279,7 +282,9 @@ export function BroadsheetPage({ journalFeed }: BroadsheetPageProps) {
                     >
                       <img
                         alt={entry.imageAlt}
-                        className="bs-journal-secondary-img"
+                        className={`bs-journal-secondary-img${
+                          isContainJournalImage(entry.image, entry.imageFit) ? " is-contain" : ""
+                        }`}
                         loading="lazy"
                         src={entry.image}
                       />
@@ -315,6 +320,36 @@ export function BroadsheetPage({ journalFeed }: BroadsheetPageProps) {
             </div>
           </section>
         ) : null}
+
+        {/* 5B. Spokane Valley Guides & Specialty Menus Hub */}
+        <section aria-labelledby="guides-heading" className="bs-guides-band" id="guides">
+          <div className="bs-guides-inner">
+            <div className="bs-guides-head">
+              <div>
+                <div className="bs-locator-label">SPOKANE VALLEY LOCAL DIRECTORY</div>
+                <h2 className="bs-guides-h2" id="guides-heading">
+                  SPOKANE VALLEY GUIDES &amp; SPECIALTY MENUS
+                </h2>
+              </div>
+              <p className="bs-ledger-note">
+                14 LOCAL GUIDES · DIRECT MENU PRICING · 1-CLICK PICKUP ORDERING
+              </p>
+            </div>
+
+            <div className="bs-guides-grid">
+              {SEO_PAGES.map((page) => (
+                <AppLink className="bs-guides-link" key={page.slug} to={`/${page.slug}`}>
+                  <span className="bs-guides-kicker">{page.kicker}</span>
+                  <span className="bs-guides-title">{page.navLabel}</span>
+                  <span className="bs-guides-arrow">
+                    <span>Explore</span>
+                    <ArrowUpRight aria-hidden="true" size={13} strokeWidth={2.2} />
+                  </span>
+                </AppLink>
+              ))}
+            </div>
+          </div>
+        </section>
 
         {/* 6. Spokane Valley Locator & Crew Application Link */}
         <section aria-labelledby="locator-heading" className="bs-locator-section" id="find-us">

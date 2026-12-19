@@ -2695,6 +2695,526 @@ body.bs-body {
 }
 
 /* --------------------------------------------------------------------------
+   11. JOURNAL IMAGE FIT CONTAIN FRAMING (STUDIO CUTOUTS & DUO DIPTYCHS)
+   -------------------------------------------------------------------------- */
+.bs-journal-lead-img.is-contain,
+.bs-journal-secondary-img.is-contain,
+.bs-journal-featured-img.is-contain,
+.bs-journal-archive-img.is-contain {
+  object-fit: contain;
+  background: var(--bs-studio);
+  padding: 0.75rem;
+}
+
+.bs-article-hero-img.is-contain {
+  object-fit: contain;
+  background: var(--bs-studio);
+  padding: 1.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   12. HOMEPAGE GUIDES INDEX BAND & FOOTER GUIDES ROW
+   -------------------------------------------------------------------------- */
+.bs-guides-band {
+  background: var(--bs-ground-alt);
+  border-bottom: var(--bs-rule);
+}
+
+.bs-guides-inner {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: clamp(1.75rem, 3.5vw, 2.75rem) clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.bs-guides-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  border-bottom: var(--bs-rule);
+}
+
+.bs-guides-h2 {
+  margin: 0.45rem 0 0;
+  font-family: var(--bs-font-display);
+  font-size: clamp(1.85rem, 3.5vw, 3rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--bs-ink);
+}
+
+.bs-guides-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-left: var(--bs-rule);
+  border-bottom: var(--bs-rule);
+  margin-top: 1.25rem;
+  background: var(--bs-ground);
+}
+
+.bs-guides-link {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 1rem 1.05rem;
+  border-top: var(--bs-rule);
+  border-right: var(--bs-rule);
+  text-decoration: none;
+  color: var(--bs-ink);
+  background: var(--bs-ground);
+  transition: background-color 140ms ease;
+}
+
+.bs-guides-link:hover {
+  background: var(--bs-studio);
+}
+
+.bs-guides-link:focus-visible {
+  outline: 2px solid var(--bs-accent);
+  outline-offset: -3px;
+}
+
+.bs-guides-kicker {
+  font-family: var(--bs-font-mono);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bs-accent);
+}
+
+.bs-guides-title {
+  font-family: var(--bs-font-body);
+  font-size: 0.98rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bs-ink);
+}
+
+.bs-guides-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  margin-top: 0.2rem;
+  font-family: var(--bs-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bs-muted);
+}
+
+.bs-guides-link:hover .bs-guides-arrow {
+  color: var(--bs-accent);
+}
+
+.bs-footer-guides {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding: 1.25rem 0;
+  border-bottom: var(--bs-rule-dark);
+}
+
+.bs-footer-guides-label {
+  font-family: var(--bs-font-mono);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--bs-dark-muted);
+}
+
+.bs-footer-guides-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.15rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.bs-footer-guides-list a {
+  font-family: var(--bs-font-mono);
+  font-size: 0.71rem;
+  letter-spacing: 0.05em;
+  color: var(--bs-white);
+  text-decoration: none;
+}
+
+.bs-footer-guides-list a:hover {
+  color: var(--bs-dark-muted);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* --------------------------------------------------------------------------
+   13. SPOKANE VALLEY SEO LANDING PAGES (/<slug>)
+   -------------------------------------------------------------------------- */
+.bs-seo-masthead {
+  background: var(--bs-ground);
+  border-bottom: var(--bs-rule);
+}
+
+.bs-seo-masthead-inner {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: clamp(1.15rem, 2.5vw, 2rem) clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.bs-seo-breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 1.1rem;
+  font-family: var(--bs-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bs-muted);
+}
+
+.bs-seo-crumb-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--bs-ink);
+  text-decoration: none;
+}
+
+.bs-seo-crumb-link:hover {
+  color: var(--bs-accent);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.bs-seo-crumb-current {
+  color: var(--bs-accent);
+}
+
+.bs-seo-hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 58fr) minmax(0, 42fr);
+  border: var(--bs-rule);
+  background: var(--bs-ground);
+}
+
+.bs-seo-hero-copy-col {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: clamp(1.25rem, 2.8vw, 2.25rem);
+  border-right: var(--bs-rule);
+}
+
+.bs-seo-h1 {
+  margin: 0;
+  font-family: var(--bs-font-display);
+  font-size: clamp(2.1rem, 4.3vw, 3.85rem);
+  font-weight: 400;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+  color: var(--bs-ink);
+}
+
+.bs-seo-lead {
+  margin: 0;
+  max-width: 60ch;
+  font-size: 1.03rem;
+  line-height: 1.58;
+  color: var(--bs-muted);
+}
+
+.bs-seo-meta-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem 0.6rem;
+  padding: 0.65rem 0.85rem;
+  border: var(--bs-rule);
+  background: var(--bs-ground-alt);
+  font-family: var(--bs-font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bs-ink);
+}
+
+.bs-seo-action-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.bs-seo-hero-media {
+  min-width: 0;
+  min-height: 280px;
+  max-height: 460px;
+  overflow: hidden;
+  background: var(--bs-ground-alt);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bs-seo-hero-media.is-contain {
+  background: var(--bs-studio);
+  padding: 1.5rem;
+}
+
+.bs-seo-hero-img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.bs-seo-hero-img.is-contain {
+  object-fit: contain;
+}
+
+.bs-seo-picks-section,
+.bs-seo-highlights-section,
+.bs-seo-editorial-section,
+.bs-seo-faq-section,
+.bs-seo-related-section {
+  background: var(--bs-ground);
+  border-bottom: var(--bs-rule);
+}
+
+.bs-seo-highlights-section,
+.bs-seo-faq-section {
+  background: var(--bs-ground-alt);
+}
+
+.bs-seo-section-inner {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: clamp(1.65rem, 3.2vw, 2.75rem) clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.bs-seo-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 1.15rem;
+  border-bottom: var(--bs-rule);
+}
+
+.bs-seo-sub-h2 {
+  margin: 0.45rem 0 0;
+  font-family: var(--bs-font-display);
+  font-size: clamp(1.75rem, 3.2vw, 2.7rem);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: -0.015em;
+  text-transform: uppercase;
+  color: var(--bs-ink);
+}
+
+.bs-seo-picks-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.bs-seo-item-badge {
+  display: inline-block;
+  margin-top: 0.45rem;
+  padding: 0.14rem 0.42rem;
+  background: var(--bs-accent);
+  color: var(--bs-white);
+  font-family: var(--bs-font-mono);
+  font-size: 0.64rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.bs-seo-price-note {
+  margin: 1.15rem 0 0;
+  font-family: var(--bs-font-mono);
+  font-size: 0.72rem;
+  line-height: 1.5;
+  color: var(--bs-muted);
+}
+
+.bs-seo-highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-left: var(--bs-rule);
+  border-bottom: var(--bs-rule);
+  margin-top: 1.25rem;
+  background: var(--bs-ground);
+}
+
+.bs-seo-highlight-card {
+  min-width: 0;
+  padding: 1.2rem 1.15rem;
+  border-top: var(--bs-rule);
+  border-right: var(--bs-rule);
+  background: var(--bs-ground);
+}
+
+.bs-seo-highlight-label {
+  display: inline-block;
+  font-family: var(--bs-font-mono);
+  font-size: 0.69rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bs-accent);
+}
+
+.bs-seo-highlight-title {
+  margin: 0.45rem 0 0;
+  font-family: var(--bs-font-body);
+  font-size: 1.06rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bs-ink);
+}
+
+.bs-seo-highlight-detail {
+  margin: 0.5rem 0 0;
+  font-size: 0.91rem;
+  line-height: 1.52;
+  color: var(--bs-muted);
+}
+
+.bs-seo-editorial-inner {
+  width: 100%;
+  max-width: 72ch;
+  margin: 0 auto;
+  padding: clamp(1.75rem, 3.5vw, 3rem) clamp(0.85rem, 2.5vw, 2rem);
+}
+
+.bs-seo-editorial-block + .bs-seo-editorial-block {
+  margin-top: 2.25rem;
+}
+
+.bs-seo-callout-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bs-seo-faq-list {
+  display: flex;
+  flex-direction: column;
+  margin-top: 1.25rem;
+  border: var(--bs-rule);
+  background: var(--bs-ground);
+}
+
+.bs-seo-faq-item {
+  border-bottom: var(--bs-rule);
+  padding: 1rem 1.15rem;
+}
+
+.bs-seo-faq-item:last-child {
+  border-bottom: 0;
+}
+
+.bs-seo-faq-q {
+  font-family: var(--bs-font-body);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.35;
+  color: var(--bs-ink);
+  cursor: pointer;
+}
+
+.bs-seo-faq-a {
+  margin: 0.6rem 0 0;
+  font-size: 0.96rem;
+  line-height: 1.58;
+  color: var(--bs-muted);
+}
+
+.bs-seo-related-quick {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.1rem;
+}
+
+.bs-seo-related-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 1.25rem;
+}
+
+.bs-seo-related-card {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 1.05rem;
+  border: var(--bs-rule);
+  background: var(--bs-ground);
+  color: var(--bs-ink);
+  text-decoration: none;
+  transition: background-color 140ms ease;
+}
+
+.bs-seo-related-card:hover {
+  background: var(--bs-studio);
+}
+
+.bs-seo-related-kicker {
+  font-family: var(--bs-font-mono);
+  font-size: 0.66rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bs-accent);
+}
+
+.bs-seo-related-title {
+  font-family: var(--bs-font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.25;
+  color: var(--bs-ink);
+}
+
+.bs-seo-related-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-family: var(--bs-font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  color: var(--bs-accent);
+}
+
+/* --------------------------------------------------------------------------
    RESPONSIVE BREAKPOINTS (Tablet <= 1024px & Mobile <= 860px / 375px)
    -------------------------------------------------------------------------- */
 @media (max-width: 1024px) {
@@ -2792,6 +3312,30 @@ body.bs-body {
   .bs-article-hero-media {
     border-left: 0;
     border-right: 0;
+  }
+
+  .bs-guides-grid,
+  .bs-seo-highlights-grid,
+  .bs-seo-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bs-seo-picks-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bs-seo-hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bs-seo-hero-copy-col {
+    border-right: 0;
+    border-bottom: var(--bs-rule);
+  }
+
+  .bs-seo-hero-media {
+    min-height: 220px;
+    max-height: 320px;
   }
 }
 
@@ -2939,6 +3483,13 @@ body.bs-body {
   }
 
   .bs-article-picks-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .bs-guides-grid,
+  .bs-seo-picks-grid,
+  .bs-seo-highlights-grid,
+  .bs-seo-related-grid {
     grid-template-columns: 1fr;
   }
 }

@@ -668,91 +668,112 @@ const UPSTREAM_TO_LOCAL_ASSET = {
 
 const LANDMARK_BY_URL = new Map(LOCAL_LANDMARK_POOL.map((entry) => [entry.url, entry]));
 
-const EXTRA_VERIFIED_LANDMARK_FILENAMES = new Set([
-  "walla-walla-wheat-harvest-russell-lee-1941.jpg",
-]);
-
-const BLOCKED_PATH_SEGMENTS = ["/new/assets/", "/assets/menu/", "/blog-img/duo-"];
-
-const BLOCKED_FILENAME_TOKENS = [
+const BAD_STOCK_TOKENS = [
   "storefront-grand-opening",
   "everbowl-food-truck",
   "everbowl-crew-truck",
   "everbowl-team",
-  "team-high-five",
-  "signage",
-  "two-parfait-cups",
-  "topping-bar",
-  "building-a-bowl",
-  "pb-drizzle",
-  "bowls-together",
-  "two-bowls",
-  "everbowl",
-  "nutty-butty",
-  "full-moon",
-  "acai-",
-  "cacao-",
-  "bruschetta",
-  "avocado",
-  "toast",
-  "melt",
-  "smoothie",
-  "cold-brew",
-  "ice-blended",
-  "coffee",
-  "matcha",
-  "honey-cup",
-  "kids-bowl",
-  "berry-boost",
-  "blue-lagoon",
-  "mango-",
-  "pitayum",
-  "pitaya",
-  "perfect-date",
-  "pb-everbowl",
-  "evergreen",
-  "glow-up",
-  "nanaberry",
-  "pb-cacao",
-  "whatever-",
-  "chia-",
-  "oats-",
-  "everfuel",
-  "everwich",
-  "lemonade",
-  "greek-yogurt",
-  "pint",
-  "parfait",
-  "granola",
-  "topping-tin",
-  "topping-tins",
-  "scoop",
-  "agave-drizzle",
-  "nutella",
-  "goji-berries",
-  "dates-cup",
-  "cinnamon-apples",
-  "sliced-almonds",
-  "coconut-flakes",
-  "fresh-pineapple",
-  "dried-",
-  "fresh-blueberries",
-  "surf-session",
-  "volleyball-net",
-  "beach-sprint",
-  "beach-cruiser",
   "ocean-splash",
+  "beach-cruiser",
   "sunset-surfers",
-  "skate-break",
-  "hurdle-leap",
-  "training-jump",
-  "city-cyclist",
-  "snowboard-unevolve",
-  "trail-run-bw",
-  "trail-hike",
-  "sunset-dog-walk",
-  "superfood-shaker",
+  "surf-session",
+  "beach-sprint",
 ];
+
+const AI_BANNED_FILENAMES = [
+  "9a971840-0b65-4f07-ab00-54336a4f0f74.jpg",
+  "b5c5a817-5e1e-4b3f-b7c3-61c677f0a7bb.jpg",
+  "b52051c7-b0fd-466d-a0e3-45d75298d6fa.jpg",
+  "ee557844-fb66-41b2-8d32-c78a539eb48b.jpg",
+  "a0f7344d-7ab1-4371-a11e-ba41e440b4dd.jpg",
+];
+
+const FULL_BLEED_BRAND_PHOTOS = new Set([
+  "bowls-together",
+  "two-parfait-cups",
+  "topping-bar-build",
+  "building-a-bowl",
+  "pb-drizzle-pour",
+  "smoothies-and-sips",
+  "toast-stylized",
+  "everbowl-stylized",
+  "full-moon-stylized",
+  "sip-toast-combo",
+]);
+
+const CONTAIN_SINGLE_PRODUCT_FILENAMES = new Set([
+  "nutty-butty.jpg",
+  "full-moon.jpg",
+  "everbowl.jpg",
+  "pb-everbowl.jpg",
+  "blue-lagoon.jpg",
+  "berry-boost.jpg",
+  "mango-majic.jpg",
+  "pitayum.jpg",
+  "perfect-date.jpg",
+  "pitaya-paradise.jpg",
+  "pb-cacao-dream.jpg",
+  "nanaberry-bliss.jpg",
+  "glow-up.jpg",
+  "evergreen.jpg",
+  "classic-avocado-toast.jpg",
+  "bruschetta-avocado-toast.jpg",
+  "nutella-banana-toast.jpg",
+  "whatever-toast.jpg",
+  "cold-brew.jpg",
+  "cold-brew-cinnamon-foam.jpg",
+  "cold-brew-cacao-foam.jpg",
+  "cold-brew-pb-foam.jpg",
+  "cinnamon-ice-blended-coffee.jpg",
+  "cacao-ice-blended-coffee.jpg",
+  "pb-protein-ice-blended-coffee.jpg",
+  "iced-matcha.jpg",
+  "iced-strawberry-matcha.jpg",
+  "ice-blended-matcha.jpg",
+  "ice-blended-strawberry-matcha.jpg",
+  "oats-whatever-bowl.jpg",
+  "chia-pudding-whatever-bowl.jpg",
+  "large-whatever-bowl.jpg",
+  "regular-whatever-bowl.jpg",
+  "whatever-bowl.jpg",
+  "kids-bowl.jpg",
+  "whatever-smoothie.jpg",
+  "vanilla-everwich.jpg",
+  "cacao-everwich.jpg",
+  "dragon-fruit-lemonade.jpg",
+  "strawberry-lemonade.jpg",
+  "bacon-egg-cheddar-melt.jpg",
+  "pesto-egg-provolone-melt.jpg",
+  "chicken-pesto-provolone-melt.jpg",
+  "chicken-chipotle-cheddar-melt.jpg",
+  "greek-yogurt-bowl.jpg",
+]);
+
+export function detectJournalImageFit(url) {
+  if (!url) return "cover";
+  const lower = String(url).trim().toLowerCase().split("?")[0];
+  const filename = lower.split("/").pop() ?? "";
+  const stem = filename.replace(/\.[a-z0-9]+$/i, "");
+
+  if (lower.startsWith("/blog-img/duo-") || lower.includes("/blog-img/duo-")) {
+    return "contain";
+  }
+  if (lower.includes("/assets/menu/")) {
+    return "contain";
+  }
+  if (lower.includes("/new/assets/brand/")) {
+    return FULL_BLEED_BRAND_PHOTOS.has(stem) ? "cover" : "contain";
+  }
+  if (lower.includes("/blog-img/")) {
+    if (
+      CONTAIN_SINGLE_PRODUCT_FILENAMES.has(filename) ||
+      /-base-pint\.(?:jpg|webp|png)$/i.test(filename)
+    ) {
+      return "contain";
+    }
+  }
+  return "cover";
+}
 
 function toPairedItem(item) {
   return {
@@ -802,10 +823,6 @@ export function isFoodOrBlockedImage(url) {
   if (!trimmed) return true;
 
   const normalized = normalizeCandidatePhotoUrl(trimmed);
-  if (LANDMARK_BY_URL.has(normalized)) {
-    return false;
-  }
-
   let pathname;
   let hostname = "";
   try {
@@ -827,22 +844,18 @@ export function isFoodOrBlockedImage(url) {
     return true;
   }
 
-  if (BLOCKED_PATH_SEGMENTS.some((segment) => pathname.includes(segment))) {
-    return true;
-  }
-
   const filename = pathname.split("/").pop() ?? "";
   if (!filename) return true;
 
-  if (pathname.startsWith("/blog-img/") && EXTRA_VERIFIED_LANDMARK_FILENAMES.has(filename)) {
-    return false;
-  }
-
-  if (BLOCKED_FILENAME_TOKENS.some((token) => filename.includes(token))) {
+  if (AI_BANNED_FILENAMES.some((banned) => filename === banned.toLowerCase())) {
     return true;
   }
 
-  return true;
+  if (BAD_STOCK_TOKENS.some((token) => filename.includes(token))) {
+    return true;
+  }
+
+  return false;
 }
 
 export function resolveLocalJournalPhoto(
@@ -855,15 +868,19 @@ export function resolveLocalJournalPhoto(
   usedImages,
 ) {
   const normalizedRaw = rawUrl ? normalizeCandidatePhotoUrl(rawUrl) : "";
-  if (normalizedRaw && !isFoodOrBlockedImage(normalizedRaw)) {
-    if (!usedImages || !usedImages.has(normalizedRaw)) {
-      usedImages?.add(normalizedRaw);
-      const curated = LANDMARK_BY_URL.get(normalizedRaw);
-      return {
-        image: normalizedRaw,
-        imageAlt: (rawAlt && rawAlt.trim()) || curated?.alt || title,
-      };
-    }
+  if (
+    normalizedRaw &&
+    normalizedRaw.startsWith("/") &&
+    !isFoodOrBlockedImage(normalizedRaw) &&
+    (!usedImages || !usedImages.has(normalizedRaw))
+  ) {
+    usedImages?.add(normalizedRaw);
+    const curated = LANDMARK_BY_URL.get(normalizedRaw);
+    return {
+      image: normalizedRaw,
+      imageAlt: (rawAlt && rawAlt.trim()) || curated?.alt || title,
+      imageFit: detectJournalImageFit(normalizedRaw),
+    };
   }
 
   const haystack = normalizeForMatch(`${title} ${slug.replace(/-/g, " ")} ${excerpt} ${category}`);
@@ -886,6 +903,7 @@ export function resolveLocalJournalPhoto(
       return {
         image: entry.landmark.url,
         imageAlt: entry.landmark.alt,
+        imageFit: detectJournalImageFit(entry.landmark.url),
       };
     }
   }
@@ -898,6 +916,7 @@ export function resolveLocalJournalPhoto(
       return {
         image: candidate.url,
         imageAlt: candidate.alt,
+        imageFit: detectJournalImageFit(candidate.url),
       };
     }
   }
@@ -906,6 +925,7 @@ export function resolveLocalJournalPhoto(
   return {
     image: fallback.url,
     imageAlt: fallback.alt,
+    imageFit: detectJournalImageFit(fallback.url),
   };
 }
 
@@ -1762,14 +1782,14 @@ export function enrichPublishedPosts(sortedPosts, todayIso) {
     );
     const detailPairedItems = mergePairedItems(linkedItems, extractedDetailItems, 3);
 
-    const { image, imageAlt } = resolveLocalJournalPhoto(
+    const { image, imageAlt, imageFit } = resolveLocalJournalPhoto(
       p.image,
       p.imageAlt,
       p.title,
       p.slug,
       excerpt,
       p.category,
-      idx < 12 ? usedImages : undefined,
+      usedImages,
     );
 
     const sourceUrl = `${UPSTREAM_ORIGIN}/blog/${p.slug}.html`;
@@ -1783,6 +1803,7 @@ export function enrichPublishedPosts(sortedPosts, todayIso) {
       excerpt,
       image,
       imageAlt: imageAlt || p.title,
+      imageFit,
       sourceUrl,
       source: "everbowlspokane",
       pairedItems: summaryPairedItems,
@@ -1801,6 +1822,7 @@ export function enrichPublishedPosts(sortedPosts, todayIso) {
         excerpt,
         image,
         imageAlt: imageAlt || p.title,
+        imageFit,
         sourceUrl,
         blocks: enrichedBlocks,
         pairedItems: detailPairedItems,

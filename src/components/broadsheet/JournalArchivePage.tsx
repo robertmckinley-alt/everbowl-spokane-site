@@ -3,7 +3,11 @@ import { Fragment, useMemo, useState } from "react";
 
 import { BroadsheetFooter } from "@/components/broadsheet/BroadsheetFooter";
 import { BroadsheetHeader } from "@/components/broadsheet/BroadsheetHeader";
-import type { JournalFeedPayload, JournalPairedItem } from "@/data/journal-types";
+import {
+  isContainJournalImage,
+  type JournalFeedPayload,
+  type JournalPairedItem,
+} from "@/data/journal-types";
 import { AppLink } from "@/lib/router";
 
 interface JournalArchivePageProps {
@@ -183,9 +187,10 @@ export function JournalArchivePage({ feed }: JournalArchivePageProps) {
               >
                 <img
                   alt={leadPost.imageAlt}
-                  className="bs-journal-featured-img"
+                  className={`bs-journal-featured-img${
+                    isContainJournalImage(leadPost.image, leadPost.imageFit) ? " is-contain" : ""
+                  }`}
                   decoding="async"
-                  fetchPriority="high"
                   src={leadPost.image}
                 />
               </AppLink>
@@ -247,7 +252,9 @@ export function JournalArchivePage({ feed }: JournalArchivePageProps) {
                     >
                       <img
                         alt={post.imageAlt}
-                        className="bs-journal-archive-img"
+                        className={`bs-journal-archive-img${
+                          isContainJournalImage(post.image, post.imageFit) ? " is-contain" : ""
+                        }`}
                         loading="lazy"
                         src={post.image}
                       />

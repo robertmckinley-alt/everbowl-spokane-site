@@ -299,10 +299,31 @@ fs.writeFileSync(
 );
 
 // sitemap
+const SEO_LANDING_SLUGS = [
+  "acai-bowls-spokane-valley",
+  "pitaya-blue-majic-bowls-spokane",
+  "smoothies-spokane-valley",
+  "avocado-toast-spokane-valley",
+  "breakfast-sandwiches-melts-spokane-valley",
+  "matcha-cold-brew-spokane-valley",
+  "chia-pudding-overnight-oats-spokane",
+  "high-protein-greek-yogurt-everfuel-spokane",
+  "acai-pints-take-home-desserts-spokane-valley",
+  "healthy-breakfast-spokane-valley",
+  "gluten-free-vegan-spokane-valley",
+  "build-your-own-kids-bowls-spokane-valley",
+  "catering-spokane-valley",
+  "visit-spokane-valley-i90",
+];
+
 const smUrls = [
   `  <url>\n    <loc>${SITE}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
-  `  <url>\n    <loc>${SITE}/journal</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>`,
-  `  <url>\n    <loc>${SITE}/careers</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
+  ...SEO_LANDING_SLUGS.map(
+    (slug) =>
+      `  <url>\n    <loc>${SITE}/${slug}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`,
+  ),
+  `  <url>\n    <loc>${SITE}/journal</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.85</priority>\n  </url>`,
+  `  <url>\n    <loc>${SITE}/careers</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
   `  <url>\n    <loc>${SITE}/blog/</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`,
   ...sorted.map(
     (p) =>

@@ -16,7 +16,7 @@ export const POSTS = [
     date: "2026-08-09",
     readMins: 5,
     image: "/blog-img/pb-everbowl.jpg",
-    imageAlt: "PB Everbowl with açaí, peanut butter, granola, banana, strawberry, and blueberry",
+    imageAlt: "PB Everbowl with acai, granola, peanut butter, banana, and berries",
     keywords: ["acai bowl recovery", "post workout nutrition", "spokane acai", "workout fuel"],
     body: `
       <p>You just finished a lift, a long run along the Centennial Trail, or a climbing session — and a cold, thick açaí bowl sounds perfect. Good news: it's not just a treat. Built the right way, an açaí bowl hits most of the boxes sports nutrition research cares about after exercise. Built the wrong way, it's basically dessert. Here's the difference.</p>
@@ -59,8 +59,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-08-08",
     readMins: 6,
-    image: "/blog-img/vanilla-everwich.jpg",
-    imageAlt: "Five Everbowl bowls with fresh fruit toppings, seen from above",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--pitaya-paradise.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: ["superfoods", "acai nutrition", "pitaya benefits", "chia seeds", "cacao"],
     body: `
       <p>"Superfood" isn't a scientific category — it's a marketing word. But some foods really do pack an outsized amount of nutrition per bite, and several of them live in your bowl. Here's what each one actually brings to the table, minus the hype.</p>
@@ -101,8 +101,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-08-07",
     readMins: 5,
-    image: "/blog-img/cacao-ice-blended-coffee.jpg",
-    imageAlt: "Two colorful Everbowl creations topped with granola and fresh strawberries",
+    image: "/blog-img/duo-glow-up--nanaberry-bliss.jpg",
+    imageAlt: "Glow Up and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: ["pre workout food", "post workout meal", "smoothie before workout", "spokane fitness"],
     body: `
       <p>What you eat around a workout can be the difference between a session that flies by and one where you run out of gas halfway through. The rules are simpler than most fitness content makes them sound. Here's the practical version.</p>
@@ -143,8 +143,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-08-06",
     readMins: 6,
-    image: "/blog-img/sliced-almonds.jpg",
-    imageAlt: "Sliced almonds, a crunchy Everbowl topping",
+    image: "/blog-img/duo-bacon-egg-cheddar-melt--regular-whatever-bowl.jpg",
+    imageAlt: "Bacon Egg & Cheddar Melt and Regular Whatever Bowl from Everbowl Spokane Valley",
     keywords: ["are acai bowls healthy", "acai bowl calories", "acai bowl sugar", "healthy acai bowl"],
     body: `
       <p>Açaí bowls have a bit of a split reputation: health food to some, sugar bomb to others. The honest answer is that <strong>it depends entirely on how the bowl is built</strong>. Let's look at the real numbers and how to order well.</p>
@@ -187,8 +187,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-08-05",
     readMins: 5,
-    image: "0d0d3e7a-efe2-4f1d-abfd-646e86bfb3aa.jpg",
-    imageAlt: "Pitaya and chia Everbowl in a branded cup, held up outdoors",
+    image: "/blog-img/riverside-state-park-basalt.webp",
+    imageAlt: "Eroded basalt gorge along the Spokane River trail in Riverside State Park",
     keywords: ["spokane trails", "spokane hikes", "post hike food", "spokane valley acai"],
     body: `
       <p>Spokane is spoiled for places to move. Basalt cliffs, pine forest, river trails, and lakes are all within a short drive. Here are five favorites — and why a cold, hydrating bowl is the ideal reward when you're done. (Always check current trail conditions and bring water; a Spokane summer is no joke.)</p>
@@ -227,8 +227,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-08-09",
     readMins: 5,
-    image: "1a7c4832-72e3-40d2-9ad6-ff4c0fe1c4c8.jpg",
-    imageAlt: "Layered Everbowl with pitaya, açaí, kiwi, pineapple, and banana",
+    image: "/blog-img/duo-everbowl--pitaya-paradise.jpg",
+    imageAlt: "Everbowl and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: ["spokane summer heat", "hydrating bowl", "pitaya bowl spokane", "summer nutrition"],
     body: `
       <p>Late July and August are when the Inland Northwest really turns up the thermostat. Spokane Valley regularly pushes into the 90s, the pavement radiates heat off Sprague well into the evening, and anyone training outside — or just running errands — is losing more water than they realize. The good news: a cold, blended superfood bowl is one of the most pleasant ways to rehydrate and refuel at the same time.</p>
@@ -262,8 +262,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-08-09",
     readMins: 5,
-    image: "/blog-img/berry-boost.jpg",
-    imageAlt: "Berry Boost bowl with açaí, chia pudding, banana, berries, and goji",
+    image: "/blog-img/duo-blue-lagoon--evergreen.jpg",
+    imageAlt: "Blue Lagoon and Evergreen from Everbowl Spokane Valley",
     keywords: ["wildfire smoke spokane", "air quality nutrition", "antioxidants", "smoke season"],
     body: `
       <p>If you've lived through a few Spokane and Coeur d'Alene summers, you know the drill: a stretch of blue-sky perfection, and then the smoke rolls in and the mountains disappear behind a beige haze. When the AQI climbs, the smart move is to take training indoors and be a little kinder to your body — and what you eat is part of that.</p>
@@ -298,8 +298,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-08-09",
     readMins: 5,
-    image: "/blog-img/blue-lagoon.jpg",
-    imageAlt: "Blue Lagoon bowl with blue majik, pitaya, chia pudding, and fresh fruit",
+    image: "/blog-img/lake-coeur-dalene-waterfront.webp",
+    imageAlt: "Deep blue water and forested shoreline of Lake Coeur d'Alene in North Idaho",
     keywords: ["coeur dalene lake", "lake day food", "paddleboard fuel", "summer smoothie"],
     body: `
       <p>A day on Coeur d'Alene Lake looks relaxing from the shore, but anyone who's paddled from Tubbs Hill or spent hours swimming and hauling gear knows the truth: sun, water, and constant low-grade activity quietly drain your tank. Fuel it right and you'll feel great at sunset instead of fried.</p>
@@ -333,8 +333,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-08-09",
     readMins: 4,
-    image: "22383a3a-c141-496c-b371-82dfb961b765.jpg",
-    imageAlt: "Spread of Everbowl bowls, smoothies, and avocado toast",
+    image: "/blog-img/duo-berry-boost--everbowl.jpg",
+    imageAlt: "Berry Boost and Everbowl from Everbowl Spokane Valley",
     keywords: ["spokane farmers market", "local berries", "kootenai county market", "seasonal eating"],
     body: `
       <p>Few things say Inland Northwest late summer like a Saturday at the farmers market. Whether you're at the Spokane Farmers' Market, the Kootenai County Farmers' Market in Hayden, or a neighborhood stand, this is the stretch when the berries are at their absolute best — and it's a great reminder of why we build our bowls the way we do.</p>
@@ -363,8 +363,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-08-09",
     readMins: 5,
-    image: "/blog-img/mango-base-pint.jpg",
-    imageAlt: "The Everbowl Kids Bowl with fruit toppings",
+    image: "/blog-img/duo-classic-avocado-toast--kids-bowl.jpg",
+    imageAlt: "Classic Avocado Toast and Kids Bowl from Everbowl Spokane Valley",
     keywords: ["back to school breakfast", "spokane valley breakfast", "kids nutrition", "balanced breakfast"],
     body: `
       <p>School is back in session across Spokane Valley, and with it comes the great morning scramble — permission slips, missing shoes, and the eternal question of what to feed everyone before the bus. Breakfast is where a lot of families lose the nutrition battle, usually to something sugary and beige. It doesn't have to be that way, and it doesn't have to be slow.</p>
@@ -395,8 +395,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-08-11",
     readMins: 5,
-    image: "4a41ab95-ab59-468a-a662-65a9c7cd98f7.jpg",
-    imageAlt: "Top-down view of an Everbowl topped with kiwi, blueberries, banana, and hemp seeds",
+    image: "/blog-img/green-bluff-countryside.webp",
+    imageAlt: "Historic white country chapel and rural hills on Green Bluff north of Spokane",
     keywords: ["green bluff", "harvest season spokane", "u-pick", "seasonal eating inland northwest"],
     body: `
       <p>Up on Green Bluff, just northeast of Spokane, harvest season is getting underway. Late summer brings peaches, huckleberries, and the first early apples; the orchards and farm stands fill up with families, and it becomes one of the best weekend traditions the Inland Northwest has to offer. It's also a perfect excuse to talk about eating with the seasons — something we're a little obsessed with.</p>
@@ -432,7 +432,7 @@ export const POSTS = [
     date: "2026-08-20",
     readMins: 5,
     image: "/blog-img/pitayum.jpg",
-    imageAlt: "Pitayum bowl layering açaí, pitaya, and coco love with pineapple and kiwi",
+    imageAlt: "Pitayum bowl layered with acai, pitaya, kiwi, pineapple, and coconut",
     keywords: ["antioxidants", "anthocyanins", "acai nutrition", "spokane valley acai", "wildfire smoke season"],
     body: `
       <p>Late August in the Inland Northwest has a particular look to it: hazy afternoons, a sun that turns orange by dinnertime, and that faint campfire smell that isn't a campfire. Smoke season and the tail end of real heat tend to overlap here, and both of them send people searching for the word "antioxidant." It's one of the most used and least understood terms in nutrition, so here's the plain-English version — what these compounds actually do, why the colors in a bowl matter, and what's honest to claim about them.</p>
@@ -483,8 +483,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-01",
     readMins: 5,
-    image: "/blog-img/vanilla-base-scoop.jpg",
-    imageAlt: "A scoop of vanilla superfood base",
+    image: "/blog-img/tubbs-hill-coeur-dalene.webp",
+    imageAlt: "Tree-lined rocky shoreline of Tubbs Hill jutting into Lake Coeur d'Alene",
     keywords: ["tubbs hill fall", "mineral ridge hike", "coeur d'alene hiking", "fall hikes spokane", "post hike food"],
     body: `
       <p>Summer crowds are gone, the smoke has cleared, and the larch and aspen around Lake Coeur d'Alene are starting to turn. If you only hike one month a year in the Inland Northwest, make it October — and make it these two trails.</p>
@@ -522,7 +522,7 @@ export const POSTS = [
     date: "2026-10-02",
     readMins: 5,
     image: "/blog-img/oats-whatever-bowl.jpg",
-    imageAlt: "Warm oats Whatever Bowl ready for fall toppings",
+    imageAlt: "Oats Whatever Bowl topped with fresh fruit from Everbowl Spokane Valley",
     keywords: ["hot oats", "oatmeal benefits", "fall breakfast spokane", "slow carbs", "beta glucan"],
     body: `
       <p>There's a specific morning every fall in Spokane when you walk outside, see your breath for the first time, and your usual breakfast suddenly feels wrong. It usually lands in early October. That's the morning hot oats start making sense again.</p>
@@ -556,8 +556,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-03",
     readMins: 5,
-    image: "79c7f603-0851-449d-b318-f2180c0b2101.jpg",
-    imageAlt: "Açaí bowl topped with fresh berries and granola",
+    image: "/blog-img/hf-green-bluff-apple-orchard.webp",
+    imageAlt: "Woven bushel baskets brimming with freshly picked red apples beneath sunlit orchard branches",
     keywords: ["green bluff apple festival", "u-pick apples spokane", "green bluff october", "fall activities spokane"],
     body: `
       <p>Green Bluff in October is peak Spokane: a loop of family farms twenty-five minutes north of town, orchard rows heavy with apples, pumpkin fields open for wandering, and half the county showing up for it on Saturday afternoon. It's worth the trip every single year. It's also worth doing smart.</p>
@@ -591,8 +591,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-04",
     readMins: 5,
-    image: "/blog-img/kids-bowl.jpg",
-    imageAlt: "The Everbowl Kids Bowl with banana and strawberries",
+    image: "/blog-img/duo-berry-boost--pb-everbowl.jpg",
+    imageAlt: "Berry Boost and PB Everbowl from Everbowl Spokane Valley",
     keywords: ["smoothie vs bowl", "pre workout food", "post workout smoothie", "training nutrition spokane"],
     body: `
       <p>It's a real question we hear at the counter: "I just worked out — smoothie or bowl?" They're built from the same bases and fruit, so the nutrition labels look like cousins. But texture changes how food behaves, and that makes each one better at a different job.</p>
@@ -623,8 +623,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-05",
     readMins: 4,
-    image: "75433944-05fe-46c7-8c4a-a08aba6e2bc9.jpg",
-    imageAlt: "Vibrant pitaya bowl with tropical fruit toppings",
+    image: "/blog-img/hf-appleway-trail-spokane-valley.webp",
+    imageAlt: "Paved multi-use walking and cycling trail lined with autumn trees in Spokane Valley",
     keywords: ["appleway trail", "spokane valley walking", "paved trails spokane", "daily steps", "walk after eating"],
     body: `
       <p>The flashy trails get the Instagram posts, but the trail that actually changes your health is the one you can reach in five minutes on a Tuesday. In Spokane Valley, that's the Appleway Trail — a flat, paved path running along the old rail corridor just south of Sprague, block after block of easy miles through the middle of town.</p>
@@ -653,7 +653,7 @@ export const POSTS = [
     date: "2026-10-06",
     readMins: 6,
     image: "/blog-img/pb-protein-ice-blended-coffee.jpg",
-    imageAlt: "Peanut Butter Protein Ice Blended Coffee from Everbowl",
+    imageAlt: "Peanut Butter Protein Ice Blended Coffee from Everbowl Spokane Valley",
     keywords: ["how much protein", "protein per day", "protein active adults", "muscle protein synthesis"],
     body: `
       <p>Protein might be the most argued-about number in nutrition, which is funny, because the research is actually pretty settled. Here's the honest version, without a supplement to sell you.</p>
@@ -690,8 +690,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-07",
     readMins: 5,
-    image: "/blog-img/glow-up.jpg",
-    imageAlt: "Glow Up smoothie in a branded Everbowl cup",
+    image: "/blog-img/duo-berry-boost--blue-lagoon.jpg",
+    imageAlt: "Berry Boost and Blue Lagoon from Everbowl Spokane Valley",
     keywords: ["vitamin d winter", "spokane gray season", "vitamin d foods", "seasonal wellness"],
     body: `
       <p>Spokane sits at about 47.7 degrees north — roughly the same latitude as northern Maine. From mid-October through early March, the sun never climbs high enough here for your skin to make meaningful vitamin D, no matter how many crisp bluebird days you spend outside. Welcome to the gray season. Let's plan for it instead of just enduring it.</p>
@@ -726,7 +726,7 @@ export const POSTS = [
     date: "2026-10-08",
     readMins: 5,
     image: "/blog-img/cold-brew.jpg",
-    imageAlt: "Everbowl cold brew coffee over ice",
+    imageAlt: "Chilled Cold Brew coffee over ice from Everbowl Spokane Valley",
     keywords: ["caffeine performance", "cold brew workout", "matcha vs coffee", "caffeine timing sleep"],
     body: `
       <p>Caffeine is the rare supplement with decades of consistent evidence behind it: it reliably improves endurance, power output, and perceived effort. It's also the easiest good thing to use badly. Here's the field guide.</p>
@@ -760,8 +760,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-09",
     readMins: 5,
-    image: "203ecf6f-b8d8-4ad7-b35c-e38b88ec0220.jpg",
-    imageAlt: "Custom-built Everbowl with fruit and granola toppings",
+    image: "/blog-img/hf-dishman-hills-rocks-sharon.webp",
+    imageAlt: "Granite rock outcrops rising above golden Ponderosa pine ridges in the Dishman Hills",
     keywords: ["dishman hills", "iller creek trail", "rocks of sharon", "spokane valley hikes", "fall hiking"],
     body: `
       <p>Ask someone in Spokane Valley where they hike and half will name somewhere forty minutes away — while the Dishman Hills sit right there, a wild green wedge rising straight out of the neighborhood grid. October is when this backyard range shows off.</p>
@@ -790,8 +790,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-10",
     readMins: 5,
-    image: "/blog-img/cold-brew-pb-foam.jpg",
-    imageAlt: "Everbowl cold brew topped with peanut butter cold foam",
+    image: "/blog-img/duo-berry-boost--chia-pudding-whatever-bowl.jpg",
+    imageAlt: "Berry Boost and Chia Pudding Whatever Bowl from Everbowl Spokane Valley",
     keywords: ["gut health", "prebiotic foods", "fiber benefits", "microbiome diet"],
     body: `
       <p>The gut-health aisle would love to sell you something complicated. The research keeps saying something simple: the trillions of bacteria in your gut mostly eat one thing — fiber — and most Americans feed them about half of what they need. The average intake hovers around 15 grams a day against a 25-to-38-gram recommendation. That gap explains a lot.</p>
@@ -824,8 +824,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-11",
     readMins: 5,
-    image: "/blog-img/regular-whatever-bowl.jpg",
-    imageAlt: "A regular Whatever Bowl built with fruit and granola",
+    image: "/blog-img/bowl-and-pitcher-spokane.webp",
+    imageAlt: "Iconic basalt rock formations and suspension bridge at Bowl and Pitcher in Riverside State Park",
     keywords: ["bowl and pitcher", "riverside state park", "spokane river trails", "october hiking spokane"],
     body: `
       <p>Every Spokane landmark has its month, and for Bowl and Pitcher it's October. The crowds thin, the rattlesnake-season heat is gone, and the cottonwoods along the Spokane River turn a gold that makes the dark basalt formations look staged for a postcard. If you've been saving a Riverside State Park trip, stop saving it.</p>
@@ -855,7 +855,7 @@ export const POSTS = [
     date: "2026-10-12",
     readMins: 4,
     image: "/blog-img/classic-avocado-toast.jpg",
-    imageAlt: "Classic Avocado Toast with everything seasoning and chili flakes",
+    imageAlt: "Classic Avocado Toast on artisan rustic bread from Everbowl Spokane Valley",
     keywords: ["avocado toast healthy", "avocado nutrition", "balanced breakfast", "monounsaturated fat"],
     body: `
       <p>Somewhere around 2017, avocado toast stopped being food and became a generational argument. Let's rescue it, because underneath the memes is one of the more defensible breakfasts you can order.</p>
@@ -884,8 +884,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-13",
     readMins: 5,
-    image: "/blog-img/strawberry-lemonade.jpg",
-    imageAlt: "Everbowl Strawberry Lemonade, a vitamin C-packed sip",
+    image: "/blog-img/duo-mango-majic--oats-whatever-bowl.jpg",
+    imageAlt: "Mango Majic and Oats Whatever Bowl from Everbowl Spokane Valley",
     keywords: ["immune support foods", "vitamin c", "cold season nutrition", "zinc immune"],
     body: `
       <p>Spokane's first real cold snap usually lands in mid-to-late October — frost on the windshield, furnace smell in the house, and the season's first round of colds making the office rounds. No food makes you immune to any of it. But your immune system is a metabolically expensive machine, and what you eat genuinely affects how well it runs. Here's the evidence-respecting version.</p>
@@ -920,8 +920,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-14",
     readMins: 5,
-    image: "/blog-img/goji-berries.jpg",
-    imageAlt: "Bright red goji berries, an ancestral Everbowl superfood",
+    image: "/blog-img/duo-oats-whatever-bowl--pb-everbowl.jpg",
+    imageAlt: "Oats Whatever Bowl and PB Everbowl from Everbowl Spokane Valley",
     keywords: ["fall running", "cold weather running nutrition", "running fuel", "spokane running"],
     body: `
       <p>Ask Spokane runners their favorite month and October wins in a landslide: 40-degree mornings, firm trails, no smoke, no ice. It's also the month the spring-race people quietly start building their base — Bloomsday is seven months out, and seven months is exactly how long a good base takes. Cold-weather running has its own fueling logic. Here it is.</p>
@@ -951,7 +951,7 @@ export const POSTS = [
     date: "2026-10-15",
     readMins: 4,
     image: "/blog-img/acai-base-pint.jpg",
-    imageAlt: "Everbowl açaí base pint for take-home meal prep",
+    imageAlt: "Take Me Home Acai Base Pint for easy Spokane Valley freezer meal prep",
     keywords: ["meal prep fall", "healthy freezer meals", "base pints", "busy family nutrition"],
     body: `
       <p>Nobody's nutrition falls apart in a vacuum. It falls apart on a Wednesday in October — practice at 5:30, homework after, dark by 6:30, and suddenly the drive-through is making the family's decisions. Meal prep is the boring superpower against that Wednesday. Here's a version that survives real life.</p>
@@ -984,7 +984,7 @@ export const POSTS = [
     date: "2026-10-16",
     readMins: 4,
     image: "/blog-img/blue-majic-base-pint.jpg",
-    imageAlt: "Blue Majik base pint, Everbowl spirulina blend to take home",
+    imageAlt: "Blue Majic spirulina superfood base pint from Everbowl Spokane Valley",
     keywords: ["blue majik", "spirulina benefits", "phycocyanin", "blue spirulina bowl"],
     body: `
       <p>First-timers always ask about the blue. Fair — nothing in nature seems like it should be that color, and the assumption is usually food coloring. It isn't. The electric blue in bowls like our <a href="/#menu">Blue Lagoon</a> comes from one of the oldest organisms still being eaten on this planet.</p>
@@ -1014,7 +1014,7 @@ export const POSTS = [
     date: "2026-10-17",
     readMins: 5,
     image: "/blog-img/whatever-smoothie.jpg",
-    imageAlt: "A build-your-own Whatever Smoothie from Everbowl",
+    imageAlt: "Custom Whatever Smoothie blended fresh for Spokane Valley youth sports",
     keywords: ["youth sports nutrition", "kids athlete food", "spokane valley youth sports", "post practice snacks"],
     body: `
       <p>If you're a Spokane Valley parent in October, your minivan already knows the route: soccer fields at Mirabeau Point and Plante's Ferry, volleyball and basketball tournaments at the HUB in Liberty Lake, flag football somewhere with exactly one working porta-potty. Sideline season is wonderful and completely unhinged, and somewhere in it, kids need to actually eat. Here's the realistic version.</p>
@@ -1049,7 +1049,7 @@ export const POSTS = [
     date: "2026-10-18",
     readMins: 5,
     image: "/blog-img/mango-majic.jpg",
-    imageAlt: "Mango Majic bowl with mango, blue majik, pineapple, strawberry, and kiwi",
+    imageAlt: "Mango Majic superfood bowl with mango, Blue Majic, and fresh fruit",
     keywords: ["superfood myths", "nutrition claims", "health marketing", "evidence based nutrition"],
     body: `
       <p>Let's do something slightly dangerous for a superfood shop: tell you the truth about the word superfood. It has no scientific or regulatory definition. None. It's a marketing term — one we use too, because it communicates "nutrient-dense plant" in one word. But since the word sells everything from açaí to gummy vitamins, you deserve a filter for separating dense foods from dense claims.</p>
@@ -1081,8 +1081,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-19",
     readMins: 5,
-    image: "/blog-img/vanilla-base-pint.jpg",
-    imageAlt: "Everbowl vanilla base pint, an evening-friendly take-home treat",
+    image: "/blog-img/duo-full-moon--mango-majic.jpg",
+    imageAlt: "Full Moon and Mango Majic from Everbowl Spokane Valley",
     keywords: ["sleep and recovery", "circadian rhythm fall", "meal timing sleep", "spokane daylight"],
     body: `
       <p>Every October, Spokane sheds daylight at an almost alarming rate — close to three minutes a day, sunsets sliding from 6:30 toward 4:30 by Thanksgiving. You can mourn it, or you can notice that human sleep biology was built for exactly this and cash the check. Sleep is where training adapts, immunity consolidates, and appetite hormones reset. Fall is the sleep season. Here's how to claim it.</p>
@@ -1116,7 +1116,7 @@ export const POSTS = [
     date: "2026-10-20",
     readMins: 4,
     image: "/blog-img/cinnamon-ice-blended-coffee.jpg",
-    imageAlt: "Cinnamon Ice Blended Coffee, Everbowl fall sip",
+    imageAlt: "Cinnamon Ice Blended Coffee from Everbowl Spokane Valley",
     keywords: ["pumpkin spice nutrition", "fall flavors healthy", "cinnamon benefits", "seasonal eating fall"],
     body: `
       <p>Every September, fall flavors descend on America like weather, and by October they're inescapable. Here's the fun secret: several of autumn's icons are genuinely good for you. The problem is they usually arrive buried in 50 grams of sugar. Let's sort the flavors from the vehicles.</p>
@@ -1146,8 +1146,8 @@ export const POSTS = [
     category: "Sports & Movement",
     date: "2026-10-21",
     readMins: 5,
-    image: "/blog-img/pitaya-paradise.jpg",
-    imageAlt: "Pitaya Paradise smoothie in a branded Everbowl cup",
+    image: "/blog-img/centennial-trail-spokane.webp",
+    imageAlt: "Paved Spokane River Centennial Trail winding along the riverfront",
     keywords: [
       "Centennial Trail Spokane",
       "fall cycling Spokane",
@@ -1176,8 +1176,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-22",
     readMins: 6,
-    image: "1b4287ce-c312-4b57-b34d-43e13a35a10b.jpg",
-    imageAlt: "Everbowl topped with banana, blueberries, strawberries, and almond-butter drizzle",
+    image: "/blog-img/duo-bacon-egg-cheddar-melt--iced-strawberry-matcha.jpg",
+    imageAlt: "Bacon Egg & Cheddar Melt and Iced Strawberry Matcha from Everbowl Spokane Valley",
     keywords: [
       "anti-inflammatory diet",
       "berries antioxidants",
@@ -1209,7 +1209,7 @@ export const POSTS = [
     date: "2026-10-23",
     readMins: 5,
     image: "/blog-img/pb-cacao-dream.jpg",
-    imageAlt: "PB Cacao Dream smoothie with peanut butter and cacao",
+    imageAlt: "PB Cacao Dream smoothie with peanut butter, cacao, and banana",
     keywords: [
       "peanut butter nutrition",
       "healthy fats",
@@ -1240,8 +1240,8 @@ export const POSTS = [
     category: "Sports & Movement",
     date: "2026-10-24",
     readMins: 5,
-    image: "/blog-img/ice-blended-matcha.jpg",
-    imageAlt: "Ice Blended Matcha from Everbowl",
+    image: "/blog-img/hf-liberty-lake-fall-hike.webp",
+    imageAlt: "Sunlit cedar and larch forest trail climbing beside a creek in autumn",
     keywords: [
       "Liberty Lake hike",
       "Liberty Lake Regional Park",
@@ -1271,7 +1271,7 @@ export const POSTS = [
     date: "2026-10-25",
     readMins: 5,
     image: "/blog-img/perfect-date.jpg",
-    imageAlt: "Perfect Date bowl with cacao wow, coco love, peanut butter, and dates",
+    imageAlt: "Perfect Date superfood bowl with Cacao Wow, peanut butter, banana, and dates",
     keywords: [
       "acai bowl winter",
       "cold food cold weather",
@@ -1300,8 +1300,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-26",
     readMins: 6,
-    image: "/blog-img/beach-sprint.jpg",
-    imageAlt: "Cacao Ice Blended Coffee, cold-weather fuel from Everbowl",
+    image: "/blog-img/hf-dryland-ski-prep-ridge.webp",
+    imageAlt: "Trail running shoes and trekking poles resting on a basalt overlook during fall dryland prep",
     keywords: [
       "ski conditioning",
       "Mt Spokane ski season",
@@ -1330,8 +1330,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-27",
     readMins: 5,
-    image: "/blog-img/iced-matcha.jpg",
-    imageAlt: "Everbowl iced matcha, steady study-session caffeine",
+    image: "/blog-img/duo-bacon-egg-cheddar-melt--classic-avocado-toast.jpg",
+    imageAlt: "Bacon Egg & Cheddar Melt and Classic Avocado Toast from Everbowl Spokane Valley",
     keywords: [
       "study food focus",
       "brain food students",
@@ -1361,7 +1361,7 @@ export const POSTS = [
     date: "2026-10-28",
     readMins: 5,
     image: "/blog-img/large-whatever-bowl.jpg",
-    imageAlt: "A large Whatever Bowl stacked with fruit and granola",
+    imageAlt: "Large Whatever Bowl piled with fresh fruit and superfoods",
     keywords: [
       "rest day nutrition",
       "recovery day eating",
@@ -1391,7 +1391,7 @@ export const POSTS = [
     date: "2026-10-29",
     readMins: 5,
     image: "/blog-img/dragon-fruit-lemonade.jpg",
-    imageAlt: "Vivid pink Dragon Fruit Lemonade from Everbowl",
+    imageAlt: "Bright pink Dragon Fruit Lemonade from Everbowl Spokane Valley",
     keywords: [
       "eat the rainbow",
       "phytonutrients",
@@ -1421,7 +1421,7 @@ export const POSTS = [
     date: "2026-10-30",
     readMins: 5,
     image: "/blog-img/cold-brew-cinnamon-foam.jpg",
-    imageAlt: "Cold Brew with cinnamon foam from Everbowl",
+    imageAlt: "Cold Brew topped with Cinnamon Cold Foam from Everbowl Spokane Valley",
     keywords: [
       "Halloween candy kids",
       "sugar and kids",
@@ -1451,7 +1451,7 @@ export const POSTS = [
     date: "2026-11-01",
     readMins: 5,
     image: "/blog-img/evergreen.jpg",
-    imageAlt: "Evergreen green smoothie with spinach, pineapple, and banana in a cup",
+    imageAlt: "Evergreen superfood smoothie with Blue Majic, spinach, mango, and pineapple",
     keywords: [
       "daylight saving time ends",
       "early darkness fall",
@@ -1491,8 +1491,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-11-02",
     readMins: 5,
-    image: "/blog-img/fresh-blueberries.jpg",
-    imageAlt: "A sea of fresh blueberries",
+    image: "/blog-img/hf-spokane-turkey-trot-trail.webp",
+    imageAlt: "Frost-dusted riverside park trail scattered with autumn leaves at crisp Thanksgiving sunrise",
     keywords: [
       "turkey trot fuel",
       "thanksgiving 5k nutrition",
@@ -1540,7 +1540,7 @@ export const POSTS = [
     date: "2026-10-05",
     readMins: 5,
     image: "/blog-img/chia-pudding-whatever-bowl.jpg",
-    imageAlt: "Chia pudding Whatever Bowl, a fiber-rich alternative to pressed apple cider",
+    imageAlt: "Chia Pudding Whatever Bowl packed with whole-food fiber from Everbowl Spokane Valley",
     keywords: [
       "apple cider vs apple",
       "fiber inland northwest",
@@ -1587,7 +1587,7 @@ export const POSTS = [
     date: "2026-11-03",
     readMins: 5,
     image: "/blog-img/two-bowls-granola.jpg",
-    imageAlt: "Two granola-topped Everbowls ready to go",
+    imageAlt: "Two balanced superfood bowls topped with granola and sliced fresh fruit",
     keywords: [
       "thanksgiving week eating",
       "holiday food guilt",
@@ -1634,8 +1634,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-06",
     readMins: 5,
-    image: "/blog-img/nanaberry-bliss.jpg",
-    imageAlt: "Nanaberry Bliss smoothie with fresh berries and banana",
+    image: "/blog-img/minnehaha-park-spokane.webp",
+    imageAlt: "Shaded granite outcrop hillside and pine trees at Minnehaha Park in northeast Spokane",
     keywords: ["minnehaha rocks", "spokane bouldering", "wild walls climbing gym", "october fitness spokane", "climbing nutrition"],
     body: `
       <p>Minnehaha Park, up on Spokane's north side along the Little Spokane River, doesn't look like much from the parking area — just a quiet neighborhood park with picnic shelters. Walk in a few hundred feet, though, and the granite boulders known locally as Minnehaha Rocks rise out of the ponderosa pines, worn smooth and chalky white at the holds from decades of local climbers working the same problems. October is prime time here: the rock is dry, the bugs are gone, and the afternoons are still warm enough to climb in a t-shirt. That window won't last. Once the fall rain moves in, the granite gets slick and the season effectively ends until spring.</p>
@@ -1670,8 +1670,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-07",
     readMins: 5,
-    image: "/blog-img/bruschetta-avocado-toast.jpg",
-    imageAlt: "Bruschetta Avocado Toast with marinated tomatoes and balsamic glaze",
+    image: "/blog-img/hf-green-bluff-pumpkin-patch.webp",
+    imageAlt: "Sunlit autumn pumpkin patch and weathered timber barn on an eastern Washington hilltop farm",
     keywords: ["green bluff pumpkin patch", "spokane corn maze", "fall family activities spokane", "green bluff october", "family day trip fuel"],
     body: `
       <p>Every October, the orchards up on Green Bluff — the farming plateau about 20 minutes north of Spokane — swap their apple bins for pumpkin patches, corn mazes, and hay rides. Family favorites like Siemers Family Orchard, Beck's Harvest House, and Walters' Fruit Ranch open up their fields on fall weekends, and by the second half of the month the parking lots are full of minivans and the kind of kids who will absolutely insist on carrying a pumpkin twice their size back to the car. It's one of the best family mornings the Inland Northwest has to offer this time of year — and also one of the easiest to accidentally run on nothing but cider donuts and apple cider.</p>
@@ -1710,8 +1710,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-08",
     readMins: 5,
-    image: "/blog-img/two-parfait-cups.jpg",
-    imageAlt: "Two layered Everbowl superfood cups side by side",
+    image: "/blog-img/hf-plantes-ferry-autumn-trail.webp",
+    imageAlt: "Morning autumn meadow and riverfront running paths lined with golden cottonwoods",
     keywords: ["plantes ferry cross country", "spokane valley youth running", "cross country fueling", "gsl district meet", "high school xc nutrition"],
     body: `
       <p>Every October weekend, Plantes Ferry Park in Spokane Valley turns into one of the busiest spots in the Inland Northwest. Middle and high school cross country teams from across the Greater Spokane League pack the hillside above the Spokane River for district meets, families spread out camp chairs and blankets along the course, and the smell of fall — cut grass, river air, somebody's orange slices — hangs over the whole place. If you've got a kid running this season, or you're the one driving them there before 8am on a Saturday, how everyone eats around race day matters more than most families realize.</p>
@@ -1749,8 +1749,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-08",
     readMins: 5,
-    image: "/blog-img/coco-love-base-pint.jpg",
-    imageAlt: "Everbowl Coco Love base pint to take home",
+    image: "/blog-img/finch-arboretum-spokane.webp",
+    imageAlt: "Autumn trees and walking lawns along Garden Springs Creek at John A. Finch Arboretum in Spokane",
     keywords: ["finch arboretum", "spokane fall foliage", "west spokane family walk", "john a finch arboretum", "easy fall walks spokane"],
     body: `
       <p>Most of the fall-color advice floating around the Inland Northwest points you toward a hike — Tubbs Hill, Mineral Ridge, Dishman Hills, something with a hill and a view. All worth doing. But if you're pushing a stroller, bringing grandparents along, or just don't feel like a workout today, the John A. Finch Arboretum on the west side of Spokane is the one fall-color spot that almost nobody has to train for. Sixty-five acres along Garden Springs Creek, mostly flat, mostly paved, and in mid-to-late October it's genuinely one of the prettiest free things to do in the city.</p>
@@ -1786,8 +1786,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-09",
     readMins: 5,
-    image: "/blog-img/cold-brew-cacao-foam.jpg",
-    imageAlt: "Everbowl cold brew topped with cacao cold foam",
+    image: "/blog-img/gonzaga-mccarthey-center.webp",
+    imageAlt: "McCarthey Athletic Center basketball arena at Gonzaga University in Spokane",
     keywords: ["kraziness in the kennel", "gonzaga basketball spokane", "mccarthey athletic center", "zag game day spokane valley", "gonzaga basketball season fuel"],
     body: `
       <p>Every October, Gonzaga basketball announces that another season has arrived with Kraziness in the Kennel — the free, student-driven scrimmage and dunk-contest night at the McCarthey Athletic Center that doubles as Spokane's unofficial start of basketball season. Students start lining up outside the Kennel hours before doors open, the student section is already in full voice before the team even scrimmages, and by the final buzzer half the city is talking about how this year's Zags look. It's one of the few nights where Spokane's college-town energy and its sports-town energy are the exact same thing, and whether you're a student in line at 4pm or a family watching the highlights from home, it's also a night that runs long — which means it's worth thinking about food before the excitement takes over.</p>
@@ -1826,8 +1826,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-09",
     readMins: 5,
-    image: "/blog-img/superfood-base-pints.jpg",
-    imageAlt: "Everbowl take-home superfood base pints lined up",
+    image: "/blog-img/silverwood-roller-coaster.webp",
+    imageAlt: "Roller coaster track towering over pine trees at Silverwood Theme Park in Athol, Idaho",
     keywords: ["scarywood nights", "silverwood theme park october", "coeur d'alene haunt season", "spokane valley fall fuel", "athol idaho scarywood"],
     body: `
       <p>Every Friday, Saturday, and Sunday night in October, Silverwood Theme Park in Athol, Idaho trades roller coasters for fog machines and turns into Scarywood Nights — one of the Inland Northwest's biggest haunt-season traditions. Families from Spokane and Coeur d'Alene make the drive up US-95 all month, and by the time the gates open at dusk, the parking lot is full of people bundled in jackets for a night of haunted houses, scare zones, and the handful of rides still running after dark. It's a great night out. It's also, physically, a long one: hours on your feet, cold October air, late bedtimes, and a snack stand lineup that leans hard into funnel cake and candy. None of that is a problem if you plan the actual eating part of the night a little better than most people do.</p>
@@ -1867,8 +1867,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-10",
     readMins: 5,
-    image: "/blog-img/strawberry-topping-tin.jpg",
-    imageAlt: "Fresh-cut strawberries in the Everbowl topping bar",
+    image: "/blog-img/hf-beacon-hill-mtb-trail.webp",
+    imageAlt: "Mountain bike parked along dry basalt and Ponderosa pine singletrack in autumn light",
     keywords: ["beacon hill mountain biking", "camp sekani spokane", "fall mountain bike fuel", "spokane valley trail fuel", "spokane river mtb trails"],
     body: `
       <p>If you ride mountain bikes in Spokane, you already know the calendar is working against you this time of year. The window between "trails are tacky and fast" and "trails are a frozen, rutted mess" is short, and right now — mid-October, before the first real cold snap turns the dirt to ice overnight — is about as good as singletrack gets. Beacon Hill and the connected Camp Sekani trail network along the Spokane River, just off Upriver Drive on the city's northeast side, are two of the busiest spots in town for exactly this reason: dry, grippy dirt, basalt rock features, river views through thinning tree cover, and a trail system built and maintained largely by the local riding community. It's a short drive from Spokane Valley, and this stretch of fall is when it's worth making the trip before the weather turns.</p>
@@ -1908,8 +1908,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-11",
     readMins: 5,
-    image: "/blog-img/ice-blended-strawberry-matcha.jpg",
-    imageAlt: "Everbowl ice blended strawberry matcha",
+    image: "/blog-img/hf-antoine-peak-fall-ridge.webp",
+    imageAlt: "Golden autumn ridge trail and Ponderosa pines overlooking the Spokane Valley",
     keywords: ["antoine peak conservation area", "spokane valley hiking", "fall hikes spokane valley", "mica peak conservation area", "spokane valley trails"],
     body: `
       <p>Every fall hiking list in the Inland Northwest points toward the same handful of names — Tubbs Hill, Mineral Ridge, Liberty Lake, Dishman Hills. They're all worth the drive. But the trail a lot of Spokane Valley residents overlook is the one closest to home: Antoine Peak Conservation Area, a Spokane County property tucked between Forker Road and the north side of the Valley, with over 1,200 acres of ponderosa pine, open bunchgrass meadow, and a summit loop that clears the trees just enough to lay out the whole Valley floor below. In October, with the grass gone gold and the air finally cool enough to climb without overheating, it's one of the best short hikes around — and one of the few that doesn't require planning a whole afternoon around the drive.</p>
@@ -1949,8 +1949,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-11",
     readMins: 5,
-    image: "/blog-img/iced-strawberry-matcha.jpg",
-    imageAlt: "Everbowl iced strawberry matcha",
+    image: "/blog-img/duo-classic-avocado-toast--everbowl.jpg",
+    imageAlt: "Classic Avocado Toast and Everbowl from Everbowl Spokane Valley",
     keywords: ["columbus day spokane", "indigenous peoples day inland northwest", "three day weekend spokane valley", "fall long weekend spokane", "spokane valley day off ideas"],
     body: `
       <p>The second Monday of October sneaks up on a lot of Spokane Valley households. Banks close, many schools and government offices are out, and plenty of local employers give the day as a floating holiday — and suddenly you've got an unplanned Monday where the usual 6 a.m. routine just doesn't apply. It's a small gift of a day, but it's also an easy one to waste: no alarm, no plan, and somehow it's 1 p.m. and all you've eaten is the second half of a coffee you made four hours ago.</p>
@@ -1993,8 +1993,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-12",
     readMins: 5,
-    image: "/blog-img/pineapple-topping-tin.jpg",
-    imageAlt: "Fresh pineapple chunks in the Everbowl topping bar",
+    image: "/blog-img/duo-blue-lagoon--nanaberry-bliss.jpg",
+    imageAlt: "Blue Lagoon and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: ["treadmill training spokane", "indoor running fall", "spokane valley running", "fall running fuel", "running base inland northwest"],
     body: `
       <p>Mid-October is when the shift actually happens for most Spokane Valley runners. It's not the first snow that pushes people inside — that's still weeks away — it's the mornings. Sunrise keeps sliding later, the pre-dawn temperature keeps dropping into the 30s and 40s, and the easy 6 a.m. loop around the neighborhood that felt effortless in August starts needing a headlamp, a jacket, and a little more willpower than it used to. Somewhere around now, a lot of runners quietly start trading some outdoor miles for the treadmill at the gym, and the base they built all summer is genuinely at risk if the transition isn't handled on purpose.</p>
@@ -2034,8 +2034,8 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-12",
     readMins: 5,
-    image: "/blog-img/pitaya-base-pint.jpg",
-    imageAlt: "Everbowl pitaya base pint to take home",
+    image: "/blog-img/mirabeau-point-park.webp",
+    imageAlt: "Mirabeau Point Park waterfall and walking paths in Spokane Valley, Washington",
     keywords: ["spokane marathon fueling", "marathon race day nutrition spokane", "mirabeau point park running", "spokane valley half marathon", "race week fuel inland northwest"],
     body: `
       <p>Every October, the Spokane Marathon brings its full marathon, half marathon, and 5K finishers into Spokane Valley, with the course finishing near Mirabeau Point Park — close enough to the Valley that a huge share of the crowd on course, and the friends and family tracking them, are practically neighbors of ours on Sprague Avenue. Whether you're tapering for 26.2, chasing a half-marathon goal, or walking the 5K with your kids, race weekend rewards a fueling plan that starts well before the starting line and doesn't stop at the finish tape.</p>
@@ -2078,8 +2078,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-13",
     readMins: 5,
-    image: "/blog-img/mango-majic-cup.jpg",
-    imageAlt: "The Mango Majic bowl in a branded Everbowl cup",
+    image: "/blog-img/turnbull-wildlife-refuge.webp",
+    imageAlt: "Ponderosa pine savanna and wetlands at Turnbull National Wildlife Refuge near Cheney",
     keywords: ["turnbull national wildlife refuge", "spokane fall birding", "cheney washington hiking", "fall nature walk fuel", "spokane valley smoothie"],
     body: `
       <p>October is when Turnbull National Wildlife Refuge, just southwest of Cheney, really earns the trip. The channeled scablands fill with migrating waterfowl heading south, the aspens along the auto tour route turn gold, and the mornings carry that first real bite of fall cold before the day warms up. It's one of the quieter outdoor mornings in the Inland Northwest — more binoculars than trekking poles — but a slow, cold walk still asks something of your body, and it's easy to under-fuel something that doesn't feel like "exercise."</p>
@@ -2123,8 +2123,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-14",
     readMins: 5,
-    image: "/blog-img/nutella-cup.jpg",
-    imageAlt: "A cup of chocolate hazelnut drizzle at Everbowl",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--nanaberry-bliss.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: ["spokane valley high school football", "friday night lights fuel", "central valley bears", "university titans", "west valley eagles", "pre game nutrition"],
     body: `
       <p>October Friday nights in Spokane Valley have a rhythm to them: the sun drops behind the ridge by six, the stadium lights at Central Valley, University, and West Valley High Schools flicker on, and half the Valley seems to funnel toward one of three parking lots. Football season here isn't a backdrop — it's the plan for the evening, for players, marching band, student section, and the parents who've been rearranging dinner around a kickoff time all week. The trouble is that "rearranging dinner around a kickoff time" usually means not really eating dinner at all, just grabbing whatever's fastest on the way out the door.</p>
@@ -2168,8 +2168,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-14",
     readMins: 5,
-    image: "/blog-img/mango-base-scoop.jpg",
-    imageAlt: "A scoop of mango superfood base",
+    image: "/blog-img/spokane-skyline-river.webp",
+    imageAlt: "Downtown Spokane skyline and bridges above the Spokane River",
     keywords: ["spokane oktoberfest", "coeur d'alene breweries fall", "beer garden food plan", "spokane valley smoothie", "fall weekend recovery"],
     body: `
       <p>October is peak brewery season in the Inland Northwest. Taprooms around Spokane and Coeur d'Alene — No-Li Brewhouse, Iron Goat Brewing, Selkirk Abbey out in Airway Heights — lean hard into Oktoberfest-style releases this time of year: malty lagers, pretzels the size of steering wheels, and beer gardens that spill outside while the weather still allows it. It's a genuinely fun fall tradition. It's also one that tends to leave people foggy, dehydrated, and regretting Saturday by the time Monday rolls around. None of that is really about the beer — it's about showing up to a beer garden on an empty stomach and letting pretzels and bratwurst be the only food in the picture all day.</p>
@@ -2212,8 +2212,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-15",
     readMins: 5,
-    image: "/blog-img/honey-cup.jpg",
-    imageAlt: "A glass cup of raw honey, an Everbowl drizzle",
+    image: "/blog-img/coeur-dalene-aerial-lake.webp",
+    imageAlt: "Aerial view of Lake Coeur d'Alene waterfront, marina, and pine hills",
     keywords: ["lake coeur d'alene fall color", "coeur d'alene fall activities", "spokane valley smoothie bowl", "fall boat day food", "everbowl spokane valley"],
     body: `
       <p>Late October is prime time for watching the hillsides around Lake Coeur d'Alene turn — the tamaracks go gold along the shoreline, the cottonwoods flare yellow near Wolf Lodge Bay, and a scenic cruise out of downtown Coeur d'Alene becomes one of the better low-effort ways to see it without lacing up boots. It's an easy day to plan: drive over, grab a ticket, stand on the deck for an hour or two, maybe wander the floating boardwalk or grab coffee downtown afterward. The part people don't plan for is that a few hours on open water in October air is colder and more tiring than it looks from the dock, and showing up without real food in your stomach turns a relaxing afternoon into a shivery, cranky one.</p>
@@ -2256,8 +2256,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-10-15",
     readMins: 4,
-    image: "/blog-img/kiwi-topping-tin.jpg",
-    imageAlt: "Diced kiwi in the topping bar tin at Everbowl",
+    image: "/blog-img/pitaya-base-pint.jpg",
+    imageAlt: "Vibrant magenta Pitaya dragon fruit base pint from Everbowl Spokane Valley",
     keywords: ["what is pitaya", "dragon fruit benefits", "pitaya bowl spokane", "pitaya paradise smoothie", "everbowl spokane valley"],
     body: `
       <p>New customers ask about it almost as often as they ask about the blue one: what exactly is the hot-pink stuff underneath the granola? It isn't food coloring, and it isn't flavored syrup. It's pitaya — better known by its market name, dragon fruit — and it's been the base of some of the menu's most popular builds, like the <a href="/#menu">Pitayum</a> bowl and the <a href="/#menu">Blue Lagoon</a>, since before most of Spokane Valley had heard the word.</p>
@@ -2297,8 +2297,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-16",
     readMins: 5,
-    image: "/blog-img/fresh-pineapple-wedges.jpg",
-    imageAlt: "Fresh-cut pineapple wedges",
+    image: "/blog-img/duo-nanaberry-bliss--pb-everbowl.jpg",
+    imageAlt: "Nanaberry Bliss and PB Everbowl from Everbowl Spokane Valley",
     keywords: ["fall yard work fuel", "spokane valley yard work", "leaf raking workout", "fall chores nutrition", "everbowl spokane valley"],
     body: `
       <p>By mid-October, the maples and tamaracks that made Spokane Valley look so good for photos are doing the opposite to your lawn. Between the leaves piling up along Sprague and Appleway, the last mow before the ground gets soggy, and gutters that need clearing before the first real storm, most Inland Northwest driveways have a full Saturday of yard work queued up before winter settles in. Nobody plans a nutrition strategy around raking leaves — but a full day of bagging, hauling, and ladder-climbing burns more than people expect, and skipping real food through it is exactly how a yard-work Saturday turns into a Saturday evening spent sore on the couch with a headache.</p>
@@ -2341,8 +2341,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-16",
     readMins: 5,
-    image: "/blog-img/guava-base-scoop.jpg",
-    imageAlt: "A scoop of guava superfood base",
+    image: "/blog-img/spokane-arena-exterior.webp",
+    imageAlt: "Spokane Veterans Memorial Arena exterior on the north bank of the Spokane River",
     keywords: ["spokane chiefs game night", "whl hockey spokane", "spokane arena fuel", "downtown spokane dinner before game", "everbowl spokane valley"],
     body: `
       <p>Mid-October means Spokane Chiefs hockey is back in full swing at the Spokane Arena, and on a game night the whole routine downtown follows a familiar shape: leave work or school with just enough time to find parking, grab something fast, and get into your seat before the puck drops. The trouble is that "something fast" near the Arena usually means a hot dog in line or nothing until intermission — and three periods of WHL hockey, cheering included, asks more of your body than most people plan for on a weeknight.</p>
@@ -2385,7 +2385,7 @@ export const POSTS = [
     date: "2026-11-04",
     readMins: 5,
     image: "/blog-img/trail-hike.jpg",
-    imageAlt: "Hiking a sunny high-desert trail",
+    imageAlt: "Trail hiker moving along a Pacific Northwest autumn ridge path",
     keywords: [
       "shoulder season Spokane",
       "indoor training Inland Northwest",
@@ -2422,8 +2422,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-05",
     readMins: 5,
-    image: "/blog-img/everbowl-food-truck.jpg",
-    imageAlt: "The Everbowl food truck ready to roll",
+    image: "/blog-img/hf-ski-swap-gear-racks.webp",
+    imageAlt: "Rows of alpine skis and snowboards lined up on wooden racks ahead of winter ski season",
     keywords: [
       "Spokane ski swap",
       "Spokane Mountaineers ski swap",
@@ -2458,8 +2458,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-18",
     readMins: 5,
-    image: "/blog-img/dried-mango-pile.jpg",
-    imageAlt: "Dried mango pieces, a chewy Everbowl topping",
+    image: "/blog-img/duo-evergreen--pitaya-paradise.jpg",
+    imageAlt: "Evergreen and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: [
       "fall allergies Spokane",
       "ragweed season Inland Northwest",
@@ -2504,8 +2504,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-18",
     readMins: 5,
-    image: "/blog-img/dried-pineapple-cup.jpg",
-    imageAlt: "A bowl of dried pineapple, an Everbowl topping",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--everbowl.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Everbowl from Everbowl Spokane Valley",
     keywords: [
       "first frost Spokane",
       "garden harvest Inland Northwest",
@@ -2550,8 +2550,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-19",
     readMins: 5,
-    image: "/blog-img/granola-station.jpg",
-    imageAlt: "Granola and toppings station with fresh bananas at Everbowl",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--pb-everbowl.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and PB Everbowl from Everbowl Spokane Valley",
     keywords: [
       "deer season Spokane",
       "hunting season Inland Northwest",
@@ -2598,8 +2598,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-20",
     readMins: 5,
-    image: "/blog-img/dates-cup.jpg",
-    imageAlt: "A cup of whole dates, a naturally sweet Everbowl topping",
+    image: "/blog-img/ewu-showalter-hall-cheney.webp",
+    imageAlt: "Historic Showalter Hall at Eastern Washington University in Cheney, Washington",
     keywords: [
       "ewu homecoming",
       "cheney washington tailgate",
@@ -2643,8 +2643,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-21",
     readMins: 5,
-    image: "/blog-img/coconut-flakes-closeup.jpg",
-    imageAlt: "Shaved coconut flakes, a classic Everbowl topping",
+    image: "/blog-img/duo-classic-avocado-toast--pb-everbowl.jpg",
+    imageAlt: "Classic Avocado Toast and PB Everbowl from Everbowl Spokane Valley",
     keywords: [
       "halloween spokane valley",
       "trick or treat fuel",
@@ -2691,8 +2691,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-21",
     readMins: 5,
-    image: "/blog-img/blueberry-topping-tin.jpg",
-    imageAlt: "Fresh blueberries in the topping bar tin at Everbowl",
+    image: "/blog-img/clearwater-river-idaho.webp",
+    imageAlt: "Clearwater River flowing past forested hills in North Central Idaho",
     keywords: [
       "fall steelhead fishing",
       "clearwater river steelhead",
@@ -2741,8 +2741,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-22",
     readMins: 5,
-    image: "/blog-img/agave-drizzle-cup.jpg",
-    imageAlt: "A small cup of golden agave drizzle, an Everbowl topping",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--full-moon.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Full Moon from Everbowl Spokane Valley",
     keywords: [
       "orionid meteor shower spokane",
       "stargazing spokane valley",
@@ -2789,8 +2789,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-22",
     readMins: 5,
-    image: "/blog-img/blue-majic-scoop.jpg",
-    imageAlt: "A scoop of Blue Majic superfood base",
+    image: "/blog-img/duo-everbowl--nanaberry-bliss.jpg",
+    imageAlt: "Everbowl and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "rec league nutrition spokane",
       "HUB sports center liberty lake",
@@ -2837,8 +2837,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-23",
     readMins: 5,
-    image: "/blog-img/hurdle-leap.jpg",
-    imageAlt: "Clearing a hurdle at the track",
+    image: "/blog-img/duo-blue-lagoon--pitaya-paradise.jpg",
+    imageAlt: "Blue Lagoon and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: [
       "flu shot season spokane",
       "immune support food spokane valley",
@@ -2882,8 +2882,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-10-23",
     readMins: 5,
-    image: "/blog-img/topping-bar-scoop.jpg",
-    imageAlt: "Scooping fresh toppings down the Everbowl topping bar",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--pb-protein-ice-blended-coffee.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Peanut Butter Protein Ice Blended Coffee from Everbowl Spokane Valley",
     keywords: [
       "collagen coffee",
       "collagen supplement nutrition",
@@ -2929,7 +2929,7 @@ export const POSTS = [
     date: "2026-10-24",
     readMins: 5,
     image: "/blog-img/cinnamon-apples-cup.jpg",
-    imageAlt: "A cup of cinnamon apples, a warm Everbowl topping",
+    imageAlt: "Spiced cinnamon apples and whole-food fall bowl toppings",
     keywords: [
       "pumpkin spice latte nutrition",
       "pumpkin spice myth",
@@ -2975,8 +2975,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-24",
     readMins: 5,
-    image: "/blog-img/dry-topping-tins.jpg",
-    imageAlt: "Dry topping tins lined up at the Everbowl topping bar",
+    image: "/blog-img/steptoe-butte-palouse.webp",
+    imageAlt: "Steptoe Butte rising above the rolling wheat hills of the Palouse south of Spokane",
     keywords: [
       "steptoe butte spokane",
       "palouse fall drive",
@@ -3021,8 +3021,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-25",
     readMins: 5,
-    image: "/blog-img/acai-spoon-macro.jpg",
-    imageAlt: "A spoonful of cold-blended açaí up close",
+    image: "/blog-img/gonzaga-campus-spokane.webp",
+    imageAlt: "Brick campus architecture at Gonzaga University in Spokane, Washington",
     keywords: [
       "gonzaga basketball spokane",
       "zags watch party food",
@@ -3068,7 +3068,7 @@ export const POSTS = [
     date: "2026-10-25",
     readMins: 5,
     image: "/blog-img/toast-trio.jpg",
-    imageAlt: "Three Everbowl toasts: PB crunch, avocado and bruschetta",
+    imageAlt: "Three artisan rustic toasts freshly topped at Everbowl Spokane Valley",
     keywords: [
       "spokane winterizing car",
       "inland northwest first snow",
@@ -3114,8 +3114,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-06",
     readMins: 5,
-    image: "/blog-img/beach-cruiser-ride.jpg",
-    imageAlt: "Two friends riding beach cruisers in the sun — fuel for movement",
+    image: "/blog-img/duo-iced-matcha--perfect-date.jpg",
+    imageAlt: "Iced Matcha and Perfect Date from Everbowl Spokane Valley",
     keywords: [
       "veterans day spokane",
       "spokane veterans day parade",
@@ -3158,8 +3158,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-26",
     readMins: 5,
-    image: "/blog-img/everbowl-team.jpg",
-    imageAlt: "The Everbowl team lined up in the store",
+    image: "/blog-img/duo-classic-avocado-toast--pitaya-paradise.jpg",
+    imageAlt: "Classic Avocado Toast and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: [
       "election day spokane",
       "poll worker fuel",
@@ -3202,8 +3202,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-27",
     readMins: 5,
-    image: "/blog-img/volleyball-net.jpg",
-    imageAlt: "Hands up at the volleyball net",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--everbowl.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Everbowl from Everbowl Spokane Valley",
     keywords: [
       "spokane valley youth sports",
       "team potluck ideas",
@@ -3246,8 +3246,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-27",
     readMins: 5,
-    image: "/blog-img/acai-bowl-strawberries-wood.jpg",
-    imageAlt: "An Everbowl açaí bowl topped with strawberries and seeds on a wood counter",
+    image: "/blog-img/bing-crosby-theater-spokane.webp",
+    imageAlt: "Historic Bing Crosby Theater marquee on Sprague Avenue in downtown Spokane",
     keywords: [
       "spokane fall folk festival",
       "the bing crosby theater",
@@ -3290,8 +3290,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-10-28",
     readMins: 5,
-    image: "/blog-img/surf-session.jpg",
-    imageAlt: "Heading into the surf — eat good, move more",
+    image: "/blog-img/spokane-airport-geg.webp",
+    imageAlt: "Aerial view of Spokane International Airport runways and terminal on the West Plains",
     keywords: [
       "spokane airport travel snacks",
       "GEG thanksgiving travel",
@@ -3334,8 +3334,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-28",
     readMins: 5,
-    image: "/blog-img/storefront-grand-opening.jpg",
-    imageAlt: "A crowd lined up outside an Everbowl grand opening",
+    image: "/blog-img/palisades-park-spokane.webp",
+    imageAlt: "Rimrock overlook view of Spokane from Palisades Park on the western bluff",
     keywords: [
       "palisades park spokane",
       "west spokane hiking",
@@ -3379,8 +3379,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-10-29",
     readMins: 5,
-    image: "/blog-img/training-jump.jpg",
-    imageAlt: "Mid-air training jump — fuel for movement",
+    image: "/blog-img/duo-iced-matcha--nanaberry-bliss.jpg",
+    imageAlt: "Iced Matcha and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "daylight saving time spokane",
       "fall back energy",
@@ -3430,7 +3430,7 @@ export const POSTS = [
     date: "2026-10-29",
     readMins: 5,
     image: "/blog-img/cacao-nibs-closeup.jpg",
-    imageAlt: "Cacao nibs up close, an antioxidant-rich Everbowl topping",
+    imageAlt: "Close-up of raw organic cacao nibs used in Everbowl bowls and smoothies",
     keywords: [
       "dia de los muertos spokane",
       "cacao history",
@@ -3473,8 +3473,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-30",
     readMins: 5,
-    image: "/blog-img/pb-drizzle-pour.jpg",
-    imageAlt: "Peanut butter drizzle being poured over a fresh bowl",
+    image: "/blog-img/hf-halloween-porch-pumpkins.webp",
+    imageAlt: "Glowing carved pumpkins and autumn leaves along a Pacific Northwest front porch at dusk",
     keywords: [
       "garland district halloween spokane",
       "halloween weekend spokane valley",
@@ -3522,7 +3522,7 @@ export const POSTS = [
     date: "2026-10-30",
     readMins: 5,
     image: "/blog-img/chia-granola-cup.jpg",
-    imageAlt: "An Everbowl cup layered with granola, dried fruit and chia",
+    imageAlt: "Layered coconut chia pudding cup topped with gluten-free granola and fruit",
     keywords: [
       "chia pudding benefits",
       "make ahead breakfast spokane",
@@ -3569,8 +3569,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-10-31",
     readMins: 5,
-    image: "/blog-img/sunset-surfers.jpg",
-    imageAlt: "Two surfers waiting on a wave at sunset",
+    image: "/blog-img/duo-berry-boost--pb-cacao-dream.jpg",
+    imageAlt: "Berry Boost and PB Cacao Dream from Everbowl Spokane Valley",
     keywords: [
       "fall wellness check in spokane",
       "end of october routine spokane valley",
@@ -3618,8 +3618,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-31",
     readMins: 5,
-    image: "/blog-img/cacao-everwich.jpg",
-    imageAlt: "A Cacao Wow Everwich cookie sandwich",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--nanaberry-bliss.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "trunk or treat spokane valley",
       "halloween saturday fuel spokane",
@@ -3668,7 +3668,7 @@ export const POSTS = [
     date: "2026-11-01",
     readMins: 5,
     image: "/blog-img/topping-bar-build.jpg",
-    imageAlt: "Building a bowl along the Everbowl topping bar",
+    imageAlt: "Fresh-cut strawberries, kiwi, blueberries, and granola at the Everbowl topping bar",
     keywords: [
       "friendsgiving spokane valley",
       "potluck dish idea spokane",
@@ -3715,8 +3715,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-02",
     readMins: 5,
-    image: "/blog-img/skate-break.jpg",
-    imageAlt: "Taking a breather on a skateboard — Everbowl fuel for movement",
+    image: "/blog-img/duo-berry-boost--pitaya-paradise.jpg",
+    imageAlt: "Berry Boost and Pitaya Paradise from Everbowl Spokane Valley",
     keywords: [
       "centerplace spokane valley craft bazaar",
       "holiday craft show spokane valley",
@@ -3761,7 +3761,7 @@ export const POSTS = [
     date: "2026-11-07",
     readMins: 5,
     image: "/blog-img/nutella-drizzle-bowl.jpg",
-    imageAlt: "A fruit bowl laced with chocolate hazelnut drizzle",
+    imageAlt: "Hearty superfood bowl finished with rich drizzle and sliced fruit for winter mornings",
     keywords: [
       "first snow spokane valley",
       "shoveling snow workout fuel",
@@ -3805,8 +3805,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-08",
     readMins: 5,
-    image: "/blog-img/superfood-shaker-jars.jpg",
-    imageAlt: "Chia, flax and superfood shaker jars at Everbowl",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--chia-pudding-whatever-bowl.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Chia Pudding Whatever Bowl from Everbowl Spokane Valley",
     keywords: [
       "spokane valley power outage food",
       "inland northwest windstorm season",
@@ -3854,8 +3854,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-09",
     readMins: 5,
-    image: "/blog-img/cacao-wow-base-pint.jpg",
-    imageAlt: "Cacao Wow take-home base pint from Everbowl",
+    image: "/blog-img/duo-berry-boost--nanaberry-bliss.jpg",
+    imageAlt: "Berry Boost and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "veterans day no school spokane",
       "spokane valley kids snacks",
@@ -3900,8 +3900,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-04",
     readMins: 5,
-    image: "/blog-img/sunset-dog-walk.jpg",
-    imageAlt: "A sunset walk with the dog",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--evergreen.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and Evergreen from Everbowl Spokane Valley",
     keywords: [
       "spokane short days",
       "winter mood food",
@@ -3946,7 +3946,7 @@ export const POSTS = [
     date: "2026-11-04",
     readMins: 5,
     image: "/blog-img/smoothie-lineup.jpg",
-    imageAlt: "A lineup of Everbowl smoothies front and center",
+    imageAlt: "Row of freshly blended Everbowl superfood smoothies for Spokane Valley student-athletes",
     keywords: [
       "winter sports nutrition spokane valley",
       "high school basketball fuel",
@@ -3989,7 +3989,7 @@ export const POSTS = [
     date: "2026-11-05",
     readMins: 5,
     image: "/blog-img/two-bowls-overhead.jpg",
-    imageAlt: "Two fruit-piled Everbowls from above on a wood table",
+    imageAlt: "Two freshly topped Everbowl acai bowls overhead with berries and granola",
     keywords: [
       "second harvest spokane volunteer",
       "food drive season spokane valley",
@@ -4034,7 +4034,7 @@ export const POSTS = [
     date: "2026-11-05",
     readMins: 5,
     image: "/blog-img/acai-cup-blueberries.jpg",
-    imageAlt: "An Everbowl açaí cup piled with blueberries, strawberries and granola",
+    imageAlt: "Acai superfood bowl topped with fresh blueberries and high-fiber toppings",
     keywords: [
       "american diabetes month",
       "blood sugar friendly breakfast",
@@ -4081,8 +4081,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-06",
     readMins: 5,
-    image: "/blog-img/everbowl-crew-truck.jpg",
-    imageAlt: "The Everbowl crew gathered at the brand truck",
+    image: "/blog-img/mt-spokane-ski-base.webp",
+    imageAlt: "Snow-covered ski slopes and lodge base area at Mount Spokane Ski and Snowboard Park",
     keywords: [
       "ski season fuel spokane",
       "mt spokane nutrition",
@@ -4130,7 +4130,7 @@ export const POSTS = [
     date: "2026-11-06",
     readMins: 5,
     image: "/blog-img/fruit-topping-tins.jpg",
-    imageAlt: "Fresh fruit tins at the Everbowl topping bar",
+    imageAlt: "Freshly cut vitamin-rich fruit toppings prepped cold at the Everbowl counter",
     keywords: [
       "citrus season vitamin c",
       "winter immune support spokane",
@@ -4170,8 +4170,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-07",
     readMins: 5,
-    image: "/blog-img/ocean-splash.jpg",
-    imageAlt: "Laughing through the ocean spray after a swim",
+    image: "/blog-img/hf-winter-ski-hydration.webp",
+    imageAlt: "Alpine skis and poles planted in crisp mountain powder under bright winter sun",
     keywords: [
       "winter hydration spokane",
       "dehydration skiing cold weather",
@@ -4222,8 +4222,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-07",
     readMins: 5,
-    image: "/blog-img/trail-run-bw.jpg",
-    imageAlt: "Trail running at golden hour — fuel for movement",
+    image: "/blog-img/mt-spokane-summit-vista.webp",
+    imageAlt: "Historic stone Vista House at the summit of Mount Spokane State Park",
     keywords: [
       "mt spokane state park snowshoeing",
       "nordic skiing spokane fuel",
@@ -4269,8 +4269,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-08",
     readMins: 5,
-    image: "/blog-img/everbowl.jpg",
-    imageAlt: "The signature Everbowl: açaí base with granola, banana, strawberry, and blueberry",
+    image: "/blog-img/duo-everbowl--pb-cacao-dream.jpg",
+    imageAlt: "Everbowl and PB Cacao Dream from Everbowl Spokane Valley",
     keywords: [
       "movember spokane",
       "mens health nutrition",
@@ -4319,7 +4319,7 @@ export const POSTS = [
     date: "2026-11-08",
     readMins: 5,
     image: "/blog-img/building-a-bowl.jpg",
-    imageAlt: "An Everbowl team member finishing a fresh bowl",
+    imageAlt: "Everbowl Spokane Valley crew layering a fresh superfood bowl to order on E. Sprague Ave",
     keywords: [
       "small business saturday spokane",
       "shop small spokane valley",
@@ -4365,8 +4365,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-09",
     readMins: 5,
-    image: "/blog-img/team-high-five.jpg",
-    imageAlt: "High fives behind the Everbowl counter",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--strawberry-lemonade.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Strawberry Lemonade from Everbowl Spokane Valley",
     keywords: [
       "winter tires spokane valley",
       "tire shop wait spokane",
@@ -4415,8 +4415,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-09",
     readMins: 5,
-    image: "/blog-img/snowboard-unevolve.jpg",
-    imageAlt: "An unevolve snowboard ready for the season",
+    image: "/blog-img/riverfront-park-spokane.webp",
+    imageAlt: "Spokane Riverfront Park clocktower and Spokane River crossings in downtown Spokane",
     keywords: [
       "riverfront park skate ribbon",
       "numerica skate ribbon spokane",
@@ -4462,8 +4462,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-10",
     readMins: 5,
-    image: "/blog-img/city-cyclist.jpg",
-    imageAlt: "A cyclist cruising the waterfront — fuel for movement",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--pb-cacao-dream.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and PB Cacao Dream from Everbowl Spokane Valley",
     keywords: [
       "spokane valley fog",
       "temperature inversion spokane",
@@ -4509,8 +4509,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-11",
     readMins: 5,
-    image: "/blog-img/full-moon.jpg",
-    imageAlt: "Full Moon bowl from Everbowl",
+    image: "/blog-img/duo-nanaberry-bliss--perfect-date.jpg",
+    imageAlt: "Nanaberry Bliss and Perfect Date from Everbowl Spokane Valley",
     keywords: [
       "mindful eating",
       "gratitude practice",
@@ -4563,8 +4563,8 @@ export const POSTS = [
     category: "Nutrition",
     date: "2026-11-12",
     readMins: 5,
-    image: "/blog-img/nutty-butty.jpg",
-    imageAlt: "Nutty Butty from Everbowl",
+    image: "/blog-img/duo-cacao-ice-blended-coffee--pb-protein-ice-blended-coffee.jpg",
+    imageAlt: "Cacao Ice Blended Coffee and Peanut Butter Protein Ice Blended Coffee from Everbowl Spokane Valley",
     keywords: [
       "comfort food season",
       "winter nutrition spokane valley",
@@ -4613,7 +4613,7 @@ export const POSTS = [
     date: "2026-11-24",
     readMins: 5,
     image: "/new/assets/brand/berry-boost.webp",
-    imageAlt: "Berry Boost bowl from Everbowl",
+    imageAlt: "Berry Boost from Everbowl Spokane Valley",
     keywords: [
       "holiday party survival",
       "holiday eating tips spokane valley",
@@ -4662,7 +4662,7 @@ export const POSTS = [
     date: "2026-11-25",
     readMins: 5,
     image: "/new/assets/brand/pb-everbowl.webp",
-    imageAlt: "Everbowl's PB Everbowl topped with peanut butter drizzle, banana, and granola",
+    imageAlt: "PB Everbowl from Everbowl Spokane Valley",
     keywords: [
       "hosting thanksgiving spokane valley",
       "thanksgiving cooking day",
@@ -4755,8 +4755,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-27",
     readMins: 5,
-    image: "/blog-img/duo-cold-brew-pb-foam--cold-brew.jpg",
-    imageAlt: "A Cold Brew and a Cold Brew with PB Protein Foam from Everbowl, ready for a desk-day refuel",
+    image: "/blog-img/duo-nanaberry-bliss--pb-protein-ice-blended-coffee.jpg",
+    imageAlt: "Nanaberry Bliss and Peanut Butter Protein Ice Blended Coffee from Everbowl Spokane Valley",
     keywords: [
       "cyber monday spokane valley",
       "online shopping fuel",
@@ -4804,7 +4804,7 @@ export const POSTS = [
     date: "2026-11-29",
     readMins: 5,
     image: "/new/assets/brand/glow-up.webp",
-    imageAlt: "Everbowl's Glow Up smoothie, blended with mango, pineapple, and apple juice",
+    imageAlt: "Glow Up from Everbowl Spokane Valley",
     keywords: [
       "sunday reset spokane valley",
       "after thanksgiving routine",
@@ -4851,8 +4851,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-11-29",
     readMins: 5,
-    image: "/new/assets/brand/evergreen.webp",
-    imageAlt: "Everbowl's Evergreen smoothie, blended with spinach, pineapple, and banana",
+    image: "/blog-img/hf-cda-holiday-lights-lake.webp",
+    imageAlt: "Warm holiday lights reflecting across calm dark winter water along a North Idaho lakeshore",
     keywords: [
       "spokane holiday lights",
       "coeur d'alene christmas lights",
@@ -4900,7 +4900,7 @@ export const POSTS = [
     date: "2026-11-30",
     readMins: 5,
     image: "/new/assets/brand/nutty-butty.webp",
-    imageAlt: "Everbowl's Nutty Butty bowl with peanut butter, banana, and granola",
+    imageAlt: "Nutty Butty from Everbowl Spokane Valley",
     keywords: [
       "giving tuesday spokane valley",
       "giving tuesday volunteer fuel",
@@ -4949,8 +4949,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-30",
     readMins: 5,
-    image: "/blog-img/duo-oats-whatever-bowl--pb-cacao-dream.jpg",
-    imageAlt: "A Hot Oats Whatever Bowl and a PB Cacao Dream smoothie from Everbowl, ready before a cold morning outside",
+    image: "/blog-img/hf-cut-christmas-tree-forest.webp",
+    imageAlt: "Freshly cut evergreen tree tied to a roof rack on a snowy North Idaho forest road",
     keywords: [
       "cut your own christmas tree spokane",
       "christmas tree permit colville national forest",
@@ -5002,7 +5002,7 @@ export const POSTS = [
     date: "2026-12-01",
     readMins: 5,
     image: "/new/assets/brand/oats-whatever-bowl.webp",
-    imageAlt: "Hot Oats Whatever Bowl from Everbowl, a warm breakfast built for the shortest, darkest day of the year",
+    imageAlt: "Oats Whatever Bowl from Everbowl Spokane Valley",
     keywords: [
       "winter solstice spokane",
       "shortest day of the year fuel",
@@ -5050,7 +5050,7 @@ export const POSTS = [
     date: "2026-12-01",
     readMins: 5,
     image: "/new/assets/brand/pb-cacao-dream.webp",
-    imageAlt: "PB Cacao Dream smoothie from Everbowl Spokane, a protein-forward counterbalance to cookie season",
+    imageAlt: "PB Cacao Dream from Everbowl Spokane Valley",
     keywords: [
       "cookie exchange season spokane",
       "holiday office treats spokane valley",
@@ -5098,7 +5098,7 @@ export const POSTS = [
     date: "2026-12-02",
     readMins: 5,
     image: "/new/assets/brand/pitaya-paradise.webp",
-    imageAlt: "Pitaya Paradise smoothie from Everbowl Spokane Valley, a grab-and-go option between Christmas stops",
+    imageAlt: "Pitaya Paradise from Everbowl Spokane Valley",
     keywords: [
       "christmas eve spokane valley",
       "christmas day food spokane",
@@ -5145,8 +5145,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-12-02",
     readMins: 5,
-    image: "/blog-img/duo-nutty-butty--pb-cacao-dream.jpg",
-    imageAlt: "Nutty Butty bowl and PB Cacao Dream smoothie from Everbowl Spokane Valley",
+    image: "/blog-img/lake-pend-oreille-farragut.webp",
+    imageAlt: "Mountain-rimmed winter shoreline of Lake Pend Oreille near Farragut State Park",
     keywords: [
       "farragut state park winter",
       "spokane to coeur d'alene day trip",
@@ -5194,7 +5194,7 @@ export const POSTS = [
     date: "2026-12-03",
     readMins: 5,
     image: "/new/assets/brand/cold-brew.webp",
-    imageAlt: "Cold Brew from Everbowl Spokane Valley, a lift for a late New Year's Eve night",
+    imageAlt: "Cold Brew from Everbowl Spokane Valley",
     keywords: [
       "new year's eve spokane valley",
       "nye fueling tips",
@@ -5241,8 +5241,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-12-03",
     readMins: 5,
-    image: "/new/assets/brand/cacao-ice-blended-coffee.webp",
-    imageAlt: "Cacao Ice Blended Coffee from Everbowl Spokane Valley, a steady caffeine option for finals week",
+    image: "/blog-img/gonzaga-university-library.webp",
+    imageAlt: "Foley Center Library on the Gonzaga University campus in Spokane, Washington",
     keywords: [
       "finals week spokane",
       "study fuel students",
@@ -5289,8 +5289,8 @@ export const POSTS = [
     category: "Sports & Movement",
     date: "2026-12-04",
     readMins: 5,
-    image: "/new/assets/brand/cinnamon-ice-blended-coffee.webp",
-    imageAlt: "A Cinnamon Ice Blended Coffee from Everbowl Spokane Valley, a warm-up drink after a night ski run",
+    image: "/blog-img/hf-mt-spokane-night-skiing.webp",
+    imageAlt: "Illuminated mountain ski run lined with snow-heavy pines during Pacific Northwest night skiing",
     keywords: [
       "mt spokane night skiing",
       "spokane after work ski",
@@ -5385,8 +5385,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-12-05",
     readMins: 5,
-    image: "/blog-img/duo-chia-pudding-whatever-bowl--coco-love-base-pint.jpg",
-    imageAlt: "Chia Pudding Whatever Bowl and Coco Love base from Everbowl, a snow-day-friendly snack",
+    image: "/blog-img/hf-snow-day-window.webp",
+    imageAlt: "Fresh morning snowfall blanketing pine trees outside a frosted Spokane Valley window",
     keywords: [
       "spokane valley snow day",
       "school closure spokane kids food",
@@ -5637,8 +5637,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-08",
     readMins: 5,
-    image: "/new/assets/brand/full-moon.webp",
-    imageAlt: "Full Moon bowl from Everbowl Spokane Valley",
+    image: "/blog-img/hf-geminid-meteor-farragut.webp",
+    imageAlt: "Meteor streaks crossing a clear dark night sky above North Idaho pine silhouettes",
     keywords: [
       "geminid meteor shower spokane",
       "farragut state park stargazing",
@@ -5682,7 +5682,7 @@ export const POSTS = [
     date: "2026-12-08",
     readMins: 5,
     image: "/new/assets/brand/nanaberry-bliss.webp",
-    imageAlt: "Nanaberry Bliss smoothie from Everbowl Spokane Valley",
+    imageAlt: "Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "winter hydration spokane",
       "dry skin winter inland northwest",
@@ -5730,8 +5730,8 @@ export const POSTS = [
     category: "Family",
     date: "2026-12-09",
     readMins: 5,
-    image: "/new/assets/brand/blue-lagoon.webp",
-    imageAlt: "Blue Lagoon bowl from Everbowl Spokane Valley",
+    image: "/blog-img/hf-gingerbread-house-night.webp",
+    imageAlt: "Homemade gingerbread house with white icing and evergreen sprigs on a warm kitchen table",
     keywords: [
       "gingerbread house night spokane valley",
       "family holiday activity fuel",
@@ -5779,8 +5779,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-10",
     readMins: 5,
-    image: "/new/assets/brand/everbowl.webp",
-    imageAlt: "Everbowl bowl from Everbowl Spokane Valley",
+    image: "/blog-img/duo-cold-brew--pb-everbowl.jpg",
+    imageAlt: "Cold Brew and PB Everbowl from Everbowl Spokane Valley",
     keywords: [
       "spokane valley mall shopping fuel",
       "last minute holiday shopping spokane",
@@ -5831,7 +5831,7 @@ export const POSTS = [
     date: "2026-12-11",
     readMins: 5,
     image: "/new/assets/brand/mango-majic.webp",
-    imageAlt: "Mango Majic bowl from Everbowl Spokane Valley",
+    imageAlt: "Mango Majic from Everbowl Spokane Valley",
     keywords: [
       "office holiday party spokane valley",
       "white elephant party food",
@@ -5880,7 +5880,7 @@ export const POSTS = [
     date: "2026-12-12",
     readMins: 5,
     image: "/new/assets/brand/chia-pudding-whatever-bowl.webp",
-    imageAlt: "Chia Pudding Bowl from Everbowl Spokane Valley",
+    imageAlt: "Chia Pudding Whatever Bowl from Everbowl Spokane Valley",
     keywords: [
       "hanukkah spokane valley",
       "festival of lights spokane",
@@ -5928,8 +5928,8 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-12-12",
     readMins: 5,
-    image: "/blog-img/duo-oats-whatever-bowl--pb-everbowl.jpg",
-    imageAlt: "Hot Oats bowl and PB Everbowl from Everbowl Spokane Valley",
+    image: "/blog-img/hf-christmas-bird-count.webp",
+    imageAlt: "Field binoculars resting on a frosty wetland boardwalk at winter sunrise",
     keywords: [
       "christmas bird count spokane",
       "audubon christmas bird count",
@@ -5980,8 +5980,8 @@ export const POSTS = [
     category: "Family",
     date: "2026-12-13",
     readMins: 5,
-    image: "/blog-img/duo-nanaberry-bliss--oats-whatever-bowl.jpg",
-    imageAlt: "Nanaberry Bliss and Oats Whatever Bowl from Everbowl",
+    image: "/blog-img/hf-winter-break-sleds.webp",
+    imageAlt: "Winter snow sleds leaning on a cedar porch after fresh eastern Washington snowfall",
     keywords: [
       "winter break spokane valley",
       "kids out of school december",
@@ -6081,8 +6081,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-14",
     readMins: 5,
-    image: "/new/assets/brand/classic-avocado-toast.webp",
-    imageAlt: "Classic Avocado Toast from Everbowl Spokane Valley, a quick pre-show dinner",
+    image: "/blog-img/fox-theater-spokane-exterior.webp",
+    imageAlt: "Historic Fox Theater marquee and Art Deco exterior in downtown Spokane, Washington",
     keywords: [
       "nutcracker spokane fuel",
       "fox theater spokane family night",
@@ -6131,8 +6131,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-14",
     readMins: 5,
-    image: "/blog-img/duo-nutty-butty--oats-whatever-bowl.jpg",
-    imageAlt: "Nutty Butty bowl and Hot Oats from Everbowl Spokane Valley",
+    image: "/blog-img/hf-toys-for-tots-errand.webp",
+    imageAlt: "Wrapped holiday toy donations packed in a car trunk on a crisp Spokane Valley morning",
     keywords: [
       "toys for tots spokane valley",
       "holiday toy drive spokane",
@@ -6180,8 +6180,8 @@ export const POSTS = [
     category: "Family",
     date: "2026-12-15",
     readMins: 5,
-    image: "/new/assets/brand/kids-bowl.webp",
-    imageAlt: "Kids Bowl from Everbowl Spokane Valley",
+    image: "/blog-img/duo-classic-avocado-toast--nanaberry-bliss.jpg",
+    imageAlt: "Classic Avocado Toast and Nanaberry Bliss from Everbowl Spokane Valley",
     keywords: [
       "school winter concert spokane valley",
       "holiday concert dinner spokane",
@@ -6229,8 +6229,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-15",
     readMins: 5,
-    image: "/blog-img/duo-full-moon--ice-blended-matcha.jpg",
-    imageAlt: "Full Moon bowl and Ice Blended Matcha from Everbowl Spokane Valley",
+    image: "/blog-img/hf-balfour-park-holiday-tree.webp",
+    imageAlt: "Lit evergreen holiday tree at dusk in a snow-dusted Spokane Valley park",
     keywords: [
       "balfour park spokane valley",
       "spokane valley christmas tree lighting",
@@ -6328,8 +6328,8 @@ export const POSTS = [
     category: "Health",
     date: "2026-12-16",
     readMins: 5,
-    image: "/blog-img/duo-acai-base-pint--berry-boost.jpg",
-    imageAlt: "Berry Boost bowl and açaí base from Everbowl Spokane Valley",
+    image: "/blog-img/farragut-shoreline-pine.webp",
+    imageAlt: "Quiet evergreen pine shoreline overlooking Lake Pend Oreille at Farragut State Park",
     keywords: [
       "holiday stress relief spokane",
       "farragut state park december",
@@ -6474,8 +6474,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-18",
     readMins: 5,
-    image: "/blog-img/duo-nanaberry-bliss--nutty-butty.jpg",
-    imageAlt: "Nutty Butty bowl and Nanaberry Bliss smoothie from Everbowl Spokane Valley",
+    image: "/blog-img/hf-garland-holiday-cinema.webp",
+    imageAlt: "Warm red velvet seating inside a classic mid-century neighborhood movie theater",
     keywords: [
       "garland theater spokane holiday movies",
       "spokane garland district december",
@@ -6526,8 +6526,8 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-18",
     readMins: 5,
-    image: "/new/assets/brand/whatever-bowl.webp",
-    imageAlt: "Build Your Own Whatever Bowl from Everbowl Spokane Valley",
+    image: "/blog-img/duo-chia-pudding-whatever-bowl--pb-cacao-dream.jpg",
+    imageAlt: "Chia Pudding Whatever Bowl and PB Cacao Dream from Everbowl Spokane Valley",
     keywords: [
       "ugly sweater party spokane valley",
       "holiday party food spokane",

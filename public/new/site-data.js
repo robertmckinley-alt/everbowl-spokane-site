@@ -250,25 +250,17 @@ window.EVERBOWL_SITE_DATA = {
     "line2": "Spokane Valley, WA 99216",
     "hours": [
       {
-        "day": "Mon - Fri",
-        "hours": "8:00 AM - 8:00 PM"
-      },
-      {
-        "day": "Saturday",
-        "hours": "8:00 AM - 8:00 PM"
-      },
-      {
-        "day": "Sunday",
-        "hours": "9:00 AM - 6:00 PM"
+        "day": "Daily",
+        "hours": "7:00 AM - 7:00 PM"
       }
     ],
     "mapsUrl": "https://www.google.com/maps/search/?api=1&query=13216+E+Sprague+Ave+Spokane+Valley+WA+99216",
     "mapsEmbed": "https://www.google.com/maps?saddr=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&daddr=13216+E+Sprague+Ave+Spokane+Valley+WA&dirflg=w&output=embed",
     "parkingMapsUrl": "https://www.google.com/maps/dir/?api=1&origin=Trader+Joe%27s+13414+E+Sprague+Ave+Spokane+Valley+WA&destination=13216+E+Sprague+Ave+Spokane+Valley+WA&travelmode=walking",
-    "phonePlaceholder": "Phone details to be confirmed",
-    "sourcePhone": "(509) 555-0142",
-    "hoursLabel": "Listed hours",
-    "hoursNote": "Hours carried from the source-site design; confirm local hours before visiting."
+    "phonePlaceholder": "(509) 239-0412",
+    "sourcePhone": "(509) 239-0412",
+    "hoursLabel": "Store hours",
+    "hoursNote": "Open daily 7:00 AM - 7:00 PM at 13216 E. Sprague Ave, Spokane Valley, WA 99216."
   },
   "hiring": {
     "title": "Apply to work here.",
@@ -341,14 +333,14 @@ window.EVERBOWL_SITE_DATA = {
     "title": "Eat bowls. Earn stuff.",
     "body": "Rack up points on every bowl and smoothie, score members-only perks, and get a treat on your birthday.",
     "orderingStatus": "Order online",
-    "rewardsStatus": "Rewards launch with the store",
+    "rewardsStatus": "Rewards active in-store and online",
     "appStatus": [
       "App Store · soon",
       "Google Play · soon"
     ],
     "appTitle": "Order faster. Earn on every bowl.",
     "appBody": "Order ahead, skip the line, and stack Everbowl Rewards points from your phone.",
-    "openingStatus": "Opening soon",
+    "openingStatus": "Open daily 7:00 AM - 7:00 PM",
     "sourceOrderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu"
   },
   "newsletter": {
@@ -438,8 +430,8 @@ window.EVERBOWL_SITE_DATA = {
             "href": "https://www.google.com/maps/search/?api=1&query=13216+E+Sprague+Ave+Spokane+Valley+WA+99216"
           },
           {
-            "label": "Phone details to be confirmed",
-            "placeholder": true
+            "label": "(509) 239-0412",
+            "href": "tel:+15092390412"
           }
         ]
       },

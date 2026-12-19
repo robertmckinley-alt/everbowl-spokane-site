@@ -4,11 +4,12 @@ import { OFFICIAL_ASSETS, STORE_INFO } from "@/data/everbowl-menu";
 import { AppLink } from "@/lib/router";
 
 interface BroadsheetHeaderProps {
-  activeNav?: "home" | "journal";
+  activeNav?: "home" | "journal" | "catering";
 }
 
 export function BroadsheetHeader({ activeNav = "home" }: BroadsheetHeaderProps) {
   const isJournal = activeNav === "journal";
+  const isCatering = activeNav === "catering";
 
   return (
     <>
@@ -37,7 +38,11 @@ export function BroadsheetHeader({ activeNav = "home" }: BroadsheetHeaderProps) 
                 </AppLink>
               </li>
               <li>
-                <AppLink className="bs-nav-link" to="/#catering">
+                <AppLink
+                  aria-current={isCatering ? "page" : undefined}
+                  className={`bs-nav-link${isCatering ? " is-active" : ""}`}
+                  to="/catering-spokane-valley"
+                >
                   Catering
                 </AppLink>
               </li>
@@ -72,7 +77,13 @@ export function BroadsheetHeader({ activeNav = "home" }: BroadsheetHeaderProps) 
 
       <nav aria-label="Section jump links" className="bs-mobile-subnav">
         <AppLink to="/#menu">Menu</AppLink>
-        <AppLink to="/#catering">Catering</AppLink>
+        <AppLink
+          aria-current={isCatering ? "page" : undefined}
+          className={isCatering ? "is-active" : undefined}
+          to="/catering-spokane-valley"
+        >
+          Catering
+        </AppLink>
         <AppLink
           aria-current={isJournal ? "page" : undefined}
           className={isJournal ? "is-active" : undefined}

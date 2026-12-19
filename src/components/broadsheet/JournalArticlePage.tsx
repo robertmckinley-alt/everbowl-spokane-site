@@ -4,10 +4,11 @@ import { Fragment } from "react";
 import { BroadsheetFooter } from "@/components/broadsheet/BroadsheetFooter";
 import { BroadsheetHeader } from "@/components/broadsheet/BroadsheetHeader";
 import { STORE_INFO } from "@/data/everbowl-menu";
-import type {
-  JournalArticleDetail,
-  JournalBodyBlock,
-  JournalInlinePart,
+import {
+  isContainJournalImage,
+  type JournalArticleDetail,
+  type JournalBodyBlock,
+  type JournalInlinePart,
 } from "@/data/journal-types";
 import { AppLink } from "@/lib/router";
 
@@ -211,9 +212,10 @@ export function JournalArticlePage({ article, loading = false }: JournalArticleP
             <div className="bs-article-hero-media">
               <img
                 alt={article.imageAlt}
-                className="bs-article-hero-img"
+                className={`bs-article-hero-img${
+                  isContainJournalImage(article.image, article.imageFit) ? " is-contain" : ""
+                }`}
                 decoding="async"
-                fetchPriority="high"
                 src={article.image}
               />
             </div>

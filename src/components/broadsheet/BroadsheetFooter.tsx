@@ -1,4 +1,5 @@
 import { OFFICIAL_ASSETS, STORE_INFO } from "@/data/everbowl-menu";
+import { SEO_PAGES } from "@/data/seo-pages";
 import { AppLink } from "@/lib/router";
 
 export function BroadsheetFooter() {
@@ -23,9 +24,7 @@ export function BroadsheetFooter() {
               </a>
             </li>
             <li>
-              <a href={STORE_INFO.cateringUrl} rel="noopener noreferrer" target="_blank">
-                Catering
-              </a>
+              <AppLink to="/catering-spokane-valley">Catering</AppLink>
             </li>
             <li>
               <AppLink to="/journal">Journal</AppLink>
@@ -48,6 +47,17 @@ export function BroadsheetFooter() {
             </li>
           </ul>
         </div>
+
+        <nav aria-label="Spokane Valley Menu Guides" className="bs-footer-guides">
+          <span className="bs-footer-guides-label">SPOKANE VALLEY MENU GUIDES</span>
+          <ul className="bs-footer-guides-list">
+            {SEO_PAGES.map((page) => (
+              <li key={page.slug}>
+                <AppLink to={`/${page.slug}`}>{page.navLabel}</AppLink>
+              </li>
+            ))}
+          </ul>
+        </nav>
 
         <div className="bs-footer-bottom">
           <span>

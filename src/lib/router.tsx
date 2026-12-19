@@ -6,12 +6,14 @@ import {
 } from "react";
 
 import { BROADSHEET_CANONICAL_URL } from "@/data/everbowl-menu";
+import { getSeoPageBySlug } from "@/data/seo-pages";
 
 export type AppRoute =
   | { name: "home" }
   | { name: "journal" }
   | { name: "journal-article"; slug: string }
   | { name: "careers" }
+  | { name: "seo-page"; slug: string }
   | { name: "not-found"; pathname: string };
 
 const NAVIGATE_EVENT = "bs:navigate";
@@ -37,6 +39,11 @@ export function parseRoute(pathname: string): AppRoute {
         return { name: "journal-article", slug: rest };
       }
     }
+  }
+
+  const candidateSlug = clean.slice(1);
+  if (candidateSlug && !candidateSlug.includes("/") && getSeoPageBySlug(candidateSlug)) {
+    return { name: "seo-page", slug: candidateSlug };
   }
 
   return { name: "not-found", pathname: clean };
@@ -82,8 +89,10 @@ export function navigate(to: string) {
   scrollToHashOrTop(hash);
 }
 
-export function useAppRoute(): AppRoute {
-  const [pathname, setPathname] = useState<string>(getCurrentPathname);
+export function useAppRoute(initialPathname?: string): AppRoute {
+  const [pathname, setPathname] = useState<string>(
+    () => initialPathname ?? getCurrentPathname(),
+  );
 
   useEffect(() => {
     const syncRoute = () => {

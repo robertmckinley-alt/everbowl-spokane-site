@@ -6,18 +6,20 @@ import { BroadsheetPage } from "@/components/broadsheet/BroadsheetPage";
 import { CareersPage } from "@/components/broadsheet/CareersPage";
 import { JournalArchivePage } from "@/components/broadsheet/JournalArchivePage";
 import { JournalArticlePage } from "@/components/broadsheet/JournalArticlePage";
+import { SeoLandingPage } from "@/components/broadsheet/SeoLandingPage";
 import { JOURNAL_FALLBACK_ENTRIES } from "@/data/everbowl-menu";
 import type { JournalArticleDetail, JournalFeedPayload } from "@/data/journal-types";
+import { getSeoPageBySlug } from "@/data/seo-pages";
 import { AppLink, useAppRoute, usePageMeta } from "@/lib/router";
 
-const HOME_TITLE = "Everbowl Spokane Valley | Superfood Bowls, Smoothies & Hot Melts";
-const HOME_DESCRIPTION =
+export const HOME_TITLE = "Everbowl Spokane Valley | Superfood Bowls, Smoothies & Hot Melts";
+export const HOME_DESCRIPTION =
   "Ancestral superfood bowls, smoothies, hot griddle melts, and take-home pints on E. Sprague Ave in Spokane Valley. Open daily 7:00 AM - 7:00 PM.";
-const JOURNAL_TITLE = "The Spokane Journal | Everbowl Spokane Valley";
-const JOURNAL_DESCRIPTION =
+export const JOURNAL_TITLE = "The Spokane Journal | Everbowl Spokane Valley";
+export const JOURNAL_DESCRIPTION =
   "Daily local outings, Inland Northwest events, and Everbowl Spokane Valley menu pairings near E. Sprague Ave.";
-const CAREERS_TITLE = "Apply to Join the Crew | Everbowl Spokane Valley";
-const CAREERS_DESCRIPTION =
+export const CAREERS_TITLE = "Apply to Join the Crew | Everbowl Spokane Valley";
+export const CAREERS_DESCRIPTION =
   "Apply to join the Everbowl Spokane Valley counter team at 13216 E. Sprague Ave. Open daily 7:00 AM - 7:00 PM.";
 
 const initialJsonModules = import.meta.glob("./data/journal-initial.json", {
@@ -82,8 +84,12 @@ function NotFoundView() {
   );
 }
 
-export default function App() {
-  const route = useAppRoute();
+interface AppProps {
+  initialPathname?: string;
+}
+
+export default function App({ initialPathname }: AppProps = {}) {
+  const route = useAppRoute(initialPathname);
   const [journalFeed, setJournalFeed] = useState<JournalFeedPayload>(INITIAL_FEED);
   const [article, setArticle] = useState<JournalArticleDetail | null>(null);
   const [articleLoading, setArticleLoading] = useState(false);
@@ -168,6 +174,24 @@ export default function App() {
           canonicalPath: "/careers",
           ogType: "website" as const,
         };
+      case "seo-page": {
+        const seoPage = getSeoPageBySlug(route.slug);
+        if (seoPage) {
+          return {
+            title: seoPage.titleTag,
+            description: seoPage.metaDescription,
+            canonicalPath: `/${seoPage.slug}`,
+            ogType: "website" as const,
+            ogImage: seoPage.heroImage,
+          };
+        }
+        return {
+          title: "Page Not Found | Everbowl Spokane Valley",
+          description: HOME_DESCRIPTION,
+          canonicalPath: `/${route.slug}`,
+          ogType: "website" as const,
+        };
+      }
       case "journal-article":
         if (article) {
           return {
@@ -205,6 +229,10 @@ export default function App() {
       return <JournalArticlePage article={article} loading={articleLoading} />;
     case "careers":
       return <CareersPage />;
+    case "seo-page": {
+      const seoPage = getSeoPageBySlug(route.slug);
+      return seoPage ? <SeoLandingPage page={seoPage} /> : <NotFoundView />;
+    }
     case "not-found":
       return <NotFoundView />;
   }

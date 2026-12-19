@@ -7,8 +7,9 @@
       "dateLabel": "December 19, 2026",
       "isoDate": "2026-12-19",
       "excerpt": "Spend a December afternoon at the Pearl Theater’s free solstice gathering, decorate a log to take home, and save two Everbowl picks for Spokane Valley.",
-      "image": "/blog-img/spokane-valley-city-hall-howpper-2018.webp",
-      "imageAlt": "Spokane Valley City Hall along E. Sprague Avenue",
+      "image": "/blog-img/bonners-ferry-downtown-ken-lund-2021.webp",
+      "imageAlt": "A downtown Bonners Ferry street with brick storefronts and wooded hills in the distance",
+      "imageFit": "cover",
       "sourceUrl": "https://everbowlspokane.com/blog/bonners-ferry-pearl-theater-yule-log.html",
       "source": "everbowlspokane",
       "pairedItems": [
@@ -39,8 +40,9 @@
       "dateLabel": "December 19, 2026",
       "isoDate": "2026-12-19",
       "excerpt": "January 1st doesn't need to be a crash-diet starting line. Here's why a calm, real breakfast beats an extreme reset, with an easy stop in Spokane Valley.",
-      "image": "/blog-img/spokane-mac-warren-lemay-2023.webp",
-      "imageAlt": "Northwest Museum of Arts and Culture in Spokane's Browne's Addition",
+      "image": "/blog-img/duo-mango-majic--nutty-butty.jpg",
+      "imageAlt": "Mango Majic and Nutty Butty from Everbowl",
+      "imageFit": "contain",
       "sourceUrl": "https://everbowlspokane.com/blog/new-years-day-reset-gentle-breakfast-spokane-valley.html",
       "source": "everbowlspokane",
       "pairedItems": [
@@ -73,6 +75,7 @@
       "excerpt": "Start at the live fish exhibit, look for clues about life in the Columbia River, and save two Everbowl picks for a future Spokane Valley stop.",
       "image": "/blog-img/hanford-reach-dj-cane-2019.webp",
       "imageAlt": "The Columbia River curves through the dry landscape below the White Bluffs at the Hanford Reach",
+      "imageFit": "cover",
       "sourceUrl": "https://everbowlspokane.com/blog/richland-reach-museum-columbia-river-fish.html",
       "source": "everbowlspokane",
       "pairedItems": [
@@ -103,28 +106,29 @@
       "dateLabel": "December 18, 2026",
       "isoDate": "2026-12-18",
       "excerpt": "The historic Garland Theater runs holiday classics every December. Here's how to fuel a low-key family movie night without a rushed dinner or a tub of popcorn as the main course.",
-      "image": "/assets/brand/garland-theater-spokane-2016.jpg",
-      "imageAlt": "Historic Garland Theater marquee and neon facade in Spokane, Washington",
+      "image": "/blog-img/hf-garland-holiday-cinema.webp",
+      "imageAlt": "Warm red velvet seating inside a classic mid-century neighborhood movie theater",
+      "imageFit": "cover",
       "sourceUrl": "https://everbowlspokane.com/blog/garland-theater-holiday-classics-family-movie-night-spokane.html",
       "source": "everbowlspokane",
       "pairedItems": [
         {
-          "id": "nanaberry-bliss",
-          "name": "Nanaberry Bliss",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $10.99",
-          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
-          "image": "/assets/menu/nanaberry-bliss.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
-        },
-        {
-          "id": "nutty-butty",
-          "name": "Nutty Butty",
+          "id": "everbowl",
+          "name": "Everbowl",
           "shortPrice": "$11.99",
           "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, everoats, banana, strawberry, peanut butter, almond butter, almonds, cinnamon.",
-          "image": "/assets/menu/nutty-butty.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
+          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
+          "image": "/assets/menu/everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
+        },
+        {
+          "id": "nutella-banana-toast",
+          "name": "Nutella Banana Toast",
+          "shortPrice": "$6.99",
+          "price": "$6.99",
+          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
+          "image": "/assets/menu/nutella-banana-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
         }
       ]
     },
@@ -135,28 +139,29 @@
       "dateLabel": "December 18, 2026",
       "isoDate": "2026-12-18",
       "excerpt": "Ugly sweater parties are everywhere in Spokane Valley this week. Here's how to show up fed and fueled instead of running on eggnog, chips, and sugar cookies alone.",
-      "image": "/blog-img/campbell-house-kitchen-antony-22-2018.webp",
-      "imageAlt": "Historic Campbell House kitchen in Spokane's Browne's Addition",
+      "image": "/blog-img/duo-chia-pudding-whatever-bowl--pb-cacao-dream.jpg",
+      "imageAlt": "Chia Pudding Whatever Bowl and PB Cacao Dream from Everbowl Spokane Valley",
+      "imageFit": "contain",
       "sourceUrl": "https://everbowlspokane.com/blog/ugly-sweater-party-season-spokane-valley.html",
       "source": "everbowlspokane",
       "pairedItems": [
         {
-          "id": "regular-whatever-bowl",
-          "name": "Regular Whatever Bowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99",
-          "ingredients": "Choose your own bases, toppings, and more.",
-          "image": "/assets/menu/whatever-bowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65056c"
+          "id": "chia-pudding-whatever-bowl",
+          "name": "Chia Pudding Whatever Bowl",
+          "shortPrice": "$7.99",
+          "price": "$7.99",
+          "ingredients": "House chia pudding layered with your choice of fruit and toppings.",
+          "image": "/assets/menu/chia-pudding-whatever-bowl.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058e"
         },
         {
-          "id": "full-moon",
-          "name": "Full Moon",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, Cacao Wow, granola, banana, strawberry, peanut butter, cacao nibs.",
-          "image": "/assets/menu/full-moon.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650605"
+          "id": "pb-cacao-dream",
+          "name": "PB Cacao Dream",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Cacao Wow base, bananas, cacao nibs, peanut butter, and almond milk.",
+          "image": "/assets/menu/pb-cacao-dream.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650629"
         }
       ]
     },
@@ -167,8 +172,9 @@
       "dateLabel": "December 17, 2026",
       "isoDate": "2026-12-17",
       "excerpt": "See December holiday preparations through the eyes of the Campbell household cook, make a calling card, and save two Everbowl picks for Spokane Valley.",
-      "image": "/blog-img/spalding-visitor-center-snow-nps.webp",
-      "imageAlt": "Snow-dusted grounds at the Nez Perce National Historical Park visitor center in Spalding",
+      "image": "/blog-img/campbell-house-kitchen-antony-22-2018.webp",
+      "imageAlt": "A white worktable and a dark stove beneath a broad hood in the Campbell House kitchen",
+      "imageFit": "cover",
       "sourceUrl": "https://everbowlspokane.com/blog/spokane-campbell-house-holidays-kitchen.html",
       "source": "everbowlspokane",
       "pairedItems": [

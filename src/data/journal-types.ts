@@ -17,6 +17,7 @@ export interface JournalPostSummary {
   excerpt: string;
   image: string;
   imageAlt: string;
+  imageFit?: "cover" | "contain";
   sourceUrl: string;
   source: "everbowlspokane" | "broadsheet" | "fallback";
   pairedItems: JournalPairedItem[];
@@ -48,6 +49,7 @@ export interface JournalArticleDetail {
   excerpt: string;
   image: string;
   imageAlt: string;
+  imageFit?: "cover" | "contain";
   sourceUrl: string;
   blocks: JournalBodyBlock[];
   pairedItems: JournalPairedItem[];
@@ -69,4 +71,17 @@ export interface CareerApplicationResponse {
   resumeDownloadUrl?: string | null;
   mailtoUrl?: string;
   recipientEmail?: string;
+}
+
+/**
+ * Determines whether a Journal card or hero photo should frame with object-fit: contain
+ * (studio product/duo cutouts) vs full-bleed cover.
+ */
+export function isContainJournalImage(
+  image: string,
+  imageFit?: "cover" | "contain",
+): boolean {
+  if (imageFit === "contain") return true;
+  if (imageFit === "cover") return false;
+  return image.includes("/blog-img/duo-") || image.includes("/assets/menu/");
 }
