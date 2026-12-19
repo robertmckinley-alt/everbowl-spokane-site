@@ -556,7 +556,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-03",
     readMins: 5,
-    image: "/blog-img/hf-green-bluff-apple-orchard.webp",
+    image: "/blog-img/green-bluff-apple-orchard-harvest-spokane.webp",
     imageAlt: "Woven bushel baskets brimming with freshly picked red apples beneath sunlit orchard branches",
     keywords: ["green bluff apple festival", "u-pick apples spokane", "green bluff october", "fall activities spokane"],
     body: `
@@ -623,7 +623,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-05",
     readMins: 4,
-    image: "/blog-img/hf-appleway-trail-spokane-valley.webp",
+    image: "/blog-img/appleway-trail-autumn-spokane-valley.webp",
     imageAlt: "Paved multi-use walking and cycling trail lined with autumn trees in Spokane Valley",
     keywords: ["appleway trail", "spokane valley walking", "paved trails spokane", "daily steps", "walk after eating"],
     body: `
@@ -760,7 +760,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-09",
     readMins: 5,
-    image: "/blog-img/hf-dishman-hills-rocks-sharon.webp",
+    image: "/blog-img/dishman-hills-rocks-of-sharon-spokane-valley.webp",
     imageAlt: "Granite rock outcrops rising above golden Ponderosa pine ridges in the Dishman Hills",
     keywords: ["dishman hills", "iller creek trail", "rocks of sharon", "spokane valley hikes", "fall hiking"],
     body: `
@@ -1240,7 +1240,7 @@ export const POSTS = [
     category: "Sports & Movement",
     date: "2026-10-24",
     readMins: 5,
-    image: "/blog-img/hf-liberty-lake-fall-hike.webp",
+    image: "/blog-img/liberty-lake-loop-cedar-trail-autumn.webp",
     imageAlt: "Sunlit cedar and larch forest trail climbing beside a creek in autumn",
     keywords: [
       "Liberty Lake hike",
@@ -1300,7 +1300,7 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-26",
     readMins: 6,
-    image: "/blog-img/hf-dryland-ski-prep-ridge.webp",
+    image: "/blog-img/dryland-trail-prep-eastern-washington-ridge.webp",
     imageAlt: "Trail running shoes and trekking poles resting on a basalt overlook during fall dryland prep",
     keywords: [
       "ski conditioning",
@@ -1491,7 +1491,7 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-11-02",
     readMins: 5,
-    image: "/blog-img/hf-spokane-turkey-trot-trail.webp",
+    image: "/blog-img/spokane-turkey-trot-autumn-river-trail.webp",
     imageAlt: "Frost-dusted riverside park trail scattered with autumn leaves at crisp Thanksgiving sunrise",
     keywords: [
       "turkey trot fuel",
@@ -1670,7 +1670,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-07",
     readMins: 5,
-    image: "/blog-img/hf-green-bluff-pumpkin-patch.webp",
+    image: "/blog-img/green-bluff-pumpkin-patch-farm-spokane.webp",
     imageAlt: "Sunlit autumn pumpkin patch and weathered timber barn on an eastern Washington hilltop farm",
     keywords: ["green bluff pumpkin patch", "spokane corn maze", "fall family activities spokane", "green bluff october", "family day trip fuel"],
     body: `
@@ -1710,7 +1710,7 @@ export const POSTS = [
     category: "Fitness & Recovery",
     date: "2026-10-08",
     readMins: 5,
-    image: "/blog-img/hf-plantes-ferry-autumn-trail.webp",
+    image: "/blog-img/plantes-ferry-river-meadow-spokane-valley.webp",
     imageAlt: "Morning autumn meadow and riverfront running paths lined with golden cottonwoods",
     keywords: ["plantes ferry cross country", "spokane valley youth running", "cross country fueling", "gsl district meet", "high school xc nutrition"],
     body: `
@@ -1867,7 +1867,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-10",
     readMins: 5,
-    image: "/blog-img/hf-beacon-hill-mtb-trail.webp",
+    image: "/blog-img/beacon-hill-singletrack-mtb-spokane.webp",
     imageAlt: "Mountain bike parked along dry basalt and Ponderosa pine singletrack in autumn light",
     keywords: ["beacon hill mountain biking", "camp sekani spokane", "fall mountain bike fuel", "spokane valley trail fuel", "spokane river mtb trails"],
     body: `
@@ -1908,7 +1908,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-11",
     readMins: 5,
-    image: "/blog-img/hf-antoine-peak-fall-ridge.webp",
+    image: "/blog-img/antoine-peak-ridge-trail-spokane-valley.webp",
     imageAlt: "Golden autumn ridge trail and Ponderosa pines overlooking the Spokane Valley",
     keywords: ["antoine peak conservation area", "spokane valley hiking", "fall hikes spokane valley", "mica peak conservation area", "spokane valley trails"],
     body: `
@@ -2422,7 +2422,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-05",
     readMins: 5,
-    image: "/blog-img/hf-ski-swap-gear-racks.webp",
+    image: "/blog-img/spokane-ski-swap-alpine-gear.webp",
     imageAlt: "Rows of alpine skis and snowboards lined up on wooden racks ahead of winter ski season",
     keywords: [
       "Spokane ski swap",
@@ -3473,7 +3473,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-10-30",
     readMins: 5,
-    image: "/blog-img/hf-halloween-porch-pumpkins.webp",
+    image: "/blog-img/garland-district-autumn-porch-pumpkins.webp",
     imageAlt: "Glowing carved pumpkins and autumn leaves along a Pacific Northwest front porch at dusk",
     keywords: [
       "garland district halloween spokane",
@@ -4170,7 +4170,7 @@ export const POSTS = [
     category: "Health",
     date: "2026-11-07",
     readMins: 5,
-    image: "/blog-img/hf-winter-ski-hydration.webp",
+    image: "/blog-img/mt-spokane-powder-skis-winter.webp",
     imageAlt: "Alpine skis and poles planted in crisp mountain powder under bright winter sun",
     keywords: [
       "winter hydration spokane",
@@ -4851,7 +4851,7 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-11-29",
     readMins: 5,
-    image: "/blog-img/hf-cda-holiday-lights-lake.webp",
+    image: "/blog-img/coeur-dalene-holiday-lights-lakeshore.webp",
     imageAlt: "Warm holiday lights reflecting across calm dark winter water along a North Idaho lakeshore",
     keywords: [
       "spokane holiday lights",
@@ -4949,7 +4949,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-11-30",
     readMins: 5,
-    image: "/blog-img/hf-cut-christmas-tree-forest.webp",
+    image: "/blog-img/cut-your-own-christmas-tree-north-idaho.webp",
     imageAlt: "Freshly cut evergreen tree tied to a roof rack on a snowy North Idaho forest road",
     keywords: [
       "cut your own christmas tree spokane",
@@ -5289,7 +5289,7 @@ export const POSTS = [
     category: "Sports & Movement",
     date: "2026-12-04",
     readMins: 5,
-    image: "/blog-img/hf-mt-spokane-night-skiing.webp",
+    image: "/blog-img/mt-spokane-night-skiing-run.webp",
     imageAlt: "Illuminated mountain ski run lined with snow-heavy pines during Pacific Northwest night skiing",
     keywords: [
       "mt spokane night skiing",
@@ -5385,7 +5385,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-12-05",
     readMins: 5,
-    image: "/blog-img/hf-snow-day-window.webp",
+    image: "/blog-img/snow-day-winter-window-spokane-valley.webp",
     imageAlt: "Fresh morning snowfall blanketing pine trees outside a frosted Spokane Valley window",
     keywords: [
       "spokane valley snow day",
@@ -5637,7 +5637,7 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-08",
     readMins: 5,
-    image: "/blog-img/hf-geminid-meteor-farragut.webp",
+    image: "/blog-img/geminid-meteor-shower-farragut-north-idaho.webp",
     imageAlt: "Meteor streaks crossing a clear dark night sky above North Idaho pine silhouettes",
     keywords: [
       "geminid meteor shower spokane",
@@ -5730,7 +5730,7 @@ export const POSTS = [
     category: "Family",
     date: "2026-12-09",
     readMins: 5,
-    image: "/blog-img/hf-gingerbread-house-night.webp",
+    image: "/blog-img/gingerbread-house-holiday-table-spokane-valley.webp",
     imageAlt: "Homemade gingerbread house with white icing and evergreen sprigs on a warm kitchen table",
     keywords: [
       "gingerbread house night spokane valley",
@@ -5928,7 +5928,7 @@ export const POSTS = [
     category: "Spokane & Movement",
     date: "2026-12-12",
     readMins: 5,
-    image: "/blog-img/hf-christmas-bird-count.webp",
+    image: "/blog-img/christmas-bird-count-wetland-boardwalk-spokane.webp",
     imageAlt: "Field binoculars resting on a frosty wetland boardwalk at winter sunrise",
     keywords: [
       "christmas bird count spokane",
@@ -5980,7 +5980,7 @@ export const POSTS = [
     category: "Family",
     date: "2026-12-13",
     readMins: 5,
-    image: "/blog-img/hf-winter-break-sleds.webp",
+    image: "/blog-img/winter-break-snow-sleds-spokane-valley.webp",
     imageAlt: "Winter snow sleds leaning on a cedar porch after fresh eastern Washington snowfall",
     keywords: [
       "winter break spokane valley",
@@ -6131,7 +6131,7 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-14",
     readMins: 5,
-    image: "/blog-img/hf-toys-for-tots-errand.webp",
+    image: "/blog-img/toys-for-tots-sprague-avenue-spokane-valley.webp",
     imageAlt: "Wrapped holiday toy donations packed in a car trunk on a crisp Spokane Valley morning",
     keywords: [
       "toys for tots spokane valley",
@@ -6229,7 +6229,7 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-15",
     readMins: 5,
-    image: "/blog-img/hf-balfour-park-holiday-tree.webp",
+    image: "/blog-img/balfour-park-christmas-tree-spokane-valley.webp",
     imageAlt: "Lit evergreen holiday tree at dusk in a snow-dusted Spokane Valley park",
     keywords: [
       "balfour park spokane valley",
@@ -6474,7 +6474,7 @@ export const POSTS = [
     category: "Local Events",
     date: "2026-12-18",
     readMins: 5,
-    image: "/blog-img/hf-garland-holiday-cinema.webp",
+    image: "/blog-img/garland-theater-classic-cinema-spokane.webp",
     imageAlt: "Warm red velvet seating inside a classic mid-century neighborhood movie theater",
     keywords: [
       "garland theater spokane holiday movies",

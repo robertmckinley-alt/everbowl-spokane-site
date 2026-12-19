@@ -105,7 +105,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
         heading: "Why Spokane Valley Locals Start at 13216 E. Sprague Ave",
         paragraphs: [
           "Getting a thick, cold-blended acai bowl in Spokane Valley should not require walking through Spokane Valley Mall or waiting until 11:00 AM inside a big-box store. Everbowl Spokane Valley sits in a convenient standalone storefront on the west side of the Trader Joe's parking lot at 13216 E. Sprague Ave, right next to 9Round Fitness and Natural 20 Brewing Co.",
-          "Drivers coming off I-90 Exit 289 at Pines Road reach our front door in under two minutes. Whether you live in Opportunity, Veradale, Dishman, Millwood, or Greenacres, you can pull straight into free surface parking, pick up an online order from our counter, and get back onto Sprague Ave without traffic detours.",
+          "Drivers coming off I-90 Exit 289 at Pines Road reach our front door in under two minutes. From Opportunity, Veradale, Dishman, Millwood, or Greenacres, you can pull straight into free surface parking, pick up an online order from our counter, and get back onto Sprague Ave without traffic detours.",
         ],
         bullets: [
           "Signature acai favorites include the classic Everbowl, PB Everbowl with creamy peanut butter, and Berry Boost layered with house chia pudding and goji berries.",
@@ -254,7 +254,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     slug: "smoothies-spokane-valley",
     navLabel: "Superfood Smoothies",
     kicker: "BLENDED THICK WITH REAL FRUIT",
-    titleTag: "Superfood Smoothies in Spokane Valley | Real Fruit | Everbowl",
+    titleTag: "Superfood Smoothies Spokane Valley | Real Fruit | Everbowl",
     metaDescription:
       "Real-fruit superfood smoothies blended thick in Spokane Valley. Order PB Cacao Dream, Pitaya Paradise, Evergreen or custom smoothies daily 7 AM - 7 PM.",
     h1: "Real-Fruit Superfood Smoothies in Spokane Valley",
@@ -354,7 +354,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "TOASTED ARTISAN RUSTIC BREAD",
     titleTag: "Avocado Toast & Artisan Toast in Spokane Valley | Everbowl",
     metaDescription:
-      "Fresh house-made avocado toast, bruschetta toast & Nutella banana toast on toasted artisan rustic bread in Spokane Valley. Open daily 7 AM - 7 PM on Sprague.",
+      "Fresh house-made avocado toast, bruschetta & Nutella banana toast on toasted artisan rustic bread in Spokane Valley. Open daily 7 AM - 7 PM on Sprague.",
     h1: "House-Made Avocado Toast & Artisan Toast in Spokane Valley",
     lead: "Crisp toasted artisan rustic bread layered with house-made avocado spread, marinated tomatoes and basil, or Nutella and fresh fruit, served all day from 7:00 AM to 7:00 PM on E. Sprague Ave.",
     heroImage: "/assets/menu/classic-avocado-toast.webp",
@@ -410,7 +410,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
       {
         heading: "Easy Grab-and-Go Off E. Sprague Ave & I-90 Exit 289",
         paragraphs: [
-          "Whether you are heading toward MultiCare Valley Hospital, commuting east to Liberty Lake and Post Falls, or picking up lunch between meetings along Sprague Ave, online ordering lets you walk right in and grab crisp warm toast without waiting for table service.",
+          "On the way to MultiCare Valley Hospital, commuting east to Liberty Lake and Post Falls, or picking up lunch between meetings along Sprague Ave, online ordering lets you walk right in and grab crisp warm toast without waiting for table service.",
         ],
       },
     ],
@@ -651,7 +651,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "MADE-TO-ORDER GRAINS & SEEDS",
     titleTag: "Overnight Oats & Chia Pudding Bowls in Spokane | Everbowl",
     metaDescription:
-      "Fresh made-to-order Overnight Oats (everoats) & Coconut Chia Pudding bowls in Spokane Valley for $7.99. Customize with fruit & nut butters daily 7 AM - 7 PM.",
+      "Made-to-order Overnight Oats (everoats) & Coconut Chia Pudding bowls in Spokane Valley for $7.99. Customize with fruit & nut butters daily 7 AM - 7 PM.",
     h1: "Made-to-Order Overnight Oats & Chia Pudding Bowls in Spokane Valley",
     lead: "No guessing which coffee shop fridge still has a cup left. Customize fresh Oats Whatever Bowls ($7.99) and Chia Pudding Whatever Bowls ($7.99) with real fruit, seeds, and nut butters daily 7:00 AM - 7:00 PM.",
     heroImage: "/assets/menu/oats-whatever-bowl.jpg",
@@ -748,7 +748,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "POST-WORKOUT & MACRO FUEL",
     titleTag: "High-Protein Greek Yogurt & everFuel Bowls Spokane Valley",
     metaDescription:
-      "Refuel after the gym in Spokane Valley with high-protein Greek Yogurt Bowls, everFuel ft. Nutella smoothies & protein cold brew next to 9Round & Planet Fitness.",
+      "Post-workout fuel in Spokane Valley: high-protein Greek Yogurt Bowls, everFuel ft. Nutella smoothies & protein cold brew near 9Round & Planet Fitness.",
     h1: "High-Protein Greek Yogurt Bowls & everFuel Protein Menu in Spokane Valley",
     lead: "Built for Spokane Valley gym mornings and afternoon recovery: high-protein plain nonfat Greek yogurt bowls, whey protein smoothies and cold brew ft. Nutella, and plant-based protein add-ins steps from 9Round and Planet Fitness.",
     heroImage: "/assets/menu/greek-yogurt-bowl.png",
@@ -950,7 +950,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     slug: "healthy-breakfast-spokane-valley",
     navLabel: "7 AM Healthy Breakfast",
     kicker: "OPEN AT 7:00 AM DAILY",
-    titleTag: "Healthy Breakfast Open at 7 AM Daily Spokane Valley | Everbowl",
+    titleTag: "Healthy Breakfast Open 7 AM Daily Spokane Valley | Everbowl",
     metaDescription:
       "Start early with healthy breakfast in Spokane Valley, open daily at 7:00 AM including Sundays. Acai bowls, hot egg melts, avocado toast, oats & cold brew.",
     h1: "Healthy Breakfast Open at 7:00 AM Daily in Spokane Valley",
@@ -1052,9 +1052,9 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     slug: "gluten-free-vegan-spokane-valley",
     navLabel: "Gluten-Free & Vegan",
     kicker: "TRANSPARENT DIETARY GUIDE",
-    titleTag: "Gluten-Free, Vegan & Dairy-Free Menu Spokane Valley | Everbowl",
+    titleTag: "Gluten-Free, Vegan & Dairy-Free Spokane Valley | Everbowl",
     metaDescription:
-      "Explore Everbowl Spokane Valley's gluten-free, vegan & dairy-free menu: plant-based acai & pitaya bases, GF granola, chia pudding, almond-milk matcha & more.",
+      "Everbowl Spokane Valley's gluten-free, vegan & dairy-free menu: plant-based acai & pitaya bases, GF granola, chia pudding, almond-milk matcha & more.",
     h1: "Gluten-Free, Vegan & Dairy-Free Dining Guide at Everbowl Spokane Valley",
     lead: "Clear, honest dietary guidance for Spokane Valley guests: plant-based superfood bases, gluten-free granola, dairy-free matcha and smoothies, and transparent kitchen cross-contact details.",
     heroImage: "/assets/brand/building-a-bowl.jpg",
@@ -1156,7 +1156,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "WHATEVER BOWLS & $7.99 KIDS BOWL",
     titleTag: "Build-Your-Own Bowls & Kids Menu Spokane Valley | Everbowl",
     metaDescription:
-      "Build a custom Whatever Bowl ($11.99+) or a $7.99 Kids Bowl (2 bases, 1 bonus base & 2 fruits) at Everbowl Spokane Valley. Open daily 7 AM - 7 PM on Sprague.",
+      "Build a custom Whatever Bowl ($11.99+) or $7.99 Kids Bowl (2 bases, bonus base & 2 fruits) at Everbowl Spokane Valley. Open daily 7 AM - 7 PM on Sprague.",
     h1: "Build-Your-Own Whatever Bowls & Healthy Kids Bowls in Spokane Valley",
     lead: "Zero guesswork for picky eaters and creative eaters alike: stack custom Whatever Bowls ($11.99 Reg / $14.99 Lg) or build a $7.99 Kids Bowl after school, weekend games, or Trader Joe's errands on E. Sprague Ave.",
     heroImage: "/assets/brand/pb-drizzle-pour.jpg",
@@ -1202,7 +1202,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
       {
         heading: "How the Build-Your-Own Whatever Bowl Works",
         paragraphs: [
-          "Parents and kids love watching their bowl layered cold right at our counter on E. Sprague Ave. Whether you want a mild, creamy chocolate-vanilla combo or a tangy dragon-fruit and berry stack, our four-step Whatever Bowl formula puts every ingredient in your hands:",
+          "Parents and kids love watching their bowl layered cold right at our counter on E. Sprague Ave. Build a mild, creamy chocolate-vanilla combo or a tangy dragon-fruit and berry stack with our four-step Whatever Bowl setup:",
         ],
         bullets: [
           "Step 1 - Pick Your Bases: Choose Acai, Pitaya, Blue Majic, Coco Love, Cacao Wow, Vanilla, Mango, or Chia Pudding / Everoats.",
@@ -1255,7 +1255,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "GROUP ORDERS & DIY BOWL BARS",
     titleTag: "Acai Bowl & Healthy Catering Spokane Valley | Everbowl",
     metaDescription:
-      "Book DIY acai bowl bars, pre-packed superfood bowls, hot breakfast melts & cold brew catering in Spokane Valley, Spokane & Liberty Lake. Call (509) 239-0412.",
+      "Book DIY acai bowl bars, pre-packed superfood bowls, hot melts & cold brew catering in Spokane Valley, Spokane & Liberty Lake. Call (509) 239-0412.",
     h1: "Acai Bowl Bars & Healthy Group Catering in Spokane Valley & Greater Spokane",
     lead: "Fuel offices, MultiCare Valley Hospital teams, Liberty Lake tech parks, school athletics, and weekend celebrations directly through our local Spokane Valley store at (509) 239-0412.",
     heroImage: "/assets/brand/bowls-together.webp",
@@ -1304,7 +1304,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
         heading: "Cold-Chain Catering Built by Our Local E. Sprague Ave Crew",
         paragraphs: [
           "Great superfood catering comes down to temperature and timing. Instead of submitting a request into an out-of-state call center, coordinate directly with our Spokane Valley store team at 13216 E. Sprague Ave. We pack bases cold in insulated containers or individual sealed bowls so acai stays thick and granola stays crisp until serving time.",
-          "Whether you are organizing an early 7:30 AM breakfast spread for MultiCare Valley Hospital staff, feeding a Central Valley or Ridgeline athletics bus, or hosting a Liberty Lake MeadowWood office appreciation morning, we tailor portions to your exact headcount and dietary mix.",
+          "From an early 7:30 AM breakfast spread for MultiCare Valley Hospital staff to a Central Valley or Ridgeline athletics bus or a Liberty Lake MeadowWood office breakfast, we tailor portions to your exact headcount and dietary mix.",
         ],
         bullets: [
           "Healthcare & Corporate Offices: MultiCare Valley Hospital, Liberty Lake Business Park, Spokane Valley Industrial Park, and downtown Spokane teams.",
@@ -1356,7 +1356,7 @@ export const SEO_PAGES: SeoLandingPageData[] = [
     kicker: "13216 E. SPRAGUE AVE · EXIT 289",
     titleTag: "Visit Everbowl Spokane Valley | Hours, I-90 Exit 289 & Map",
     metaDescription:
-      "Visit Everbowl at 13216 E. Sprague Ave, Spokane Valley (by Trader Joe's, I-90 Exit 289). Open daily 7 AM - 7 PM. Easy drive from Veradale, Millwood & Liberty Lake.",
+      "Visit Everbowl at 13216 E. Sprague Ave, Spokane Valley (by Trader Joe's, Exit 289). Open daily 7 AM - 7 PM. Fast drive from Veradale & Liberty Lake.",
     h1: "Visit Everbowl Spokane Valley: Hours, Parking & I-90 Regional Guide",
     lead: "Everything you need for a fast stop at 13216 E. Sprague Ave, Spokane Valley, WA 99216: exact Trader Joe's parking lot location, I-90 Exit 289 directions, 7:00 AM - 7:00 PM daily hours, and drive times from Liberty Lake, Millwood, Veradale, and Post Falls.",
     heroImage: "/assets/brand/two-parfait-cups.jpg",
@@ -1658,18 +1658,6 @@ export function buildSeoPageJsonLd(page: SeoLandingPageData) {
           })),
         },
       ],
-    },
-    {
-      "@type": "FAQPage",
-      "@id": `${pageUrl}#faq`,
-      mainEntity: page.faqs.map((faq) => ({
-        "@type": "Question",
-        name: faq.question,
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: faq.answer,
-        },
-      })),
     },
   ];
 

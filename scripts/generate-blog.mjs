@@ -50,7 +50,7 @@ const CTA = `
 
 function postHtml(p) {
   const url = `${SITE}/blog/${p.slug}.html`;
-  const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${CDN}/6ba26f97-d429-4d26-badf-9f5e631c7da6.png`;
+  const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${SITE}/assets/brand/two-parfait-cups.jpg`;
   const jsonld = {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
@@ -136,7 +136,7 @@ function postHtml(p) {
 function indexHtml(posts) {
   const cards = posts
     .map((p) => {
-      const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${CDN}/6ba26f97-d429-4d26-badf-9f5e631c7da6.png`;
+      const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${SITE}/assets/brand/two-parfait-cups.jpg`;
       return `      <a class="card" href="/blog/${p.slug}.html" data-category="${esc(p.category)}">
         <div class="card-img"><img src="${hero}" alt="${esc(p.imageAlt || p.title)}" loading="lazy" /></div>
         <div class="card-body">
@@ -175,7 +175,7 @@ function indexHtml(posts) {
   <meta property="og:title" content="The Journal — Local Outings &amp; Menu Favorites | Everbowl Spokane" />
   <meta property="og:description" content="${THEME_DESCRIPTION}" />
   <meta property="og:url" content="${SITE}/blog/" />
-  <meta property="og:image" content="${CDN}/6ba26f97-d429-4d26-badf-9f5e631c7da6.png" />
+  <meta property="og:image" content="${SITE}/assets/brand/two-parfait-cups.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
   <link rel="preload" href="/new/assets/brand/brandon-grotesque-black.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/new/assets/brand/proxima-nova-regular.woff2" as="font" type="font/woff2" crossorigin />

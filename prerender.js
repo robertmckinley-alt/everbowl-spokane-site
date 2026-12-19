@@ -28,7 +28,7 @@ function replaceOrThrow(source, regex, replacement, label) {
   if (!regex.test(source)) {
     throw new Error(`prerender: failed to match ${label} in template`);
   }
-  return source.replace(regex, replacement);
+  return source.replace(regex, () => replacement);
 }
 
 function decodeHtmlEntities(text) {
@@ -112,14 +112,18 @@ for (const route of PRERENDER_ROUTES) {
     `<script type="application/ld+json">\n${jsonLdString}\n    </script>`,
     "JSON-LD script",
   );
-  html = html.replace('<div id="root"></div>', `<div id="root">${appHtml}</div>`);
+  html = html.replace('<div id="root"></div>', () => `<div id="root">${appHtml}</div>`);
 
-  // Verify JSON-LD parses cleanly, canonical matches, and H1 exists in rendered HTML
+  // Verify JSON-LD parses cleanly, priceRange "$$" is preserved, canonical matches, and H1 exists in rendered HTML
   const jsonLdMatch = html.match(/<script\s+type="application\/ld\+json">([\s\S]*?)<\/script>/);
   if (!jsonLdMatch) {
     throw new Error(`prerender: missing JSON-LD in ${route.outFile}`);
   }
   JSON.parse(jsonLdMatch[1]);
+
+  if (!html.includes('"priceRange": "$$"')) {
+    throw new Error(`prerender: missing "priceRange": "$$" in ${route.outFile}`);
+  }
 
   if (!html.includes(`<link rel="canonical" href="${safeCanonical}" />`)) {
     throw new Error(`prerender: canonical mismatch in ${route.outFile}`);
