@@ -1,14 +1,13 @@
 import { StrictMode } from "react";
 import { createRoot, hydrateRoot } from "react-dom/client";
 
-import App from "./App";
-import "./styles.css";
+import App from "@/App";
+import "@/components/broadsheet/broadsheet.css";
 
 const root = document.getElementById("root")!;
 
-// The build prerenders static HTML into #root. Hydrate it when present so the
-// first paint is the server markup; fall back to a fresh render in dev.
-if (root.hasChildNodes()) {
+// Hydrate prerendered HTML when present on `/` so first paint is instant.
+if (root.hasChildNodes() && window.location.pathname === "/") {
   hydrateRoot(
     root,
     <StrictMode>

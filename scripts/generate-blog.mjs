@@ -7,6 +7,7 @@ import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { POSTS as ARCHIVE_POSTS, SITE, CDN } from "./posts.mjs";
 import { LOCAL_POSTS } from "./local-posts.mjs";
+import { enrichPublishedPosts } from "./journal-enrich.mjs";
 
 const POSTS = [...LOCAL_POSTS, ...ARCHIVE_POSTS];
 
@@ -260,10 +261,53 @@ for (const f of fs.readdirSync(BLOG_DIR)) {
   if (f.endsWith(".html") && !keep.has(f)) fs.unlinkSync(path.join(BLOG_DIR, f));
 }
 
+// Enrich published posts for the Broadsheet SPA (/journal, /journal/<slug>, and SSR initial payload)
+const JOURNAL_DATA_DIR = path.join(ROOT, "public", "journal-data");
+const SRC_DATA_DIR = path.join(ROOT, "src", "data");
+fs.mkdirSync(JOURNAL_DATA_DIR, { recursive: true });
+fs.mkdirSync(SRC_DATA_DIR, { recursive: true });
+
+const { indexPayload, articlePayloads } = enrichPublishedPosts(sorted, TODAY);
+
+fs.writeFileSync(
+  path.join(ROOT, "public", "journal-index.json"),
+  JSON.stringify(indexPayload),
+);
+
+const keepJson = new Set();
+for (const { slug, article } of articlePayloads) {
+  const filename = `${slug}.json`;
+  keepJson.add(filename);
+  fs.writeFileSync(path.join(JOURNAL_DATA_DIR, filename), JSON.stringify(article));
+}
+for (const f of fs.readdirSync(JOURNAL_DATA_DIR)) {
+  if (f.endsWith(".json") && !keepJson.has(f)) {
+    fs.unlinkSync(path.join(JOURNAL_DATA_DIR, f));
+  }
+}
+
+const initialPayload = {
+  posts: indexPayload.posts.slice(0, 6),
+  categories: indexPayload.categories,
+  totalCount: indexPayload.totalCount,
+  syncedDate: TODAY,
+  source: "live",
+};
+fs.writeFileSync(
+  path.join(SRC_DATA_DIR, "journal-initial.json"),
+  JSON.stringify(initialPayload, null, 2) + "\n",
+);
+
 // sitemap
 const smUrls = [
   `  <url>\n    <loc>${SITE}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
+  `  <url>\n    <loc>${SITE}/journal</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.9</priority>\n  </url>`,
+  `  <url>\n    <loc>${SITE}/careers</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
   `  <url>\n    <loc>${SITE}/blog/</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`,
+  ...sorted.map(
+    (p) =>
+      `  <url>\n    <loc>${SITE}/journal/${p.slug}</loc>\n    <lastmod>${p.updated || p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
+  ),
   ...sorted.map(
     (p) =>
       `  <url>\n    <loc>${SITE}/blog/${p.slug}.html</loc>\n    <lastmod>${p.updated || p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
@@ -274,4 +318,6 @@ fs.writeFileSync(
   `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${smUrls.join("\n")}\n</urlset>\n`,
 );
 
-console.log(`Generated ${sorted.length}/${POSTS.length} posts (date-gated at ${TODAY} Pacific) + blog index + sitemap.xml`);
+console.log(
+  `Generated ${sorted.length}/${POSTS.length} posts (date-gated at ${TODAY} Pacific) + blog index + journal-index.json + ${articlePayloads.length} journal-data JSONs + src/data/journal-initial.json + sitemap.xml`,
+);

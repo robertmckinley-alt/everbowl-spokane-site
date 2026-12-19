@@ -5,9 +5,15 @@ node_modules/
 dist/
 dist-ssr/
 
+# generated journal feed & article payloads (rebuilt on prebuild)
+public/journal-data/
+public/journal-index.json
+
 # logs / env / editor
 *.log
 .env
 .env.*
 .DS_Store
 .vercel/
+.vercel
+.env*

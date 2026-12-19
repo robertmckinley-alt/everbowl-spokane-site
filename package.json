@@ -8,10 +8,12 @@
     "blog": "node scripts/generate-blog.mjs",
     "new-post": "node scripts/new-post.mjs",
     "prebuild": "node scripts/generate-blog.mjs",
-    "build": "vite build && node scripts/publish-storefront.mjs",
+    "typecheck": "tsc --noEmit",
+    "build": "vite build && vite build --ssr src/entry-server.tsx --outDir dist-ssr && node prerender.js",
     "preview": "vite preview"
   },
   "dependencies": {
+    "lucide-react": "^0.475.0",
     "react": "^18.3.1",
     "react-dom": "^18.3.1"
   },

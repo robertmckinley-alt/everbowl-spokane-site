@@ -22,6 +22,10 @@
     { "source": "/new/index.html", "destination": "/", "permanent": true }
   ],
   "rewrites": [
-    { "source": "/new/journal", "destination": "/new/journal.html" }
+    { "source": "/journal", "destination": "/index.html" },
+    { "source": "/journal/", "destination": "/index.html" },
+    { "source": "/journal/:slug", "destination": "/index.html" },
+    { "source": "/careers", "destination": "/index.html" },
+    { "source": "/careers/", "destination": "/index.html" }
   ]
 }

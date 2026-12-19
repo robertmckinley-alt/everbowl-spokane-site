@@ -1,0 +1,211 @@
+import { useEffect, useState } from "react";
+
+import { BroadsheetFooter } from "@/components/broadsheet/BroadsheetFooter";
+import { BroadsheetHeader } from "@/components/broadsheet/BroadsheetHeader";
+import { BroadsheetPage } from "@/components/broadsheet/BroadsheetPage";
+import { CareersPage } from "@/components/broadsheet/CareersPage";
+import { JournalArchivePage } from "@/components/broadsheet/JournalArchivePage";
+import { JournalArticlePage } from "@/components/broadsheet/JournalArticlePage";
+import { JOURNAL_FALLBACK_ENTRIES } from "@/data/everbowl-menu";
+import type { JournalArticleDetail, JournalFeedPayload } from "@/data/journal-types";
+import { AppLink, useAppRoute, usePageMeta } from "@/lib/router";
+
+const HOME_TITLE = "Everbowl Spokane Valley | Superfood Bowls, Smoothies & Hot Melts";
+const HOME_DESCRIPTION =
+  "Ancestral superfood bowls, smoothies, hot griddle melts, and take-home pints on E. Sprague Ave in Spokane Valley. Open daily 7:00 AM - 7:00 PM.";
+const JOURNAL_TITLE = "The Spokane Journal | Everbowl Spokane Valley";
+const JOURNAL_DESCRIPTION =
+  "Daily local outings, Inland Northwest events, and Everbowl Spokane Valley menu pairings near E. Sprague Ave.";
+const CAREERS_TITLE = "Apply to Join the Crew | Everbowl Spokane Valley";
+const CAREERS_DESCRIPTION =
+  "Apply to join the Everbowl Spokane Valley counter team at 13216 E. Sprague Ave. Open daily 7:00 AM - 7:00 PM.";
+
+const initialJsonModules = import.meta.glob("./data/journal-initial.json", {
+  eager: true,
+  import: "default",
+});
+
+function buildInitialFeed(): JournalFeedPayload {
+  const candidate = Object.values(initialJsonModules)[0] as Partial<JournalFeedPayload> | undefined;
+
+  if (candidate && Array.isArray(candidate.posts) && candidate.posts.length > 0) {
+    const categories =
+      Array.isArray(candidate.categories) && candidate.categories.length > 0
+        ? candidate.categories
+        : Array.from(new Set(candidate.posts.map((post) => post.category)));
+
+    return {
+      posts: candidate.posts,
+      categories,
+      totalCount:
+        typeof candidate.totalCount === "number" ? candidate.totalCount : candidate.posts.length,
+      syncedDate: typeof candidate.syncedDate === "string" ? candidate.syncedDate : "2026-12-19",
+      source: candidate.source ?? "live",
+    };
+  }
+
+  return {
+    posts: JOURNAL_FALLBACK_ENTRIES,
+    categories: Array.from(new Set(JOURNAL_FALLBACK_ENTRIES.map((post) => post.category))),
+    totalCount: JOURNAL_FALLBACK_ENTRIES.length,
+    syncedDate: JOURNAL_FALLBACK_ENTRIES[0]?.isoDate ?? "2026-12-18",
+    source: "fallback",
+  };
+}
+
+const INITIAL_FEED = buildInitialFeed();
+
+function NotFoundView() {
+  return (
+    <div className="bs-page" id="top">
+      <BroadsheetHeader />
+      <main className="bs-status-shell" id="main-content">
+        <div className="bs-status-card">
+          <div className="bs-status-code">404 / NOT FOUND</div>
+          <h1 className="bs-status-title">PAGE NOT FOUND</h1>
+          <p className="bs-status-copy">
+            The page you are looking for does not exist or has moved. Return to the Spokane Valley
+            broadsheet for our full counter menu and pickup link.
+          </p>
+          <div className="bs-status-actions">
+            <AppLink className="bs-cta-stamp" to="/">
+              Go home
+            </AppLink>
+            <AppLink className="bs-status-btn-secondary" to="/journal">
+              The Spokane Journal
+            </AppLink>
+          </div>
+        </div>
+      </main>
+      <BroadsheetFooter />
+    </div>
+  );
+}
+
+export default function App() {
+  const route = useAppRoute();
+  const [journalFeed, setJournalFeed] = useState<JournalFeedPayload>(INITIAL_FEED);
+  const [article, setArticle] = useState<JournalArticleDetail | null>(null);
+  const [articleLoading, setArticleLoading] = useState(false);
+
+  // Hydrate full 184+ post archive from /journal-index.json on client mount.
+  useEffect(() => {
+    const controller = new AbortController();
+
+    fetch("/journal-index.json", { signal: controller.signal })
+      .then((res) => (res.ok ? (res.json() as Promise<JournalFeedPayload>) : null))
+      .then((payload) => {
+        if (payload && Array.isArray(payload.posts) && payload.posts.length > 0) {
+          setJournalFeed(payload);
+        }
+      })
+      .catch((error: unknown) => {
+        if (error instanceof DOMException && error.name === "AbortError") return;
+      });
+
+    return () => controller.abort();
+  }, []);
+
+  const articleSlug = route.name === "journal-article" ? route.slug : null;
+
+  // Fetch per-article detail JSON when viewing /journal/:slug.
+  useEffect(() => {
+    if (!articleSlug) {
+      setArticle(null);
+      setArticleLoading(false);
+      return;
+    }
+
+    if (!/^[a-z0-9-]+$/i.test(articleSlug) || articleSlug.length > 180) {
+      setArticle(null);
+      setArticleLoading(false);
+      return;
+    }
+
+    const controller = new AbortController();
+    setArticle(null);
+    setArticleLoading(true);
+
+    fetch(`/journal-data/${encodeURIComponent(articleSlug)}.json`, { signal: controller.signal })
+      .then((res) => (res.ok ? (res.json() as Promise<JournalArticleDetail>) : null))
+      .then((detail) => {
+        if (!controller.signal.aborted) {
+          setArticle(detail);
+          setArticleLoading(false);
+        }
+      })
+      .catch((error: unknown) => {
+        if (error instanceof DOMException && error.name === "AbortError") return;
+        if (!controller.signal.aborted) {
+          setArticle(null);
+          setArticleLoading(false);
+        }
+      });
+
+    return () => controller.abort();
+  }, [articleSlug]);
+
+  const metaConfig = (() => {
+    switch (route.name) {
+      case "home":
+        return {
+          title: HOME_TITLE,
+          description: HOME_DESCRIPTION,
+          canonicalPath: "/",
+          ogType: "website" as const,
+        };
+      case "journal":
+        return {
+          title: JOURNAL_TITLE,
+          description: JOURNAL_DESCRIPTION,
+          canonicalPath: "/journal",
+          ogType: "website" as const,
+        };
+      case "careers":
+        return {
+          title: CAREERS_TITLE,
+          description: CAREERS_DESCRIPTION,
+          canonicalPath: "/careers",
+          ogType: "website" as const,
+        };
+      case "journal-article":
+        if (article) {
+          return {
+            title: `${article.title} | The Spokane Journal`,
+            description: article.excerpt,
+            canonicalPath: `/journal/${route.slug}`,
+            ogType: "article" as const,
+            ogImage: article.image,
+          };
+        }
+        return {
+          title: articleLoading ? JOURNAL_TITLE : "Story Not Found | The Spokane Journal",
+          description: JOURNAL_DESCRIPTION,
+          canonicalPath: `/journal/${route.slug}`,
+          ogType: "article" as const,
+        };
+      case "not-found":
+        return {
+          title: "Page Not Found | Everbowl Spokane Valley",
+          description: HOME_DESCRIPTION,
+          canonicalPath: route.pathname,
+          ogType: "website" as const,
+        };
+    }
+  })();
+
+  usePageMeta(metaConfig);
+
+  switch (route.name) {
+    case "home":
+      return <BroadsheetPage journalFeed={journalFeed} />;
+    case "journal":
+      return <JournalArchivePage feed={journalFeed} />;
+    case "journal-article":
+      return <JournalArticlePage article={article} loading={articleLoading} />;
+    case "careers":
+      return <CareersPage />;
+    case "not-found":
+      return <NotFoundView />;
+  }
+}
