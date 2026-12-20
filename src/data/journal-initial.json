@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "year-end-work-crunch-fuel-spokane-valley",
+      "title": "The Last Work Week Before Christmas: Staying Fueled Through Year-End Crunch in Spokane Valley",
+      "category": "Health",
+      "dateLabel": "December 20, 2026",
+      "isoDate": "2026-12-20",
+      "excerpt": "With Christmas landing on a Friday this year, Monday through Thursday is a compressed, deadline-heavy work week for a lot of Spokane Valley offices. Here's how to eat through it without running on vending-machine coffee.",
+      "image": "/blog-img/agave-drizzle-cup.jpg",
+      "imageAlt": "Agave Drizzle Cup from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/blog/year-end-work-crunch-fuel-spokane-valley.html",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "pb-everbowl",
+          "name": "PB Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
+          "image": "/assets/menu/pb-everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
+        },
+        {
+          "id": "bacon-egg-cheddar-melt",
+          "name": "Bacon Egg & Cheddar Melt",
+          "shortPrice": "$10.49",
+          "price": "$10.49",
+          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
+          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
+        }
+      ]
+    },
+    {
       "slug": "bonners-ferry-pearl-theater-yule-log",
       "title": "Decorate a Yule Log at Bonners Ferry’s Pearl Theater",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505dc"
         }
       ]
-    },
-    {
-      "slug": "richland-reach-museum-columbia-river-fish",
-      "title": "Watch Columbia River Fish at Richland’s REACH Museum",
-      "category": "Inland Northwest",
-      "dateLabel": "December 18, 2026",
-      "isoDate": "2026-12-18",
-      "excerpt": "Start at the live fish exhibit, look for clues about life in the Columbia River, and save two Everbowl picks for a future Spokane Valley stop.",
-      "image": "/blog-img/hanford-reach-dj-cane-2019.webp",
-      "imageAlt": "The Columbia River curves through the dry landscape below the White Bluffs at the Hanford Reach",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/blog/richland-reach-museum-columbia-river-fish.html",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "kids-bowl",
-          "name": "Kids Bowl",
-          "shortPrice": "$7.99",
-          "price": "$7.99",
-          "ingredients": "Kid-sized custom bowl with your choice of base and fresh toppings.",
-          "image": "/assets/menu/kids-bowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058a"
-        },
-        {
-          "id": "nanaberry-bliss",
-          "name": "Nanaberry Bliss",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $10.99",
-          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
-          "image": "/assets/menu/nanaberry-bliss.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 189,
+  "totalCount": 190,
   "syncedDate": "2026-12-20",
   "source": "live"
 }

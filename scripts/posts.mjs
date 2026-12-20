@@ -6718,4 +6718,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "year-end-work-crunch-fuel-spokane-valley",
+    title: "The Last Work Week Before Christmas: Staying Fueled Through Year-End Crunch in Spokane Valley",
+    description:
+      "With Christmas landing on a Friday this year, Monday through Thursday is a compressed, deadline-heavy work week for a lot of Spokane Valley offices. Here's how to eat through it without running on vending-machine coffee.",
+    category: "Health",
+    date: "2026-12-20",
+    readMins: 5,
+    image: "/blog-img/agave-drizzle-cup.jpg",
+    imageAlt: "Agave Drizzle Cup from Everbowl",
+    keywords: [
+      "year end work crunch spokane valley",
+      "last work week before christmas",
+      "office lunch spokane valley december",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>Christmas lands on a Friday this year, which sounds like good news for anyone counting down to a long weekend — and it is. But it also means Monday through Thursday of this week is a genuinely compressed stretch for a lot of Spokane Valley offices: year-end invoices still need to close, performance reviews are due before the books shut, inventory counts have to happen before the holiday, and half the department is already out on PTO, which means fewer people covering more work in four days instead of five. Add a Christmas Eve half-day on Thursday, and you get a week that's shorter on paper but busier in practice.</p>
+
+      <h2>Why this particular week eats through your normal habits</h2>
+      <p>Most weeks have some slack built in — a slower afternoon, a meeting that gets pushed, a lunch you actually sit down for. This week tends not to. A few reasons it quietly wears people down more than a regular busy week:</p>
+      <ul>
+        <li><strong>Deadlines don't move, even though the calendar got shorter.</strong> Year-end close, final invoicing, and last-minute approvals still have to happen by Thursday afternoon, which compresses five days of normal pace into four.</li>
+        <li><strong>Coverage is thin.</strong> With coworkers already on vacation, the people still in the building are absorbing extra questions and tasks on top of their own list.</li>
+        <li><strong>The office itself is distracting.</strong> Holiday potlucks, a Secret Santa exchange, and a steady rotation of cookie tins in the break room all compete with the actual work, which tends to push real lunch later and later.</li>
+      </ul>
+
+      <h2>The result: skipped lunches and sugar-only snacking</h2>
+      <p>Put those three things together and the predictable outcome is a lunch that keeps sliding — 1pm becomes 2:30, then "I'll just grab something from the break room," which usually means a handful of cookies and a third cup of coffee instead of an actual meal. That gets you through the afternoon meeting, barely, and then you're flat by 4pm with two more hours of year-end numbers left to check. None of this is a willpower problem. It's a scheduling problem, and it has a scheduling solution.</p>
+
+      <blockquote>You don't need a perfect diet to get through a crunch week. You need one real meal that doesn't depend on you remembering to eat it at the right time.</blockquote>
+
+      <h2>Build the week around food that doesn't need a sit-down</h2>
+      <p>This is exactly the kind of week Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is built for. A <a href="/#smoothies">Nanaberry Bliss</a> smoothie takes about two minutes at the counter and travels straight into a cup holder, which makes it an easy stop on the commute in rather than something you have to remember to pack. It's real banana, berries, and protein instead of the gas-station energy drink a lot of people default to when the morning's already moving fast.</p>
+      <p>If lunch is the meal most likely to get skipped this week, a <a href="/#toast">Classic Avocado Toast</a> or a <a href="/#menu">PB Everbowl</a> gives you something substantial enough to actually hold you through a 3pm meeting without needing a second coffee to compensate. Both are fast enough to grab between calls, and <a href="/#order">ordering ahead online</a> means you can time the pickup around your schedule instead of standing in line when you've only got ten free minutes between year-end tasks.</p>
+
+      <h2>Three habits that survive a four-day crunch week</h2>
+      <ol>
+        <li><strong>Protect breakfast first.</strong> It's the meal most likely to get fully dropped when mornings are rushed, and it's the easiest one to outsource with a smoothie on the way in.</li>
+        <li><strong>Pick a lunch time and defend it, even loosely.</strong> A real meal at 1:30 beats a cookie-tin lunch at 3:15, even if 1:30 isn't your normal slot this week.</li>
+        <li><strong>Let the break room be a bonus, not the baseline.</strong> Enjoy the cookies and the office treats — just don't let them be the only thing you've eaten by 2pm.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>A short week with a long to-do list is exactly when it's easiest to let real meals slide, and exactly when your focus and patience need them most. Stop by Everbowl Spokane Valley on the way into the office this week, or <a href="/#order">order ahead</a> for a fast pickup between meetings — a few minutes now is a lot cheaper than running on cookies and coffee until Thursday's half-day finally arrives.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];

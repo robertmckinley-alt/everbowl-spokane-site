@@ -117,6 +117,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://everbowlspokane.com/journal/year-end-work-crunch-fuel-spokane-valley</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://everbowlspokane.com/journal/bonners-ferry-pearl-theater-yule-log</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
@@ -1246,6 +1252,12 @@
   </url>
   <url>
     <loc>https://everbowlspokane.com/blog/last-sunday-before-christmas-full-house-spokane-valley.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://everbowlspokane.com/blog/year-end-work-crunch-fuel-spokane-valley.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
