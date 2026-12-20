@@ -18,6 +18,13 @@ fs.mkdirSync(BLOG_DIR, { recursive: true });
 
 const LOGO = `${SITE}/new/assets/brand/logo-white-horizontal.png`;
 const THEME_DESCRIPTION = "Everbowl menu favorites and things to do around Spokane, the Inland Northwest, and North Idaho.";
+const VERCEL_ANALYTICS_SCRIPTS = `
+  <script>
+    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
+    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
+  </script>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <script defer src="/_vercel/speed-insights/script.js"></script>`;
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const fmtDate = (iso) =>
   new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
@@ -128,7 +135,7 @@ function postHtml(p) {
     </article>
     <p style="margin:2rem 0 3rem"><a href="/blog/">← Back to the Journal</a></p>
   </div>
-  ${FOOTER}
+  ${FOOTER}${VERCEL_ANALYTICS_SCRIPTS}
 </body>
 </html>`;
 }
@@ -222,7 +229,7 @@ ${cards}
     document.querySelector(".journal-filters").hidden = false;
     query.addEventListener("input", filterArticles);
     topic.addEventListener("change", filterArticles);
-  </script>
+  </script>${VERCEL_ANALYTICS_SCRIPTS}
 </body>
 </html>`;
 }

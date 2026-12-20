@@ -1,4 +1,6 @@
 import { useEffect, useState } from "react";
+import { Analytics } from "@vercel/analytics/react";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 
 import { BroadsheetFooter } from "@/components/broadsheet/BroadsheetFooter";
 import { BroadsheetHeader } from "@/components/broadsheet/BroadsheetHeader";
@@ -220,20 +222,47 @@ export default function App({ initialPathname }: AppProps = {}) {
 
   usePageMeta(metaConfig);
 
-  switch (route.name) {
-    case "home":
-      return <BroadsheetPage journalFeed={journalFeed} />;
-    case "journal":
-      return <JournalArchivePage feed={journalFeed} />;
-    case "journal-article":
-      return <JournalArticlePage article={article} loading={articleLoading} />;
-    case "careers":
-      return <CareersPage />;
-    case "seo-page": {
-      const seoPage = getSeoPageBySlug(route.slug);
-      return seoPage ? <SeoLandingPage page={seoPage} /> : <NotFoundView />;
+  const routePattern = (() => {
+    switch (route.name) {
+      case "home":
+        return "/";
+      case "journal":
+        return "/journal";
+      case "journal-article":
+        return "/journal/[slug]";
+      case "careers":
+        return "/careers";
+      case "seo-page":
+        return `/${route.slug}`;
+      case "not-found":
+        return "/404";
     }
-    case "not-found":
-      return <NotFoundView />;
-  }
+  })();
+
+  const page = (() => {
+    switch (route.name) {
+      case "home":
+        return <BroadsheetPage journalFeed={journalFeed} />;
+      case "journal":
+        return <JournalArchivePage feed={journalFeed} />;
+      case "journal-article":
+        return <JournalArticlePage article={article} loading={articleLoading} />;
+      case "careers":
+        return <CareersPage />;
+      case "seo-page": {
+        const seoPage = getSeoPageBySlug(route.slug);
+        return seoPage ? <SeoLandingPage page={seoPage} /> : <NotFoundView />;
+      }
+      case "not-found":
+        return <NotFoundView />;
+    }
+  })();
+
+  return (
+    <>
+      {page}
+      <Analytics />
+      <SpeedInsights route={routePattern} />
+    </>
+  );
 }
