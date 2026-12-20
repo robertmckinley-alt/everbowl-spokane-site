@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-mobius-kids-play-free-bubbleology",
+    title: "Try a Bubble Experiment on Spokane’s Mobius Kids Play Free Day",
+    description: "Try a bubble experiment at Mobius Discovery Center on December 29 and pair the outing with a Berry Boost bowl and Dragon Fruit Lemonade.",
+    category: "Spokane Area",
+    date: "2026-12-20",
+    readMins: 4,
+    image: "/blog-img/post-street-substation-2017.webp",
+    imageAlt: "The brick Washington Water Power building above the Spokane River falls, photographed from the north bank",
+    keywords: ["Mobius Kids Play Free Day", "Spokane winter break", "Bubbleology", "Mobius Discovery Center", "Berry Boost", "Dragon Fruit Lemonade"],
+    disclaimer: "Check the Mobius calendar for current event details and the Everbowl location page for store hours.",
+    body: `
+      <p>Give kids a question to try at Spokane’s Mobius Discovery Center during winter break. What happens if you pull a bubble bar slowly, then try it faster? Mobius is opening for a special <strong>Kids Play Free Day on Tuesday, December 29, 2026, from 10 a.m. to 5 p.m. Pacific</strong>. The offer covers children’s admission, and accompanying adults pay regular admission. The event is sponsored by Washington Trust Bank. Check the <a href="https://mobiusdiscoverycenter.org/calendar/">Mobius calendar</a> and the <a href="https://www.watrust.com/holiday-events">sponsor’s event guide</a>.</p>
+      <h2>Change one thing at the bubble bar</h2>
+      <p>At Bubbleology, Mobius invites visitors to try lifting the bar slowly or quickly and see how many bubbles they can make. Before the first try, ask your child to predict what they’ll see. After the lift, ask where the bubble film stretched farthest and where it broke. Change the speed on the next try and see which details change. If there’s a line, give the next person a turn and compare observations while you wait. See the <a href="https://mobiusdiscoverycenter.org/explore/">Mobius exhibit guide</a>.</p>
+      <p>Repeat a speed if you have another turn. The result may vary, and a second try gives you something to compare. One person can lift while someone else watches, then switch roles. With younger kids, keep the question simple. Did the film make it higher or lower than last time? Older kids can see whether they can repeat their first result.</p>
+      <h2>Try the same approach at another station</h2>
+      <p>Mobius also lists MagCircuits, where visitors use bars to build circuits and see what they can power. Start with a setup you can explain in a sentence. Then change one connection and see what happens. The exact activity will be different from the bubble bar, but the same habit applies. Give your child time to say what they expect, make one change, and describe what they saw before you move on.</p>
+      <p>On the way home, ask each person which station they’d return to and what they’d try next. A child who wanted another turn at the bubble bar might have a completely different question after seeing how someone else lifted it. That question can be the starting point on another visit.</p>
+      <h2>Find the entrance on North Post Street</h2>
+      <p>Mobius is at <strong>331 N. Post St.</strong>, across from Riverfront Park. The photo shows the historic Washington Water Power building in July 2017. Mobius consolidated its children’s museum and science center in the building’s Post Street Annex in 2020. Use the Post Street address for your visit. See the <a href="https://mobiusdiscoverycenter.org/about/contact-us/">center’s address</a> and its <a href="https://mobiusdiscoverycenter.org/about/news/">consolidation announcement</a>.</p>
+      <p>Children must visit with someone age 16 or older, and adults need to be accompanied by a child on the exhibit floor. The calendar says entry may involve a wait when the building reaches capacity. If you need another date, the center also lists the same child admission offer on <strong>Sunday, January 3, 2027, from 11 a.m. to 5 p.m. Pacific</strong>. See the <a href="https://mobiusdiscoverycenter.org/calendar/">event calendar</a> and the <a href="https://mobiusdiscoverycenter.org/visit/">admission and parking guide</a> before you go.</p>
+      <h2>Make a separate food stop in Spokane Valley</h2>
+      <p>The <a href="https://everbowlspokane.com/#menu">Berry Boost bowl</a> pairs açaí and chia pudding with banana, strawberry, blueberry, and goji berry. You’ll find <a href="https://everbowlspokane.com/#tab-sips-matcha">Dragon Fruit Lemonade</a> under Sips &amp; Matcha. Everbowl Spokane Valley’s local site lists the shop at 13216 E. Sprague Ave. as open daily from 7 a.m. to 7 p.m. as of December 20. See the <a href="https://everbowlspokane.com/#find-us">store location and hours</a>.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Post_Street_Electric_Substation.jpg">Post Street Electric Substation, July 2017</a> by Merritt.B via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "bonners-ferry-pearl-theater-yule-log",
     title: "Decorate a Yule Log at Bonners Ferry’s Pearl Theater",
     description: "Spend a December afternoon at the Pearl Theater’s free solstice gathering, decorate a log to take home, and save two Everbowl picks for Spokane Valley.",
