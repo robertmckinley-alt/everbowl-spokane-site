@@ -6668,4 +6668,54 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor, a registered dietitian, or your local blood donation center about your individual needs before donating.</em></p>
     `,
   },
+
+  {
+    slug: "last-sunday-before-christmas-full-house-spokane-valley",
+    title: "The Last Sunday Before Christmas: Feeding a Full House in Spokane Valley",
+    description:
+      "With Christmas five days out, this Sunday is often the first full day with visiting family under one roof. Here's how to keep everyone fed without living on cookie trays.",
+    category: "Family",
+    date: "2026-12-20",
+    readMins: 5,
+    image: "/blog-img/acai-spoon-macro.jpg",
+    imageAlt: "Acai Spoon Macro from Everbowl",
+    keywords: [
+      "last sunday before christmas spokane valley",
+      "feeding houseguests christmas week spokane",
+      "christmas week breakfast spokane valley",
+      "everbowl spokane valley",
+    ],
+    body: `
+      <p>This Sunday is the last one before Christmas, and in a lot of Spokane Valley houses that means something specific: the out-of-town family has either just landed or is pulling in sometime today, the guest room is finally made up, and the kitchen is suddenly feeding three, five, or eight people instead of the usual two or three. Winter break started last week, so the kids are already home and underfoot, which means breakfast isn't a quiet fifteen-minute routine anymore — it's a production with mismatched sleep schedules, someone's gluten-free cousin, and a coffee maker that can't keep up. None of that is a complaint; it's just the actual shape of the week, and it goes a lot smoother with a plan than without one.</p>
+
+      <h2>Why this particular Sunday is harder than it looks</h2>
+      <p>The days immediately around Christmas get a lot of attention — the dinner itself, the big grocery run, the gift wrapping — but the days in between, like today, are where households quietly run out of steam.</p>
+      <ul>
+        <li><strong>Everyone's schedule is different.</strong> Guests wake up on their own time zone and routine, so instead of one breakfast, you're often making two or three staggered ones.</li>
+        <li><strong>The fridge is full of ingredients, not meals.</strong> A week of holiday grocery shopping tends to stock up for Christmas dinner specifically, not for the ordinary breakfasts and lunches in between.</li>
+        <li><strong>Nobody wants to be the one cooking again.</strong> Whoever's hosting has usually already done several days of extra meals by now, and burnout is real by the last Sunday before the big one.</li>
+      </ul>
+
+      <h2>The cookie-tray trap</h2>
+      <p>With trays of fudge, peppermint bark, and leftover party cookies sitting out on every counter in the house, it's easy for actual meals to quietly disappear — a handful of cookies here, a cup of eggnog there, and suddenly it's 2pm and nobody's eaten anything with real substance. That's fine for one afternoon, but by day four or five of a visit, a houseful of people running on sugar and coffee starts to show it: short tempers, afternoon crashes, and a general flatness that gets blamed on "holiday stress" when it's really just under-fueling.</p>
+
+      <blockquote>The goal this week isn't cutting out the treats — it's making sure at least one real meal a day isn't optional.</blockquote>
+
+      <h2>An easy fix: let someone else make breakfast</h2>
+      <p>You don't have to solve this by cooking more. Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is built for exactly this kind of morning — a few minutes from most Spokane Valley neighborhoods, with a menu flexible enough to feed a whole mismatched household in one stop. The <a href="/#menu">Whatever Bowl</a> is the move for a full house with different tastes: everyone builds their own on a base of açaí, pitaya, or acai-pitaya blend, so the picky teenager, the health-conscious aunt, and the toddler who only wants granola all walk away happy without you cooking four separate breakfasts. For guests who want something lighter, a <a href="/#toast">Classic Avocado Toast</a> covers real fat and fiber without competing with tonight's second helping of Christmas cookies.</p>
+      <p>If the house is still asleep but the coffee drinkers are up, grab a round of <a href="/#sips">Iced Matcha</a> or <a href="/#sips">PB Protein Ice Blended Coffee</a> through <a href="/#order">online ordering</a> on your way back from the airport or the early errand run — it's one less thing to make at home, and it means the first adult awake isn't stuck manning the espresso machine for six people before 9am.</p>
+
+      <h2>Three ways to keep the week on track</h2>
+      <ol>
+        <li><strong>Protect one real meal a day,</strong> even if it's just breakfast. Everything else — cookies, egg nog, a second helping — gets a lot more fun when it's not the only thing anyone's eaten.</li>
+        <li><strong>Outsource at least one meal a day while guests are in town.</strong> Hosting four or five days straight without a break is how the person doing the cooking ends up exhausted by Christmas morning.</li>
+        <li><strong>Keep something cold and hydrating around.</strong> A house that's warm, dry from the heater running, and full of salty snacks needs more water and fruit than it thinks it does.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>The last Sunday before Christmas is a full house, a packed schedule, and a kitchen that's already tired — not the day to add "cook an elaborate breakfast for six" to the list. Swing the whole crew by Everbowl at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, let everyone build their own <a href="/#menu">Whatever Bowl</a>, and get back to the actual point of the week: the people sitting around your table, not the person stuck at the stove.</p>
+
+      <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
+    `,
+  },
 ];

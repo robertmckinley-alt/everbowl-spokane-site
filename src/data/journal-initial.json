@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "last-sunday-before-christmas-full-house-spokane-valley",
+      "title": "The Last Sunday Before Christmas: Feeding a Full House in Spokane Valley",
+      "category": "Family",
+      "dateLabel": "December 20, 2026",
+      "isoDate": "2026-12-20",
+      "excerpt": "With Christmas five days out, this Sunday is often the first full day with visiting family under one roof. Here's how to keep everyone fed without living on cookie trays.",
+      "image": "/blog-img/acai-spoon-macro.jpg",
+      "imageAlt": "Acai Spoon Macro from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/blog/last-sunday-before-christmas-full-house-spokane-valley.html",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "everbowl",
+          "name": "Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
+          "image": "/assets/menu/everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
+        },
+        {
+          "id": "nutella-banana-toast",
+          "name": "Nutella Banana Toast",
+          "shortPrice": "$6.99",
+          "price": "$6.99",
+          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
+          "image": "/assets/menu/nutella-banana-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
+        }
+      ]
+    },
+    {
       "slug": "bonners-ferry-pearl-theater-yule-log",
       "title": "Decorate a Yule Log at Bonners Ferry’s Pearl Theater",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
         }
       ]
-    },
-    {
-      "slug": "ugly-sweater-party-season-spokane-valley",
-      "title": "Ugly Sweater Party Season: Eating Real Food Before the Punch Bowl Takes Over",
-      "category": "Local Events",
-      "dateLabel": "December 18, 2026",
-      "isoDate": "2026-12-18",
-      "excerpt": "Ugly sweater parties are everywhere in Spokane Valley this week. Here's how to show up fed and fueled instead of running on eggnog, chips, and sugar cookies alone.",
-      "image": "/blog-img/duo-chia-pudding-whatever-bowl--pb-cacao-dream.jpg",
-      "imageAlt": "Chia Pudding Whatever Bowl and PB Cacao Dream from Everbowl Spokane Valley",
-      "imageFit": "contain",
-      "sourceUrl": "https://everbowlspokane.com/blog/ugly-sweater-party-season-spokane-valley.html",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "chia-pudding-whatever-bowl",
-          "name": "Chia Pudding Whatever Bowl",
-          "shortPrice": "$7.99",
-          "price": "$7.99",
-          "ingredients": "House chia pudding layered with your choice of fruit and toppings.",
-          "image": "/assets/menu/chia-pudding-whatever-bowl.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058e"
-        },
-        {
-          "id": "pb-cacao-dream",
-          "name": "PB Cacao Dream",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $10.99",
-          "ingredients": "Cacao Wow base, bananas, cacao nibs, peanut butter, and almond milk.",
-          "image": "/assets/menu/pb-cacao-dream.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650629"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 187,
-  "syncedDate": "2026-12-19",
+  "totalCount": 188,
+  "syncedDate": "2026-12-20",
   "source": "live"
 }
