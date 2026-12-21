@@ -4,6 +4,7 @@ import {
   STORE_INFO,
   type MenuItem,
 } from "@/data/everbowl-menu";
+import type { JournalArticleDetail } from "@/data/journal-types";
 
 export interface SeoFaqItem {
   question: string;
@@ -1536,7 +1537,7 @@ export function buildRestaurantSchemaNode() {
         closes: "19:00",
       },
     ],
-    sameAs: [STORE_INFO.instagramUrl, STORE_INFO.journalUrl],
+    sameAs: [STORE_INFO.instagramUrl],
   };
 }
 
@@ -1684,5 +1685,107 @@ export function buildSeoPageJsonLd(page: SeoLandingPageData) {
   return {
     "@context": "https://schema.org",
     "@graph": graph,
+  };
+}
+
+export function buildJournalArchiveJsonLd(options: {
+  totalCount: number;
+  latestIsoDate: string;
+}) {
+  const journalUrl = `${BROADSHEET_CANONICAL_URL}/journal`;
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildRestaurantSchemaNode(),
+      buildWebsiteSchemaNode(),
+      {
+        "@type": "Blog",
+        "@id": `${journalUrl}#blog`,
+        url: journalUrl,
+        name: "The Spokane Journal | Everbowl Spokane Valley",
+        description: `Daily local outings, Inland Northwest events, and Everbowl Spokane Valley menu pairings (${options.totalCount} dispatches, updated ${options.latestIsoDate}).`,
+        publisher: { "@id": `${BROADSHEET_CANONICAL_URL}/#restaurant` },
+        isPartOf: { "@id": `${BROADSHEET_CANONICAL_URL}/#website` },
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${BROADSHEET_CANONICAL_URL}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "The Spokane Journal",
+            item: journalUrl,
+          },
+        ],
+      },
+    ],
+  };
+}
+
+export function buildJournalArticleJsonLd(article: JournalArticleDetail) {
+  const articleUrl = `${BROADSHEET_CANONICAL_URL}/journal/${article.slug}`;
+  const imageUrl = article.image.startsWith("http")
+    ? article.image
+    : `${BROADSHEET_CANONICAL_URL}${article.image.startsWith("/") ? "" : "/"}${article.image}`;
+
+  return {
+    "@context": "https://schema.org",
+    "@graph": [
+      buildRestaurantSchemaNode(),
+      buildWebsiteSchemaNode(),
+      {
+        "@type": "BlogPosting",
+        "@id": `${articleUrl}#article`,
+        mainEntityOfPage: {
+          "@type": "WebPage",
+          "@id": articleUrl,
+        },
+        url: articleUrl,
+        headline: article.title,
+        description: article.excerpt,
+        image: imageUrl,
+        datePublished: article.isoDate,
+        dateModified: article.updatedDate || article.isoDate,
+        author: {
+          "@type": "Organization",
+          name: "Everbowl Spokane Valley",
+          url: `${BROADSHEET_CANONICAL_URL}/`,
+        },
+        publisher: { "@id": `${BROADSHEET_CANONICAL_URL}/#restaurant` },
+        articleSection: article.category,
+        ...(article.keywords && article.keywords.length > 0
+          ? { keywords: article.keywords.join(", ") }
+          : {}),
+      },
+      {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          {
+            "@type": "ListItem",
+            position: 1,
+            name: "Home",
+            item: `${BROADSHEET_CANONICAL_URL}/`,
+          },
+          {
+            "@type": "ListItem",
+            position: 2,
+            name: "The Spokane Journal",
+            item: `${BROADSHEET_CANONICAL_URL}/journal`,
+          },
+          {
+            "@type": "ListItem",
+            position: 3,
+            name: article.title,
+            item: articleUrl,
+          },
+        ],
+      },
+    ],
   };
 }

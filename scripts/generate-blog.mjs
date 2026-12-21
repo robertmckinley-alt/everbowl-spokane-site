@@ -1,11 +1,13 @@
-// Everbowl Spokane — blog generator.
-// Renders every post in posts.mjs to a static HTML file under public/blog/,
-// builds public/blog/index.html, and regenerates public/sitemap.xml.
+// Everbowl Spokane — journal & sitemap generator.
+// Generates /journal data payloads (public/journal-index.json, public/journal-data/*.json,
+// src/data/journal-initial.json) and /journal-only public/sitemap.xml.
+// Duplicate public/blog/*.html pages are no longer generated; legacy /blog/* routes 301-redirect
+// to /journal/* in vercel.json.
 // Run: node scripts/generate-blog.mjs
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import { POSTS as ARCHIVE_POSTS, SITE, CDN } from "./posts.mjs";
+import { POSTS as ARCHIVE_POSTS, SITE } from "./posts.mjs";
 import { LOCAL_POSTS } from "./local-posts.mjs";
 import { enrichPublishedPosts } from "./journal-enrich.mjs";
 
@@ -14,230 +16,7 @@ const POSTS = [...LOCAL_POSTS, ...ARCHIVE_POSTS];
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(__dirname, "..");
 const BLOG_DIR = path.join(ROOT, "public", "blog");
-fs.mkdirSync(BLOG_DIR, { recursive: true });
 
-const LOGO = `${SITE}/new/assets/brand/logo-white-horizontal.png`;
-const THEME_DESCRIPTION = "Everbowl menu favorites and things to do around Spokane, the Inland Northwest, and North Idaho.";
-const VERCEL_ANALYTICS_SCRIPTS = `
-  <script>
-    window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };
-    window.si = window.si || function () { (window.siq = window.siq || []).push(arguments); };
-  </script>
-  <script defer src="/_vercel/insights/script.js"></script>
-  <script defer src="/_vercel/speed-insights/script.js"></script>`;
-const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-const fmtDate = (iso) =>
-  new Date(iso + "T12:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric", timeZone: "UTC" });
-
-const NAV = `
-  <nav class="eb-nav">
-    <a class="eb-brand" href="/"><img src="${LOGO}" alt="Everbowl Spokane Valley" width="500" height="135" /></a>
-    <div class="eb-nav-links">
-      <a href="/#menu">Menu</a>
-      <a href="/#location">Visit</a>
-      <a href="/blog/">Journal</a>
-      <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer">Order online</a>
-    </div>
-  </nav>`;
-
-const FOOTER = `
-  <footer class="eb-foot">
-    <div class="wrap-wide row">
-      <div>© ${new Date().getUTCFullYear()} Everbowl Spokane · 13216 E Sprague Ave, Spokane Valley, WA</div>
-      <div><a href="/">Home</a> · <a href="/blog/">Journal</a> · <a href="https://www.instagram.com/everbowl/" rel="noopener">Instagram</a></div>
-    </div>
-  </footer>`;
-
-const CTA = `
-  <div class="callout">
-    <h3>Refuel at Everbowl Spokane Valley</h3>
-    <p>Cold-blended açaí, pitaya, and smoothie bowls made to order at 13216 E Sprague Ave. Perfect after the trail, the river, or the gym.</p>
-    <a class="btn" href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer">Order online →</a>
-  </div>`;
-
-function postHtml(p) {
-  const url = `${SITE}/blog/${p.slug}.html`;
-  const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${SITE}/assets/brand/two-parfait-cups.jpg`;
-  const jsonld = {
-    "@context": "https://schema.org",
-    "@type": "BlogPosting",
-    "mainEntityOfPage": { "@type": "WebPage", "@id": url },
-    "headline": p.title,
-    "description": p.description,
-    "image": hero,
-    "datePublished": p.date,
-    "dateModified": p.updated || p.date,
-    "author": { "@type": "Organization", "name": "Everbowl Spokane", "url": SITE },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Everbowl Spokane",
-      "logo": { "@type": "ImageObject", "url": LOGO },
-    },
-    "articleSection": p.category,
-    "keywords": (p.keywords || []).join(", "),
-  };
-  const crumb = {
-    "@context": "https://schema.org",
-    "@type": "BreadcrumbList",
-    "itemListElement": [
-      { "@type": "ListItem", position: 1, name: "Home", item: SITE + "/" },
-      { "@type": "ListItem", position: 2, name: "Journal", item: SITE + "/blog/" },
-      { "@type": "ListItem", position: 3, name: p.title, item: url },
-    ],
-  };
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>${esc(p.title)} | Everbowl Spokane</title>
-  <meta name="description" content="${esc(p.description)}" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="${url}" />
-  <meta name="theme-color" content="#211037" />
-  <link rel="icon" href="${LOGO}" />
-  <meta property="og:type" content="article" />
-  <meta property="og:site_name" content="Everbowl Spokane" />
-  <meta property="og:title" content="${esc(p.title)}" />
-  <meta property="og:description" content="${esc(p.description)}" />
-  <meta property="og:url" content="${url}" />
-  <meta property="og:image" content="${hero}" />
-  <meta property="article:published_time" content="${p.date}" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="${esc(p.title)}" />
-  <meta name="twitter:description" content="${esc(p.description)}" />
-  <meta name="twitter:image" content="${hero}" />
-  <link rel="preload" href="/new/assets/brand/brandon-grotesque-black.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/new/assets/brand/proxima-nova-regular.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/blog/blog.css" />
-  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-  <script type="application/ld+json">${JSON.stringify(crumb)}</script>
-</head>
-<body>
-  ${NAV}
-  <div class="wrap">
-    <header class="post-header">
-      <p class="kicker">${esc(p.category)}</p>
-      <h1>${esc(p.title)}</h1>
-      <div class="post-meta">
-        <span>By ${esc(p.author || "the Everbowl Spokane kitchen")}</span>
-        <span>·</span>
-        <time datetime="${p.date}">${fmtDate(p.date)}</time>
-        <span>·</span>
-        <span>${p.readMins || 4} min read</span>
-      </div>
-    </header>
-    <div class="post-hero"><img src="${hero}" alt="${esc(p.imageAlt || p.title)}" width="1200" height="675" /></div>
-    <article>
-      ${p.body.replace(/href=(["'])(?:https:\/\/everbowlspokane\.com\/|\/)?#order\1/g, 'href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu" target="_blank" rel="noopener noreferrer"')}
-      ${CTA}
-      <p class="disclaimer">${esc(p.disclaimer || "This article is general wellness information from Everbowl Spokane and is not medical or dietary advice. Talk to a qualified health professional about your individual needs.")}</p>
-    </article>
-    <p style="margin:2rem 0 3rem"><a href="/blog/">← Back to the Journal</a></p>
-  </div>
-  ${FOOTER}${VERCEL_ANALYTICS_SCRIPTS}
-</body>
-</html>`;
-}
-
-function indexHtml(posts) {
-  const cards = posts
-    .map((p) => {
-      const hero = p.image ? (p.image.startsWith("/") ? `${SITE}${p.image}` : `${CDN}/${p.image}`) : `${SITE}/assets/brand/two-parfait-cups.jpg`;
-      return `      <a class="card" href="/blog/${p.slug}.html" data-category="${esc(p.category)}">
-        <div class="card-img"><img src="${hero}" alt="${esc(p.imageAlt || p.title)}" loading="lazy" /></div>
-        <div class="card-body">
-          <span class="card-cat">${esc(p.category)}</span>
-          <h2>${esc(p.title)}</h2>
-          <p>${esc(p.description)}</p>
-          <time datetime="${p.date}">${fmtDate(p.date)}</time>
-        </div>
-      </a>`;
-    })
-    .join("\n");
-  const categories = [...new Set(posts.map(post => post.category))].sort();
-  const options = categories.map(category => `<option>${esc(category)}</option>`).join("");
-  const jsonld = {
-    "@context": "https://schema.org",
-    "@type": "Blog",
-    "name": "Everbowl Spokane Journal",
-    "description": THEME_DESCRIPTION,
-    "url": SITE + "/blog/",
-    "publisher": { "@type": "Organization", "name": "Everbowl Spokane", "logo": { "@type": "ImageObject", "url": LOGO } },
-    "blogPost": posts.map((p) => ({ "@type": "BlogPosting", "headline": p.title, "url": `${SITE}/blog/${p.slug}.html`, "datePublished": p.date })),
-  };
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>The Journal | Local Outings &amp; Menu Favorites — Everbowl Spokane</title>
-  <meta name="description" content="${THEME_DESCRIPTION}" />
-  <meta name="robots" content="index, follow, max-image-preview:large" />
-  <link rel="canonical" href="${SITE}/blog/" />
-  <meta name="theme-color" content="#211037" />
-  <link rel="icon" href="${LOGO}" />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Everbowl Spokane" />
-  <meta property="og:title" content="The Journal — Local Outings &amp; Menu Favorites | Everbowl Spokane" />
-  <meta property="og:description" content="${THEME_DESCRIPTION}" />
-  <meta property="og:url" content="${SITE}/blog/" />
-  <meta property="og:image" content="${SITE}/assets/brand/two-parfait-cups.jpg" />
-  <meta name="twitter:card" content="summary_large_image" />
-  <link rel="preload" href="/new/assets/brand/brandon-grotesque-black.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="/new/assets/brand/proxima-nova-regular.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="stylesheet" href="/blog/blog.css" />
-  <script type="application/ld+json">${JSON.stringify(jsonld)}</script>
-</head>
-<body>
-  ${NAV}
-  <header class="hero-index">
-    <div class="wrap-wide">
-      <h1>The Everbowl Journal</h1>
-      <p>${THEME_DESCRIPTION}</p>
-    </div>
-  </header>
-  <main class="wrap-wide">
-    <div class="journal-filters" hidden>
-      <label>Search articles <input id="journal-query" type="search" placeholder="Try Post Falls or matcha" /></label>
-      <label>Topic <select id="journal-topic"><option value="">All topics</option>${options}</select></label>
-    </div>
-    <p id="journal-results" role="status" hidden></p>
-    <div class="post-grid">
-${cards}
-    </div>
-  </main>
-  ${FOOTER}
-  <script>
-    const query = document.querySelector("#journal-query");
-    const topic = document.querySelector("#journal-topic");
-    const results = document.querySelector("#journal-results");
-    const cards = [...document.querySelectorAll(".post-grid .card")];
-    const normalize = value => value.toLowerCase().normalize("NFD").replace(/\\p{Mark}/gu, "");
-    function filterArticles() {
-      const words = normalize(query.value).trim().split(/\\s+/).filter(Boolean);
-      let count = 0;
-      for (const card of cards) {
-        const matchesTopic = !topic.value || topic.value === card.dataset.category;
-        const text = normalize(card.textContent);
-        card.hidden = !matchesTopic || !words.every(word => text.includes(word));
-        if (!card.hidden) count++;
-      }
-      results.hidden = !topic.value && !words.length;
-      results.textContent = count === 1 ? "1 article" : count ? count + " articles" : "No articles match your search.";
-    }
-    document.querySelector(".journal-filters").hidden = false;
-    query.addEventListener("input", filterArticles);
-    topic.addEventListener("change", filterArticles);
-  </script>${VERCEL_ANALYTICS_SCRIPTS}
-</body>
-</html>`;
-}
-
-// --- run ---
-// Date gate: only publish posts whose date has arrived in Pacific time.
-// Future-dated posts stay in posts.mjs and go live automatically on the
-// first build on/after their date (a scheduled daily rebuild handles this).
 // --- UNIQUE IMAGE GUARD (owner requirement: no photo may be used by two posts) ---
 {
   const counts = {};
@@ -254,19 +33,24 @@ ${cards}
   }
 }
 
+// Ensure legacy public/blog/ HTML files and stylesheet never leak back into builds.
+if (fs.existsSync(BLOG_DIR)) {
+  for (const entry of fs.readdirSync(BLOG_DIR)) {
+    if (entry.endsWith(".html") || entry === "blog.css") {
+      fs.unlinkSync(path.join(BLOG_DIR, entry));
+    }
+  }
+  if (fs.readdirSync(BLOG_DIR).length === 0) {
+    fs.rmdirSync(BLOG_DIR);
+  }
+}
+
+// Date gate: only publish posts whose date has arrived in Pacific time.
+// Future-dated posts stay in posts.mjs and go live automatically on the
+// first build on/after their date (a scheduled daily rebuild handles this).
 const TODAY = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(new Date());
 const published = POSTS.filter((p) => p.date <= TODAY);
 const sorted = [...published].sort((a, b) => b.date.localeCompare(a.date));
-for (const p of sorted) {
-  fs.writeFileSync(path.join(BLOG_DIR, `${p.slug}.html`), postHtml(p));
-}
-fs.writeFileSync(path.join(BLOG_DIR, "index.html"), indexHtml(sorted));
-
-// Remove stale pages (e.g. renamed slugs) so unpublished posts never leak.
-const keep = new Set([...sorted.map((p) => `${p.slug}.html`), "index.html", "blog.css"]);
-for (const f of fs.readdirSync(BLOG_DIR)) {
-  if (f.endsWith(".html") && !keep.has(f)) fs.unlinkSync(path.join(BLOG_DIR, f));
-}
 
 // Enrich published posts for the Broadsheet SPA (/journal, /journal/<slug>, and SSR initial payload)
 const JOURNAL_DATA_DIR = path.join(ROOT, "public", "journal-data");
@@ -305,7 +89,7 @@ fs.writeFileSync(
   JSON.stringify(initialPayload, null, 2) + "\n",
 );
 
-// sitemap
+// sitemap (canonical /journal URLs only)
 const SEO_LANDING_SLUGS = [
   "acai-bowls-spokane-valley",
   "pitaya-blue-majic-bowls-spokane",
@@ -323,22 +107,19 @@ const SEO_LANDING_SLUGS = [
   "visit-spokane-valley-i90",
 ];
 
+const latestJournalDate = sorted[0]?.updated || sorted[0]?.date || TODAY;
+
 const smUrls = [
   `  <url>\n    <loc>${SITE}/</loc>\n    <changefreq>weekly</changefreq>\n    <priority>1.0</priority>\n  </url>`,
   ...SEO_LANDING_SLUGS.map(
     (slug) =>
       `  <url>\n    <loc>${SITE}/${slug}</loc>\n    <lastmod>${TODAY}</lastmod>\n    <changefreq>weekly</changefreq>\n    <priority>0.9</priority>\n  </url>`,
   ),
-  `  <url>\n    <loc>${SITE}/journal</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.85</priority>\n  </url>`,
+  `  <url>\n    <loc>${SITE}/journal</loc>\n    <lastmod>${latestJournalDate}</lastmod>\n    <changefreq>daily</changefreq>\n    <priority>0.85</priority>\n  </url>`,
   `  <url>\n    <loc>${SITE}/careers</loc>\n    <changefreq>monthly</changefreq>\n    <priority>0.6</priority>\n  </url>`,
-  `  <url>\n    <loc>${SITE}/blog/</loc>\n    <changefreq>daily</changefreq>\n    <priority>0.8</priority>\n  </url>`,
   ...sorted.map(
     (p) =>
       `  <url>\n    <loc>${SITE}/journal/${p.slug}</loc>\n    <lastmod>${p.updated || p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>`,
-  ),
-  ...sorted.map(
-    (p) =>
-      `  <url>\n    <loc>${SITE}/blog/${p.slug}.html</loc>\n    <lastmod>${p.updated || p.date}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.7</priority>\n  </url>`,
   ),
 ];
 fs.writeFileSync(
@@ -347,5 +128,5 @@ fs.writeFileSync(
 );
 
 console.log(
-  `Generated ${sorted.length}/${POSTS.length} posts (date-gated at ${TODAY} Pacific) + blog index + journal-index.json + ${articlePayloads.length} journal-data JSONs + src/data/journal-initial.json + sitemap.xml`,
+  `Generated ${sorted.length}/${POSTS.length} posts (date-gated at ${TODAY} Pacific) -> journal-index.json + ${articlePayloads.length} journal-data JSONs + src/data/journal-initial.json + sitemap.xml`,
 );

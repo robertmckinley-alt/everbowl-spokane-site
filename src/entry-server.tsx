@@ -10,7 +10,10 @@ import App, {
   JOURNAL_TITLE,
 } from "@/App";
 import { BROADSHEET_CANONICAL_URL } from "@/data/everbowl-menu";
+import type { JournalArticleDetail, JournalFeedPayload } from "@/data/journal-types";
 import {
+  buildJournalArchiveJsonLd,
+  buildJournalArticleJsonLd,
   buildRootJsonLd,
   buildSeoPageJsonLd,
   buildSimplePageJsonLd,
@@ -24,18 +27,28 @@ export interface PrerenderRouteMeta {
   description: string;
   canonicalUrl: string;
   ogImage: string;
+  ogType?: "website" | "article";
+  publishedTime?: string;
+  robots?: string;
   expectedH1: string;
   jsonLd: Record<string, unknown>;
 }
 
 const DEFAULT_OG_IMAGE = `${BROADSHEET_CANONICAL_URL}/assets/brand/two-parfait-cups.jpg`;
 
-function resolveAbsoluteImage(imagePath: string): string {
+export function resolveAbsoluteImage(imagePath: string): string {
   if (imagePath.startsWith("http://") || imagePath.startsWith("https://")) {
     return imagePath;
   }
-  return `${BROADSHEET_CANONICAL_URL}${imagePath}`;
+  return `${BROADSHEET_CANONICAL_URL}${imagePath.startsWith("/") ? "" : "/"}${imagePath}`;
 }
+
+export {
+  BROADSHEET_CANONICAL_URL,
+  buildJournalArchiveJsonLd,
+  buildJournalArticleJsonLd,
+  buildRootJsonLd,
+};
 
 export const PRERENDER_ROUTES: PrerenderRouteMeta[] = [
   {
@@ -90,10 +103,20 @@ export const PRERENDER_ROUTES: PrerenderRouteMeta[] = [
   })),
 ];
 
-export function render(pathname = "/") {
+export function render(
+  pathname = "/",
+  options?: {
+    initialArticle?: JournalArticleDetail | null;
+    initialFeed?: JournalFeedPayload;
+  },
+) {
   return renderToString(
     <StrictMode>
-      <App initialPathname={pathname} />
+      <App
+        initialArticle={options?.initialArticle}
+        initialFeed={options?.initialFeed}
+        initialPathname={pathname}
+      />
     </StrictMode>,
   );
 }

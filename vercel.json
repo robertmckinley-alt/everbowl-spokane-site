@@ -18,13 +18,20 @@
     }
   ],
   "redirects": [
-    { "source": "/new", "destination": "/", "permanent": true },
-    { "source": "/new/index.html", "destination": "/", "permanent": true }
+    { "source": "/new", "destination": "/", "statusCode": 301 },
+    { "source": "/new/index.html", "destination": "/", "statusCode": 301 },
+    { "source": "/blog", "destination": "/journal", "statusCode": 301 },
+    { "source": "/blog/", "destination": "/journal", "statusCode": 301 },
+    { "source": "/blog/index.html", "destination": "/journal", "statusCode": 301 },
+    { "source": "/blog/:slug([^/]+)\\.html", "destination": "/journal/:slug", "statusCode": 301 },
+    { "source": "/blog/:slug([^/]+)", "destination": "/journal/:slug", "statusCode": 301 },
+    { "source": "/blog/:slug([^/]+)/", "destination": "/journal/:slug", "statusCode": 301 }
   ],
   "rewrites": [
     { "source": "/journal", "destination": "/journal/index.html" },
     { "source": "/journal/", "destination": "/journal/index.html" },
-    { "source": "/journal/:slug", "destination": "/index.html" },
+    { "source": "/journal/:slug([^/.]+)", "destination": "/journal/:slug/index.html" },
+    { "source": "/journal/:slug([^/.]+)/", "destination": "/journal/:slug/index.html" },
     { "source": "/careers", "destination": "/careers/index.html" },
     { "source": "/careers/", "destination": "/careers/index.html" },
     { "source": "/acai-bowls-spokane-valley", "destination": "/acai-bowls-spokane-valley/index.html" },

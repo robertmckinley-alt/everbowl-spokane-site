@@ -45,12 +45,14 @@ export interface JournalArticleDetail {
   author: string;
   dateLabel: string;
   isoDate: string;
+  updatedDate?: string;
   readTime: string;
   excerpt: string;
   image: string;
   imageAlt: string;
   imageFit?: "cover" | "contain";
   sourceUrl: string;
+  keywords?: string[];
   blocks: JournalBodyBlock[];
   pairedItems: JournalPairedItem[];
 }

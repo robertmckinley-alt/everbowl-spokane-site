@@ -1516,9 +1516,11 @@ export function sanitizeArticleHref(rawHref) {
         return "/journal";
       }
 
-      const blogMatch = path.match(/^\/blog\/([a-z0-9-]+)\.html$/i);
+      const blogMatch = path.match(/^\/blog\/([a-z0-9-]+)(?:\.html)?\/?$/i);
       if (blogMatch) {
-        return `/journal/${blogMatch[1].toLowerCase()}`;
+        const slug = blogMatch[1].toLowerCase();
+        if (slug === "index") return "/journal";
+        return `/journal/${slug}`;
       }
     }
 
@@ -1792,7 +1794,7 @@ export function enrichPublishedPosts(sortedPosts, todayIso) {
       usedImages,
     );
 
-    const sourceUrl = `${UPSTREAM_ORIGIN}/blog/${p.slug}.html`;
+    const sourceUrl = `${UPSTREAM_ORIGIN}/journal/${p.slug}`;
 
     posts.push({
       slug: p.slug,
@@ -1818,12 +1820,14 @@ export function enrichPublishedPosts(sortedPosts, todayIso) {
         author,
         dateLabel,
         isoDate: p.date,
+        updatedDate: p.updated || p.date,
         readTime,
         excerpt,
         image,
         imageAlt: imageAlt || p.title,
         imageFit,
         sourceUrl,
+        keywords: Array.isArray(p.keywords) ? p.keywords : [],
         blocks: enrichedBlocks,
         pairedItems: detailPairedItems,
       },

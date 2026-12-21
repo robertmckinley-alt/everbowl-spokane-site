@@ -19,7 +19,7 @@ export const STORE_INFO = {
   careersEmail: "everbowl1209@ebfranchise.com",
   orderUrl: "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu",
   cateringUrl: "https://www.everbowl.com/acai-bowl-catering-near-me",
-  journalUrl: "https://everbowlspokane.com/blog/",
+  journalUrl: "https://everbowlspokane.com/journal",
   instagramUrl: "https://www.instagram.com/everbowlspokane/",
   mapsUrl:
     "https://www.google.com/maps/search/?api=1&query=Everbowl+13216+E+Sprague+Ave+Spokane+Valley+WA+99216",
@@ -766,7 +766,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
     image: "https://everbowlspokane.com/blog-img/hanford-reach-dj-cane-2019.webp",
     imageAlt:
       "The Columbia River curves through the dry landscape below the White Bluffs at the Hanford Reach",
-    sourceUrl: "https://everbowlspokane.com/blog/richland-reach-museum-columbia-river-fish.html",
+    sourceUrl: "https://everbowlspokane.com/journal/richland-reach-museum-columbia-river-fish",
     source: "fallback",
     pairedItems: [pairedPick("blue-lagoon"), pairedPick("glow-up")],
   },
@@ -781,7 +781,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
     image: OFFICIAL_ASSETS.journalGarland,
     imageAlt: "Historic Garland Theater marquee and neon facade in Spokane, Washington",
     sourceUrl:
-      "https://everbowlspokane.com/blog/garland-theater-holiday-classics-family-movie-night-spokane.html",
+      "https://everbowlspokane.com/journal/garland-theater-holiday-classics-family-movie-night-spokane",
     source: "fallback",
     pairedItems: [pairedPick("nutty-butty"), pairedPick("nanaberry-bliss")],
   },
@@ -795,7 +795,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
       "Ugly sweater parties are everywhere in Spokane Valley this week. Here's how to show up fed and fueled instead of running on eggnog, chips, and sugar cookies alone.",
     image: OFFICIAL_ASSETS.journalPostStreet,
     imageAlt: "Downtown Spokane Post Street corridor and River Park Square brick skywalk",
-    sourceUrl: "https://everbowlspokane.com/blog/ugly-sweater-party-season-spokane-valley.html",
+    sourceUrl: "https://everbowlspokane.com/journal/ugly-sweater-party-season-spokane-valley",
     source: "fallback",
     pairedItems: [pairedPick("regular-whatever-bowl"), pairedPick("iced-strawberry-matcha")],
   },
@@ -810,7 +810,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
     image: "https://everbowlspokane.com/blog-img/campbell-house-kitchen-antony-22-2018.webp",
     imageAlt:
       "A white worktable and a dark stove beneath a broad hood in the Campbell House kitchen",
-    sourceUrl: "https://everbowlspokane.com/blog/spokane-campbell-house-holidays-kitchen.html",
+    sourceUrl: "https://everbowlspokane.com/journal/spokane-campbell-house-holidays-kitchen",
     source: "fallback",
     pairedItems: [pairedPick("full-moon"), pairedPick("acai-pint")],
   },
@@ -824,7 +824,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
       "Ground shipping cutoffs for Christmas delivery land right about now. A practical plan for a Spokane Valley mailing errand day, plus two Everbowl picks that keep you moving.",
     image: "https://everbowlspokane.com/blog-img/spokane-valley-city-hall-howpper-2018.webp",
     imageAlt: "Spokane Valley City Hall along East Sprague Avenue in Spokane Valley, Washington",
-    sourceUrl: "https://everbowlspokane.com/blog/beat-the-shipping-deadline-spokane-valley.html",
+    sourceUrl: "https://everbowlspokane.com/journal/beat-the-shipping-deadline-spokane-valley",
     source: "fallback",
     pairedItems: [pairedPick("classic-avocado-toast"), pairedPick("cold-brew-cinnamon-foam")],
   },
@@ -839,7 +839,7 @@ export const JOURNAL_FALLBACK_ENTRIES: JournalPostSummary[] = [
     image: OFFICIAL_ASSETS.journalPalouseFalls,
     imageAlt: "Palouse Falls cascading into the basalt canyon in eastern Washington",
     sourceUrl:
-      "https://everbowlspokane.com/blog/hosting-christmas-dinner-cook-fuel-spokane-valley.html",
+      "https://everbowlspokane.com/journal/hosting-christmas-dinner-cook-fuel-spokane-valley",
     source: "fallback",
     pairedItems: [
       pairedPick("bruschetta-avocado-toast"),
@@ -884,7 +884,7 @@ export const LOCAL_BUSINESS_JSON_LD = JSON.stringify({
           closes: "19:00",
         },
       ],
-      sameAs: [STORE_INFO.instagramUrl, STORE_INFO.journalUrl],
+      sameAs: [STORE_INFO.instagramUrl],
       hasMenu: STORE_INFO.orderUrl,
     },
     {

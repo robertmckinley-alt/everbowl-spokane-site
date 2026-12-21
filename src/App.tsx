@@ -1,4 +1,5 @@
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { track } from "@vercel/analytics";
 import { Analytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/react";
 
@@ -88,13 +89,62 @@ function NotFoundView() {
 
 interface AppProps {
   initialPathname?: string;
+  initialArticle?: JournalArticleDetail | null;
+  initialFeed?: JournalFeedPayload;
 }
 
-export default function App({ initialPathname }: AppProps = {}) {
+export default function App({
+  initialPathname,
+  initialArticle = null,
+  initialFeed,
+}: AppProps = {}) {
   const route = useAppRoute(initialPathname);
-  const [journalFeed, setJournalFeed] = useState<JournalFeedPayload>(INITIAL_FEED);
-  const [article, setArticle] = useState<JournalArticleDetail | null>(null);
+  const [journalFeed, setJournalFeed] = useState<JournalFeedPayload>(
+    () => initialFeed ?? INITIAL_FEED,
+  );
+  const preloadedArticleRef = useRef<JournalArticleDetail | null>(initialArticle);
+  const [article, setArticle] = useState<JournalArticleDetail | null>(() =>
+    initialArticle && route.name === "journal-article" && initialArticle.slug === route.slug
+      ? initialArticle
+      : null,
+  );
   const [articleLoading, setArticleLoading] = useState(false);
+
+  // Passive click tracking for outbound Incentivio order links (never modifies URLs or blocks navigation).
+  useEffect(() => {
+    function handleDocumentClick(event: MouseEvent) {
+      const target = event.target;
+      const anchor = target instanceof Element ? target.closest("a[href]") : null;
+      if (!(anchor instanceof HTMLAnchorElement)) return;
+
+      try {
+        const parsed = new URL(anchor.href, window.location.origin);
+        if (
+          parsed.hostname === "order.incentivio.com" ||
+          parsed.hostname.endsWith(".incentivio.com")
+        ) {
+          const mik = parsed.searchParams.get("mik") ?? "";
+          const label =
+            (anchor.getAttribute("aria-label") || anchor.textContent || "")
+              .trim()
+              .replace(/\s+/g, " ")
+              .slice(0, 80) || "Order online";
+          const sourcePage = window.location.pathname || "/";
+          track("incentivio_item_click", {
+            link_type: mik ? "item" : "menu",
+            mik: mik || "menu",
+            label,
+            source_page: sourcePage,
+          });
+        }
+      } catch {
+        // Ignore malformed hrefs.
+      }
+    }
+
+    document.addEventListener("click", handleDocumentClick);
+    return () => document.removeEventListener("click", handleDocumentClick);
+  }, []);
 
   // Hydrate full 184+ post archive from /journal-index.json on client mount.
   useEffect(() => {
@@ -120,6 +170,12 @@ export default function App({ initialPathname }: AppProps = {}) {
   useEffect(() => {
     if (!articleSlug) {
       setArticle(null);
+      setArticleLoading(false);
+      return;
+    }
+
+    if (preloadedArticleRef.current && preloadedArticleRef.current.slug === articleSlug) {
+      setArticle(preloadedArticleRef.current);
       setArticleLoading(false);
       return;
     }
