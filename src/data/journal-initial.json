@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "silver-mountain-tubing-family-day-spokane-valley",
+      "title": "Snow Tubing at Silver Mountain: A No-Lessons-Required Winter Break Day Trip From Spokane Valley",
+      "category": "Family",
+      "dateLabel": "December 21, 2026",
+      "isoDate": "2026-12-21",
+      "excerpt": "Winter break is here and nobody has to know how to ski to have a good time on Silver Mountain's tubing hill. How to fuel the drive, the climbing, and the warm-up after.",
+      "image": "/blog-img/spalding-visitor-center-snow-nps.webp",
+      "imageAlt": "Snow-dusted grounds at the Nez Perce National Historical Park visitor center in Spalding",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/blog/silver-mountain-tubing-family-day-spokane-valley.html",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "kids-bowl",
+          "name": "Kids Bowl",
+          "shortPrice": "$7.99",
+          "price": "$7.99",
+          "ingredients": "Kid-sized custom bowl with your choice of base and fresh toppings.",
+          "image": "/assets/menu/kids-bowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058a"
+        },
+        {
+          "id": "nanaberry-bliss",
+          "name": "Nanaberry Bliss",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
+          "image": "/assets/menu/nanaberry-bliss.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
+        }
+      ]
+    },
+    {
       "slug": "spokane-mobius-kids-play-free-bubbleology",
       "title": "Try a Bubble Experiment on Spokane’s Mobius Kids Play Free Day",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
         }
       ]
-    },
-    {
-      "slug": "winter-blood-drive-fuel-spokane-valley",
-      "title": "Winter Blood Shortage Season: What to Eat Before and After You Donate in Spokane Valley",
-      "category": "Health",
-      "dateLabel": "December 19, 2026",
-      "isoDate": "2026-12-19",
-      "excerpt": "December is the Inland Northwest's toughest month for blood donations. Here's how to eat smart before and after giving, with an easy refuel stop in Spokane Valley.",
-      "image": "/blog-img/acai-bowl-strawberries-wood.jpg",
-      "imageAlt": "Acai Bowl Strawberries Wood from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/blog/winter-blood-drive-fuel-spokane-valley.html",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "full-moon",
-          "name": "Full Moon",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, Cacao Wow, granola, banana, strawberry, peanut butter, cacao nibs.",
-          "image": "/assets/menu/full-moon.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650605"
-        },
-        {
-          "id": "iced-strawberry-matcha",
-          "name": "Iced Strawberry Matcha",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Layered iced matcha with real strawberry, Regular or Large.",
-          "image": "/assets/menu/iced-strawberry-matcha.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505dc"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 190,
-  "syncedDate": "2026-12-20",
+  "totalCount": 191,
+  "syncedDate": "2026-12-21",
   "source": "live"
 }
