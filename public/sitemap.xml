@@ -105,6 +105,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://everbowlspokane.com/journal/yakima-valley-museum-holiday-lights-tree-vote</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://everbowlspokane.com/journal/silver-mountain-tubing-family-day-spokane-valley</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
@@ -1249,6 +1255,12 @@
     <lastmod>2026-08-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://everbowlspokane.com/blog/yakima-valley-museum-holiday-lights-tree-vote.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://everbowlspokane.com/blog/silver-mountain-tubing-family-day-spokane-valley.html</loc>

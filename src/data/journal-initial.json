@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "yakima-valley-museum-holiday-lights-tree-vote",
+      "title": "Vote for a Tree at Yakima Valley Museum’s Holiday Lights",
+      "category": "Inland Northwest",
+      "dateLabel": "December 21, 2026",
+      "isoDate": "2026-12-21",
+      "excerpt": "See the nonprofit-decorated trees through December 27 and pair the outing with Everbowl’s Bacon Egg & Cheddar Melt and Glow Up smoothie.",
+      "image": "/blog-img/yakima-valley-museum-steve-groom-2018.webp",
+      "imageAlt": "Brick entrance and broad front steps at the Yakima Valley Museum beside Franklin Park",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/blog/yakima-valley-museum-holiday-lights-tree-vote.html",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "bacon-egg-cheddar-melt",
+          "name": "Bacon Egg & Cheddar Melt",
+          "shortPrice": "$10.49",
+          "price": "$10.49",
+          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
+          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
+        },
+        {
+          "id": "glow-up",
+          "name": "Glow Up",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Mango base, mango, pineapple, and apple juice.",
+          "image": "/assets/menu/glow-up.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650627"
+        }
+      ]
+    },
+    {
       "slug": "silver-mountain-tubing-family-day-spokane-valley",
       "title": "Snow Tubing at Silver Mountain: A No-Lessons-Required Winter Break Day Trip From Spokane Valley",
       "category": "Family",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
         }
       ]
-    },
-    {
-      "slug": "new-years-day-reset-gentle-breakfast-spokane-valley",
-      "title": "New Year's Day Reset: A Gentle First Breakfast for Spokane Valley",
-      "category": "Health",
-      "dateLabel": "December 19, 2026",
-      "isoDate": "2026-12-19",
-      "excerpt": "January 1st doesn't need to be a crash-diet starting line. Here's why a calm, real breakfast beats an extreme reset, with an easy stop in Spokane Valley.",
-      "image": "/blog-img/duo-mango-majic--nutty-butty.jpg",
-      "imageAlt": "Mango Majic and Nutty Butty from Everbowl",
-      "imageFit": "contain",
-      "sourceUrl": "https://everbowlspokane.com/blog/new-years-day-reset-gentle-breakfast-spokane-valley.html",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "mango-majic",
-          "name": "Mango Majic",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Mango, Blue Majic, granola, pineapple, strawberry, kiwi, coconut.",
-          "image": "/assets/menu/mango-majic.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f65060b"
-        },
-        {
-          "id": "nutty-butty",
-          "name": "Nutty Butty",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, everoats, banana, strawberry, peanut butter, almond butter, almonds, cinnamon.",
-          "image": "/assets/menu/nutty-butty.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 191,
+  "totalCount": 192,
   "syncedDate": "2026-12-21",
   "source": "live"
 }

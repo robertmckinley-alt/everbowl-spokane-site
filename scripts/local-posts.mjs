@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "yakima-valley-museum-holiday-lights-tree-vote",
+    title: "Vote for a Tree at Yakima Valley Museum’s Holiday Lights",
+    description: "See the nonprofit-decorated trees through December 27 and pair the outing with Everbowl’s Bacon Egg & Cheddar Melt and Glow Up smoothie.",
+    category: "Inland Northwest",
+    date: "2026-12-21",
+    readMins: 4,
+    image: "/blog-img/yakima-valley-museum-steve-groom-2018.webp",
+    imageAlt: "Brick entrance and broad front steps at the Yakima Valley Museum beside Franklin Park",
+    keywords: ["Yakima Valley Museum Holiday Lights", "Yakima holiday trees", "December 27 Yakima", "Bacon Egg & Cheddar Melt", "Glow Up smoothie"],
+    disclaimer: "Check the museum’s visitor page for current hours and Everbowl Spokane Valley’s location page for store hours.",
+    body: `
+      <p>Before you vote for a tree at the Yakima Valley Museum, find out who decorated it. The museum’s Holiday Lights display brings together 29 nonprofit groups this year and runs through <strong>Sunday, December 27, 2026</strong>. Museum admission is required. Once inside, you can buy optional $1 voting tickets for your favorite trees. The museum says the money from each vote goes to the nonprofit behind that tree. See the <a href="https://yvmuseum.org/news/holiday-lights-are-on-display">Holiday Lights announcement</a>.</p>
+      <h2>Look for the idea behind the decorations</h2>
+      <p>Walk past a few trees before choosing where to put a ticket. Look for an ornament, color, or material that makes you curious. Then read the name of the organization and see whether that detail takes on a different meaning. The museum’s list includes the Central Washington Beekeeper’s Association, Yakima Valley Libraries Foundation, and Yakima Valley Trolleys. Even if you recognize a name, you may come away with a question about what the group does.</p>
+      <p>With kids, take turns choosing something to look for. One person can notice handmade details, another can look for a theme, and another can find a group the family hasn’t heard of. Ask each person to make a case for a favorite before you vote. The same tree might catch two people’s attention for completely different reasons.</p>
+      <h2>Decide how you want to use your votes</h2>
+      <p>If you plan to buy tickets, decide how many before you start looking. You can give each person in your group one choice or pool the votes for a nonprofit you want to support. Visiting is also a chance to learn about the groups. If one gets you curious, jot down its name and look it up after you get home. The museum’s event page has the full list of participants.</p>
+      <p>Take one more pass through the display before you leave. Pick a tree you walked by the first time and spend a minute with it. Look for how the decorations work together from across the room and then up close. A small detail that disappears at a distance is often the one a child will remember on the ride home.</p>
+      <h2>Plan for the final Sunday</h2>
+      <p>The museum is at <strong>2105 Tieton Drive, Yakima</strong>. Its visitor page lists regular Sunday hours of noon to 5 p.m. Pacific, and its Holiday Lights announcement specifically includes Sundays. For the last day, December 27, give yourself enough time to look around before closing. The museum lists admission at $8 for adults, $6 for seniors and students, and $5 for children ages 6 through 18. Children 5 and younger are free. Voting tickets are separate. See the <a href="https://yvmuseum.org/visit">museum’s hours, admission, and directions</a>.</p>
+      <p>The photograph shows the museum exterior at Franklin Park in 2018. Use the Tieton Drive address for the indoor display. If you’re making the trip from Spokane Valley, check your route before leaving and call the museum at <a href="tel:+15092480747">509-248-0747</a> if you have a question about access or the holiday schedule.</p>
+      <h2>Two menu picks for a Spokane Valley stop</h2>
+      <p>For a savory breakfast, the <a href="https://everbowlspokane.com/#tab-hot-melts">Bacon Egg &amp; Cheddar Melt</a> comes with two griddled eggs, bacon, and cheddar on toasted artisan rustic bread. The <a href="https://everbowlspokane.com/#tab-smoothies">Glow Up smoothie</a> blends mango base, mango, pineapple, and apple juice. As of December 21, Everbowl Spokane Valley lists the shop at 13216 E. Sprague Ave. as open daily from 7 a.m. to 7 p.m. See the <a href="https://everbowlspokane.com/#find-us">store location and hours</a>.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Yakima_Valley_Museum_at_Franklin_Park2_10-21-2018.jpg">Yakima Valley Museum at Franklin Park, October 2018</a> by Steve Groom (1958publius) via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-mobius-kids-play-free-bubbleology",
     title: "Try a Bubble Experiment on Spokane’s Mobius Kids Play Free Day",
     description: "Try a bubble experiment at Mobius Discovery Center on December 29 and pair the outing with a Berry Boost bowl and Dragon Fruit Lemonade.",
