@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "kwanzaa-week-family-fuel-spokane-valley",
+      "title": "Kwanzaa Begins December 26: Fueling a Week of Family, Reflection, and Community in Spokane Valley",
+      "category": "Local Events",
+      "dateLabel": "December 21, 2026",
+      "isoDate": "2026-12-21",
+      "excerpt": "Kwanzaa runs December 26 through January 1. A plain-English look at the seven principles behind the week, and how to keep mornings simple so the candle-lighting doesn't get rushed.",
+      "image": "/blog-img/spokane-valley-city-hall-howpper-2018.webp",
+      "imageAlt": "Spokane Valley City Hall along E. Sprague Avenue",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/kwanzaa-week-family-fuel-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "nanaberry-bliss",
+          "name": "Nanaberry Bliss",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
+          "image": "/assets/menu/nanaberry-bliss.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
+        },
+        {
+          "id": "everbowl",
+          "name": "Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
+          "image": "/assets/menu/everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
+        }
+      ]
+    },
+    {
       "slug": "spokane-mobius-kids-play-free-bubbleology",
       "title": "Try a Bubble Experiment on Spokane’s Mobius Kids Play Free Day",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
         }
       ]
-    },
-    {
-      "slug": "bonners-ferry-pearl-theater-yule-log",
-      "title": "Decorate a Yule Log at Bonners Ferry’s Pearl Theater",
-      "category": "North Idaho",
-      "dateLabel": "December 19, 2026",
-      "isoDate": "2026-12-19",
-      "excerpt": "Spend a December afternoon at the Pearl Theater’s free solstice gathering, decorate a log to take home, and save two Everbowl picks for Spokane Valley.",
-      "image": "/blog-img/bonners-ferry-downtown-ken-lund-2021.webp",
-      "imageAlt": "A downtown Bonners Ferry street with brick storefronts and wooded hills in the distance",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/bonners-ferry-pearl-theater-yule-log",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "nutty-butty",
-          "name": "Nutty Butty",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, everoats, banana, strawberry, peanut butter, almond butter, almonds, cinnamon.",
-          "image": "/assets/menu/nutty-butty.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
-        },
-        {
-          "id": "pitaya-paradise",
-          "name": "Pitaya Paradise",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $10.99",
-          "ingredients": "Pitaya and Coco Love base, strawberries, pineapple, and coconut milk.",
-          "image": "/assets/menu/pitaya-paradise.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 192,
+  "totalCount": 193,
   "syncedDate": "2026-12-21",
   "source": "live"
 }

@@ -6821,4 +6821,61 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Talk to your doctor or a registered dietitian about your individual needs.</em></p>
     `,
   },
+  {
+    slug: "kwanzaa-week-family-fuel-spokane-valley",
+    title: "Kwanzaa Begins December 26: Fueling a Week of Family, Reflection, and Community in Spokane Valley",
+    description:
+      "Kwanzaa runs December 26 through January 1. A plain-English look at the seven principles behind the week, and how to keep mornings simple so the candle-lighting doesn't get rushed.",
+    category: "Local Events",
+    date: "2026-12-21",
+    readMins: 5,
+    image: "/blog-img/beach-sprint.jpg",
+    imageAlt: "Beach Sprint from Everbowl",
+    keywords: [
+      "kwanzaa spokane valley",
+      "kwanzaa 2026",
+      "nguzo saba",
+      "everbowl spokane valley",
+      "kwanzaa week meals",
+    ],
+    body: `
+      <p>Christmas wraps up this week, but for many Spokane Valley and Coeur d'Alene families, the season isn't over. Kwanzaa begins Saturday, December 26, and runs through New Year's Day. Created by Dr. Maulana Karenga in 1966, it's a week built around African and African American heritage and community — seven nights, seven principles, one candle lit at a time on the kinara. If your household hasn't celebrated it before, or you're hosting someone who does, here's a plain-English rundown and a plan for keeping the week's mornings simple so the evenings can be about the people at the table, not the dishes.</p>
+
+      <h2>The seven nights, briefly</h2>
+      <p>Each night of Kwanzaa centers on one of the Nguzo Saba, the seven principles. They build on each other over the week:</p>
+      <ul>
+        <li><strong>Umoja</strong> (unity) — Dec 26</li>
+        <li><strong>Kujichagulia</strong> (self-determination) — Dec 27</li>
+        <li><strong>Ujima</strong> (collective work and responsibility) — Dec 28</li>
+        <li><strong>Ujamaa</strong> (cooperative economics) — Dec 29</li>
+        <li><strong>Nia</strong> (purpose) — Dec 30</li>
+        <li><strong>Kuumba</strong> (creativity) — Dec 31, the night of the Karamu feast</li>
+        <li><strong>Imani</strong> (faith) — Jan 1</li>
+      </ul>
+      <p>The name itself comes from the Swahili phrase "matunda ya kwanza," or first fruits of the harvest — which is part of why food and gathering are such a central part of the week, even though the holiday itself isn't tied to any single cuisine.</p>
+
+      <h2>Why this week is harder to pace than the one before it</h2>
+      <p>Christmas week in Spokane Valley tends to run on momentum — shopping deadlines, travel, one big meal. Kwanzaa asks for something different: seven consecutive nights of intentional time together, right when most people's energy for planning and cooking is already running low after Christmas. That's a real scheduling challenge, not a small one.</p>
+
+      <blockquote>You don't need an elaborate spread every one of the seven nights. You need everyone fed and steady enough beforehand that the candle-lighting and conversation actually get the attention they're meant to.</blockquote>
+
+      <h2>Keep breakfast and lunch simple so dinner can be the focus</h2>
+      <p>If the evenings are going to carry some weight — readings, discussion, a shared cup for libation, the Karamu feast on December 31 — the easiest lever is making the rest of the day require zero decisions. Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is a quick stop for a <a href="/#menu">Full Moon</a> bowl on the way into a busy day, built on real fruit and oats instead of whatever's fastest out of the pantry. For a grab-and-go option between errands or a day of hosting prep, a <a href="/#smoothies">Evergreen</a> smoothie covers greens and fruit in one cup without anyone standing at a cutting board.</p>
+      <p><a href="/#order">Order ahead online</a> on the mornings you know will be tight, and that's one less thing competing for attention before the seven candles are lit that night.</p>
+
+      <h2>The Karamu feast, and the days around it</h2>
+      <p>December 31 is traditionally the biggest night of Kwanzaa — the Karamu, a communal feast that's often the largest gathering of the week. That makes the days leading up to it worth protecting rather than running on empty into. A little extra rest, water, and a real breakfast on December 30 and 31 go a long way toward actually enjoying a feast instead of white-knuckling through it on fumes from a week of back-to-back hosting.</p>
+
+      <h2>Four ways to make the week work</h2>
+      <ol>
+        <li><strong>Pick one or two nights to host, not all seven.</strong> Rotating who's responsible for what keeps any one household from burning out before New Year's Day.</li>
+        <li><strong>Let breakfast be boring.</strong> A simple bowl or smoothie frees up actual cooking energy for the shared evening meal.</li>
+        <li><strong>Stay hydrated.</strong> Dry winter air and a full calendar are an easy combination to underestimate.</li>
+        <li><strong>Build in a quiet morning or two.</strong> Seven nights of reflection land differently when the days around them aren't also packed solid.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>However your household marks the week between Christmas and New Year's, Kwanzaa or otherwise, the goal is the same: protect the time that matters by not leaving everything else to chance. Swing by Everbowl Spokane Valley for something easy in the mornings, or check the <a href="/#menu">full menu</a> for a quick bite before heading out to see family. Habari gani from everyone at Everbowl.</p>
+    `,
+  },
 ];
