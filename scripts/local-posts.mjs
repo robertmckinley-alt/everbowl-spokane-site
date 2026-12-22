@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "coeur-dalene-frontier-ice-arena-holiday-public-skate",
+    title: "A First Holiday Skate at Coeur d’Alene’s Frontier Ice Arena",
+    description: "Plan an indoor public skate at Frontier Ice Arena on December 26 or 27, with a Chicken Pesto Provolone Melt or Nutella Banana Toast at Everbowl Spokane Valley.",
+    category: "North Idaho",
+    date: "2026-12-22",
+    readMins: 4,
+    image: "/new/assets/brand/nutella-banana-toast.webp",
+    imageAlt: "Everbowl’s Nutella Banana Toast topped with rows of banana slices and a chocolate-hazelnut drizzle",
+    keywords: ["Frontier Ice Arena public skate", "Coeur d’Alene winter break", "12 Skates of Christmas", "Chicken Pesto Provolone Melt", "Nutella Banana Toast"],
+    disclaimer: "Check the arena calendar and Everbowl Spokane Valley’s hours before making a holiday trip.",
+    body: `
+      <p>When everyone is ready to get out of the house after Christmas, take the family to an indoor public skate in Coeur d’Alene. Frontier Ice Arena’s <strong>12 Skates of Christmas</strong> gives beginners and returning skaters a long afternoon window. The <a href="https://www.frontiericearena.org/">arena’s official calendar</a> lists holiday public skating from <strong>noon to 5:30 p.m. Pacific on Saturday, December 26, and Sunday, December 27, 2026</strong>. The calendar lists $7 admission for the holiday skate.</p>
+      <h2>Use the holiday calendar to pick your time</h2>
+      <p>The big window is handy when you’re working around houseguests or a younger child’s nap. Pick a time that gives you room to get everyone fitted and take a break. If you’re considering a different day, the holiday calendar shows a shorter session on December 24, from noon to 3 p.m., and skips December 25. Check the calendar again before heading out because the arena says schedules can change.</p>
+      <p>Frontier Ice Arena is at <strong>3525 W. Seltice Way, Coeur d’Alene</strong>. Its <a href="https://www.frontiericearena.org/page/show/3606854-public-skate">public skate page</a> welcomes beginners and lists skate rentals. For holiday rental prices or questions about what sizes are available, call the arena at <a href="tel:+12087654423">208-765-4423</a> before leaving. When you look at the calendar, choose the entry marked Public Skate. Freestyle and hockey have their own sessions.</p>
+      <p>When you’re getting a head count, ask who plans to skate, who needs rentals, and who wants to watch. The holiday price comes from the calendar entry for this event. If you’re bringing a preschooler, ask the rink what admission policy applies to that session, since the price list on the public skate page flags an exception for Christmas skates.</p>
+      <h2>Make the first outing about getting comfortable</h2>
+      <p>Give everyone one small goal before you lace up. A child trying skates for the first time might want to stand on the ice and get back to the gate. A returning skater might want to make a slow lap and see how their feet feel. The rest of the afternoon can take shape from there. Leave a little space between skaters and follow the rink staff’s directions.</p>
+      <p>Pack gloves, a layer you can take off when you warm up, and a spare pair of socks. If someone’s skates feel painfully tight or their heels slide around, bring them back to the rental counter and ask about the fit. A few minutes there can make the next stretch of skating more comfortable.</p>
+      <p>If part of the group wants to watch, Frontier describes stadium seating around and above the ice on its <a href="https://www.frontiericearena.org/page/show/3606850-about-frontier-ice-arena">arena information page</a>. Agree on where to meet for a break before everyone splits up. That makes it easier for a child to spot a familiar face and gives anyone who’s done skating a place to wait.</p>
+      <p>With a mix of ages, plan an early check-in off the ice. Ask anyone who’s new if they want another short turn, a longer break, or to watch for a while. If a more confident skater takes a lap with them, have the beginner set the pace. Giving everyone a say makes it easier to leave with the group still up for another visit.</p>
+      <h2>Pick a Spokane Valley stop for lunch or a snack</h2>
+      <p>If you’re heading east around lunchtime, look for the Chicken Pesto Provolone Melt under <a href="https://everbowlspokane.com/#menu">Hot Melts on the Spokane Valley menu</a>. It has grilled chicken breast, provolone, and pesto on toasted artisan rustic bread. That’s the savory pick for someone who wants lunch before lacing up.</p>
+      <p>For a sweet stop on the way home, find the pictured Nutella Banana Toast under <a href="https://everbowlspokane.com/#menu">Artisan Toast on the Spokane Valley menu</a>. It layers sliced banana and chocolate-hazelnut spread on artisan rustic toast. It’s an easy order to split at the table while everyone compares their first laps. Sit down to eat before you get back on the road, especially if you’re traveling with kids.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> On December 22 the <a href="https://everbowlspokane.com/#find-us">store’s location page</a> listed regular hours of 7 a.m. to 7 p.m. daily. Check with the shop at <a href="tel:+15092390412">509-239-0412</a> for holiday hours, and use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> if you want to order ahead.</p>
+      <p><small>Photo courtesy of Everbowl.</small></p>
+    `
+  },
+  {
     slug: "yakima-valley-museum-holiday-lights-tree-vote",
     title: "Vote for a Tree at Yakima Valley Museum’s Holiday Lights",
     description: "See the nonprofit-decorated trees through December 27 and pair the outing with Everbowl’s Bacon Egg & Cheddar Melt and Glow Up smoothie.",

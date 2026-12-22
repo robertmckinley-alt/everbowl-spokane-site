@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "coeur-dalene-frontier-ice-arena-holiday-public-skate",
+      "title": "A First Holiday Skate at Coeur d’Alene’s Frontier Ice Arena",
+      "category": "North Idaho",
+      "dateLabel": "December 22, 2026",
+      "isoDate": "2026-12-22",
+      "excerpt": "Plan an indoor public skate at Frontier Ice Arena on December 26 or 27, with a Chicken Pesto Provolone Melt or Nutella Banana Toast at Everbowl Spokane Valley.",
+      "image": "/new/assets/brand/nutella-banana-toast.webp",
+      "imageAlt": "Everbowl’s Nutella Banana Toast topped with rows of banana slices and a chocolate-hazelnut drizzle",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/coeur-dalene-frontier-ice-arena-holiday-public-skate",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "nutella-banana-toast",
+          "name": "Nutella Banana Toast",
+          "shortPrice": "$6.99",
+          "price": "$6.99",
+          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
+          "image": "/assets/menu/nutella-banana-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
+        },
+        {
+          "id": "chicken-pesto-provolone-melt",
+          "name": "Chicken Pesto Provolone Melt",
+          "shortPrice": "$12.99",
+          "price": "$12.99",
+          "ingredients": "Grilled white meat chicken breast, melty provolone, and pesto on toasted artisan rustic bread.",
+          "image": "/assets/menu/chicken-pesto-provolone-melt.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f65069e"
+        }
+      ]
+    },
+    {
       "slug": "holiday-houseguests-mixed-diets-spokane-valley",
       "title": "Out-of-Town Family for the Holidays: Feeding a Crowd With Different Diets in Spokane Valley",
       "category": "Family",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650601"
         }
       ]
-    },
-    {
-      "slug": "last-sunday-before-christmas-full-house-spokane-valley",
-      "title": "The Last Sunday Before Christmas: Feeding a Full House in Spokane Valley",
-      "category": "Family",
-      "dateLabel": "December 20, 2026",
-      "isoDate": "2026-12-20",
-      "excerpt": "With Christmas five days out, this Sunday is often the first full day with visiting family under one roof. Here's how to keep everyone fed without living on cookie trays.",
-      "image": "/blog-img/acai-spoon-macro.jpg",
-      "imageAlt": "Acai Spoon Macro from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/last-sunday-before-christmas-full-house-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "everbowl",
-          "name": "Everbowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
-          "image": "/assets/menu/everbowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
-        },
-        {
-          "id": "nutella-banana-toast",
-          "name": "Nutella Banana Toast",
-          "shortPrice": "$6.99",
-          "price": "$6.99",
-          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
-          "image": "/assets/menu/nutella-banana-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 194,
+  "totalCount": 195,
   "syncedDate": "2026-12-22",
   "source": "live"
 }
