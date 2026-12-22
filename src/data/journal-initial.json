@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "peppermint-candy-cane-everything-decoded-spokane-valley",
+      "title": "Peppermint Mocha, Candy Cane Everything: Decoding December's Flavor Takeover in Spokane Valley",
+      "category": "Nutrition",
+      "dateLabel": "December 22, 2026",
+      "isoDate": "2026-12-22",
+      "excerpt": "An honest look at what's actually in peppermint mochas and candy cane treats this time of year, plus two Everbowl Spokane Valley picks that scratch the same craving.",
+      "image": "/blog-img/blue-lagoon.jpg",
+      "imageAlt": "Blue Lagoon from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/peppermint-candy-cane-everything-decoded-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "blue-lagoon",
+          "name": "Blue Lagoon",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Blue Majic, pitaya, Coco Love, chia pudding, strawberry, pineapple, coconut.",
+          "image": "/assets/menu/blue-lagoon.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f65060f"
+        },
+        {
+          "id": "bacon-egg-cheddar-melt",
+          "name": "Bacon Egg & Cheddar Melt",
+          "shortPrice": "$10.49",
+          "price": "$10.49",
+          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
+          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
+        }
+      ]
+    },
+    {
       "slug": "yakima-valley-museum-holiday-lights-tree-vote",
       "title": "Vote for a Tree at Yakima Valley Museum’s Holiday Lights",
       "category": "Inland Northwest",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
         }
       ]
-    },
-    {
-      "slug": "spokane-mobius-kids-play-free-bubbleology",
-      "title": "Try a Bubble Experiment on Spokane’s Mobius Kids Play Free Day",
-      "category": "Spokane Area",
-      "dateLabel": "December 20, 2026",
-      "isoDate": "2026-12-20",
-      "excerpt": "Try a bubble experiment at Mobius Discovery Center on December 29 and pair the outing with a Berry Boost bowl and Dragon Fruit Lemonade.",
-      "image": "/blog-img/post-street-substation-2017.webp",
-      "imageAlt": "The brick Washington Water Power building above the Spokane River falls, photographed from the north bank",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/spokane-mobius-kids-play-free-bubbleology",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "dragon-fruit-lemonade",
-          "name": "Dragon Fruit Lemonade",
-          "shortPrice": "$3.99",
-          "price": "$3.99 / $4.49",
-          "ingredients": "Chilled house dragon fruit lemonade, Regular or Large.",
-          "image": "/assets/menu/dragon-fruit-lemonade.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505c2"
-        },
-        {
-          "id": "berry-boost",
-          "name": "Berry Boost",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, chia pudding, banana, strawberry, blueberry, goji berry.",
-          "image": "/assets/menu/berry-boost.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650601"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 195,
+  "totalCount": 196,
   "syncedDate": "2026-12-22",
   "source": "live"
 }

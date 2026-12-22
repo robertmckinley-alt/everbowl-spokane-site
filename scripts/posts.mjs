@@ -6924,4 +6924,50 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. If you or a guest has a diagnosed food allergy or medical dietary restriction, confirm ingredients directly with the restaurant and consult your doctor or a registered dietitian about individual needs.</em></p>
     `,
   },
+
+  {
+    slug: "peppermint-candy-cane-everything-decoded-spokane-valley",
+    title: "Peppermint Mocha, Candy Cane Everything: Decoding December's Flavor Takeover in Spokane Valley",
+    description:
+      "An honest look at what's actually in peppermint mochas and candy cane treats this time of year, plus two Everbowl Spokane Valley picks that scratch the same craving.",
+    category: "Nutrition",
+    date: "2026-12-22",
+    readMins: 5,
+    image: "/blog-img/blue-lagoon.jpg",
+    imageAlt: "Blue Lagoon from Everbowl",
+    keywords: [
+      "peppermint mocha nutrition",
+      "candy cane treats sugar",
+      "healthy holiday drinks spokane",
+      "everbowl spokane valley",
+      "cacao smoothie inland northwest",
+    ],
+    body: `
+      <p>Walk into pretty much any coffee counter in Spokane Valley this week and you'll see the same thing: red-and-white everything. Peppermint mochas, candy cane bark, crushed-candy-cane lattes, peppermint hot chocolate — it's the flavor that owns the back half of December the way pumpkin spice owns October. It's also one of the easiest holiday treats to drink three of in a week without really noticing, because mint makes sugar taste less sweet than it is. Before you grab your fourth one on the way to another Christmas party, here's what's actually in the cup.</p>
+
+      <h2>What "peppermint" usually means on a menu</h2>
+      <p>A classic peppermint mocha is espresso, steamed milk, chocolate syrup, and peppermint syrup, often topped with whipped cream and crushed candy cane. The peppermint flavor itself is close to calorie-free — it's the syrup base it rides in on that does the work. A large one from a typical coffee chain can run well past 400 calories and 50 grams of sugar before the whipped cream even lands on top. That's not a moral failing, it's just worth knowing if you're drinking one as a daily habit through New Year's rather than an occasional treat at a party.</p>
+
+      <blockquote>The mint doesn't make it light. It just makes the sugar easier to miss.</blockquote>
+
+      <h2>Candy cane bark and bombs aren't much different</h2>
+      <p>Candy cane bark, peppermint fudge, and the candy-cane version of the hot cocoa bomb trend all share the same basic math as the hot cocoa bombs we covered earlier this month: white chocolate or chocolate coating, crushed sugar candy, and very little else. None of that makes them bad — dessert is allowed to be dessert — but stacking several of these "little" holiday treats across one party, one office white elephant, and one night of wrapping presents adds up faster than any single item looks like it should.</p>
+
+      <h2>Getting the same craving a different way</h2>
+      <p>If what you actually want is something cold, minty-fresh, or deeply chocolatey — rather than specifically a candy cane — Everbowl Spokane Valley has a couple of builds that land close to that same craving with a lot more going for them nutritionally. The <a href="/#menu">Blue Lagoon</a> bowl is bright, cold, and refreshing in the way a candy cane is refreshing, built on real fruit instead of syrup. For the chocolate-and-mint combination specifically, order a <a href="/#smoothies">PB Cacao Dream</a> smoothie and ask for it without the usual banana, or build a cacao-base bowl and top it with a few crushed cacao nibs — you get the rich, dark chocolate note without a cup of straight sugar syrup underneath it.</p>
+      <p>Prefer your treat hot? The <a href="/#sips">Cacao Ice Blended Coffee</a> gives you coffee and real cacao in the same cup, which is a lot closer to "mocha" than most people expect from a smoothie counter, and the <a href="/#sips">PB Protein Ice Blended Coffee</a> turns the same craving into something that actually holds you over instead of fading out an hour later.</p>
+
+      <h2>A simple rule for the rest of the season</h2>
+      <ul>
+        <li><strong>Pick your moment.</strong> Let the actual candy cane mocha happen at the office party or the ugly sweater night, not on a random Tuesday on the way to work.</li>
+        <li><strong>Swap the daily habit.</strong> If peppermint-everything has become your regular coffee order, that's the easiest place to trade in a protein-forward Everbowl drink instead, most days of the week.</li>
+        <li><strong>Watch the stacking.</strong> One peppermint treat at one party is fine. Four different peppermint treats across four parties in one week is really just a lot of sugar wearing a festive wrapper.</li>
+      </ul>
+
+      <h2>Stop by Spokane Valley</h2>
+      <p>We're at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, an easy stop between wrapping, shopping, and whatever holiday errand has you out on Sprague this week. <a href="/#order">Order ahead online</a> and skip the line, or walk in and build exactly what sounds good. Either way, you don't have to give up the minty-chocolatey mood of the season — just get it from a cup that's doing more for you than the syrup pump is.</p>
+
+      <p><em>This article is for general information and is not medical advice. Nutrition figures for commercial drinks are approximate and vary by size and location; check a specific retailer's nutrition information for exact numbers, and talk with your doctor or a registered dietitian about individual dietary needs.</em></p>
+    `,
+  },
 ];
