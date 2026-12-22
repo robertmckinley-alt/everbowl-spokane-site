@@ -6878,4 +6878,50 @@ export const POSTS = [
       <p>However your household marks the week between Christmas and New Year's, Kwanzaa or otherwise, the goal is the same: protect the time that matters by not leaving everything else to chance. Swing by Everbowl Spokane Valley for something easy in the mornings, or check the <a href="/#menu">full menu</a> for a quick bite before heading out to see family. Habari gani from everyone at Everbowl.</p>
     `,
   },
+  {
+    slug: "holiday-houseguests-mixed-diets-spokane-valley",
+    title: "Out-of-Town Family for the Holidays: Feeding a Crowd With Different Diets in Spokane Valley",
+    description:
+      "Vegan cousin, gluten-sensitive aunt, picky nephew. A practical plan for feeding mixed-diet holiday houseguests in Spokane Valley without cooking four separate meals.",
+    category: "Family",
+    date: "2026-12-22",
+    readMins: 5,
+    image: "/blog-img/berry-boost.jpg",
+    imageAlt: "Berry Boost from Everbowl",
+    keywords: [
+      "feeding holiday guests spokane valley",
+      "gluten free dairy free spokane",
+      "everbowl spokane valley family",
+      "holiday hosting tips inland northwest",
+      "vegan options spokane valley",
+    ],
+    body: `
+      <p>By the week before Christmas, the out-of-town relatives have either landed at GEG or are somewhere on I-90, and the holiday guest list has quietly turned into a logistics problem. Not the gift-wrapping kind — the feeding kind. One cousin went vegan in March. Dad's doctor put him on a lower-sugar plan. The nephew only eats beige food. Someone's new partner mentioned gluten "doesn't agree" with them, right as you were pulling the lasagna out of the oven. None of that is unreasonable to ask for. It's just a lot to cook around three times a day for a full week in Spokane Valley.</p>
+
+      <h2>The problem isn't the diets — it's the volume</h2>
+      <p>Most hosts can handle one dietary need. What actually wears people out over a week of hosting is trying to run four separate meal plans at breakfast, lunch, and dinner, every single day, on top of the one big holiday feast everyone actually came for. The fix isn't a bigger grocery list. It's picking your battles: let the big shared meal (Christmas Eve, Christmas Day, whatever your family's anchor is) be the one dish you plan carefully, and make the in-between meals require zero decisions from anyone.</p>
+
+      <blockquote>You don't need to cook four different breakfasts. You need one place everyone can order from separately, at the same time, without anyone feeling like the afterthought.</blockquote>
+
+      <h2>One stop, several diets</h2>
+      <p>This is the part a build-your-own bowl shop is genuinely good at, and it's worth leaning on during a week like this. At Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, the bowls start from a base of blended fruit — açaí, pitaya, or a mix — with no dairy in the base to begin with, then get built with whatever toppings each person actually wants. That means the vegan cousin, the gluten-watchful aunt, and the kid who wants it plain can all order from the same counter without anyone needing a special conversation about what they can and can't have. A <a href="/#menu">Berry Boost</a> keeps it simple and fruit-forward for the picky eater in the group, while a <a href="/#menu">Perfect Date</a> — cacao, peanut butter, dates — tends to win over the relative who insists they "don't really like health food."</p>
+      <p>For anyone easing off sugar or looking for something steadier than another cookie off the plate, the <a href="/#menu">Chia Pudding Bowl</a> is a good middle ground: naturally sweetened, no baking required, and nobody has to know it's also the lightest thing on the table that morning. If someone in your group has a specific allergy rather than just a preference, it's worth asking the team directly about current ingredients before ordering — that's a five-second question, and a lot easier than trying to reverse-engineer a recipe from across town.</p>
+
+      <h2>A plan for guest week that actually survives guest week</h2>
+      <ul>
+        <li><strong>Pick one meal a day to be "the" meal.</strong> Usually dinner. Everything else can be casual and self-serve.</li>
+        <li><strong>Use <a href="/#order">online ordering</a> for group breakfasts.</strong> Build the order the night before — everyone picks their own bowl or smoothie, nobody waits in a kitchen line in pajamas.</li>
+        <li><strong>Send guests out for a bit.</strong> A quick loop past Balfour Park's lights or a stop at the Christmas tree farm near Green Bluff gets everyone out of the house and hungry at a predictable time, which makes feeding them easier, not harder.</li>
+        <li><strong>Don't try to replicate anyone's home kitchen.</strong> Hosting well doesn't mean stocking seven kinds of milk alternative. It means having one or two reliable options everyone can get easily, including from somewhere other than your own stove.</li>
+      </ul>
+
+      <h2>It works for Coeur d'Alene relatives too</h2>
+      <p>If part of your crew is staying in Coeur d'Alene and driving over, or you're the ones making the trip the other direction, Spokane Valley sits right on that route. A mixed order waiting at <a href="/#location">13216 E Sprague Ave</a> is an easy stop on the way to or from a day at the lake-adjacent lights, Silver Mountain, or just the in-laws' house — one pickup, several different diets solved, no debate about where to eat on I-90 with four hungry opinions in the car.</p>
+
+      <h2>The bottom line</h2>
+      <p>You can't out-plan every dietary preference showing up at your door this week, and you don't need to. Protect your energy for the one meal that matters most, and let everything else be as simple as everyone ordering what they actually want from the same menu. Check the <a href="/#menu">full menu</a>, place a group order ahead, and spend the saved time with the people you went to all this trouble to see.</p>
+
+      <p><em>This article is for general information and is not medical advice. If you or a guest has a diagnosed food allergy or medical dietary restriction, confirm ingredients directly with the restaurant and consult your doctor or a registered dietitian about individual needs.</em></p>
+    `,
+  },
 ];

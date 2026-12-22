@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "holiday-houseguests-mixed-diets-spokane-valley",
+      "title": "Out-of-Town Family for the Holidays: Feeding a Crowd With Different Diets in Spokane Valley",
+      "category": "Family",
+      "dateLabel": "December 22, 2026",
+      "isoDate": "2026-12-22",
+      "excerpt": "Vegan cousin, gluten-sensitive aunt, picky nephew. A practical plan for feeding mixed-diet holiday houseguests in Spokane Valley without cooking four separate meals.",
+      "image": "/blog-img/berry-boost.jpg",
+      "imageAlt": "Berry Boost from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/holiday-houseguests-mixed-diets-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "berry-boost",
+          "name": "Berry Boost",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, chia pudding, banana, strawberry, blueberry, goji berry.",
+          "image": "/assets/menu/berry-boost.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650601"
+        },
+        {
+          "id": "nanaberry-bliss",
+          "name": "Nanaberry Bliss",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
+          "image": "/assets/menu/nanaberry-bliss.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
+        }
+      ]
+    },
+    {
       "slug": "yakima-valley-museum-holiday-lights-tree-vote",
       "title": "Vote for a Tree at Yakima Valley Museum’s Holiday Lights",
       "category": "Inland Northwest",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
         }
       ]
-    },
-    {
-      "slug": "year-end-work-crunch-fuel-spokane-valley",
-      "title": "The Last Work Week Before Christmas: Staying Fueled Through Year-End Crunch in Spokane Valley",
-      "category": "Health",
-      "dateLabel": "December 20, 2026",
-      "isoDate": "2026-12-20",
-      "excerpt": "With Christmas landing on a Friday this year, Monday through Thursday is a compressed, deadline-heavy work week for a lot of Spokane Valley offices. Here's how to eat through it without running on vending-machine coffee.",
-      "image": "/blog-img/agave-drizzle-cup.jpg",
-      "imageAlt": "Agave Drizzle Cup from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/year-end-work-crunch-fuel-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "pb-everbowl",
-          "name": "PB Everbowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
-          "image": "/assets/menu/pb-everbowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
-        },
-        {
-          "id": "bacon-egg-cheddar-melt",
-          "name": "Bacon Egg & Cheddar Melt",
-          "shortPrice": "$10.49",
-          "price": "$10.49",
-          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
-          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 193,
-  "syncedDate": "2026-12-21",
+  "totalCount": 194,
+  "syncedDate": "2026-12-22",
   "source": "live"
 }
