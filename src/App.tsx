@@ -15,6 +15,12 @@ import type { JournalArticleDetail, JournalFeedPayload } from "@/data/journal-ty
 import { getSeoPageBySlug } from "@/data/seo-pages";
 import { AppLink, useAppRoute, usePageMeta } from "@/lib/router";
 
+declare global {
+  interface Window {
+    gtag?: (...args: unknown[]) => void;
+  }
+}
+
 export const HOME_TITLE = "Everbowl Spokane Valley | Superfood Bowls, Smoothies & Hot Melts";
 export const HOME_DESCRIPTION =
   "Ancestral superfood bowls, smoothies, hot griddle melts, and take-home pints on E. Sprague Ave in Spokane Valley. Open daily 7:00 AM - 7:00 PM.";
@@ -136,6 +142,15 @@ export default function App({
             label,
             source_page: sourcePage,
           });
+          if (typeof window.gtag === "function") {
+            window.gtag("event", "incentivio_item_click", {
+              link_type: mik ? "item" : "menu",
+              mik: mik || "menu",
+              item_label: label,
+              source_page: sourcePage,
+              link_url: parsed.toString(),
+            });
+          }
         }
       } catch {
         // Ignore malformed hrefs.
