@@ -6970,4 +6970,51 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Nutrition figures for commercial drinks are approximate and vary by size and location; check a specific retailer's nutrition information for exact numbers, and talk with your doctor or a registered dietitian about individual dietary needs.</em></p>
     `,
   },
+
+  {
+    slug: "picked-over-grocery-run-spokane-valley",
+    title: "The Picked-Over Grocery Run: Eating Well Two Days Before Christmas in Spokane Valley",
+    description:
+      "Empty shelves, no delivery slots, a cart full of whatever's left. A real plan for eating well on December 23rd in Spokane Valley when the grocery store has already been raided.",
+    category: "Family",
+    date: "2026-12-23",
+    readMins: 5,
+    image: "/blog-img/blue-majic-scoop.jpg",
+    imageAlt: "Blue Majic Scoop from Everbowl",
+    keywords: [
+      "grocery shopping before christmas spokane valley",
+      "last minute grocery run spokane",
+      "eating well during the holidays inland northwest",
+      "everbowl spokane valley order ahead",
+      "healthy food no cooking christmas week",
+    ],
+    body: `
+      <p>Walk into pretty much any grocery store in Spokane Valley today, two days before Christmas, and you'll see the same thing: carts stacked three deep at checkout, the egg shelf half-empty, fresh herbs long gone, and a produce section that looks like it survived a storm. This isn't bad luck — it's just what happens when an entire valley tries to shop for one big feast in the same 72-hour window. If you're staring into a thin dairy case or a bread aisle down to the weird end-cap loaves nobody wanted on December 1st, you're not doing it wrong. The shelves are just genuinely picked over right now.</p>
+
+      <h2>Why this week always looks like this</h2>
+      <p>It's not just you. Between Christmas Eve dinners, Christmas Day brunches, and whatever's happening at the in-laws', most Spokane Valley and Coeur d'Alene households are buying for a crowd at the exact same time, and stores only restock so fast during a holiday week. Delivery and pickup slots fill up days in advance, butter and cream disappear first, and anything that was on a recipe blog this month is simply gone by the time you get there on a Tuesday afternoon. None of that is a sign you waited too long — it's just the math of everyone needing the same dozen ingredients on the same three days.</p>
+
+      <blockquote>You don't need the perfect cart this week. You need enough of the right things to get through the next 48 hours.</blockquote>
+
+      <h2>What actually matters when the shelves are thin</h2>
+      <p>When the fresh produce is sparse and the good cuts of meat are gone, it's easy to default to whatever's left in a box or a bag — and honestly, that's fine for a day or two. Frozen vegetables keep their nutrition well and are usually still fully stocked even when fresh is wiped out. Canned beans, eggs (if you can find them), and plain Greek yogurt cover protein without needing a special trip anywhere else. The goal this week isn't a perfectly balanced plate at every meal. It's not skipping real food entirely in favor of whatever's fastest, which is the actual risk during a week this busy — not the thin produce aisle.</p>
+
+      <h2>Skip the cart for at least one meal</h2>
+      <p>The easiest way to take pressure off a picked-over grocery run is to simply not need the grocery store for every meal this week. That's where a quick stop at Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, earns its keep. The bowls are built from real fruit — açaí, pitaya, whatever base you want — and topped to order, so breakfast or a midday reset doesn't depend on what did or didn't make it into your cart this morning. An <a href="/#menu">Everbowl</a> or a <a href="/#menu">Mango Majic</a> gets fruit and fiber into the day without a single trip down a bare shelf, and if you're after something warm and filling before a day of wrapping and errands, the <a href="/#toast">Bruschetta Avocado Toast</a> covers real food fast, no cooking and no waiting in a checkout line that wraps around the store.</p>
+      <p>For the crowd stuck running the grocery gauntlet all day — shopping for tonight's dinner, tomorrow's breakfast casserole, and whatever the in-laws forgot — a quick <a href="/#smoothies">PB Cacao Dream</a> smoothie on the way out the door covers protein and energy in under five minutes, no cart required.</p>
+
+      <h2>A plan for the next 48 hours</h2>
+      <ul>
+        <li><strong>Order ahead instead of fighting the aisle.</strong> <a href="/#order">Online ordering</a> means one meal today isn't dependent on what's left on the shelf when you get there.</li>
+        <li><strong>Don't chase the recipe exactly.</strong> Swap frozen for fresh, canned for fresh, whatever brand is actually in stock. Nobody at Christmas dinner is grading your green beans by brand.</li>
+        <li><strong>Save your one big grocery trip for the one big meal.</strong> If Christmas Eve or Christmas Day dinner is the meal that matters most, spend your patience finding those ingredients and let every other meal this week be simple.</li>
+        <li><strong>Go early or go late.</strong> If you still need a real grocery run, the first hour after opening or the last hour before close tends to be noticeably calmer than midday on the 23rd and 24th.</li>
+      </ul>
+
+      <h2>Stop by Spokane Valley</h2>
+      <p>We're at <a href="/#location">13216 E Sprague Ave</a>, easy to grab on the way between errands, and we're not short on açaí, pitaya, or peanut butter this week no matter what the grocery store down the road looks like. <a href="/#order">Order ahead online</a> and skip one more line this week, or walk in and build exactly what sounds good before the holiday really kicks off.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor or a registered dietitian about questions specific to you or your family.</em></p>
+    `,
+  },
 ];
