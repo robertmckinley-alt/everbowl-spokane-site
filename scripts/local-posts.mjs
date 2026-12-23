@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-looff-carrousel-free-winter-break-rides",
+    title: "Free Winter Break Rides on Spokane’s Looff Carrousel",
+    description: "Ride Spokane’s historic Looff Carrousel for free on December 30, then make a Spokane Valley stop for a Pesto Egg & Provolone Melt or Evergreen smoothie.",
+    category: "Spokane Area",
+    date: "2026-12-23",
+    readMins: 4,
+    image: "/blog-img/spokane-looff-carrousel-warren-lemay-2023.webp",
+    imageAlt: "The round, glass-fronted Looff Carrousel building with Riverfront Park’s brick clock tower behind it",
+    keywords: ["Spokane Looff Carrousel", "December 30 free carousel rides", "Spokane winter break", "Pesto Egg & Provolone Melt", "Evergreen smoothie"],
+    disclaimer: "Check the City of Spokane’s event listing for updates and confirm holiday store hours before heading out.",
+    body: `
+      <p>If the kids are ready to get out between Christmas and New Year’s, give them a job at Spokane’s Looff Carrousel. See who can find the tiger before the first turn. The <a href="https://my.spokanecity.org/riverfrontspokane/calendar/2026/12/30/free-carrousel-rides-presented-by-kaiser/">City of Spokane’s event calendar</a> lists free rides on <strong>Wednesday, December 30, 2026, from 11 a.m. to 3 p.m. Pacific</strong>. The city says sponsor Kaiser Permanente will also have cocoa and cookies during the event.</p>
+      <h2>Go to the sponsor booth for a ride ticket</h2>
+      <p>Stop at the Kaiser Permanente booth when you get there. Each ticket covers one ride. If the group wants another spin, the city says you can return to the booth for another ticket during the event. Plan a little time for the walk from your parking spot and the ticket line, especially if you’re aiming for a ride near the end of the free window.</p>
+      <p>The carrousel is inside the round glass building at the south end of Riverfront Park. The <a href="https://my.spokanecity.org/riverfrontspokane/visitor-info/">city’s visitor page</a> has a map, parking options, and directions from the Valley. The photo shows the building in summer with the Great Northern Clocktower behind it, which can help you recognize the spot in winter.</p>
+      <h2>Look for the animals between turns</h2>
+      <p>The city dates the hand-carved carrousel to 1909. Most of the animals are horses, so the giraffe and tiger are easy to recognize once they come into view. The city also lists two dragon chairs. Take a few seconds from outside the fence to see how much of the carving you can spot when the carrousel is still. Pick one detail to remember, like a painted saddle or the expression on an animal’s face.</p>
+      <p>Give younger kids a few things to look for so they have a choice as soon as they’re let in. The city asks riders to choose from the animals available for their turn. If someone’s favorite is taken, have them pick whichever color or shape catches their eye first. A second ticket gives them another chance, or a reason to look for something different.</p>
+      <h2>Plan for first-time riders</h2>
+      <p>Children under <strong>42 inches</strong> need an adult beside them on the ride, according to the city’s <a href="https://my.spokanecity.org/riverfrontspokane/attractions/looff-carrousel/">carrousel page</a>. The city directs wheelchair users to the exit gate to wait for an attendant. Check with the booth or ride staff about your group’s needs when you arrive.</p>
+      <p>If a child is still deciding whether to try it, watch one turn together from outside the fence. Let them see where people get on and how the ride slows down at the end. A cocoa break gives them another minute to decide. The city keeps food and drinks outside the fenced riding area, so finish the cocoa before heading through the gate.</p>
+      <h2>Two menu picks on East Sprague</h2>
+      <p>If you want a savory breakfast before heading downtown, look for the Pesto Egg &amp; Provolone Melt under <a href="https://everbowlspokane.com/#menu">Hot Melts on the Spokane Valley menu</a>. Two griddled eggs, provolone, and pesto come on toasted artisan rustic bread. It’s a warm sit-down option if you have time before the first ride.</p>
+      <p>For a fruitier stop on the way home, find Evergreen under <a href="https://everbowlspokane.com/#menu">Smoothies on the Spokane Valley menu</a>. It blends Blue Majic and Coco Love bases with mango, pineapple, spinach, and apple juice. Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> On December 23, its <a href="https://everbowlspokane.com/#find-us">store page</a> listed regular hours of 7 a.m. to 7 p.m. daily. Check the store’s holiday hours or use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">pickup menu</a> before you head back east.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Looff_Carrousel_and_The_Great_Northern_Clocktower,_Riverfront_Park,_Spokane,_WA_(53796307831).jpg">Looff Carrousel and Great Northern Clocktower, 2023</a> by Warren LeMay via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "coeur-dalene-frontier-ice-arena-holiday-public-skate",
     title: "A First Holiday Skate at Coeur d’Alene’s Frontier Ice Arena",
     description: "Plan an indoor public skate at Frontier Ice Arena on December 26 or 27, with a Chicken Pesto Provolone Melt or Nutella Banana Toast at Everbowl Spokane Valley.",
