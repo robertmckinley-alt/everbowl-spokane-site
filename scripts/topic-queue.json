@@ -63,7 +63,7 @@
       "title": "Wildfire Smoke Days: Eating for Recovery When You Can't Train Outside",
       "category": "Health",
       "season": "August",
-      "angle": "Inland NW smoke season; antioxidants + hydration when AQI is high and workouts move indoors; tie in açaí antioxidants, Evergreen greens smoothie; grab-and-go at the Sprague Ave shop."
+      "angle": "Inland NW smoke season; antioxidants + hydration when AQI is high and workouts move indoors; tie in a\u00e7a\u00ed antioxidants, Evergreen greens smoothie; grab-and-go at the Sprague Ave shop."
     },
     {
       "used": true,
@@ -133,14 +133,14 @@
       "title": "Last Chance at Minnehaha: Fueling an October Climbing Day Before the Season Turns",
       "category": "Spokane & Movement",
       "season": "October",
-      "angle": "Minnehaha Rocks bouldering season closes once fall rain starts; pre-climb Nanaberry Bliss smoothie + post-climb PB Everbowl; mention Wild Walls Climbing Gym as the winter indoor alternative. (Original topic written outside the queue order because no queued topic matched October — both queued October slots were already used; the queued November/December topics remain for their seasons.)"
+      "angle": "Minnehaha Rocks bouldering season closes once fall rain starts; pre-climb Nanaberry Bliss smoothie + post-climb PB Everbowl; mention Wild Walls Climbing Gym as the winter indoor alternative. (Original topic written outside the queue order because no queued topic matched October \u2014 both queued October slots were already used; the queued November/December topics remain for their seasons.)"
     },
     {
       "used": true,
       "title": "Pumpkin Patch Day Trip: Fueling a Family Morning at Green Bluff's Corn Mazes",
       "category": "Spokane & Movement",
       "season": "October",
-      "angle": "Green Bluff pumpkin patches/corn mazes (Siemers, Beck's, Walters') peak in October; avoiding an all-cider-donut breakfast before a maze + hay ride; feature Berry Boost bowl + Nanaberry Bliss smoothie; refuel in Spokane Valley on the drive back down from the Bluff. (Original topic written outside the queue order because no queued topic matched October — all queued October and 'any' slots were already used; the queued December ski-season topic remains for its season.)"
+      "angle": "Green Bluff pumpkin patches/corn mazes (Siemers, Beck's, Walters') peak in October; avoiding an all-cider-donut breakfast before a maze + hay ride; feature Berry Boost bowl + Nanaberry Bliss smoothie; refuel in Spokane Valley on the drive back down from the Bluff. (Original topic written outside the queue order because no queued topic matched October \u2014 all queued October and 'any' slots were already used; the queued December ski-season topic remains for its season.)"
     },
     {
       "used": true,
@@ -315,7 +315,7 @@
       "title": "Antioxidants, Explained: What the Colors in Your Bowl Actually Do",
       "category": "Nutrition",
       "season": "any",
-      "angle": "Evergreen science piece tied to smoke/sun exposure common locally; anthocyanins in açaí + pitaya; feature Everbowl + Blue Lagoon; visit the Valley shop for the real thing."
+      "angle": "Evergreen science piece tied to smoke/sun exposure common locally; anthocyanins in a\u00e7a\u00ed + pitaya; feature Everbowl + Blue Lagoon; visit the Valley shop for the real thing."
     },
     {
       "used": true,
@@ -736,6 +736,13 @@
       "category": "Local Events",
       "season": "December",
       "angle": "Firing of the everbowl-daily-blog routine on 2026-12-18. Written outside queue order: the next queued topic (\"Cacao & Heart Health\") is tagged February, and all 10 remaining queued topics are Jan-Jul -- none fit mid-December. Checked existing December posts for overlap (ski season, solstice, skate ribbon, Farragut x4, Nutcracker, shipping deadline, hosting Christmas dinner, etc.) and found the Garland Theater's December holiday-classics screenings uncovered -- fresh, dated, locally specific. IMPORTANT IMAGE-PIPELINE BUG CONFIRMED: scripts/pick-image.mjs only scans scripts/posts.mjs for used images, NOT scripts/local-posts.mjs. It suggested garland-theater-spokane-2016.jpg and farragut-state-park-entrance-tony-webster.jpg as \"unused\" but both are already used in scripts/local-posts.mjs (Journal location posts). Had to manually cross-check POSTS + LOCAL_POSTS image sets directly -- confirmed only duo-*.jpg product-pair photos remain genuinely unused (82 of them) and every single-subject photo (food and landmark alike) is already used somewhere on the site. Used duo-nanaberry-bliss--nutty-butty.jpg (verified unused in both files) and wrote the post around those two items (Nutty Butty bowl + Nanaberry Bliss smoothie) plus Cacao Ice Blended Coffee as a third mention. STANDING RECOMMENDATION (repeated from prior entries, still unresolved): fix pick-image.mjs to also parse scripts/local-posts.mjs image usage before trusting its output again. Did not add fresh queue topics -- 10 unused topics still remain, below the 5-topic trigger -- but flagging again that 0 of those 10 fit December, so another off-queue original topic will likely be needed through the rest of the month."
+    },
+    {
+      "used": true,
+      "title": "Flying Out of GEG for the Holidays? How to Fuel Before a Winter Travel Day",
+      "category": "Family",
+      "season": "December",
+      "angle": "Peak pre-Christmas travel window through Spokane International Airport (GEG); protein/fiber before a flight, hydration in dry cabin air, not skipping a real meal after landing; feature Everbowl/PB Everbowl bowl + PB Cacao Dream/Nanaberry Bliss smoothies; Spokane Valley store/order tie-in. (Original topic written outside the queue order because all remaining queued topics are February-through-July seasonal and none fit December; those topics remain unused for their seasons.)"
     }
   ]
 }

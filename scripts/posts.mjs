@@ -7017,4 +7017,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor or a registered dietitian about questions specific to you or your family.</em></p>
     `,
   },
+
+  {
+    slug: "flying-out-of-geg-holiday-travel-fuel",
+    title: "Flying Out of GEG for the Holidays? How to Fuel Before a Winter Travel Day",
+    description:
+      "Early flight, long security line, dry cabin air. A simple plan for eating well before and after a holiday travel day through Spokane International Airport.",
+    category: "Family",
+    date: "2026-12-23",
+    readMins: 5,
+    image: "/blog-img/blueberry-topping-tin.jpg",
+    imageAlt: "Blueberry Topping Tin from Everbowl",
+    keywords: [
+      "spokane airport holiday travel",
+      "GEG airport food",
+      "what to eat before a flight",
+      "holiday travel fuel spokane valley",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>If you're flying out of Spokane International Airport in the next day or two, you already know what this week looks like: an early alarm, a packed long-term lot, a security line stretching further than usual, and a gate area that feels more like downtown Sprague during a holiday weekend than the usually quiet GEG terminal. Christmas travel through Spokane always spikes in this exact window — the days right before the holiday, when everyone with family out of town is trying to get out on the same handful of morning departures. However, the trip starts, what you eat in the few hours around it makes a bigger difference than most people plan for.</p>
+
+      <h2>Why travel days hit harder than a normal day</h2>
+      <p>A flight day stacks a few things against you at once: an earlier-than-usual wake-up, a long stretch of standing and waiting instead of normal movement, dry recirculated cabin air that pulls moisture out of you faster than you'd expect, and a schedule that doesn't leave room for a real sit-down meal. None of that is dramatic on its own, but together it's exactly the setup for showing up at your gate — or your destination — running on vending-machine coffee and whatever was left in the candy aisle at the newsstand. A little planning before you leave Spokane Valley solves most of it.</p>
+
+      <blockquote>The best airport meal is the one you ate before you left the house.</blockquote>
+
+      <h2>Before you leave: eat something with actual protein and fiber</h2>
+      <p>Skip the plain bagel or the granola bar eaten one-handed while loading the car. A meal with real protein and fiber digests slower, which means steadier energy through security, the gate, and a flight with no food service. This is exactly the gap an <a href="/#menu">Everbowl</a> or a <a href="/#menu">PB Everbowl</a> fills — açaí, banana, granola, and a solid scoop of peanut butter, ready in a few minutes on the way to the airport rather than assembled from whatever's left in the pantry at 5 a.m. If you're tight on time and need something you can drink in the car on I-90, a <a href="/#smoothies">PB Cacao Dream</a> or <a href="/#smoothies">Nanaberry Bliss</a> smoothie travels in a cup holder and covers the same bases in two minutes flat.</p>
+
+      <h2>Hydrate more than feels necessary</h2>
+      <p>Cabin air typically runs far drier than anything you're used to on the ground, and a dry terminal in the middle of a Spokane winter doesn't help either. Most people under-drink on travel days simply because the usual cues — meals, a glass with dinner, a coffee break — aren't on the normal schedule. Start ahead of it: a large water before you leave the house, and something with natural fluid and electrolytes from fruit, like a smoothie, gets you further than coffee alone, which is a mild diuretic right when you need to hold onto fluid, not lose it.</p>
+
+      <h2>Landing exhausted? Don't skip the next real meal</h2>
+      <p>Whether you're the one flying out or picking up a red-eye arrival at GEG, the instinct after a long travel day is to collapse onto the couch and call it done until morning. The problem is a day of airport food, or no food, catches up fast, and showing up to the extended family gathering already running on empty makes everything from the drive to the luggage claim feel harder than it needs to be. On the way home from baggage claim, or before you head back out the door for round two of holiday errands, a stop at Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, resets things with real fruit and fiber rather than whatever's fastest from a drive-through.</p>
+
+      <h2>A simple travel-day plan</h2>
+      <ul>
+        <li><strong>Before you leave:</strong> a protein-and-fiber bowl or smoothie, not just coffee and a pastry.</li>
+        <li><strong>In the terminal:</strong> water first, coffee second — the dry air and the early morning both work against you.</li>
+        <li><strong>During a layover or delay:</strong> <a href="/#order">order ahead online</a> if you're routing anywhere near Sprague Avenue before heading to GEG, so the stop costs you minutes, not a line.</li>
+        <li><strong>After you land, whenever that is:</strong> don't skip the next real meal just because it's late or you're tired. A quick, real-food stop beats another round of vending-machine snacks.</li>
+      </ul>
+
+      <h2>Stop by Spokane Valley on the way</h2>
+      <p>Whether you're headed to GEG for an early flight or just picking someone up this week, we're a short pull-off at <a href="/#location">13216 E Sprague Ave</a> — easy on the way to or from the airport. <a href="/#order">Order ahead online</a> so it's ready when you swing through, or walk in and build exactly what sounds good before your travel day starts. Safe travels, and see you when you're back in the Valley.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition and hydration needs vary; talk with your doctor about questions specific to you, especially if you have a medical condition affected by travel.</em></p>
+    `,
+  },
 ];
