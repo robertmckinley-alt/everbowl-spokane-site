@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "pendleton-art-of-the-gift-handmade-winter-break",
+    title: "Look Closer at Handmade Art in Pendleton This Winter Break",
+    description: "Catch the final two days of The Art of the Gift in Pendleton, then try a Chicken Chipotle Cheddar Melt or Ice Blended Strawberry Matcha in Spokane Valley.",
+    category: "Inland Northwest",
+    date: "2026-12-24",
+    readMins: 4,
+    image: "/blog-img/pendleton-arts-center-ian-poellet-2009.webp",
+    imageAlt: "Pendleton Center for the Arts in the former Carnegie library, with a columned entrance and green tile roof",
+    keywords: ["The Art of the Gift Pendleton", "Pendleton Center for the Arts", "Eastern Oregon winter break", "Chicken Chipotle Cheddar Melt", "Ice Blended Strawberry Matcha"],
+    disclaimer: "Confirm visitor and holiday store hours before traveling.",
+    body: `
+      <p>After the presents are opened, take an afternoon to look at what goes into making something by hand. <strong>The Art of the Gift</strong> runs through <strong>Wednesday, December 30, 2026</strong>, at the Pendleton Center for the Arts. The center describes it as a show and sale of handmade work you can wear, use, or display. Admission to the center is free, so you can take a look and spend time with the pieces before deciding whether to buy anything. See the <a href="https://pendletonarts.org/">center’s announcement and hours</a>.</p>
+      <h2>Start with something you could use every day</h2>
+      <p>Ask everyone to choose one object they would actually keep out at home. Look at it from a couple of angles and see what changes. A line that seems straight from across the room might follow a curve up close. A surface that looks like one color might have several. If there’s a maker’s label, read it after you’ve had a chance to look and see whether it explains any of the details you noticed.</p>
+      <p>With kids, give them a short search instead of asking for a favorite right away. Ask who can spot a repeating pattern, a shape that shows up twice, or a color they would use in their bedroom. Then invite each person to describe one piece in enough detail that the others can find it. The smallest details often make the best clues.</p>
+      <h2>Look at the building as part of the visit</h2>
+      <p>The arts center occupies Pendleton’s former Carnegie library, built in 1916. Start at the columned entrance in the photo. The center’s <a href="https://pendletonarts.org/about/history-of-pac/">building history</a> says architect Folger Johnson drew on a chapel entrance in Florence, Italy. That connection gives you something specific to look for in the columns and the shape of the opening before you go inside.</p>
+      <p>If the group is still curious, the center offers a <a href="https://pendletonarts.org/walking-tour/">self-guided building tour</a>. Pick one or two details to follow up indoors. On the way out, ask what someone would keep if they were turning another old library into an arts center today. You can give the same question to everyone and get a different answer from each person.</p>
+      <h2>Make a plan for the final two days</h2>
+      <p>The arts center is at <strong>214 N. Main St., Pendleton, Oregon</strong>. Its posted hours for Tuesday and Wednesday are <strong>10 a.m. to 4 p.m. Pacific</strong>, covering December 29 and 30. The <a href="https://pendletonarts.org/visit/">visitor page</a> has parking, transportation, and accessibility information. If you’re making a separate trip into town to see the show, confirm the hours with the center before you leave.</p>
+      <p>Bring a little room in your schedule to go back to the first object you picked. After seeing the rest of the show, you might notice more about how it was made or realize you’d take home something different. If you’re shopping, ask about the maker before you leave so you can pass along the story with the gift.</p>
+      <h2>Two menu picks for a Spokane Valley stop</h2>
+      <p>For a savory lunch, look for the Chicken Chipotle Cheddar Melt under <a href="https://everbowlspokane.com/#menu">Hot Melts on the Spokane Valley menu</a>. It comes with grilled chicken breast, cheddar, and creamy chipotle sauce on toasted artisan rustic bread. If you’d rather have something cold, find Ice Blended Strawberry Matcha under <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>. The strawberry is swirled into the blended matcha.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> On December 24, the shop’s <a href="https://everbowlspokane.com/#find-us">location page</a> listed regular hours of 7 a.m. to 7 p.m. daily. Check holiday hours before you go or use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">pickup menu</a> to plan a stop before or after your trip.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Pendleton_Arts_Center_-_Pendleton_Oregon.jpg">Pendleton Arts Center, 2009</a> by Ian Poellet via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-looff-carrousel-free-winter-break-rides",
     title: "Free Winter Break Rides on Spokane’s Looff Carrousel",
     description: "Ride Spokane’s historic Looff Carrousel for free on December 30, then make a Spokane Valley stop for a Pesto Egg & Provolone Melt or Evergreen smoothie.",
