@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "boxing-day-reset-spokane-valley",
+      "title": "Boxing Day in Spokane Valley: A Quiet Reset the Day After Christmas Takes Over",
+      "category": "Family",
+      "dateLabel": "December 24, 2026",
+      "isoDate": "2026-12-24",
+      "excerpt": "December 26 brings leftover ham, mall returns, and a house still running on cookies. A simple plan for eating well once the big day is finally behind you.",
+      "image": "/blog-img/cacao-everwich.jpg",
+      "imageAlt": "Cacao Everwich from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/boxing-day-reset-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "vanilla-everwich",
+          "name": "Vanilla Everwich",
+          "shortPrice": "$5.49",
+          "price": "$5.49",
+          "ingredients": "Vanilla base sandwiched between two vegan oatmeal cookies.",
+          "image": "/assets/menu/vanilla-everwich.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
+        },
+        {
+          "id": "pb-everbowl",
+          "name": "PB Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
+          "image": "/assets/menu/pb-everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
+        }
+      ]
+    },
+    {
       "slug": "spokane-looff-carrousel-free-winter-break-rides",
       "title": "Free Winter Break Rides on Spokane’s Looff Carrousel",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
         }
       ]
-    },
-    {
-      "slug": "coeur-dalene-frontier-ice-arena-holiday-public-skate",
-      "title": "A First Holiday Skate at Coeur d’Alene’s Frontier Ice Arena",
-      "category": "North Idaho",
-      "dateLabel": "December 22, 2026",
-      "isoDate": "2026-12-22",
-      "excerpt": "Plan an indoor public skate at Frontier Ice Arena on December 26 or 27, with a Chicken Pesto Provolone Melt or Nutella Banana Toast at Everbowl Spokane Valley.",
-      "image": "/new/assets/brand/nutella-banana-toast.webp",
-      "imageAlt": "Everbowl’s Nutella Banana Toast topped with rows of banana slices and a chocolate-hazelnut drizzle",
-      "imageFit": "contain",
-      "sourceUrl": "https://everbowlspokane.com/journal/coeur-dalene-frontier-ice-arena-holiday-public-skate",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "nutella-banana-toast",
-          "name": "Nutella Banana Toast",
-          "shortPrice": "$6.99",
-          "price": "$6.99",
-          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
-          "image": "/assets/menu/nutella-banana-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
-        },
-        {
-          "id": "chicken-pesto-provolone-melt",
-          "name": "Chicken Pesto Provolone Melt",
-          "shortPrice": "$12.99",
-          "price": "$12.99",
-          "ingredients": "Grilled white meat chicken breast, melty provolone, and pesto on toasted artisan rustic bread.",
-          "image": "/assets/menu/chicken-pesto-provolone-melt.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f65069e"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 201,
+  "totalCount": 202,
   "syncedDate": "2026-12-24",
   "source": "live"
 }

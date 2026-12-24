@@ -7111,4 +7111,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition and dietary needs vary; talk with your doctor about questions specific to you, especially around fasting or significant changes to your normal diet.</em></p>
     `,
   },
+  {
+    slug: "boxing-day-reset-spokane-valley",
+    title: "Boxing Day in Spokane Valley: A Quiet Reset the Day After Christmas Takes Over",
+    description:
+      "December 26 brings leftover ham, mall returns, and a house still running on cookies. A simple plan for eating well once the big day is finally behind you.",
+    category: "Family",
+    date: "2026-12-24",
+    readMins: 5,
+    image: "/blog-img/cacao-everwich.jpg",
+    imageAlt: "Cacao Everwich from Everbowl",
+    keywords: [
+      "boxing day spokane valley",
+      "day after christmas",
+      "holiday leftovers nutrition",
+      "post christmas reset",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>Christmas gets all the buildup, but December 26 has its own particular feel in Spokane Valley. The wrapping paper is bagged up for recycling, the tree is already dropping needles, and the fridge is packed tighter than it's been all year — more ham, more prime rib, more pie than any one household can realistically finish before it turns. Some families call it Boxing Day out of habit; most people around here just call it "the day after," and it comes with its own quiet chaos. It's a different kind of busy than December 24th, but it's still busy.</p>
+
+      <h2>The leftovers problem nobody actually plans for</h2>
+      <p>By the 26th, most kitchens are running on autopilot: reheat whatever's left, graze through the cookie plate again, repeat until the ham is finally gone sometime around New Year's. That pattern isn't a failure of willpower — it's just what happens when a week of big, rich meals stacks up with no real reset in between. The issue isn't eating the leftovers. It's that almost nothing simple or fresh is in the mix, so every meal for days running is some version of the same heavy plate from Christmas dinner, just colder.</p>
+
+      <h2>The returns-and-exchange errand</h2>
+      <p>Add to that the other December 26 tradition: standing in a return line with a gift receipt and a sweater that didn't fit anyone. Whether that errand takes you to the Spokane Valley Mall, the stretch of Sprague Avenue retail, or a drive over toward Coeur d'Alene to swap something at a different store, it's a real physical task layered on top of an already tiring week — parking, crowds, waiting, repeating the whole process at a second store if the first one's line is too long. It's easy to run that errand on nothing but a cup of coffee and a handful of leftover fudge, and easy to regret it by early afternoon.</p>
+
+      <blockquote>The day after Christmas doesn't need a strict diet — it needs one or two meals that aren't just reheated dinner from yesterday.</blockquote>
+
+      <h2>A gentler way to eat today</h2>
+      <p>You don't need to swear off the leftovers to feel better today. You just need something in the rotation that isn't rich, isn't reheated, and doesn't take any real effort to make happen. That's exactly the gap Everbowl fills on a day like this. The <a href="/#menu">Full Moon bowl</a> — vanilla and cacao bases with granola, fruit, peanut butter, and cacao nibs — reads like a treat but actually gives you real protein and fiber instead of another round of sugar on top of sugar. If you're headed out the door for the returns run, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is the easier call: banana, berries, and a cold, filling base you can drink on the way to the car instead of standing in the kitchen reheating a plate. Either one breaks up a week that's otherwise all casserole and cookies, without asking you to give anything up.</p>
+
+      <h2>Kids are still off, too</h2>
+      <p>Winter break doesn't end on the 25th — most Spokane Valley and Coeur d'Alene kids have another week or more at home, which means today's errands often come with an extra passenger or two in tow. A quick stop for a <a href="/#menu">Kids Bowl</a> or a smoothie on the way to or from the mall can turn a tedious return trip into a small win for everyone involved, and it's a lot less friction than negotiating over the last slice of pie for the third day in a row.</p>
+
+      <h2>A simple day-after plan</h2>
+      <ul>
+        <li><strong>Keep one leftover meal, skip the rest.</strong> Enjoy the ham or prime rib once more, then let something lighter take over the next meal.</li>
+        <li><strong>Fuel the returns errand before you leave, not after.</strong> A bowl or smoothie beforehand beats running on coffee and cookie-plate scraps.</li>
+        <li><strong>Build in one fresh meal a day.</strong> It doesn't have to be elaborate — it just has to not be reheated Christmas dinner.</li>
+        <li><strong>Keep the kids' energy steady.</strong> A quick stop between errands goes a long way during the second week of winter break.</li>
+      </ul>
+
+      <h2>Stop by Spokane Valley today</h2>
+      <p>Wherever today's errands take you, Everbowl at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a> is an easy stop to break up the leftovers-and-returns cycle. <a href="/#order">Order ahead online</a> so it's ready before you're back in the car, or walk in and build something that actually feels like a reset. The holidays aren't over yet — this is just the part where real food quietly makes the rest of the week easier.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
