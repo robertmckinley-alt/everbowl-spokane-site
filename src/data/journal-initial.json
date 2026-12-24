@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "feast-of-seven-fishes-wigilia-christmas-eve-spokane-valley",
+      "title": "Feast of the Seven Fishes & Wigilia: Fueling Spokane Valley's Multicultural Christmas Eve Traditions",
+      "category": "Family",
+      "dateLabel": "December 24, 2026",
+      "isoDate": "2026-12-24",
+      "excerpt": "Italian Vigilia and Polish Wigilia both shape Christmas Eve tables across the Inland Northwest. How to eat well through a meatless or fasting-style tradition before tonight's feast.",
+      "image": "/blog-img/bruschetta-avocado-toast.jpg",
+      "imageAlt": "Bruschetta Avocado Toast from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/feast-of-seven-fishes-wigilia-christmas-eve-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "bruschetta-avocado-toast",
+          "name": "Bruschetta Avocado Toast",
+          "shortPrice": "$7.99",
+          "price": "$7.99",
+          "ingredients": "Toasted artisan rustic bread, house-made avocado spread, marinated tomatoes, basil, and balsamic glaze.",
+          "image": "/assets/menu/bruschetta-avocado-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f8"
+        },
+        {
+          "id": "pitaya-paradise",
+          "name": "Pitaya Paradise",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Pitaya and Coco Love base, strawberries, pineapple, and coconut milk.",
+          "image": "/assets/menu/pitaya-paradise.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
+        }
+      ]
+    },
+    {
       "slug": "spokane-looff-carrousel-free-winter-break-rides",
       "title": "Free Winter Break Rides on Spokane’s Looff Carrousel",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
         }
       ]
-    },
-    {
-      "slug": "peppermint-candy-cane-everything-decoded-spokane-valley",
-      "title": "Peppermint Mocha, Candy Cane Everything: Decoding December's Flavor Takeover in Spokane Valley",
-      "category": "Nutrition",
-      "dateLabel": "December 22, 2026",
-      "isoDate": "2026-12-22",
-      "excerpt": "An honest look at what's actually in peppermint mochas and candy cane treats this time of year, plus two Everbowl Spokane Valley picks that scratch the same craving.",
-      "image": "/blog-img/blue-lagoon.jpg",
-      "imageAlt": "Blue Lagoon from Everbowl",
-      "imageFit": "contain",
-      "sourceUrl": "https://everbowlspokane.com/journal/peppermint-candy-cane-everything-decoded-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "blue-lagoon",
-          "name": "Blue Lagoon",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Blue Majic, pitaya, Coco Love, chia pudding, strawberry, pineapple, coconut.",
-          "image": "/assets/menu/blue-lagoon.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f65060f"
-        },
-        {
-          "id": "bacon-egg-cheddar-melt",
-          "name": "Bacon Egg & Cheddar Melt",
-          "shortPrice": "$10.49",
-          "price": "$10.49",
-          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
-          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 199,
-  "syncedDate": "2026-12-23",
+  "totalCount": 200,
+  "syncedDate": "2026-12-24",
   "source": "live"
 }

@@ -7066,4 +7066,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition and hydration needs vary; talk with your doctor about questions specific to you, especially if you have a medical condition affected by travel.</em></p>
     `,
   },
+  {
+    slug: "feast-of-seven-fishes-wigilia-christmas-eve-spokane-valley",
+    title: "Feast of the Seven Fishes & Wigilia: Fueling Spokane Valley's Multicultural Christmas Eve Traditions",
+    description:
+      "Italian Vigilia and Polish Wigilia both shape Christmas Eve tables across the Inland Northwest. How to eat well through a meatless or fasting-style tradition before tonight's feast.",
+    category: "Family",
+    date: "2026-12-24",
+    readMins: 5,
+    image: "/blog-img/bruschetta-avocado-toast.jpg",
+    imageAlt: "Bruschetta Avocado Toast from Everbowl",
+    keywords: [
+      "christmas eve traditions spokane valley",
+      "feast of the seven fishes",
+      "wigilia polish christmas eve",
+      "meatless christmas eve spokane",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>Walk through almost any neighborhood in Spokane Valley or across the state line into Coeur d'Alene tonight, and you'll find more going on in the kitchen than just a ham in the oven. Plenty of Inland Northwest households carry on old-world Christmas Eve customs passed down through family lines — the Italian-American Vigilia, built around the Feast of the Seven Fishes, and the Polish Wigilia, a meatless supper that traditionally doesn't start until the first star appears in the sky. Different roots, same idea: tonight is set apart, the table is deliberate, and the food carries meaning beyond just dinner.</p>
+
+      <h2>Two old traditions, one Christmas Eve table</h2>
+      <p>The Feast of the Seven Fishes traces back to southern Italy, where Catholic tradition called for abstaining from meat on Christmas Eve, so families built an entire multi-course meal around seafood instead — baccala, calamari, shrimp, smelts, whatever the coast and the budget allowed. Wigilia follows a similar meatless rule but leans on Polish staples like barszcz, pierogi, and carp, plus a shared wafer called oplatek passed around the table before anyone eats. Neither tradition is really about the specific dishes. They're about a household pausing, together, before the bigger celebration of Christmas Day takes over.</p>
+
+      <h2>A lighter day doesn't have to mean an empty one</h2>
+      <p>If your family is fasting lightly before tonight's meal, or just skipping meat and keeping things simple until the seven courses start rolling out, the stretch of today leading up to dinner can leave you running low by late afternoon — especially with a kitchen full of prep, kids underfoot, and errands still to finish. A meatless day is easy to plan around if you build it on real plant-based protein and fiber instead of just skipping food until the table's set. The <a href="/#menu">Chia Pudding Bowl</a> covers that exact gap: chia, fruit, and real toppings with nothing that conflicts with a meatless tradition, and it's ready in minutes rather than competing with whatever's already simmering on the stove. A <a href="/#smoothies">Pitaya Paradise</a> smoothie works the same way if you're moving too fast today to sit down at all — fruit, fiber, and enough staying power to get you through prep without needing to sneak a snack that breaks the spirit of the day.</p>
+
+      <blockquote>The point of a Christmas Eve fast isn't to run on empty — it's to eat differently, on purpose.</blockquote>
+
+      <h2>Fueling the cook before the real work starts</h2>
+      <p>Whoever's handling the seven courses, the pierogi assembly line, or just making sure the oplatek gets passed around at the right moment is going to be on their feet in the kitchen for hours before anyone else sits down. That's a bad time to discover there's nothing quick to eat that fits the day's rules. A bowl or smoothie from Everbowl in the early afternoon — before the stove gets busy — means the person doing the most work today isn't also the one running lowest on fuel by the time dinner actually arrives. It's a small thing, but it's the difference between enjoying the tradition and just surviving it.</p>
+
+      <h2>A simple Christmas Eve plan</h2>
+      <ul>
+        <li><strong>Midday:</strong> a plant-based bowl or smoothie that fits a meatless or fasting-style tradition without needing a second thought.</li>
+        <li><strong>Afternoon prep:</strong> keep something easy on hand for whoever's cooking — this is the window people usually forget to eat at all.</li>
+        <li><strong>Before the feast:</strong> <a href="/#order">order ahead online</a> so a stop on Sprague Avenue costs minutes, not a chunk of your afternoon.</li>
+        <li><strong>After the last course:</strong> if dinner runs late and everyone's still hungry for something simple tomorrow morning, a bowl is a gentle way to start Christmas Day.</li>
+      </ul>
+
+      <h2>Stop by Spokane Valley today</h2>
+      <p>However your family marks tonight — seven fishes, a Polish wafer, or no tradition at all beyond getting everyone fed before the presents come out — we're open today at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, an easy stop on the way to wherever the celebration happens. <a href="/#order">Order ahead online</a> to skip the line on one of the busiest food days of the year, or walk in and build exactly what the day calls for. From our table to yours, happy Christmas Eve.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition and dietary needs vary; talk with your doctor about questions specific to you, especially around fasting or significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
