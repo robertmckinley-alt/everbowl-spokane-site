@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
+      "title": "Watch for Bald Eagles on a Winter Cruise to Wolf Lodge Bay",
+      "category": "North Idaho",
+      "dateLabel": "December 25, 2026",
+      "isoDate": "2026-12-25",
+      "excerpt": "Take a December eagle-watching cruise on Lake Coeur d’Alene, with a Nutty Butty bowl and Strawberry Lemonade for a Spokane Valley stop.",
+      "image": "/blog-img/lake-coeur-dalene-eagle-blm-idaho-2009.webp",
+      "imageAlt": "A bird flies just above the water between forested shores on Lake Coeur d’Alene in winter",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "strawberry-lemonade",
+          "name": "Strawberry Lemonade",
+          "shortPrice": "$3.99",
+          "price": "$3.99 / $4.49",
+          "ingredients": "Chilled house strawberry lemonade, Regular or Large.",
+          "image": "/assets/menu/strawberry-lemonade.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505ca"
+        },
+        {
+          "id": "nutty-butty",
+          "name": "Nutty Butty",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Vanilla, everoats, banana, strawberry, peanut butter, almond butter, almonds, cinnamon.",
+          "image": "/assets/menu/nutty-butty.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
+        }
+      ]
+    },
+    {
       "slug": "second-christmas-blended-family-spokane-valley",
       "title": "Second Christmas: Fueling a Two-Household Holiday in Spokane Valley",
       "category": "Family",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650623"
         }
       ]
-    },
-    {
-      "slug": "picked-over-grocery-run-spokane-valley",
-      "title": "The Picked-Over Grocery Run: Eating Well Two Days Before Christmas in Spokane Valley",
-      "category": "Family",
-      "dateLabel": "December 23, 2026",
-      "isoDate": "2026-12-23",
-      "excerpt": "Empty shelves, no delivery slots, a cart full of whatever's left. A real plan for eating well on December 23rd in Spokane Valley when the grocery store has already been raided.",
-      "image": "/blog-img/blue-majic-scoop.jpg",
-      "imageAlt": "Blue Majic Scoop from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/picked-over-grocery-run-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "everbowl",
-          "name": "Everbowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
-          "image": "/assets/menu/everbowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
-        },
-        {
-          "id": "nutella-banana-toast",
-          "name": "Nutella Banana Toast",
-          "shortPrice": "$6.99",
-          "price": "$6.99",
-          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
-          "image": "/assets/menu/nutella-banana-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 203,
+  "totalCount": 204,
   "syncedDate": "2026-12-25",
   "source": "live"
 }

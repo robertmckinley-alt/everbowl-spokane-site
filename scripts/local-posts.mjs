@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
+    title: "Watch for Bald Eagles on a Winter Cruise to Wolf Lodge Bay",
+    description: "Take a December eagle-watching cruise on Lake Coeur d’Alene, with a Nutty Butty bowl and Strawberry Lemonade for a Spokane Valley stop.",
+    category: "North Idaho",
+    date: "2026-12-25",
+    readMins: 4,
+    image: "/blog-img/lake-coeur-dalene-eagle-blm-idaho-2009.webp",
+    imageAlt: "A bird flies just above the water between forested shores on Lake Coeur d’Alene in winter",
+    keywords: ["Lake Coeur d’Alene eagle watching cruise", "Wolf Lodge Bay bald eagles", "December cruise North Idaho", "Nutty Butty bowl", "Strawberry Lemonade"],
+    disclaimer: "Confirm sailing and boarding instructions with the operator and check Everbowl’s holiday hours before traveling.",
+    body: `
+      <p>On a winter boat ride to Wolf Lodge Bay, it pays to look up from the water. You may spot a bald eagle sitting in a tree before you see one fishing. Lake Coeur d’Alene Cruises runs a two-hour <a href="https://www.cdacruises.com/eagle-watching/">Eagle Watching Cruise</a> to the bay on select dates through <strong>January 3, 2027</strong>. Its <a href="https://tickets.cdacruises.com/?page=2&amp;type=1">ticket calendar</a> lists noon Pacific departures on <strong>Monday, December 28, and Tuesday, December 29, 2026</strong>. Check the calendar for seats and any schedule changes before you set out.</p>
+      <h2>Start with the shoreline</h2>
+      <p>The <a href="https://www.blm.gov/programs/fish-and-wildlife/wildlife/about/idaho/lake-coeurdalene-eagle-watch">Bureau of Land Management’s eagle watch guide</a> explains why the birds gather here in winter. Bald eagles come to the lake to feed on spawning kokanee salmon, and BLM biologists have counted them around Wolf Lodge Bay since 1974. Counts vary from year to year. Treat a clear look at one bird as a good sighting and let the rest of the trip be a chance to see the lake.</p>
+      <p>Pack binoculars if you have them. When the boat gets to the bay, start by scanning the tops of the trees and exposed branches. Then look along the water’s edge. If someone spots a bird, have them point out a landmark first, such as a bend in the shore or a tree that stands apart from the others. It’s much easier for the rest of the group to find a bird once they know where to start.</p>
+      <h2>Look beyond the white head</h2>
+      <p>An adult bald eagle’s white head and tail are useful clues. Younger birds can be harder to recognize. The <a href="https://www.fws.gov/species/bald-eagle-haliaeetus-leucocephalus">U.S. Fish and Wildlife Service’s species guide</a> notes that young bald eagles can have mottled brown and white feathers before they acquire the adult markings. If you’re unsure, describe what you see and ask a companion to compare. Watch how the bird moves, where it lands, or whether it stays in one tree while the boat passes.</p>
+      <p>For children, keep it to one observation at a time. Try spotting a bird at rest, then looking for one in flight. Trade the binoculars after each turn, and take a break inside the boat when fingers get cold. The operator says it sells warm drinks and refreshments aboard.</p>
+      <h2>Leave time to find the marina</h2>
+      <p>The cruise operator lists boarding at <strong>11:30 a.m. Pacific</strong> for the noon sailing, at Boardwalk Marina on the east side of The Coeur d’Alene Resort. Use the <a href="https://www.cdacruises.com/boarding-directions/">operator’s boarding directions</a> and follow the instructions in your reservation confirmation. The cruise page lists adult tickets at $29, ages 55 and older at $27.50, and youth ages 6 to 17 at $23. It lists children ages 5 and younger as free. Check the booking page for current pricing and availability.</p>
+      <h2>Two Everbowl picks for the drive</h2>
+      <p>For a sit-down stop before the cruise, find the Nutty Butty bowl under <a href="https://everbowlspokane.com/#menu">Signature Bowls on the Spokane Valley menu</a>. It starts with vanilla and everoats and comes with banana, strawberry, peanut butter, almond butter, almonds, and cinnamon. For a cold, fruity pick on the way back, look for Strawberry Lemonade under <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">shop’s location page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Confirm holiday hours with the shop before you leave, and use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> if you’d like to order ahead.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Eagle_watching_at_Lake_Coeur_d%27_Alene_(23545873679).jpg">Eagle watching at Lake Coeur d’Alene, December 2009</a> by BLM Idaho via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "pendleton-art-of-the-gift-handmade-winter-break",
     title: "Look Closer at Handmade Art in Pendleton This Winter Break",
     description: "Catch the final two days of The Art of the Gift in Pendleton, then try a Chicken Chipotle Cheddar Melt or Ice Blended Strawberry Matcha in Spokane Valley.",
