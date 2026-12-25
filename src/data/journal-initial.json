@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "new-fitness-tracker-christmas-routine-spokane-valley",
+      "title": "New Fitness Tracker Under the Tree? How to Turn It Into a Real Spokane Valley Routine",
+      "category": "Fitness & Recovery",
+      "dateLabel": "December 25, 2026",
+      "isoDate": "2026-12-25",
+      "excerpt": "Got a smartwatch or fitness tracker for Christmas? Here's how to use the step counts, heart-rate data, and sleep scores to build a routine that actually sticks in Spokane Valley.",
+      "image": "/blog-img/cacao-wow-base-pint.jpg",
+      "imageAlt": "Cacao Wow Base Pint from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/new-fitness-tracker-christmas-routine-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "cacao-wow-pint",
+          "name": "Cacao Wow Base Pint",
+          "shortPrice": "$9.99",
+          "price": "$9.99",
+          "ingredients": "Take home your favorite base.",
+          "image": "/assets/menu/cacao-wow-pint.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650633"
+        },
+        {
+          "id": "vanilla-everwich",
+          "name": "Vanilla Everwich",
+          "shortPrice": "$5.49",
+          "price": "$5.49",
+          "ingredients": "Vanilla base sandwiched between two vegan oatmeal cookies.",
+          "image": "/assets/menu/vanilla-everwich.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
+        }
+      ]
+    },
+    {
       "slug": "pendleton-art-of-the-gift-handmade-winter-break",
       "title": "Look Closer at Handmade Art in Pendleton This Winter Break",
       "category": "Inland Northwest",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
         }
       ]
-    },
-    {
-      "slug": "spokane-looff-carrousel-free-winter-break-rides",
-      "title": "Free Winter Break Rides on Spokane’s Looff Carrousel",
-      "category": "Spokane Area",
-      "dateLabel": "December 23, 2026",
-      "isoDate": "2026-12-23",
-      "excerpt": "Ride Spokane’s historic Looff Carrousel for free on December 30, then make a Spokane Valley stop for a Pesto Egg & Provolone Melt or Evergreen smoothie.",
-      "image": "/blog-img/spokane-looff-carrousel-warren-lemay-2023.webp",
-      "imageAlt": "The round, glass-fronted Looff Carrousel building with Riverfront Park’s brick clock tower behind it",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/spokane-looff-carrousel-free-winter-break-rides",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "pesto-egg-provolone-melt",
-          "name": "Pesto Egg & Provolone Melt",
-          "shortPrice": "$10.49",
-          "price": "$10.49",
-          "ingredients": "Two griddled eggs, melty provolone, and pesto on toasted artisan rustic bread.",
-          "image": "/assets/menu/pesto-egg-provolone-melt.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650698"
-        },
-        {
-          "id": "evergreen",
-          "name": "Evergreen",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $10.99",
-          "ingredients": "Blue Majic and Coco Love base, mango, pineapple, spinach, and apple juice.",
-          "image": "/assets/menu/evergreen.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650623"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 204,
+  "totalCount": 205,
   "syncedDate": "2026-12-25",
   "source": "live"
 }
