@@ -7159,4 +7159,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
     `,
   },
+  {
+    slug: "second-christmas-blended-family-spokane-valley",
+    title: "Second Christmas: Fueling a Two-Household Holiday in Spokane Valley",
+    description:
+      "For blended and co-parenting families, December 25 often means two celebrations and a drive between them. How to keep everyone fed and steady through a doubled-up holiday.",
+    category: "Family",
+    date: "2026-12-25",
+    readMins: 5,
+    image: "/blog-img/cacao-ice-blended-coffee.jpg",
+    imageAlt: "Cacao Ice Blended Coffee from Everbowl",
+    keywords: [
+      "blended family christmas spokane valley",
+      "co-parenting holiday schedule",
+      "second christmas dinner",
+      "christmas day food spokane valley",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>For a lot of Spokane Valley and Coeur d'Alene households, December 25th doesn't mean one Christmas — it means two. Blended families, co-parenting schedules, and in-laws spread across two towns turn the day into a relay: presents at one house in the morning, a drive across the valley or up I-90 toward Post Falls or Coeur d'Alene by early afternoon, and a second full dinner waiting at the other end. Nobody plans it to be exhausting. It just is, by the nature of loving two households' worth of people in one calendar day.</p>
+
+      <h2>Why "second Christmas" is so common here</h2>
+      <p>The Inland Northwest has a lot of families built this way — a parent in Spokane Valley, another in Liberty Lake or across the state line in Idaho, grandparents who split their own holiday between two sets of grandkids. Add a new stepparent's side of the family into the mix and December 25th can easily mean three stops instead of one. None of that is a problem to solve; it's just logistics that regular holiday planning doesn't account for, because most of it assumes one house, one dinner, one nap on the couch afterward.</p>
+
+      <h2>The part nobody plans around: actual food</h2>
+      <p>Here's the thing about two Christmas dinners: by design, neither one happens at a normal mealtime. The first house serves an early dinner so everyone can hit the road by 2pm; the second house doesn't eat until 6 or 7 because that's when that side of the family always has. In between is a long stretch of car time, wrapping-paper cleanup, and kids running on candy cane sugar with nothing substantial underneath it. Parents doing the driving are often worse off than the kids — skipping their own plate at house one so they'll "have room" for house two, then arriving starving and irritable right when they need to be the most present.</p>
+
+      <blockquote>A doubled-up holiday doesn't need you to skip a meal to make room for the next one — it needs something steady between the two that isn't candy.</blockquote>
+
+      <h2>A plan that actually survives two Christmases</h2>
+      <p>The fix isn't complicated: treat the drive between houses as its own small meal, not a gap to white-knuckle through. Stop by Everbowl at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a> on the way out of town, whether you're headed toward Idaho or just across the valley. A <a href="/#menu">PB Everbowl</a> travels well in the car and gives you real protein and fiber — enough to take the edge off hunger without filling you up so much you can't do justice to dinner number two an hour later. If you'd rather sip than eat with your hands on the wheel, a <a href="/#sips">Cacao Ice Blended Coffee</a> matches the day's cocoa-and-peppermint flavor without the sugar crash a drive-through hot chocolate leaves you with twenty minutes later.</p>
+
+      <h2>For the kids riding along</h2>
+      <p>Kids doing the two-house version of Christmas are running a longer day than usual, with more excitement, more new toys competing for attention, and often less actual food than a normal day — who wants to sit still and eat when there's wrapping paper to open at a second house? A quick stop for a <a href="/#smoothies">Nanaberry Bliss</a> smoothie between stops is easy for them to drink in a car seat and gives them something other than cookie-plate sugar to run on for the second half of the day. It's a small thing, but a kid who's actually fed tends to handle a long, overstimulating day noticeably better than one running on fumes and fruit snacks.</p>
+
+      <h2>A simple two-house checklist</h2>
+      <ul>
+        <li><strong>Don't skip the meal at house one.</strong> "Saving room" for dinner two usually just means arriving there starving instead of comfortable.</li>
+        <li><strong>Treat the drive as a meal, not a gap.</strong> A bowl or smoothie beforehand beats running on whatever's left in the car's cupholder.</li>
+        <li><strong>Give kids something besides sugar between stops.</strong> It makes the second celebration easier for everyone, not just them.</li>
+        <li><strong>Let yourself actually enjoy both dinners.</strong> That's easier to do when you're not approaching either one half-starved.</li>
+      </ul>
+
+      <h2>However many houses today involves</h2>
+      <p>Whether today means one stop or three, Everbowl Spokane Valley is an easy, fast bridge between them. <a href="/#order">Order ahead online</a> so it's ready the moment you pull in, or walk in on the way out of town. A two-household Christmas is still a good Christmas — it's just worth fueling like the longer day it actually is.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
