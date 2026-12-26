@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "freezer-restock-before-new-years-eve-spokane-valley",
+      "title": "Restocking the Freezer Tonight: Why Dec. 26 Is the Smart Night for a Spokane Valley Base-Pint Run",
+      "category": "Nutrition",
+      "dateLabel": "December 26, 2026",
+      "isoDate": "2026-12-26",
+      "excerpt": "The panic-buying crowds are gone, shelves are restocked, and New Year's Eve is still five days out. Here's why tonight is the easiest night all week to stock the freezer with real food.",
+      "image": "/blog-img/coco-love-base-pint.jpg",
+      "imageAlt": "Coco Love Base Pint from Everbowl",
+      "imageFit": "contain",
+      "sourceUrl": "https://everbowlspokane.com/journal/freezer-restock-before-new-years-eve-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "coco-love-pint",
+          "name": "Coco Love Base Pint",
+          "shortPrice": "$9.99",
+          "price": "$9.99",
+          "ingredients": "Take home your favorite base.",
+          "image": "/assets/menu/coco-love-pint.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650632"
+        },
+        {
+          "id": "bacon-egg-cheddar-melt",
+          "name": "Bacon Egg & Cheddar Melt",
+          "shortPrice": "$10.49",
+          "price": "$10.49",
+          "ingredients": "Two griddled eggs, crispy bacon, and melty cheddar on toasted artisan rustic bread.",
+          "image": "/assets/menu/bacon-egg-cheddar-melt.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f650694"
+        }
+      ]
+    },
+    {
       "slug": "lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
       "title": "Watch for Bald Eagles on a Winter Cruise to Wolf Lodge Bay",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
         }
       ]
-    },
-    {
-      "slug": "pendleton-art-of-the-gift-handmade-winter-break",
-      "title": "Look Closer at Handmade Art in Pendleton This Winter Break",
-      "category": "Inland Northwest",
-      "dateLabel": "December 24, 2026",
-      "isoDate": "2026-12-24",
-      "excerpt": "Catch the final two days of The Art of the Gift in Pendleton, then try a Chicken Chipotle Cheddar Melt or Ice Blended Strawberry Matcha in Spokane Valley.",
-      "image": "/blog-img/pendleton-arts-center-ian-poellet-2009.webp",
-      "imageAlt": "Pendleton Center for the Arts in the former Carnegie library, with a columned entrance and green tile roof",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/pendleton-art-of-the-gift-handmade-winter-break",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "chicken-chipotle-cheddar-melt",
-          "name": "Chicken Chipotle Cheddar Melt",
-          "shortPrice": "$12.99",
-          "price": "$12.99",
-          "ingredients": "Grilled white meat chicken breast, melty cheddar, and creamy chipotle sauce on toasted artisan rustic bread.",
-          "image": "/assets/menu/chicken-chipotle-cheddar-melt.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506a0.6b217ae3a20762848f65069f.6b217ae3a20762848f65069c"
-        },
-        {
-          "id": "ice-blended-strawberry-matcha",
-          "name": "Ice Blended Strawberry Matcha",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Ice blended matcha swirled with real strawberry, Regular or Large.",
-          "image": "/assets/menu/ice-blended-strawberry-matcha.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505b4"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 207,
+  "totalCount": 208,
   "syncedDate": "2026-12-26",
   "source": "live"
 }

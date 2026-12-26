@@ -7298,4 +7298,50 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual fitness and nutrition needs vary; talk with your doctor before starting a new exercise routine, especially if you have existing health conditions.</em></p>
     `,
   },
+
+  {
+    slug: "freezer-restock-before-new-years-eve-spokane-valley",
+    title: "Restocking the Freezer Tonight: Why Dec. 26 Is the Smart Night for a Spokane Valley Base-Pint Run",
+    description:
+      "The panic-buying crowds are gone, shelves are restocked, and New Year's Eve is still five days out. Here's why tonight is the easiest night all week to stock the freezer with real food.",
+    category: "Nutrition",
+    date: "2026-12-26",
+    readMins: 5,
+    image: "/blog-img/coco-love-base-pint.jpg",
+    imageAlt: "Coco Love Base Pint from Everbowl",
+    keywords: [
+      "new year's eve meal prep spokane valley",
+      "base pints freezer meal prep",
+      "post christmas grocery restock spokane",
+      "holiday week eating spokane valley",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>Christmas Eve grocery runs in Spokane Valley are a particular kind of chaos — picked-over produce bins, long lines, and a cart full of whatever was still on the shelf. Five days later, the opposite is true. By tonight, the holiday rush has cleared out, stockers have had two full days to catch up, and the produce section looks normal again for the first time in a week. That makes December 26th a genuinely good night to do something most households skip entirely during the stretch between Christmas and New Year's: restock the freezer with something that isn't pie.</p>
+
+      <h2>The week ahead is busier than it looks</h2>
+      <p>It doesn't feel like it from the couch tonight, but the calendar between now and January 1st fills up fast. There's a New Year's Eve gathering to get through, houseguests who are still around through the week, and a New Year's Day that usually starts late and hungry. Winter break also isn't over — most Spokane Valley and Coeur d'Alene kids are home for another several days, which means more meals to cover with less structure than a normal week. The nights you have energy to actually cook are fewer than the nights you'll need to eat.</p>
+
+      <h2>The freezer trick regulars already know</h2>
+      <p>Here's the move: Everbowl sells its superfood bases as take-home pints — açaí, cacao, vanilla, mango, and the one in the photo above, coco love — and they live in your freezer exactly like sorbet. No blender, no prep, no thawing. Scoop a base into a bowl, add whatever fruit and granola you've got on hand, and you've built a real breakfast or snack in under five minutes flat. For a week that's otherwise running on reheated ham and the last of the cookie plate, that's a meaningfully different option — cold, fast, and built from actual fruit instead of another pass through the leftovers.</p>
+
+      <blockquote>You don't beat a chaotic week with willpower. You beat it by making the better option as easy as the worse one.</blockquote>
+
+      <h2>Tonight's short list</h2>
+      <ul>
+        <li><strong>Grab a base pint or two in store.</strong> Ask at the counter at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a> — they're easy to miss if you've never ordered one off the case before.</li>
+        <li><strong>Restock fresh fruit while the store is calm.</strong> Tonight's produce aisle is a different experience than December 23rd's.</li>
+        <li><strong>Plan one no-cook morning for New Year's Day.</strong> Whoever's hosting will thank you for not needing the stove at 9 a.m. on January 1st.</li>
+        <li><strong>Keep one order-ahead night in the rotation.</strong> Not every meal this week needs to come from your own kitchen.</li>
+      </ul>
+
+      <h2>If cooking isn't happening tonight at all</h2>
+      <p>Some nights the honest answer is that nobody's prepping anything, freezer stash included. That's fine — it's what <a href="/#order">online ordering</a> is for. A <a href="/#menu">Full Moon bowl</a>, built on vanilla and cacao bases with granola, fruit, and cacao nibs, reads like dessert but actually delivers real fiber and protein instead of another round of sugar on sugar. For the drive between errands or a quick dinner once the kids have finally worn themselves out, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie — banana, berries, and a cold, filling base — travels well and doesn't ask anything of your kitchen at all.</p>
+
+      <h2>A calm night is worth using</h2>
+      <p>There aren't many nights left this year where the stores are calm, the schedule is open, and nobody's demanding a specific meal right now. Tonight is one of them. Use it to stock a little real food into the freezer and the fridge before New Year's Eve, the last weekend of the year, and whatever's still left on the holiday calendar take the choice out of your hands again. Stop by Everbowl Spokane Valley on the way home, or order ahead and let the rest of the week run a little easier than this one did.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
