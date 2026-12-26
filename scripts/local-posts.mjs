@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-bloc-yard-first-indoor-bouldering-visit",
+    title: "Try Your First Indoor Boulder at Spokane’s Bloc Yard",
+    description: "Plan a winter break visit to Bloc Yard’s beginner area, with a Full Moon bowl or Cold Brew with Cinnamon Cold Foam at Everbowl Spokane Valley.",
+    category: "Spokane Area",
+    date: "2026-12-26",
+    readMins: 4,
+    image: "/new/assets/brand/full-moon-stylized.webp",
+    imageAlt: "Everbowl Full Moon bowl topped with banana, strawberry, and cacao nibs against a pink backdrop",
+    keywords: ["Bloc Yard Spokane", "first indoor bouldering visit", "Spokane winter break activity", "Full Moon bowl", "Cold Brew with Cinnamon Cold Foam"],
+    disclaimer: "Confirm holiday hours with both businesses and follow the gym’s instructions during your visit.",
+    body: `
+      <p>When everybody has spent enough of winter break indoors at home, try an indoor outing that gets you moving. <a href="https://www.blocyardgym.com/contact/">Bloc Yard Bouldering Gym</a> in north Spokane has a dedicated beginner area and sells day passes. Bouldering uses shorter climbing walls, so a first visit can be a series of brief tries with plenty of time to sit down, watch, and decide what to try next.</p>
+      <h2>Start at the front desk</h2>
+      <p>Tell the staff it’s your first visit and ask how routes are marked, which part of the gym to start in, and what they want you to do when somebody is already on the wall. The gym’s <a href="https://www.blocyardgym.com/">homepage links to its waiver</a>. If you are bringing children or someone else’s child, contact the gym about who needs to sign before you get there.</p>
+      <p>The <a href="https://www.blocyardgym.com/rates/">posted rates</a> list a $20 adult day pass, $5 shoe rentals, and $2 chalk bag rentals. The gym lists separate day-pass rates for some groups, including children 5 and under. Ask staff what equipment you’ll need and give everyone a minute to get fitted before you head over to the wall.</p>
+      <h2>Take turns solving a short route</h2>
+      <p>In the beginner area, ask for one route to try and spend a few seconds looking at it from the floor. Find the first holds the staff point out and see if you can follow the line with your eyes. Even if you only try the opening moves, you’ll have something specific to ask about before you go again.</p>
+      <p>If your group includes kids and adults, let each person choose a goal that fits. One might try a route twice. Another might decide to watch a friend’s first attempt and describe one move they noticed. Take turns, stay clear of the landing area, and follow staff guidance on climbing down.</p>
+      <p>Leave room to stop early if the group is tired. A few short attempts and a break can make for a good first trip. Before you go, ask each person what they’d try next time. Bloc Yard says it changes climbs regularly, so knowing how to find a starting route is more useful than memorizing the one that was up that day.</p>
+      <h2>Check hours before you head north</h2>
+      <p>Bloc Yard is at <strong>233 E. Lyons, Spokane</strong>. The gym lists regular hours of 10 a.m. to 10 p.m. on weekdays, 10 a.m. to 8 p.m. on Saturdays, and 10 a.m. to 6 p.m. on Sundays. For a visit around New Year’s, check for holiday changes with the <a href="https://www.blocyardgym.com/contact/">gym’s front desk</a> at 509-822-7604.</p>
+      <h2>Two picks on the Everbowl menu</h2>
+      <p>After the gym, the Full Moon bowl pictured here is under <a href="https://everbowlspokane.com/#menu">Signature Bowls on the Spokane Valley menu</a>. It layers vanilla and Cacao Wow with granola, banana, strawberry, peanut butter, and cacao nibs. If the adults want a coffee while everyone talks through the routes they tried, look for Cold Brew with Cinnamon Cold Foam under <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store’s location page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Confirm holiday hours before making the stop, or see the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">pickup menu</a> to order ahead.</p>
+      <p><small>Photo courtesy of Everbowl.</small></p>
+    `
+  },
+  {
     slug: "lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
     title: "Watch for Bald Eagles on a Winter Cruise to Wolf Lodge Bay",
     description: "Take a December eagle-watching cruise on Lake Coeur d’Alene, with a Nutty Butty bowl and Strawberry Lemonade for a Spokane Valley stop.",
