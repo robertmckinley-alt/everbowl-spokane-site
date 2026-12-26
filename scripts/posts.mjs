@@ -7250,4 +7250,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual fitness and nutrition needs vary; talk with your doctor before starting a new exercise routine, especially if you have existing health conditions.</em></p>
     `,
   },
+  {
+    slug: "2027-goal-event-training-plan-spokane-valley",
+    title: "Picking Your 2027 Goal Event: Why Spokane Valley Athletes Start Training Plans in Late December",
+    description:
+      "Bloomsday, Hoopfest, and Ironman CdA registrations creep up faster than people expect. Here's why the quiet week after Christmas is the smartest time to pick a 2027 goal and start building toward it.",
+    category: "Fitness & Recovery",
+    date: "2026-12-26",
+    readMins: 5,
+    image: "/blog-img/city-cyclist.jpg",
+    imageAlt: "City Cyclist from Everbowl",
+    keywords: [
+      "bloomsday training spokane valley",
+      "ironman coeur d'alene training",
+      "hoopfest training spokane",
+      "2027 fitness goal spokane valley",
+      "everbowl spokane valley order ahead",
+    ],
+    body: `
+      <p>Somewhere in the quiet stretch between Christmas and New Year's, a familiar thing happens across Spokane Valley and Coeur d'Alene: people who spent all December just trying to survive the calendar suddenly start looking at next year's calendar instead. For a lot of Inland Northwest athletes — serious and casual alike — that means circling a date. The Lilac Bloomsday Run in May. Ironman CdA on the lake in June. Hoopfest taking over downtown Spokane's streets for a weekend of 3-on-3 basketball. None of these are small, spur-of-the-moment commitments, and the people who actually show up ready for them tend to be the ones who picked their goal now, not in March.</p>
+
+      <h2>Why late December beats a New Year's resolution</h2>
+      <p>January has a reputation as the month for new fitness goals, but it's also the most crowded, least focused month to actually start one. Gyms are packed, group plans are full of people who quit by February, and registration for the region's biggest events is often already moving — Bloomsday's early pricing and Ironman CdA's athlete slots don't wait for New Year's resolutions to form. The week after Christmas is different: the house is quieter, the to-do list is shorter, and there's actual mental space to look honestly at what you want from next year instead of reacting to a January 1st deadline everyone else is also reacting to.</p>
+
+      <blockquote>A goal picked in a calm, quiet week in December tends to survive longer than one picked in a crowded, noisy week in January.</blockquote>
+
+      <h2>You're not training yet — you're choosing</h2>
+      <p>It's worth being honest about what this week is actually for. You don't need a full training block starting December 26th. What you need is a decision: which event, roughly how many months out, and what your current baseline looks like. If Bloomsday's 12K is the target, that's a May race with real hills in Spokane's Doomsday Hill reputation — worth four to five months of build. If Ironman CdA is the goal, that's a much longer runway, and the smart move in December is simply blocking the training weeks on a calendar, not grinding through a full brick workout in the snow. Hoopfest is different again — three-on-three ball all weekend rewards court time and conditioning more than any single workout, so December is a fine month to just start getting back on a court a couple times a week.</p>
+
+      <h2>Winter base-building, Inland Northwest style</h2>
+      <p>Early-stage training here doesn't need to be glamorous. Short, easy efforts on the flat, well-lit sections of the Centennial Trail near Mirabeau Point Park work fine on clearer days; icy mornings are a good excuse to move indoors or do strength work instead of forcing a run on bad footing. The goal in December and January isn't peak fitness — it's consistency and not getting hurt before the season that actually matters even starts. A few short sessions a week, done reliably, beat one brutal outing that leaves you sore and discouraged for the next ten days.</p>
+
+      <h2>Fueling the quiet build</h2>
+      <p>Early-season training sessions tend to happen at awkward hours — before work, in the dark, squeezed between holiday obligations that haven't fully let up yet — which means the easiest fueling plan is usually the one that requires the least thought. Everbowl Spokane Valley at <a href="/#location">13216 E Sprague Ave</a> is an easy stop before or after a cold-weather session. A <a href="/#menu">PB Everbowl</a> gives you real carbohydrate and protein to rebuild from an early trail walk or run without the sugar crash a pastry leaves behind. On the mornings when a slower start is the plan, a <a href="/#sips">PB Protein Ice Blended Coffee</a> covers caffeine and protein in one cup, which matters when you're trying to build a new habit without adding twenty extra minutes to an already-tight morning.</p>
+
+      <h2>Choosing your 2027 goal: a quick checklist</h2>
+      <ul>
+        <li><strong>Pick one event, not three.</strong> Bloomsday, Hoopfest, and Ironman CdA all deserve real attention — spreading yourself across all three usually means being underprepared for each.</li>
+        <li><strong>Check registration dates now.</strong> Early pricing and limited slots for the region's biggest events move faster than most people expect.</li>
+        <li><strong>Be honest about your current baseline.</strong> December is for an honest starting point, not a fitness test you're not ready for yet.</li>
+        <li><strong>Build in recovery fuel from week one.</strong> A habit that includes real food afterward is a habit that's easier to keep in February when motivation naturally dips.</li>
+      </ul>
+
+      <h2>Start the quiet way</h2>
+      <p>Nobody needs to announce a 2027 goal on social media this week to make it real. It just needs a date on the calendar, a realistic starting point, and a plan to fuel the slow build that gets you there. <a href="/#order">Order ahead online</a> before your next cold-weather walk or an early court session, or stop in at Everbowl Spokane Valley on the way home. However big Bloomsday, Hoopfest, or Ironman CdA feels from here in late December, the actual first step is small — and it's a lot easier to take with real food behind it.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual fitness and nutrition needs vary; talk with your doctor before starting a new exercise routine, especially if you have existing health conditions.</em></p>
+    `,
+  },
 ];

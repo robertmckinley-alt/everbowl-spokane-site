@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "2027-goal-event-training-plan-spokane-valley",
+      "title": "Picking Your 2027 Goal Event: Why Spokane Valley Athletes Start Training Plans in Late December",
+      "category": "Fitness & Recovery",
+      "dateLabel": "December 26, 2026",
+      "isoDate": "2026-12-26",
+      "excerpt": "Bloomsday, Hoopfest, and Ironman CdA registrations creep up faster than people expect. Here's why the quiet week after Christmas is the smartest time to pick a 2027 goal and start building toward it.",
+      "image": "/blog-img/city-cyclist.jpg",
+      "imageAlt": "City Cyclist from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/2027-goal-event-training-plan-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "acai-pint",
+          "name": "Acai Base Pint",
+          "shortPrice": "$9.99",
+          "price": "$9.99",
+          "ingredients": "Take home your favorite base.",
+          "image": "/assets/menu/acai-pint.png",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650634"
+        },
+        {
+          "id": "vanilla-everwich",
+          "name": "Vanilla Everwich",
+          "shortPrice": "$5.49",
+          "price": "$5.49",
+          "ingredients": "Vanilla base sandwiched between two vegan oatmeal cookies.",
+          "image": "/assets/menu/vanilla-everwich.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
+        }
+      ]
+    },
+    {
       "slug": "lake-coeur-dalene-wolf-lodge-bay-eagle-watching-cruise",
       "title": "Watch for Bald Eagles on a Winter Cruise to Wolf Lodge Bay",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
         }
       ]
-    },
-    {
-      "slug": "boxing-day-reset-spokane-valley",
-      "title": "Boxing Day in Spokane Valley: A Quiet Reset the Day After Christmas Takes Over",
-      "category": "Family",
-      "dateLabel": "December 24, 2026",
-      "isoDate": "2026-12-24",
-      "excerpt": "December 26 brings leftover ham, mall returns, and a house still running on cookies. A simple plan for eating well once the big day is finally behind you.",
-      "image": "/blog-img/cacao-everwich.jpg",
-      "imageAlt": "Cacao Everwich from Everbowl",
-      "imageFit": "contain",
-      "sourceUrl": "https://everbowlspokane.com/journal/boxing-day-reset-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "vanilla-everwich",
-          "name": "Vanilla Everwich",
-          "shortPrice": "$5.49",
-          "price": "$5.49",
-          "ingredients": "Vanilla base sandwiched between two vegan oatmeal cookies.",
-          "image": "/assets/menu/vanilla-everwich.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
-        },
-        {
-          "id": "pb-everbowl",
-          "name": "PB Everbowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
-          "image": "/assets/menu/pb-everbowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 205,
-  "syncedDate": "2026-12-25",
+  "totalCount": 206,
+  "syncedDate": "2026-12-26",
   "source": "live"
 }
