@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "potholes-state-park-frenchman-hills-first-day-hike",
+    title: "Start the Year on the Frenchman Hills Trail at Potholes State Park",
+    description: "Join the January 1 First Day Hike near Othello and plan a Spokane Valley stop for a Mango Majic bowl or Classic Avocado Toast.",
+    category: "Inland Northwest",
+    date: "2026-12-27",
+    readMins: 4,
+    image: "/blog-img/potholes-reservoir-tedder-2023.webp",
+    imageAlt: "A summer aerial photograph of water winding around sandy islands in Washington’s Potholes Reservoir",
+    keywords: ["Potholes State Park First Day Hike", "Frenchman Hills Trail", "New Year’s Day Othello", "Mango Majic", "Classic Avocado Toast"],
+    disclaimer: "Confirm registration, weather, and access with Washington State Parks and verify holiday hours before ordering.",
+    body: `
+      <p>At Potholes Reservoir, a short walk takes you from dry Columbia Basin terrain to the edge of a broad reservoir. The landscape is the subject of the <a href="https://parks.wa.gov/find-activity/event-calendar/2027/jan/potholes-first-day-hike">Potholes State Park First Day Hike</a> on <strong>Friday, January 1, 2027, from 10 a.m. to noon Pacific</strong>. Washington State Parks lists a 2.5-mile round trip along the Frenchman Hills Trail and reservoir shoreline. The group will look for signs of winter wildlife and learn how irrigation shaped the landscape.</p>
+      <h2>Register before planning the drive</h2>
+      <p>The park lists registration as required. Use the email on the event page, <strong>Dry.falls@parks.wa.gov</strong>, to ask about space and check for weather changes. Washington State Parks says its <a href="https://parks.wa.gov/find-activity/activity-search/first-day-hikes">First Day Hikes are free</a> and January 1 is a Discover Pass free day on state-managed lands.</p>
+      <p>Meet in the day-use parking lot near <strong>Shelter 1</strong>. The <a href="https://parks.wa.gov/find-parks/state-parks/potholes-state-park">park page</a> gives the address as 6762 Highway 262 East, Othello, and lists winter day-use hours from 8 a.m. to dusk. The event page welcomes beginners and leashed dogs and lists the route as unsuitable for wheelchairs or strollers. Check the current park alerts before setting out.</p>
+      <h2>Look at where the water meets the land</h2>
+      <p>The aerial photo shows the reservoir in July 2023. From above, it’s easy to see how fingers of water wind around sandy ground. On foot, look for the same contrast in a smaller stretch. Ask where the slope changes, where plants have room to grow, and what the wind is doing to the water near shore. Those details will give you something to compare when the group pauses at another view.</p>
+      <p>One question to bring on the hike is where all that water goes after it reaches the reservoir. The <a href="https://data.usbr.gov/location/7265">Bureau of Reclamation’s reservoir profile</a> explains that O’Sullivan Dam forms the reservoir, which collects irrigation return flows from the northern part of the Columbia Basin Project for reuse farther south. Ask park staff how that system connects to the landscape you can see from the trail.</p>
+      <h2>Pack for a slow walk with stops</h2>
+      <p>The route is short enough to take at an easy pace, with time to listen and look around. Pack drinking water, a warm layer for the stops, and boots suited to the ground conditions. The event page suggests traction aids and poles if the trail is slippery. It also lists a hot drink near the cabin and asks participants to bring an insulated mug. Ask staff where to find it when you arrive.</p>
+      <h2>Make a Spokane Valley stop part of the day</h2>
+      <p>If you want a savory breakfast before the drive, look for Classic Avocado Toast under <a href="https://everbowlspokane.com/#menu">Artisan Toast on the Spokane Valley menu</a>. It comes on toasted rustic bread with house-made avocado spread, everything seasoning, chili flakes, and honey. For something fruity after the hike, find Mango Majic under <a href="https://everbowlspokane.com/#menu">Signature Bowls on the Spokane Valley menu</a>. It pairs mango and Blue Majic bases with granola, pineapple, strawberry, kiwi, and coconut.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Check New Year’s Day hours before relying on an early stop, or see the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> for ordering.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Potholes_Reservoir_aerial.jpg">Potholes Reservoir aerial, July 2023</a> by Tedder via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-bloc-yard-first-indoor-bouldering-visit",
     title: "Try Your First Indoor Boulder at Spokane’s Bloc Yard",
     description: "Plan a winter break visit to Bloc Yard’s beginner area, with a Full Moon bowl or Cold Brew with Cinnamon Cold Foam at Everbowl Spokane Valley.",
