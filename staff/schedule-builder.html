@@ -46,7 +46,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </div>
 <p id="status" class="mute">Checking the rules.</p>
 <div class="legend">
-<span class="chip O">Open 6:30a to 1:00p</span><span class="chip S">Short open 6:30 to 10:00a</span><span class="chip M">Mid 10:00a to 3:00p</span><span class="chip M">Mid 2 (weekends) 11:00a to 4:00p</span><span class="chip C">Close 1:00 to 7:30p</span><span class="chip X">Short close 4:00 to 7:30p</span><span class="chip G">Manager 7:00a to 4:00p</span>
+<span class="chip O">Open 6:45a to 1:00p</span><span class="chip S">Short open 6:45 to 10:00a</span><span class="chip M">Mid 10:00a to 3:00p</span><span class="chip M">Mid 2 (weekends) 11:00a to 4:00p</span><span class="chip C">Close 1:00 to 7:30p</span><span class="chip X">Short close 4:00 to 7:30p</span><span class="chip G">Manager 7:00a to 4:00p</span>
 </div>
 </section>
 <style>
@@ -70,9 +70,9 @@ td.num,th.num{text-align:right}tr.foot td{font-weight:600;border-bottom:0}
 <p class="mute">The same times are printed under each shift in the weekly grids. Meals are unpaid and fully off duty. Rest breaks are 10 minutes, paid. Nobody works more than 3 hours without a break.</p>
 <div class="scroll"><table>
 <tr><th>Shift</th><th>On the clock</th><th>Rest break</th><th>Meal</th><th class="num">Paid hrs</th></tr>
-<tr><td><span class="chip O">Open, first name listed</span></td><td>6:30a to 1:00p</td><td>8:15a</td><td>9:30 to 10:00a</td><td class="num">6</td></tr>
-<tr><td><span class="chip O">Open, second name</span></td><td>6:30a to 1:00p</td><td>8:30a</td><td>10:00 to 10:30a</td><td class="num">6</td></tr>
-<tr><td><span class="chip S">Short open</span></td><td>6:30 to 10:00a</td><td>8:30a</td><td>None owed under 5 hours</td><td class="num">3.5</td></tr>
+<tr><td><span class="chip O">Open, first name listed</span></td><td>6:45a to 1:00p</td><td>8:15a</td><td>9:30 to 10:00a</td><td class="num">5.75</td></tr>
+<tr><td><span class="chip O">Open, second name</span></td><td>6:45a to 1:00p</td><td>8:30a</td><td>10:00 to 10:30a</td><td class="num">5.75</td></tr>
+<tr><td><span class="chip S">Short open</span></td><td>6:45 to 10:00a</td><td>8:30a</td><td>None owed under 5 hours</td><td class="num">3.25</td></tr>
 <tr><td><span class="chip M">Mid</span></td><td>10:00a to 3:00p</td><td>1:00p</td><td>None owed at exactly 5 hours</td><td class="num">5</td></tr>
 <tr><td><span class="chip M">Mid 2, weekends</span></td><td>11:00a to 4:00p</td><td>1:45p</td><td>None owed at exactly 5 hours</td><td class="num">5</td></tr>
 <tr><td><span class="chip C">Close, first name listed</span></td><td>1:00 to 7:30p</td><td>6:00p</td><td>3:00 to 3:30p</td><td class="num">6</td></tr>
@@ -105,7 +105,7 @@ const CREW=[
  {n:"Collins Frates",t:"MIN"},{n:"Khloe Kelly",t:"MIN"},{n:"Sienna Palmer",t:"MIN"}];
 const MINORS=CREW.filter(e=>e.t==="MIN").map(e=>e.n);
 const EPOCH="2026-12-28"; // a Monday
-const PAID={O:6,S:3.5,M:5,C:6,X:3.5};
+const PAID={O:5.75,S:3.25,M:5,C:6,X:3.5};
 function addDays(iso,k){const d=new Date(iso+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+k);return d.toISOString().slice(0,10);}
 function periodStart(p){return addDays(EPOCH,28*p);}
 // wd: 0=Mon ... 6=Sun
@@ -116,7 +116,7 @@ function avail(e,wd,s){
   if(e.t==="TR")return (wd===0||wd===2)&&"OC".includes(s);  // Monday and Wednesday, full shift
   if(e.t==="MIN"){
     if(s==="X")return e.n==="Collins Frates"?[0,2,4].includes(wd):e.n==="Khloe Kelly"?wd===4:wd<5;
-    return we&&"MC".includes(s);                            // never the 6:30a open
+    return we&&"MC".includes(s);                            // never the 6:45a open
   }
   if(e.n==="Shaean Johnson")return wd===1?"OMC".includes(s):s==="C"&&wd>=2&&wd<=5;
   if(e.n==="Hailey Mejia")return "OM".includes(s);
@@ -202,8 +202,8 @@ function validate(S,p,tail){
 // Clock times and breaks for a shift; pos is the person's place among those on the same shift that day.
 function shiftInfo(k,pos){
   switch(k){
-    case "O":return pos?{t:"6:30a-1:00p",rest:"8:30a",meal:"10:00-10:30a"}:{t:"6:30a-1:00p",rest:"8:15a",meal:"9:30-10:00a"};
-    case "S":return {t:"6:30-10:00a",rest:"8:30a",meal:""};
+    case "O":return pos?{t:"6:45a-1:00p",rest:"8:30a",meal:"10:00-10:30a"}:{t:"6:45a-1:00p",rest:"8:15a",meal:"9:30-10:00a"};
+    case "S":return {t:"6:45-10:00a",rest:"8:30a",meal:""};
     case "M":return pos?{t:"11:00a-4:00p",rest:"1:45p",meal:""}:{t:"10:00a-3:00p",rest:"1:00p",meal:""};
     case "C":return [{t:"1:00-7:30p",rest:"6:00p",meal:"3:00-3:30p"},{t:"1:00-7:30p",rest:"6:15p",meal:"3:30-4:00p"},{t:"1:00-7:30p",rest:"6:30p",meal:"4:00-4:30p"}][pos]||{t:"1:00-7:30p",rest:"6:30p",meal:"4:00-4:30p"};
     case "X":return {t:"4:00-7:30p",rest:"5:45p",meal:""};
