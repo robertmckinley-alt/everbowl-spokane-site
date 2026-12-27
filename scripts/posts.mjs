@@ -7344,4 +7344,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
     `,
   },
+
+  {
+    slug: "after-christmas-return-line-spokane-valley-mall",
+    title: "The After-Christmas Return Line: Fueling the Exchange Rush at Spokane Valley Mall",
+    description:
+      "Dec. 27 means long return and exchange lines at Spokane Valley Mall. Here's how to eat before, during, and after a day spent untangling receipts instead of relaxing.",
+    category: "Local Events",
+    date: "2026-12-27",
+    readMins: 5,
+    image: "/blog-img/coconut-flakes-closeup.jpg",
+    imageAlt: "Coconut Flakes Closeup from Everbowl",
+    keywords: [
+      "after christmas returns spokane valley",
+      "spokane valley mall exchange line",
+      "day after christmas errands",
+      "post-holiday shopping fuel",
+    ],
+    body: `<p>Christmas morning is calm. December 27th is not. It's the day the gift-card balances get checked, the wrong-size sweater gets boxed back up, and half of Spokane Valley seems to funnel into the same few stores at the Spokane Valley Mall with a bag of returns in one hand and a receipt in the other. The lines move slower than they did on Black Friday, mostly because everyone's untangling gift receipts instead of racing a doorbuster clock, and a trip that should take twenty minutes turns into an hour of standing between the customer service counter and three different cash wraps.</p>
+
+      <p>It's a strange kind of tiring — less physical than a hiking day, less festive than a holiday party, but it still eats up a whole morning or afternoon on your feet, often on top of a week that's already run you ragged. And because today doesn't feel like a "real" errand day the way grocery shopping does, it's easy to walk out the door without eating much beforehand. That's exactly the setup for a flat, irritable 2pm, standing in line number three wondering why the whole outing feels harder than it should.</p>
+
+      <h2>Why return-line days wear you down differently</h2>
+      <p>A few things stack up against you on a day like this. First, you're likely still running on holiday-week sleep and holiday-week food — more sugar and richness than usual, less of the steady protein-and-produce rhythm that normally carries you through a long day. Second, mall return lines involve a lot of standing still rather than walking, which sounds easier than a shopping marathon but actually drains patience faster, since there's no forward progress to distract you from being hungry. And third, you're doing math and decision-making the whole time — is this worth exchanging, should I get store credit or cash back, do I even have the receipt — which burns mental energy that low blood sugar makes a lot harder to spare.</p>
+
+      <blockquote>The goal isn't a perfect diet day. It's having enough steady fuel on board that the third line of the afternoon doesn't feel like the fourth one too many.</blockquote>
+
+      <h2>A simple plan for return-and-exchange day</h2>
+      <ul>
+        <li><strong>Eat something with real protein before you leave the house.</strong> Toast with nut butter, eggs, or a smoothie all beat coffee and a holiday cookie as your only fuel before standing in line for an hour.</li>
+        <li><strong>Bring water, even for a "quick" errand.</strong> Malls are warm, lines are slow, and it's easy to go hours without a sip when you're focused on receipts and bag tags.</li>
+        <li><strong>Pick one or two stops and actually plan the order.</strong> Hit the longest-line store first while you're freshest, and save the easy exchanges for when you're running low on patience.</li>
+        <li><strong>Build in a real refuel afterward, not just more coffee.</strong> A stressful errand morning deserves an actual meal, not a granola bar eaten in the car.</li>
+      </ul>
+
+      <h2>Make Everbowl part of the route</h2>
+      <p>Everbowl Spokane, at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, sits close enough to the mall corridor to work as a natural bookend on a return-line day. Before you head out, a <a href="/#smoothies">PB Cacao Dream</a> smoothie — peanut butter, cacao, banana, and almond milk — gives you real protein and slow-burning energy that outlasts a cup of coffee by a few hours, which matters when you don't know if you'll be in line for fifteen minutes or fifty-five. If the gift cards in your pocket happen to include one for us, even better; if not, <a href="/#order">order ahead online</a> on the drive over so it's ready the moment you're done with store number two.</p>
+
+      <p>Once the bags are handled and the receipts are finally out of your wallet, swing by for an actual sit-down reset. A <a href="/#menu">Blue Lagoon bowl</a> — pitaya, blueberry, and banana over a cold base, topped with granola and fresh fruit — is the kind of meal that feels like a reward without undoing anything, especially after a week that's already seen its share of cookies and cocoa. It's real fruit, real fiber, and a lot more satisfying than standing in your kitchen deciding you're too tired to make lunch.</p>
+
+      <h2>The quiet upside of today</h2>
+      <p>Here's the one bit of good news about December 27th: it's also one of the easier days to actually get a parking spot, since the true panic-shopping crowd cleared out days ago and the pre-New Year's Eve rush hasn't started yet. If you can treat today's errands as one contained outing rather than the start of another marathon week, and you fuel it like you would any other long day on your feet, the return line stops feeling like one more holiday obligation and starts feeling like a quick, manageable task you can cross off before the year's final stretch. Stop by Everbowl Spokane Valley on either end of your mall trip — on your way out or on your way home — and let real food do some of the work your patience has been doing all week.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
