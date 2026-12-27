@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Everbowl Spokane schedule builder</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+/* layout: one column, controls on top, four weekly grids, then hours, break plan and rules */
+:root{--bg:#f6f4f7;--panel:#ffffff;--ink:#221a2b;--mute:#6b6275;--line:#e2dce8;--accent:#6a2c91;--open:#fde9b8;--mid:#cdebd2;--close:#cfe0f7;--mgr:#eadcf3;--ok:#1f7a45;--bad:#b3261e;
+--display:"Bricolage Grotesque","Trebuchet MS",sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#17121c;--panel:#211a28;--ink:#efe9f4;--mute:#a79db3;--line:#3a3044;--accent:#c79be6;--open:#5c4a14;--mid:#1f4a2b;--close:#1f3a5e;--mgr:#43305a;--ok:#6fd69a;--bad:#ff8a80}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#17121c;--panel:#211a28;--ink:#efe9f4;--mute:#a79db3;--line:#3a3044;--accent:#c79be6;--open:#5c4a14;--mid:#1f4a2b;--close:#1f3a5e;--mgr:#43305a;--ok:#6fd69a;--bad:#ff8a80}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 var(--body)}
+main{max-width:1100px;margin:0 auto;padding:24px 16px 56px;display:flex;flex-direction:column;gap:24px}
+h1,h2{font-family:var(--display);text-wrap:balance;margin:0}
+h1{font-size:30px;line-height:1.15}h2{font-size:19px}
+p{margin:0;max-width:68ch}.mute{color:var(--mute)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+.top{display:flex;flex-direction:column;gap:12px}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+button{font:600 14px var(--body);padding:9px 14px;border-radius:8px;border:1px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+button.primary{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+button:disabled{opacity:.45;cursor:default}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+#status{font-weight:500}#status.ok{color:var(--ok)}#status.bad{color:var(--bad)}
+.legend{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
+.chip{display:inline-block;padding:2px 8px;border-radius:6px;font-weight:500;white-space:nowrap}
+.O{background:var(--open)}.M{background:var(--mid)}.C{background:var(--close)}.G{background:var(--mgr)}
+</style>
+<section class="top">
+<h1>Everbowl Spokane crew schedule</h1>
+<p id="range" class="mute">Dec 28 to Jan 24</p>
+<div class="bar">
+<button id="prev">Previous 4 weeks</button>
+<button id="next" class="primary">Generate next 4 weeks</button>
+<button id="redo">Try a different draw</button>
+<button id="csv">Copy shifts as CSV</button>
+</div>
+<p id="status" class="mute">Checking the rules.</p>
+<div class="legend">
+<span class="chip O">Open 6:30a to 1:00p</span><span class="chip M">Mid 10:00a to 3:00p</span><span class="chip M">Mid 2 (weekends) 11:00a to 4:00p</span><span class="chip C">Close 1:00p to 7:30p</span><span class="chip G">Manager 8:00a to 4:30p</span>
+</div>
+</section>
+<style>
+.wk{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:13.5px;font-variant-numeric:tabular-nums}
+th,td{padding:5px 8px;text-align:left;border-bottom:1px solid var(--line);white-space:nowrap}
+th{font-weight:600;color:var(--mute);font-size:12.5px}
+td.num,th.num{text-align:right}tr.foot td{font-weight:600;border-bottom:0}
+.tag{color:var(--mute);font-size:12px;margin-left:6px}
+#weeks{display:flex;flex-direction:column;gap:16px}
+</style>
+<section id="weeks"></section>
+<section class="wk">
+<h2>Paid hours by person</h2>
+<div class="scroll"><table id="hours"></table></div>
+</section>
+<section class="wk">
+<h2>Break plan for every shift</h2>
+<p class="mute">Meals are 30 minutes, unpaid and fully off duty. Rest breaks are 10 minutes, paid. Nobody works more than 3 hours without a break.</p>
+<div class="scroll"><table>
+<tr><th>Shift</th><th>On the clock</th><th>Rest break</th><th>Meal</th><th class="num">Paid hrs</th></tr>
+<tr><td><span class="chip O">Open, first name listed</span></td><td>6:30a to 1:00p</td><td>8:15a</td><td>9:30 to 10:00a</td><td class="num">6</td></tr>
+<tr><td><span class="chip O">Open, second name</span></td><td>6:30a to 1:00p</td><td>8:30a</td><td>10:00 to 10:30a</td><td class="num">6</td></tr>
+<tr><td><span class="chip M">Mid</span></td><td>10:00a to 3:00p</td><td>1:00p</td><td>None owed at exactly 5 hours</td><td class="num">5</td></tr>
+<tr><td><span class="chip M">Mid 2, weekends</span></td><td>11:00a to 4:00p</td><td>1:45p</td><td>None owed at exactly 5 hours</td><td class="num">5</td></tr>
+<tr><td><span class="chip C">Close, first name listed</span></td><td>1:00p to 7:30p</td><td>6:00p</td><td>3:00 to 3:30p</td><td class="num">6</td></tr>
+<tr><td><span class="chip C">Close, second name</span></td><td>1:00p to 7:30p</td><td>6:15p</td><td>3:30 to 4:00p</td><td class="num">6</td></tr>
+<tr><td><span class="chip G">Manager</span></td><td>8:00a to 4:30p</td><td>10:15a and 2:45p</td><td>12:30 to 1:00p</td><td class="num">8</td></tr>
+</table></div>
+</section>
+<style>.rules{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:80ch}</style>
+<section class="wk">
+<h2>Rules every generated schedule follows</h2>
+<ul class="rules">
+<li>Two openers and two closers every day, one mid on weekdays and two on weekends, so three or more people cover the 10a to 3p rush that Toast shows.</li>
+<li>A full-timer on every open and every close. Full-timers get five shifts a week, never six days in a row, never a close followed by an open.</li>
+<li>Minors (Collins, Khloe, Sienna, assumed 16 or 17) work weekends only, mid or close, never before 7a, at most one minor on a close, and stay far under 20 hours in a school week.</li>
+<li>Availability from the roster: Kaitlyn Friday to Sunday; Lydia weekday opens and any weekend shift; Shaean any shift Tuesday, closes Wednesday to Saturday; Hailey opens and mids; Trinity one Saturday mid every other week.</li>
+<li>Washington breaks: a 30 minute meal between hour 2 and hour 5 of any shift over 5 hours, and a paid 10 minute rest per 4 hours worked.</li>
+<li>Not handled here: time-off requests, new hires and changed availability. The crew list lives in this page's code.</li>
+</ul>
+</section>
+</main>
+<script>
+// Scheduling engine: same rules as the first four weeks, run in the browser.
+const CREW=[
+ {n:"Emily McGregor",t:"FT"},{n:"Alexis Mills",t:"FT"},{n:"Kylah VanDergriend",t:"FT"},{n:"Breena McGinnity",t:"FT"},{n:"Alia Olson",t:"FT"},
+ {n:"Kaitlyn Tracht",t:"PT"},{n:"Lydia Wilson",t:"PT"},{n:"Shaean Johnson",t:"PT"},{n:"Hailey Mejia",t:"PT"},
+ {n:"Collins Frates",t:"MIN"},{n:"Khloe Kelly",t:"MIN"},{n:"Sienna Palmer",t:"MIN"},{n:"Trinity Powell",t:"TR"}];
+const EPOCH="2026-12-28"; // a Monday
+const PAID={O:6,M:5,C:6};
+function addDays(iso,k){const d=new Date(iso+"T12:00:00Z");d.setUTCDate(d.getUTCDate()+k);return d.toISOString().slice(0,10);}
+function periodStart(p){return addDays(EPOCH,28*p);}
+// wd: 0=Mon ... 6=Sun; absWeek counts weeks from EPOCH
+function avail(e,wd,s,absWeek){
+  const we=wd>=5;
+  if(e.t==="FT")return true;
+  if(e.t==="MIN")return we&&s!=="O";            // weekends only, never the 6:30a open
+  if(e.t==="TR")return s==="M"&&wd===5&&absWeek%2===0; // one Saturday mid every other week
+  switch(e.n){
+    case "Kaitlyn Tracht":return wd>=4;
+    case "Lydia Wilson":return we||s==="O";
+    case "Shaean Johnson":return wd===6||wd===0?false:wd===1?true:s==="C";
+    case "Hailey Mejia":return s!=="C";
+  }
+  return false;
+}
+function rng(seed){let a=seed>>>0;return()=>{a=(a+0x6D2B79F5)>>>0;let t=a;t=Math.imul(t^t>>>15,t|1);t^=t+Math.imul(t^t>>>7,t|61);return((t^t>>>14)>>>0)/4294967296;};}
+// tail: {name:[codes for the 5 days before this period, oldest first]}
+function attempt(p,tail,rand){
+  const S={};CREW.forEach(e=>S[e.n]=Array(28).fill(null));
+  const at=(n,d)=>d<0?(tail[n]?tail[n][5+d]:null):S[n][d];
+  let unfilled=0;
+  for(let d=0;d<28;d++){
+    const w=Math.floor(d/7),wd=d%7,absWeek=p*4+w;
+    const wk=n=>{let c=0;for(let i=w*7;i<d;i++)if(S[n][i])c++;return c;};
+    const run=n=>{let c=0;for(let i=d-1;i>=d-5;i--){if(at(n,i))c++;else break;}return c;};
+    const slots=[["O",1],["C",1],["M",0],...(wd>=5?[["M",0]]:[]),["O",0],["C",0]];
+    for(const [s,needFT] of slots){
+      let best=null,bs=-1e9;
+      for(const e of CREW){
+        if(S[e.n][d]||!avail(e,wd,s,absWeek))continue;
+        if(needFT&&e.t!=="FT")continue;
+        const c=wk(e.n),max=e.t==="FT"?5:e.t==="PT"?3:e.t==="MIN"?2:1;
+        if(c>=max||run(e.n)>=5)continue;
+        if(s==="O"&&at(e.n,d-1)==="C")continue;
+        if(s==="C"&&e.t==="MIN"&&CREW.some(x=>x.t==="MIN"&&S[x.n][d]==="C"))continue;
+        let left=0;for(let i=wd;i<7;i++)if(["O","M","C"].some(k=>avail(e,i,k,absWeek)))left++;
+        const target=e.t==="FT"?5:e.t==="PT"?2:1;
+        let sc=(target-c)/left+rand()*0.35;
+        if(e.t==="FT"&&s==="M")sc-=2;
+        if(e.t==="TR")sc+=3;
+        if(e.t!=="FT"&&s!=="M"&&c>=target)sc-=0.5;
+        if(sc>bs){bs=sc;best=e;}
+      }
+      if(best)S[best.n][d]=s;else unfilled++;
+    }
+  }
+  let pen=unfilled*1000;const tot={};
+  for(const e of CREW){tot[e.n]=0;for(let w=0;w<4;w++){let c=0,m=0;for(let i=w*7;i<w*7+7;i++){if(S[e.n][i])c++;if(S[e.n][i]==="M")m++;}
+    tot[e.n]+=c;
+    if(e.t==="FT")pen+=Math.abs(5-c)*60+m*4;
+    if(e.t==="PT")pen+=(c<2?(2-c)*25:0);
+    if(e.t==="MIN")pen+=(c<1?25:0);}}
+  const sp=t=>{const v=CREW.filter(e=>e.t===t).map(e=>tot[e.n]);return Math.max(...v)-Math.min(...v);};
+  pen+=sp("PT")*3+sp("MIN")*3;
+  return {S,pen};
+}
+function generate(p,tail,variant){
+  const rand=rng(p*7919+(variant||0)*104729+17);let best=null;
+  for(let i=0;i<500;i++){const a=attempt(p,tail,rand);if(!best||a.pen<best.pen){best=a;if(a.pen<12)break;}}
+  return best.S;
+}
+function tailOf(S){const t={};for(const n in S)t[n]=S[n].slice(23);return t;}
+function validate(S,p,tail){
+  const bad=[];const at=(n,d)=>d<0?(tail&&tail[n]?tail[n][5+d]:null):S[n][d];
+  for(let d=0;d<28;d++){const wd=d%7,absWeek=p*4+Math.floor(d/7);
+    const on=k=>CREW.filter(e=>S[e.n][d]===k);
+    const need={O:2,C:2,M:wd>=5?2:1};
+    for(const k of "OMC"){if(on(k).length!==need[k])bad.push(`Day ${d+1}: ${on(k).length} on ${k}, need ${need[k]}`);
+      for(const e of on(k))if(!avail(e,wd,k,absWeek))bad.push(`Day ${d+1}: ${e.n} is not available for ${k}`);}
+    for(const k of "OC")if(!on(k).some(e=>e.t==="FT"))bad.push(`Day ${d+1}: no full-timer on ${k}`);
+    if(on("C").filter(e=>e.t==="MIN").length>1)bad.push(`Day ${d+1}: two minors closing`);
+    for(const e of CREW){if(S[e.n][d]==="O"&&at(e.n,d-1)==="C")bad.push(`Day ${d+1}: ${e.n} closes then opens`);
+      let r=0;for(let i=d;i>=d-5;i--){if(at(e.n,i))r++;else break;}if(r>5)bad.push(`Day ${d+1}: ${e.n} works 6 days running`);}}
+  for(const e of CREW)for(let w=0;w<4;w++){let h=0;for(let i=w*7;i<w*7+7;i++)if(S[e.n][i])h+=PAID[S[e.n][i]];
+    if(e.t==="MIN"&&h>20)bad.push(`Week ${w+1}: ${e.n} over 20 hours`);if(h>40)bad.push(`Week ${w+1}: ${e.n} over 40 hours`);}
+  return bad;
+}
+const P0={"Emily McGregor": ".CCCC.C.O.CCCC.OOOO.OOOO.C.O", "Alexis Mills": "CC.CCC.CC.OOO.CC.C.OOOO.OOO.", "Kylah VanDergriend": "OOO.O.OO.OOO.CCCCM.O..CCC.CC", "Breena McGinnity": "C.MOOO.CCCC.O..OOO.CCC.OOO.C", "Alia Olson": "O.OO.OOOOO.C.OO.CCCC.CC.CCC.", "Kaitlyn Tracht": "....M.M....MC.....M.M....M.M", "Lydia Wilson": ".O....C.....MOO...O.......OO", "Shaean Johnson": ".MC.....MC.....M..C...MC....", "Hailey Mejia": "M..M...M.MM...M.M....M.MM...", "Collins Frates": ".....C.......M......M......M", "Khloe Kelly": "......M......M......C.....M.", "Sienna Palmer": ".....M......M......M......M.", "Trinity Powell": ".....M.............M........"};
+const MGR="Tenya Benjamin",LAB={O:"Open",M:"Mid",C:"Close"};
+const TIMES={O:["6:30 AM","1:00 PM"],M:["10:00 AM","3:00 PM"],M2:["11:00 AM","4:00 PM"],C:["1:00 PM","7:30 PM"]};
+const BREAKS={O:[["8:15a","9:30-10:00a"],["8:30a","10:00-10:30a"]],M:[["1:00p","none"],["1:45p","none"]],C:[["6:00p","3:00-3:30p"],["6:15p","3:30-4:00p"]]};
+let state={p:0,v:{}};const cache={};
+try{const s=JSON.parse(localStorage.getItem("everbowl-schedule-v1"));if(s&&typeof s.p==="number")state={p:s.p,v:s.v||{}};}catch(e){}
+function save(){try{localStorage.setItem("everbowl-schedule-v1",JSON.stringify(state));}catch(e){}}
+function sched(p){
+  const key=p+":"+Array.from({length:p+1},(_,i)=>state.v[i]||0).join(",");
+  if(cache[key])return cache[key];
+  let S;
+  if(p===0){S={};for(const n in P0)S[n]=[...P0[n]].map(c=>c==="."?null:c);}
+  else S=generate(p,tailOf(sched(p-1)),state.v[p]||0);
+  return cache[key]=S;
+}
+const fmt=(iso,o)=>new Date(iso+"T12:00:00Z").toLocaleDateString("en-US",Object.assign({timeZone:"UTC"},o));
+const el=(t,c,h)=>{const e=document.createElement(t);if(c)e.className=c;if(h!=null)e.textContent=h;return e;};
+function render(){
+  const p=state.p,S=sched(p),start=periodStart(p);
+  document.getElementById("range").textContent=fmt(start,{month:"short",day:"numeric",year:"numeric"})+" to "+fmt(addDays(start,27),{month:"short",day:"numeric",year:"numeric"})+(p===0?" · first four weeks, built with Claude":" · generated on this page"+(state.v[p]?", draw "+(state.v[p]+1):""));
+  const bad=validate(S,p,p?tailOf(sched(p-1)):null),st=document.getElementById("status");
+  st.className=bad.length?"bad":"ok";
+  st.textContent=bad.length?"Rule problems: "+bad.slice(0,4).join("; ")+(bad.length>4?" and "+(bad.length-4)+" more":"")+". Try a different draw.":"All coverage, availability, minor and rest-day checks pass for these four weeks.";
+  document.getElementById("prev").disabled=p===0;document.getElementById("redo").disabled=p===0;
+  const weeks=document.getElementById("weeks");weeks.textContent="";
+  const rows=[{n:MGR,t:"MGR"},...CREW],tag={MGR:"manager",FT:"full time",PT:"part time",MIN:"minor",TR:"as needed"};
+  const hrs={};rows.forEach(r=>hrs[r.n]=[0,0,0,0]);
+  for(let w=0;w<4;w++){
+    const sec=el("section","wk");sec.append(el("h2",null,"Week "+(w+1)+": "+fmt(addDays(start,w*7),{month:"short",day:"numeric"})+" to "+fmt(addDays(start,w*7+6),{month:"short",day:"numeric"})));
+    const sc=el("div","scroll"),tb=el("table"),hr=el("tr");hr.append(el("th",null,"Crew member"));
+    for(let i=0;i<7;i++)hr.append(el("th",null,fmt(addDays(start,w*7+i),{weekday:"short",month:"numeric",day:"numeric"})));
+    hr.append(el("th","num","Paid hrs"));tb.append(hr);
+    const count=Array(7).fill(0);let total=0;
+    for(const r of rows){const tr=el("tr"),nm=el("td",null,r.n);nm.append(el("span","tag",tag[r.t]));tr.append(nm);let h=0;
+      for(let i=0;i<7;i++){const d=w*7+i,td=el("td");let k=r.t==="MGR"?(i<5?"G":null):S[r.n][d];
+        if(k){let lab=k==="G"?"Mgr":LAB[k];
+          if(k==="M"&&i>=5&&CREW.filter(e=>S[e.n][d]==="M").map(e=>e.n).indexOf(r.n)===1)lab="Mid 2";
+          td.append(el("span","chip "+k,lab));h+=k==="G"?8:PAID[k];if(k!=="G")count[i]++;}
+        tr.append(td);}
+      tr.append(el("td","num",String(h)));hrs[r.n][w]=h;if(r.t!=="MGR")total+=h;tb.append(tr);}
+    const ft=el("tr","foot");ft.append(el("td",null,"Crew on the schedule"));count.forEach(c=>ft.append(el("td",null,String(c))));ft.append(el("td","num",String(total)));tb.append(ft);
+    sc.append(tb);sec.append(sc);weeks.append(sec);}
+  const ht=document.getElementById("hours");ht.textContent="";const h0=el("tr");
+  ["Crew member","Week 1","Week 2","Week 3","Week 4","Total","Avg per week"].forEach((t,i)=>h0.append(el("th",i?"num":null,t)));ht.append(h0);
+  for(const r of rows){const tr=el("tr"),t=hrs[r.n].reduce((a,b)=>a+b,0);tr.append(el("td",null,r.n));hrs[r.n].forEach(x=>tr.append(el("td","num",String(x))));tr.append(el("td","num",String(t)));tr.append(el("td","num",(t/4).toFixed(1)));ht.append(tr);}
+}
+function csv(){
+  const S=sched(state.p),start=periodStart(state.p),out=[["Date","Day","Shift","Start","End","Employee","Rest break","Meal"]];
+  for(let d=0;d<28;d++){const iso=addDays(start,d),day=fmt(iso,{weekday:"short"});
+    if(d%7<5)out.push([iso,day,"Manager","8:00 AM","4:30 PM",MGR,"10:15a and 2:45p","12:30-1:00p"]);
+    for(const k of "OMC"){CREW.filter(e=>S[e.n][d]===k).forEach((e,i)=>{const t=TIMES[k==="M"&&i===1?"M2":k];out.push([iso,day,LAB[k],t[0],t[1],e.n,BREAKS[k][i][0],BREAKS[k][i][1]]);});}}
+  return out.map(r=>r.join(",")).join("\n");
+}
+function go(f){f();save();render();window.scrollTo(0,0);}
+document.getElementById("next").onclick=()=>go(()=>state.p++);
+document.getElementById("prev").onclick=()=>go(()=>{if(state.p>0)state.p--;});
+document.getElementById("redo").onclick=()=>go(()=>{state.v[state.p]=(state.v[state.p]||0)+1;});
+document.getElementById("csv").onclick=async e=>{const b=e.currentTarget;try{await navigator.clipboard.writeText(csv());b.textContent="Copied";}catch(x){b.textContent="Copy was blocked";}setTimeout(()=>b.textContent="Copy shifts as CSV",1800);};
+function start(d){if(d&&typeof d.p==="number")state={p:d.p,v:d.v||{}};render();}
+window.claude?.hot?.snapshot?.(()=>state);
+if(window.claude?.hot?.ready)window.claude.hot.ready(start);else start(window.claude?.hot?.data);
+</script>
+</body>
+</html>
