@@ -7389,4 +7389,48 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
     `,
   },
+
+  {
+    slug: "post-christmas-declutter-donation-run-spokane-valley",
+    title: "The Post-Christmas Declutter: Fueling a Donation Run Through Spokane Valley",
+    description:
+      "Boxing up old toys, clothes, and clutter for Goodwill or Value Village this week? Here's how to fuel a day of sorting, hauling, and donating in Spokane Valley.",
+    category: "Local Events",
+    date: "2026-12-27",
+    readMins: 5,
+    image: "/blog-img/cold-brew-cacao-foam.jpg",
+    imageAlt: "Cold Brew Cacao Foam from Everbowl",
+    keywords: [
+      "post christmas declutter spokane valley",
+      "goodwill spokane valley donation",
+      "value village spokane valley",
+      "new year decluttering tips",
+    ],
+    body: `<p>Christmas morning fills the living room with new things. By December 27th, a different project usually starts: figuring out where all of it is going to live, and what has to leave to make room. Old toys that got replaced by better ones under the tree, clothes that don't fit anymore, the stack of gadgets nobody's used since last year's gift exchange — it all gets pulled out of closets, boxed up, and loaded into the car for a run to Goodwill or Value Village before the week is over. It's one of the most common, least glamorous errands of the entire holiday season, and it's a lot more physical than people expect walking into it.</p>
+
+      <h2>Why decluttering day wears you out</h2>
+      <p>Sorting and hauling isn't a workout in the traditional sense, but it adds up the same way a long moving day does. You're on your feet in a cold garage or attic, crouching and standing repeatedly while you sort keep-from-donate piles, carrying boxes and bags that are heavier than they look, and making a steady stream of small decisions — keep it, donate it, toss it — that quietly drains mental energy the same way any decision-heavy day does. Add a drive across Spokane Valley to drop everything off, maybe with a stop at a second donation center because the first one's bin is already full from everyone else doing the exact same thing this week, and a "quick" Saturday project turns into most of a day.</p>
+
+      <blockquote>Decluttering day burns real energy in small, easy-to-ignore ways — crouching, lifting, carrying, deciding. It deserves actual fuel, not just whatever's left over from the holidays.</blockquote>
+
+      <h2>A simple plan for a decluttering-and-donation day</h2>
+      <ul>
+        <li><strong>Eat a real breakfast before you start sorting.</strong> A bowl of cold cereal standing at the counter doesn't hold up through a morning of crouching in a cold garage. Something warm and protein-forward lasts longer.</li>
+        <li><strong>Load the car before you lose momentum.</strong> Boxes have a way of multiplying the longer they sit in the hallway. Get them loaded and the donation run scheduled for the same day you start sorting.</li>
+        <li><strong>Bring water for the drive, not just coffee.</strong> Spokane Valley's donation centers can mean more than one stop and more than one short drive — easy to go hours without drinking anything in the cold.</li>
+        <li><strong>Save the last pile for last.</strong> The box of "maybe" items that takes the most willpower to decide on goes easier when you're not also running low on patience from the rest of the day.</li>
+        <li><strong>Plan a real reset once the car's empty.</strong> A donation run that ends with an actual meal feels finished. One that ends with you standing in the kitchen too tired to cook usually turns into snacking on whatever's left from Christmas instead.</li>
+      </ul>
+
+      <h2>Make Everbowl part of the route</h2>
+      <p>Everbowl Spokane, at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, sits close enough to the main thrift and donation corridor to work as a natural bookend on a sorting-and-hauling day. Before you start digging through closets, a bowl of <a href="/#menu">Hot Oats</a> — warm, filling, with real fruit and a little honey — gives you steadier energy than a quick bowl of cold cereal, and it holds up through a few hours of crouching and carrying boxes in a cold garage better than coffee alone ever will.</p>
+
+      <p>Once the car's unloaded and the donation receipt is tucked in the glovebox, swing back by for the other end of the plan. A <a href="/#sips">Cold Brew</a> topped with cacao foam does double duty — real caffeine for whatever's left on the day's list, plus enough actual food in it to work as a legitimate afternoon pick-me-up instead of just a hot cup to warm your hands on after hauling bags out of a cold trunk. <a href="/#order">Order ahead online</a> so it's ready the moment you pull back into the Valley.</p>
+
+      <h2>The quiet upside of this week's project</h2>
+      <p>Decluttering between Christmas and New Year's has one real advantage: it's one of the only chores all year that makes your house feel lighter the moment it's done, instead of just checking a box. Clear a shelf, clear a closet, and the whole place feels more ready for whatever new things show up next — no resolution required yet. Treat the day like the real physical work it is, fuel it the same way you'd fuel a hike or a moving day, and the donation run stops feeling like one more task squeezed into a busy week and starts feeling like a genuinely good use of a slow Sunday before the year turns over.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
