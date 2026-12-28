@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "sandpoint-library-lego-open-play-build-a-bridge",
+      "title": "Build a Bridge at Sandpoint Library’s Lego Open Play",
+      "category": "North Idaho",
+      "dateLabel": "December 28, 2026",
+      "isoDate": "2026-12-28",
+      "excerpt": "Try a simple building challenge at Sandpoint Library on January 2 and plan a Spokane Valley stop for a Kids Bowl or PB Cacao Dream smoothie.",
+      "image": "/blog-img/sandpoint-downtown-first-bridge-kgrr-2009.webp",
+      "imageAlt": "People crossing the street past brick storefronts in downtown Sandpoint, Idaho",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/sandpoint-library-lego-open-play-build-a-bridge",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "pb-cacao-dream",
+          "name": "PB Cacao Dream",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Cacao Wow base, bananas, cacao nibs, peanut butter, and almond milk.",
+          "image": "/assets/menu/pb-cacao-dream.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650629"
+        },
+        {
+          "id": "kids-bowl",
+          "name": "Kids Bowl",
+          "shortPrice": "$7.99",
+          "price": "$7.99",
+          "ingredients": "Kid-sized custom bowl with your choice of base and fresh toppings.",
+          "image": "/assets/menu/kids-bowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058a"
+        }
+      ]
+    },
+    {
       "slug": "everbowl-gift-card-redemption-week-spokane-valley",
       "title": "Got an Everbowl Gift Card for Christmas? Here's How to Spend It Right",
       "category": "Local Events",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
         }
       ]
-    },
-    {
-      "slug": "2027-goal-event-training-plan-spokane-valley",
-      "title": "Picking Your 2027 Goal Event: Why Spokane Valley Athletes Start Training Plans in Late December",
-      "category": "Fitness & Recovery",
-      "dateLabel": "December 26, 2026",
-      "isoDate": "2026-12-26",
-      "excerpt": "Bloomsday, Hoopfest, and Ironman CdA registrations creep up faster than people expect. Here's why the quiet week after Christmas is the smartest time to pick a 2027 goal and start building toward it.",
-      "image": "/blog-img/city-cyclist.jpg",
-      "imageAlt": "City Cyclist from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/2027-goal-event-training-plan-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "acai-pint",
-          "name": "Acai Base Pint",
-          "shortPrice": "$9.99",
-          "price": "$9.99",
-          "ingredients": "Take home your favorite base.",
-          "image": "/assets/menu/acai-pint.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650634"
-        },
-        {
-          "id": "vanilla-everwich",
-          "name": "Vanilla Everwich",
-          "shortPrice": "$5.49",
-          "price": "$5.49",
-          "ingredients": "Vanilla base sandwiched between two vegan oatmeal cookies.",
-          "image": "/assets/menu/vanilla-everwich.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506ab.6b217ae3a20762848f6506aa.6b217ae3a20762848f650631"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 212,
+  "totalCount": 213,
   "syncedDate": "2026-12-28",
   "source": "live"
 }

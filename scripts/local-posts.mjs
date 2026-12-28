@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "sandpoint-library-lego-open-play-build-a-bridge",
+    title: "Build a Bridge at Sandpoint Library’s Lego Open Play",
+    description: "Try a simple building challenge at Sandpoint Library on January 2 and plan a Spokane Valley stop for a Kids Bowl or PB Cacao Dream smoothie.",
+    category: "North Idaho",
+    date: "2026-12-28",
+    readMins: 4,
+    image: "/blog-img/sandpoint-downtown-first-bridge-kgrr-2009.webp",
+    imageAlt: "People crossing the street past brick storefronts in downtown Sandpoint, Idaho",
+    keywords: ["Sandpoint Library Lego Open Play", "January 2 Sandpoint", "North Idaho winter break", "Kids Bowl", "PB Cacao Dream"],
+    disclaimer: "Check the library’s event calendar and Everbowl’s holiday hours before traveling.",
+    body: `
+      <p>How far can a brick bridge reach before it needs another support? That’s a good question to bring to <a href="https://ebonnerlibrary.org/events/lego-open-play/">Lego Open Play at Sandpoint Library</a>. The library lists the next session for <strong>Saturday, January 2, 2027, from 1 to 3 p.m. Pacific</strong> in Karen’s Room. The program is listed for kids, and the library invites them to build and meet other builders. A bridge is one way to get started if someone is staring at the bricks and wondering what to make.</p>
+      <h2>Build something across a gap</h2>
+      <p>Ask your child to pick a gap the bridge needs to cross. It could be the width of a hand or room for a small brick vehicle. Have them start with two supports and see what pieces they can find to span the gap. Try it with the bricks that are available. A short piece that needs help to reach the other side can give them something interesting to figure out.</p>
+      <p>Once there’s a bridge, give it one job. Can something roll across it? Can a pretend boat fit under it? If the bridge comes apart or the opening is too small, ask what the builder wants to change first. Keep the rest of the structure in place if you can. Changing one detail at a time makes it easier to see what helped.</p>
+      <h2>Give siblings two different jobs</h2>
+      <p>One child can build while another makes a little vehicle or decides where the road should lead. Then trade jobs so both have a chance to change something. If they want to build separately, try making two bridges for the same gap and see where their designs differ.</p>
+      <p>Kids can skip the bridge idea and follow whatever catches their eye in the room. The point of open play is having time to make something at their own pace. Ask them for one detail they’re proud of before the pieces go back. On the ride home, see if they can describe it well enough for someone else to picture.</p>
+      <h2>Check the room and the holiday schedule</h2>
+      <p><a href="https://ebonnerlibrary.org/locations/sandpoint-library/">Sandpoint Library</a> is at <strong>1407 Cedar St., Sandpoint, Idaho</strong>. The branch lists Saturday hours of 10 a.m. to 5 p.m. and a closure on New Year’s Day. The January 2 program is in Karen’s Room. Check the event page before leaving, and call the library at 208-263-6930 if you have a question about the room or what to bring.</p>
+      <h2>Two menu picks for a Spokane Valley stop</h2>
+      <p>For younger builders who like choosing their own combination, find the Kids Bowl under <a href="https://everbowlspokane.com/#menu">Build Your Own on the Spokane Valley menu</a>. It’s a smaller bowl with a choice of base and toppings. For something to sip, find PB Cacao Dream under <a href="https://everbowlspokane.com/#menu">Smoothies on the Spokane Valley menu</a>. It blends Cacao Wow base, banana, cacao nibs, peanut butter, and almond milk.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store’s location page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Check holiday hours before making a stop and use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> if you’d like to order ahead.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Sandpoint,_ID.jpg">Downtown Sandpoint at First and Bridge, 2009</a> by Kgrr via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Converted to WebP. The photograph shows downtown Sandpoint.</small></p>
+    `
+  },
+  {
     slug: "potholes-state-park-frenchman-hills-first-day-hike",
     title: "Start the Year on the Frenchman Hills Trail at Potholes State Park",
     description: "Join the January 1 First Day Hike near Othello and plan a Spokane Valley stop for a Mango Majic bowl or Classic Avocado Toast.",
