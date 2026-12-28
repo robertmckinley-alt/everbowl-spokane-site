@@ -33,7 +33,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 #status{font-weight:500}#status.ok{color:var(--ok)}#status.bad{color:var(--bad)}
 .legend{display:flex;flex-wrap:wrap;gap:8px;font-size:13px}
 .chip{display:inline-block;padding:2px 8px;border-radius:6px;font-weight:500;white-space:nowrap}
-.O,.S{background:var(--open)}.M{background:var(--mid)}.C,.X,.L{background:var(--close)}.G{background:var(--mgr)}.S,.X{outline:1.5px dashed var(--mute);outline-offset:-1.5px}
+.O,.S{background:var(--open)}.M,.B,.N{background:var(--mid)}.C,.X,.L,.W{background:var(--close)}.G{background:var(--mgr)}.S,.X,.N,.W{outline:1.5px dashed var(--mute);outline-offset:-1.5px}
 </style>
 <section class="top">
 <h1>Everbowl Spokane crew schedule</h1>
@@ -46,7 +46,7 @@ button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
 </div>
 <p id="status" class="mute">Checking the rules.</p>
 <div class="legend">
-<span class="chip O">Open 6:45a to 2:00p</span><span class="chip S">Short open 6:45 to 10:00a</span><span class="chip M">Mid 10:00a to 4:00p</span><span class="chip M">Mid 2 (weekends) 11:00a to 5:00p</span><span class="chip C">Close 12:30 to 7:30p</span><span class="chip L">Late close 1:30 to 7:30p</span><span class="chip X">Short close 4:00 to 7:30p</span><span class="chip G">Manager 7:00a to 3:30p</span>
+<span class="chip O">Open 6:45a to 2:00p</span><span class="chip S">Short open 6:45 to 10:00a</span><span class="chip M">Mid (weekdays) 10:00a to 4:00p</span><span class="chip B">Long mid (weekends) 10:00a to 5:00p</span><span class="chip N">Short mid (weekends) 10:00a to 2:00p</span><span class="chip C">Close 12:30 to 7:30p</span><span class="chip L">Late close 1:30 to 7:30p</span><span class="chip W">Weekend close 2:00 to 7:30p</span><span class="chip X">Short close 4:00 to 7:30p</span><span class="chip G">Manager 7:00a to 3:30p</span>
 </div>
 </section>
 <style>
@@ -67,30 +67,32 @@ td.num,th.num{text-align:right}tr.foot td{font-weight:600;border-bottom:0}
 </section>
 <section class="wk">
 <h2>Break plan for every shift</h2>
-<p class="mute">The same times are printed under each shift in the weekly grids. Meals are unpaid and fully off duty. Rest breaks are 10 minutes, paid. Nobody works more than 3 hours without a break.</p>
+<p class="mute">The same times are printed under each shift in the weekly grids. House rule, stricter than state law: the first rest comes within 2 hours of clocking in, nobody works more than 2 hours without a break, and the order is rest, meal, rest. Meals are 30 minutes unpaid; rests are 10 minutes paid.</p>
 <div class="scroll"><table>
-<tr><th>Shift</th><th>On the clock</th><th>Rest breaks</th><th>Meal (30 min)</th><th class="num">Paid hrs</th></tr>
-<tr><td><span class="chip O">Open, first name listed</span></td><td>6:45a to 2:00p</td><td>8:15a and 12:15p</td><td>9:30 to 10:00a</td><td class="num">6.75</td></tr>
-<tr><td><span class="chip O">Open, second name</span></td><td>6:45a to 2:00p</td><td>8:30a and 12:30p</td><td>10:00 to 10:30a</td><td class="num">6.75</td></tr>
-<tr><td><span class="chip S">Short open</span></td><td>6:45 to 10:00a</td><td>8:30a</td><td>None owed under 5 hours</td><td class="num">3.25</td></tr>
-<tr><td><span class="chip M">Mid</span></td><td>10:00a to 4:00p</td><td>3:30p</td><td>1:00 to 1:30p</td><td class="num">5.5</td></tr>
-<tr><td><span class="chip M">Mid 2, weekends</span></td><td>11:00a to 5:00p</td><td>4:15p</td><td>2:00 to 2:30p</td><td class="num">5.5</td></tr>
-<tr><td><span class="chip C">Close, first name listed</span></td><td>12:30 to 7:30p</td><td>5:30p</td><td>3:00 to 3:30p</td><td class="num">6.5</td></tr>
-<tr><td><span class="chip C">Close, second name (weekends)</span></td><td>12:30 to 7:30p</td><td>5:45p</td><td>3:30 to 4:00p</td><td class="num">6.5</td></tr>
-<tr><td><span class="chip C">Close, third name (some weekends)</span></td><td>12:30 to 7:30p</td><td>2:30p and 6:15p</td><td>4:00 to 4:30p</td><td class="num">6.5</td></tr>
-<tr><td><span class="chip L">Late close (Shaean, Tue to Fri)</span></td><td>1:30 to 7:30p</td><td>5:45p</td><td>3:30 to 4:00p</td><td class="num">5.5</td></tr>
-<tr><td><span class="chip X">Short close</span></td><td>4:00 to 7:30p</td><td>6:00p</td><td>None owed under 5 hours</td><td class="num">3.5</td></tr>
-<tr><td><span class="chip G">Manager</span></td><td>7:00a to 3:30p</td><td>8:45a and 1:45p</td><td>10:30 to 11:00a</td><td class="num">8</td></tr>
+<tr><th>Shift</th><th>On the clock</th><th>First rest</th><th>Meal (30 min)</th><th>Second rest</th><th class="num">Paid hrs</th></tr>
+<tr><td><span class="chip O">Open, first name listed</span></td><td>6:45a to 2:00p</td><td>8:15a</td><td>9:30 to 10:00a</td><td>12:00p</td><td class="num">6.75</td></tr>
+<tr><td><span class="chip O">Open, second name</span></td><td>6:45a to 2:00p</td><td>8:30a</td><td>10:00 to 10:30a</td><td>12:30p</td><td class="num">6.75</td></tr>
+<tr><td><span class="chip S">Short open</span></td><td>6:45 to 10:00a</td><td>8:30a</td><td>None owed</td><td>None</td><td class="num">3.25</td></tr>
+<tr><td><span class="chip M">Mid, weekdays</span></td><td>10:00a to 4:00p</td><td>11:45a</td><td>1:15 to 1:45p</td><td>3:30p</td><td class="num">5.5</td></tr>
+<tr><td><span class="chip B">Long mid, weekends</span></td><td>10:00a to 5:00p</td><td>12:00p</td><td>2:00 to 2:30p</td><td>3:45p</td><td class="num">6.5</td></tr>
+<tr><td><span class="chip N">Short mid, weekends</span></td><td>10:00a to 2:00p</td><td>11:15a, 11:30a or 11:45a by listing order</td><td>None owed</td><td>None</td><td class="num">4</td></tr>
+<tr><td><span class="chip C">Close</span></td><td>12:30 to 7:30p</td><td>2:15p</td><td>3:00 to 3:30p</td><td>5:30p</td><td class="num">6.5</td></tr>
+<tr><td><span class="chip L">Late close (Shaean)</span></td><td>1:30 to 7:30p</td><td>2:45p</td><td>3:30 to 4:00p</td><td>5:45p</td><td class="num">5.5</td></tr>
+<tr><td><span class="chip W">Weekend close, first name listed</span></td><td>2:00 to 7:30p</td><td>3:15p</td><td>4:00 to 4:30p</td><td>6:00p</td><td class="num">5</td></tr>
+<tr><td><span class="chip W">Weekend close, second name</span></td><td>2:00 to 7:30p</td><td>3:30p</td><td>4:30 to 5:00p</td><td>6:15p</td><td class="num">5</td></tr>
+<tr><td><span class="chip X">Short close, weekdays</span></td><td>4:00 to 7:30p</td><td>6:00p</td><td>None owed</td><td>None</td><td class="num">3.5</td></tr>
+<tr><td><span class="chip G">Manager</span></td><td>7:00a to 3:30p</td><td>9:00a</td><td>11:00 to 11:30a</td><td>1:30p</td><td class="num">8</td></tr>
 </table></div>
 </section>
 <style>.rules{margin:0;padding-left:20px;display:flex;flex-direction:column;gap:6px;max-width:80ch}</style>
 <section class="wk">
 <h2>Rules every generated schedule follows</h2>
 <ul class="rules">
-<li>Weekdays: one full opener plus a short opener or a second full opener, one mid, one long closer and one short closer. Weekends: two openers, two mids, and a full-timer closing with one or two minors.</li>
+<li>Weekdays: one full opener plus a short opener or a second full opener, one mid, one long closer and one short closer.</li>
+<li>Weekends: two openers, one long mid and up to three short mids, so six are on from 10a to 2p; four are on until 5p; three close (a full-timer from 12:30p and two weekend closers from 2p).</li>
 <li>Full-timers (Alexis, Kylah, Breena, Alia) get five shifts and at least 32 paid hours a week, never six days in a row, never a close followed by an open. A full-timer is on every weekend open and close.</li>
-<li>Every shift over 5 hours has a 30 minute meal, including the mids, which now run 6 hours on the clock.</li>
-<li>Minors (Collins, Khloe, Sienna, assumed 16 or 17) take the short close every school night between them, plus one long weekend close each and sometimes a weekend mid. Never before 7a, never more than 4 hours on a school night, always with an adult.</li>
+<li>Every shift over 5 hours has a 30 minute meal. No shift is exactly 5 hours.</li>
+<li>Minors (Collins, Khloe, Sienna, assumed 16 or 17) take the short close every school night between them and work weekend closes and short mids. Never before 7a, never more than 4 hours on a school night, always with an adult.</li>
 <li>Lydia and Kaitlyn work short opens Monday to Friday and opens or mids on weekends. Trinity works a full open Monday, Wednesday and Friday every other week, starting the week of Jan 4. Shaean works a late close Tuesday to Friday, matching her Toast availability. Kaitlyn is off Sundays. Hailey opens and mids.</li>
 <li>Tenya is on Monday to Friday, 7:00a to 3:30p with a 30 minute meal.</li>
 <li>Washington breaks: a 30 minute meal between hour 2 and hour 5 of any shift over 5 hours, and a paid 10 minute rest per 4 hours worked with no stretch over 3 hours.</li>
@@ -100,14 +102,15 @@ td.num,th.num{text-align:right}tr.foot td{font-weight:600;border-bottom:0}
 </main>
 <script>
 // Scheduling engine: rules as of Dec 28, 2026, run in the browser.
-// Codes: O open, S short open, M mid, C close, L late close (1:00p start), X short close.
+// Codes: O open, S short open, M weekday mid, C close, L late close, X short close,
+//        B weekend long mid, N weekend short mid, W weekend close.
 const CREW=[
  {n:"Alexis Mills",t:"FT"},{n:"Kylah VanDergriend",t:"FT"},{n:"Breena McGinnity",t:"FT"},{n:"Alia Olson",t:"FT"},
  {n:"Kaitlyn Tracht",t:"LK"},{n:"Lydia Wilson",t:"LK"},{n:"Shaean Johnson",t:"PT"},{n:"Hailey Mejia",t:"PT"},{n:"Trinity Powell",t:"TR"},
  {n:"Collins Frates",t:"MIN"},{n:"Khloe Kelly",t:"MIN"},{n:"Sienna Palmer",t:"MIN"}];
 const MINORS=CREW.filter(e=>e.t==="MIN").map(e=>e.n);
 const EPOCH="2026-12-28"; // a Monday
-const PAID={O:6.75,S:3.25,M:5.5,C:6.5,L:5.5,X:3.5};
+const PAID={O:6.75,S:3.25,M:5.5,C:6.5,L:5.5,X:3.5,B:6.5,N:4,W:5};
 // Time off seen in Toast on Dec 28, 2026 (pending requests included).
 const OFF=new Set(["Hailey Mejia|2026-12-28","Kylah VanDergriend|2026-12-31","Kylah VanDergriend|2027-01-01","Shaean Johnson|2027-01-01","Shaean Johnson|2027-01-02","Shaean Johnson|2027-01-03","Shaean Johnson|2027-01-04",
  "Kaitlyn Tracht|2027-01-01","Kaitlyn Tracht|2027-01-11","Kaitlyn Tracht|2027-02-01","Alexis Mills|2027-01-08","Alexis Mills|2027-01-09","Alexis Mills|2027-01-10",
@@ -118,25 +121,25 @@ function periodStart(p){return addDays(EPOCH,28*p);}
 // wd: 0=Mon ... 6=Sun; absWeek counts weeks from EPOCH
 function avail(e,wd,s,absWeek){
   const we=wd>=5;
-  if(e.t==="FT")return "OMC".includes(s);
-  if(e.t==="LK")return we?"OM".includes(s)&&(e.n!=="Kaitlyn Tracht"||wd===5):s==="S"; // weekday short opens; weekend opens and mids (Kaitlyn: Saturday only)
+  if(e.t==="FT")return (we?"OCBN":"OMC").includes(s);
+  if(e.t==="LK")return !we?s==="S":e.n==="Kaitlyn Tracht"?wd===5&&"ON".includes(s):"OBN".includes(s); // weekday short opens; weekend opens and mids (Kaitlyn: Saturday only)
   if(e.t==="TR")return absWeek%2===1&&[0,2,4].includes(wd)&&s==="O"; // every other week: Mon, Wed, Fri full open
   if(e.t==="MIN"){
     if(s==="X")return e.n==="Collins Frates"?[0,2,4].includes(wd):e.n==="Khloe Kelly"?[1,3,4].includes(wd):!we;
-    return we&&"MC".includes(s);
+    return we&&"WN".includes(s);
   }
   if(e.n==="Shaean Johnson")return s==="L"&&wd>=1&&wd<=4;        // late close only, Tuesday to Friday
-  if(e.n==="Hailey Mejia")return "OM".includes(s);
+  if(e.n==="Hailey Mejia")return (we?"ON":"OM").includes(s);
   return false;
 }
-// Minors: a short close every school night between them, one long weekend close each, plus a weekend mid for Khloe.
 // Availability on a real date: the weekly pattern minus time off.
 function av(e,d,s,p){return avail(e,d%7,s,p*4+Math.floor(d/7))&&!OFF.has(e.n+"|"+addDays(periodStart(p),d));}
+// Minors: a short close every school night between them, and both weekend days: two weekend closes and one short mid per day.
 function minorPlan(absWeek){
-  const r=absWeek%3,a=MINORS[r],b=MINORS[(r+1)%3],c=MINORS[(r+2)%3],odd=absWeek%2===1,plan={};
+  const r=absWeek%3,a=MINORS[r],b=MINORS[(r+1)%3],c=MINORS[(r+2)%3],plan={};
   MINORS.forEach(n=>plan[n]={});
-  plan[a][5]="C";plan[b][6]="C";plan[c][odd?6:5]="C";
-  const k="Khloe Kelly";plan[k][plan[k][5]?6:5]="M";
+  plan[a][5]="W";plan[b][5]="W";plan[c][5]="N";
+  plan[c][6]="W";plan[a][6]="W";plan[b][6]="N";
   ["Collins Frates","Sienna Palmer","Collins Frates","Sienna Palmer","Khloe Kelly"].forEach((n,wd)=>plan[n][wd]="X");
   return plan;
 }
@@ -161,15 +164,16 @@ function attempt(p,tail,rand){
       for(const e of CREW){if(!types.includes(e.t)||S[e.n][d])continue;
         const s=[...codes].find(k=>av(e,d,k,p));if(!s)continue;
         const c=wk(e.n);if(c>=CAP[e.t]||run(e.n)>=5)continue;
-        if("OS".includes(s)&&"CLX".includes(at(e.n,d-1)||"."))continue;
-        let left=0;for(let i=wd;i<7;i++)if(!S[e.n][w*7+i]&&[..."OSMCL"].some(k=>av(e,w*7+i,k,p)))left++;
+        if("OS".includes(s)&&"CLXW".includes(at(e.n,d-1)||"."))continue;
+        let left=0;for(let i=wd;i<7;i++)if(!S[e.n][w*7+i]&&[..."OSMCLBN"].some(k=>av(e,w*7+i,k,p)))left++;
         const sc=(TARGET[e.t]-c)/Math.max(left,1)+rand()*0.35+(e.t==="FT"?ftBonus:0);
         if(sc>bs){bs=sc;best=e;bk=s;}}
       if(best)S[best.n][d]=bk;else unfilled++;return best;};
     if(we){
       pick("C",["FT"],0);pick("O",["FT"],0);              // a full-timer leads weekend closes and opens
-      for(let i=on("M");i<2;i++)pick("M",["PT","LK","FT"],rand()<0.5?0.3:-0.6);
+      pick("B",["LK","FT"],rand()<0.5?0.4:-0.4);
       pick("O",["LK","PT","FT"],rand()<0.5?0.3:-0.6);
+      for(let i=on("N");i<3;i++){if(!pick("N",["PT","LK"],0))unfilled--;}
     }else{
       pick("CL",["FT","PT"],0.35);                        // one long closer; the minor short-closes beside them
       pick("M",["PT","FT"],rand()<0.6?0.3:-0.8);
@@ -194,13 +198,15 @@ function cost(S,p,tail){
   const at=(n,d)=>d<0?(tail&&tail[n]?tail[n][5+d]:null):S[n][d];let c=0;const tot={};
   for(const e of CREW){if(e.t==="MIN"||e.t==="TR")continue;tot[e.n]=0;
     for(let d=0;d<28;d++){const k=S[e.n][d];if(!k)continue;
-      if("OS".includes(k)&&"CLX".includes(at(e.n,d-1)||"."))c+=1000;
+      if("OS".includes(k)&&"CLXW".includes(at(e.n,d-1)||"."))c+=1000;
+      if(k==="N"&&e.t==="FT")c+=15;
       let r=1;for(let i=d-1;i>=d-5;i--){if(at(e.n,i))r++;else break;}if(r>5)c+=1000;}
     for(let w=0;w<4;w++){let n=0;for(let i=w*7;i<w*7+7;i++)if(S[e.n][i])n++;tot[e.n]+=n;
       if(e.t==="FT"){const h=weekHours(S,e.n,w);c+=Math.abs(5-n)*60;if(h<FT_MIN_HOURS)c+=80+(FT_MIN_HOURS-h)*12;}
       else if(false){}
       else{if(n>CAP[e.t])c+=1000;if(e.t==="LK")c+=n<2?(2-n)*25:0;else c+=n<1?40:n<2?6:0;}}}
   for(let d=0;d<28;d++){c+=1000*missing(S,d).length;
+    if(d%7>=5&&CREW.filter(e=>S[e.n][d]==="N").length<3)c+=12;
     if(d%7>=5&&!CREW.some(e=>e.t==="FT"&&S[e.n][d]==="O"))c+=1000;}
   const sp=t=>{const v=CREW.filter(e=>e.t===t).map(e=>tot[e.n]);return Math.max(...v)-Math.min(...v);};
   return c+sp("PT")*3+sp("LK")*3;
@@ -209,8 +215,8 @@ function cost(S,p,tail){
 function missing(S,d){
   const we=d%7>=5,n=k=>CREW.filter(e=>S[e.n][d]===k).length,out=[];
   if(n("O")+n("S")<2)out.push(n("O")&&!n("S")&&!we?"S":"O");
-  if(n("M")<(we?2:1))out.push("M");
-  if(we?!CREW.some(e=>e.t==="FT"&&S[e.n][d]==="C"):n("C")+n("L")<1)out.push("C");
+  if(!we){if(n("M")<1)out.push("M");if(n("C")+n("L")<1)out.push("C");}
+  else{if(n("B")<1)out.push("B");if(n("N")<2)out.push("N");if(!CREW.some(e=>e.t==="FT"&&S[e.n][d]==="C"))out.push("C");}
   return out;
 }
 // Improve a draft by handing single shifts to someone else, or flipping a weekday second opener between short and full.
@@ -220,9 +226,10 @@ function improve(S,p,tail,rand){
     const T=25*(1-it/30000)+0.3,d=Math.floor(rand()*28),wd=d%7,aw=p*4+Math.floor(d/7);
     const a=movable[Math.floor(rand()*movable.length)],b=movable[Math.floor(rand()*movable.length)];
     const ka=S[a.n][d],kb=S[b.n][d];
-    if(!kb){const gap=missing(S,d);                // fill a hole left by the draft
-      if(gap.length){const k=[gap[0],gap[0]==="O"?"S":gap[0]==="C"?"L":gap[0]].find(x=>av(b,d,x,p)&&(x!=="C"||wd<5||b.t==="FT"));
-        if(k){S[b.n][d]=k;const nc=cost(S,p,tail);if(nc<cur)cur=nc;else S[b.n][d]=null;}continue;}}
+    if(!kb){const gap=missing(S,d);                // fill a hole left by the draft, or add a third weekend short mid
+      const want=gap.length?gap:(wd>=5&&CREW.filter(e=>S[e.n][d]==="N").length<3&&b.t!=="FT"?["N"]:[]);
+      if(want.length){const k=[want[0],want[0]==="O"?"S":want[0]==="C"?"L":want[0]].find(x=>av(b,d,x,p)&&(x!=="C"||wd<5||b.t==="FT"));
+        if(k){S[b.n][d]=k;const nc=cost(S,p,tail);if(nc<cur)cur=nc;else S[b.n][d]=null;}if(gap.length)continue;}}
     if(a===b||!ka)continue;
     let na=null,nb=null;
     if(!kb){                                   // give a's shift to b
@@ -244,25 +251,33 @@ function improve(S,p,tail,rand){
   return cur;
 }
 function generate(p,tail,variant){
-  const rand=rng(p*7919+(variant||0)*104729+17);let best=null;
-  for(let i=0;i<40;i++){const a=attempt(p,tail,rand);if(!best||a.pen<best.pen)best=a;}
-  let S=best.S,bc=improve(S,p,tail,rand);
-  for(let t=0;t<3&&bc>=80;t++){const a=attempt(p,tail,rand),c=improve(a.S,p,tail,rand);if(c<bc){bc=c;S=a.S;}}
-  return S;
+  let best=null,bestBad=1e9;
+  for(let tryNo=0;tryNo<5;tryNo++){                 // redraw quietly if a draft still breaks a rule
+    const rand=rng(p*7919+(variant||0)*104729+tryNo*999983+17);let draft=null;
+    for(let i=0;i<40;i++){const a=attempt(p,tail,rand);if(!draft||a.pen<draft.pen)draft=a;}
+    improve(draft.S,p,tail,rand);
+    const bad=validate(draft.S,p,tail).length;
+    if(bad<bestBad){bestBad=bad;best=draft.S;}
+    if(!bad)break;
+  }
+  return best;
 }
 function tailOf(S){const t={};for(const n in S)t[n]=S[n].slice(23);return t;}
 function validate(S,p,tail){
   const bad=[];const at=(n,d)=>d<0?(tail&&tail[n]?tail[n][5+d]:null):S[n][d];
   for(let d=0;d<28;d++){const wd=d%7,we=wd>=5,aw=p*4+Math.floor(d/7),day="Day "+(d+1)+": ";
     const on=k=>CREW.filter(e=>S[e.n][d]===k),mn=k=>on(k).filter(e=>e.t==="MIN").length;
-    for(const k of "OSMCLX")for(const e of on(k))if(!av(e,d,k,p))bad.push(day+e.n+" is not available for "+k);
+    for(const k of "OSMCLXBNW")for(const e of on(k))if(!av(e,d,k,p))bad.push(day+e.n+" is not available for "+k);
     if(on("O").length+on("S").length!==2||on("S").length>1||!on("O").length)bad.push(day+"openers are wrong");
-    if(on("M").length!==(we?2:1))bad.push(day+"mid coverage is wrong");
-    if(we){if(on("C").length-mn("C")!==1||mn("C")<1||mn("C")>2||!on("C").some(e=>e.t==="FT"))bad.push(day+"closers are wrong");
-      if(!on("O").some(e=>e.t==="FT"))bad.push(day+"no full-timer on the open");}
-    else if(on("C").length+on("L").length!==1||on("X").length!==1)bad.push(day+"needs one long and one short closer");
-    if(!we&&on("X").length===0){}
-    for(const e of CREW){if("OS".includes(S[e.n][d]||".")&&"CLX".includes(at(e.n,d-1)||"."))bad.push(day+e.n+" closes then opens");
+    if(we){if(on("C").length!==1||on("C")[0].t!=="FT")bad.push(day+"needs one full-timer on the long close");
+      if(!on("O").some(e=>e.t==="FT"))bad.push(day+"no full-timer on the open");
+      if(on("B").length!==1)bad.push(day+"needs one long mid");
+      if(on("N").length<2||on("N").length>3)bad.push(day+"needs two or three short mids");
+      if(on("W").length<1||on("W").length>2)bad.push(day+"weekend closers are wrong");
+      if(on("M").length||on("X").length||on("L").length||on("S").length)bad.push(day+"weekday shift on a weekend");}
+    else{if(on("M").length!==1)bad.push(day+"mid coverage is wrong");
+      if(on("C").length+on("L").length!==1||on("X").length!==1)bad.push(day+"needs one long and one short closer");}
+    for(const e of CREW){if("OS".includes(S[e.n][d]||".")&&"CLXW".includes(at(e.n,d-1)||"."))bad.push(day+e.n+" closes then opens");
       let r=0;for(let i=d;i>=d-5;i--){if(at(e.n,i))r++;else break;}if(r>5)bad.push(day+e.n+" works 6 days running");}}
   for(const e of CREW)for(let w=0;w<4;w++){const wkc=S[e.n].slice(w*7,w*7+7),h=weekHours(S,e.n,w),wkn="Week "+(w+1)+": ";
     if(e.t==="MIN"){if(h>20)bad.push(wkn+e.n+" over 20 hours");if(wkc.filter(Boolean).length<2)bad.push(wkn+e.n+" has fewer than two shifts");
@@ -276,21 +291,24 @@ function validate(S,p,tail){
 // Clock times and breaks for a shift; pos is the person's place among those on the same shift that day.
 function shiftInfo(k,pos){
   switch(k){
-    case "O":return pos?{t:"6:45a-2:00p",rest:"8:30a, 12:30p",meal:"10:00-10:30a"}:{t:"6:45a-2:00p",rest:"8:15a, 12:15p",meal:"9:30-10:00a"};
+    case "O":return pos?{t:"6:45a-2:00p",rest:"8:30a, 12:30p",meal:"10:00-10:30a"}:{t:"6:45a-2:00p",rest:"8:15a, 12:00p",meal:"9:30-10:00a"};
     case "S":return {t:"6:45-10:00a",rest:"8:30a",meal:""};
-    case "M":return pos?{t:"11:00a-5:00p",rest:"4:15p",meal:"2:00-2:30p"}:{t:"10:00a-4:00p",rest:"3:30p",meal:"1:00-1:30p"};
-    case "C":return [{t:"12:30-7:30p",rest:"5:30p",meal:"3:00-3:30p"},{t:"12:30-7:30p",rest:"5:45p",meal:"3:30-4:00p"}][pos]||{t:"12:30-7:30p",rest:"2:30p, 6:15p",meal:"4:00-4:30p"};
-    case "L":return {t:"1:30-7:30p",rest:"5:45p",meal:"3:30-4:00p"};
+    case "M":return {t:"10:00a-4:00p",rest:"11:45a, 3:30p",meal:"1:15-1:45p"};
+    case "B":return {t:"10:00a-5:00p",rest:"12:00p, 3:45p",meal:"2:00-2:30p"};
+    case "N":return {t:"10:00a-2:00p",rest:["11:15a","11:30a","11:45a"][pos]||"11:45a",meal:""};
+    case "C":return {t:"12:30-7:30p",rest:"2:15p, 5:30p",meal:"3:00-3:30p"};
+    case "L":return {t:"1:30-7:30p",rest:"2:45p, 5:45p",meal:"3:30-4:00p"};
+    case "W":return pos?{t:"2:00-7:30p",rest:"3:30p, 6:15p",meal:"4:30-5:00p"}:{t:"2:00-7:30p",rest:"3:15p, 6:00p",meal:"4:00-4:30p"};
     case "X":return {t:"4:00-7:30p",rest:"6:00p",meal:""};
-    case "G":return {t:"7:00a-3:30p",rest:"8:45a, 1:45p",meal:"10:30-11:00a"};
+    case "G":return {t:"7:00a-3:30p",rest:"9:00a, 1:30p",meal:"11:00-11:30a"};
   }
 }
 function posOf(S,n,d){const k=S[n][d];return CREW.filter(e=>S[e.n][d]===k).map(e=>e.n).indexOf(n);}
-const P0={"Alexis Mills": ".OMOC.CCMCM...O..CMOO.MOO.OC", "Kylah VanDergriend": "CMO..OOM.OC.OCM.OOO.CMO.OC.O", "Breena McGinnity": "OO.OMC..C.OMOOC.OM.OOOOC.MC.", "Alia Olson": "M.C.OOO.OMOOC.OOM.OC.C.MC.OO", "Kaitlyn Tracht": "..S..M..S...M..S...M.....SM.", "Lydia Wilson": "S...S..S.....O...S.M......MM", "Shaean Johnson": ".L.L.......L...LL.L...L.....", "Hailey Mejia": "...M.M......MM.M....M...M...", "Trinity Powell": ".......O.O.O.........O.O.O..", "Collins Frates": "..X..CMX.X..C...X..CMX...X.C", "Khloe Kelly": "....XCM...XX.C.X....C.X...CM", "Sienna Palmer": "XX.X..C.X...CMX..XXC...XX..C"};
-const MGR="Tenya Benjamin",LAB={O:"Open",S:"Short open",M:"Mid",C:"Close",L:"Late close",X:"Short close",G:"Mgr"};
+const P0={"Alexis Mills": "C.OMC.OCMMC...O..OMBB.OM.CBO", "Kylah VanDergriend": "OCM..BOMC.O.OO.O.MOCC.C.MOOO", "Breena McGinnity": "OM.O.CB.O.OMBCC.MC.OOOO..MCC", "Alia Olson": "MO..OOC.OOM.CB.MOO.OOCM.O.OB", "Kaitlyn Tracht": ".SSS.N.....SN..S..SN...SS.N.", "Lydia Wilson": "....SNNS....NNS.S..NN.....NN", "Shaean Johnson": "..LL.....L.L...LL.L....LL...", "Hailey Mejia": "....MON.....OOM....NNM.....N", "Trinity Powell": ".......O.O.O.........O.O.O..", "Collins Frates": "..X.XNWX....WW..X.XWWX...XNW", "Khloe Kelly": "...X.WW...XX.W.X....W.X...WW", "Sienna Palmer": "XX...WN.XX..WNX..X.WN..XX.WN"};
+const MGR="Tenya Benjamin",LAB={O:"Open",S:"Short open",M:"Mid",B:"Long mid",N:"Short mid",C:"Close",L:"Late close",W:"Weekend close",X:"Short close",G:"Mgr"};
 let state={p:0,v:{}};const cache={};
-try{const s=JSON.parse(localStorage.getItem("everbowl-schedule-v3"));if(s&&typeof s.p==="number")state={p:s.p,v:s.v||{}};}catch(e){}
-function save(){try{localStorage.setItem("everbowl-schedule-v3",JSON.stringify(state));}catch(e){}}
+try{const s=JSON.parse(localStorage.getItem("everbowl-schedule-v4"));if(s&&typeof s.p==="number")state={p:s.p,v:s.v||{}};}catch(e){}
+function save(){try{localStorage.setItem("everbowl-schedule-v4",JSON.stringify(state));}catch(e){}}
 function sched(p){
   const key=p+":"+Array.from({length:p+1},(_,i)=>state.v[i]||0).join(",");
   if(cache[key])return cache[key];
@@ -320,7 +338,7 @@ function render(){
     for(const r of rows){const tr=el("tr"),nm=el("td",null,r.n);nm.append(el("span","tag",tag[r.t]));tr.append(nm);let h=0;
       for(let i=0;i<7;i++){const d=w*7+i,td=el("td");let k=r.t==="MGR"?(i<5?"G":null):S[r.n][d];
         if(k){const pos=k==="G"?0:posOf(S,r.n,d),inf=shiftInfo(k,pos);
-          td.append(el("span","chip "+k,k==="M"&&pos===1?"Mid 2":LAB[k]));
+          td.append(el("span","chip "+k,LAB[k]));
           td.append(el("span","brk",inf.t));td.append(el("span","brk","Rest "+inf.rest));
           if(inf.meal)td.append(el("span","brk","Meal "+inf.meal));
           h+=k==="G"?8:PAID[k];if(k!=="G")count[i]++;}
@@ -335,9 +353,9 @@ function render(){
 function csv(){
   const S=sched(state.p),start=periodStart(state.p),out=[["Date","Day","Shift","Clock in-out","Employee","Rest break","Meal"]];
   for(let d=0;d<28;d++){const iso=addDays(start,d),day=fmt(iso,{weekday:"short"});
-    const row=(n,k,pos)=>{const inf=shiftInfo(k,pos);out.push([iso,day,k==="M"&&pos===1?"Mid 2":k==="G"?"Manager":LAB[k],inf.t,n,inf.rest.replace(", "," and "),inf.meal||"none"]);};
+    const row=(n,k,pos)=>{const inf=shiftInfo(k,pos);out.push([iso,day,k==="G"?"Manager":LAB[k],inf.t,n,inf.rest.replace(", "," and "),inf.meal||"none"]);};
     if(d%7<5)row(MGR,"G",0);
-    for(const k of "OSMCLX")CREW.filter(e=>S[e.n][d]===k).forEach((e,i)=>row(e.n,k,i));}
+    for(const k of "OSMBNCLWX")CREW.filter(e=>S[e.n][d]===k).forEach((e,i)=>row(e.n,k,i));}
   return out.map(r=>r.join(",")).join("\n");
 }
 function go(f){f();save();render();window.scrollTo(0,0);}
