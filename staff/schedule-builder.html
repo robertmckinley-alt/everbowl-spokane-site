@@ -95,6 +95,7 @@ td.num,th.num{text-align:right}tr.foot td{font-weight:600;border-bottom:0}
 <li>Minors (Collins, Khloe, Sienna, assumed 16 or 17) take the short close every school night between them and work weekend closes and short mids. Never before 7a, never more than 4 hours on a school night, always with an adult.</li>
 <li>Lydia and Kaitlyn work short opens Monday to Friday and opens or mids on weekends. Trinity works a full open Monday, Wednesday and Friday every other week, starting the week of Jan 4. Shaean works a late close Tuesday to Friday, matching her Toast availability. Kaitlyn is off Sundays. Hailey opens and mids.</li>
 <li>Tenya is on Monday to Friday, 7:00a to 3:30p with a 30 minute meal.</li>
+<li>New Year's Day, Jan 1: the store opens at 9a. Openers work 8:45a to 2:00p and Tenya 8:30a to 5:00p that day.</li>
 <li>Washington breaks: a 30 minute meal between hour 2 and hour 5 of any shift over 5 hours, and a paid 10 minute rest per 4 hours worked with no stretch over 3 hours.</li>
 <li>Time off and availability were read from Toast on Dec 28, 2026, including pending requests through April 1. Anything entered in Toast after that, and Khloe's week-by-week availability beyond Jan 24, is not known to generated periods. The crew list lives in this page's code.</li>
 </ul>
@@ -304,8 +305,16 @@ function shiftInfo(k,pos){
   }
 }
 function posOf(S,n,d){const k=S[n][d];return CREW.filter(e=>S[e.n][d]===k).map(e=>e.n).indexOf(n);}
-const P0={"Alexis Mills": "C.OMC.OCMMC...O..OMBB.OM.CBO", "Kylah VanDergriend": "OCM..BOMC.O.OO.O.MOCC.C.MOOO", "Breena McGinnity": "OM.O.CB.O.OMBCC.MC.OOOO..MCC", "Alia Olson": "MO..OOC.OOM.CB.MOO.OOCM.O.OB", "Kaitlyn Tracht": ".SSS.N.....SN..S..SN...SS.N.", "Lydia Wilson": "....SNNS....NNS.S..NN.....NN", "Shaean Johnson": "..LL.....L.L...LL.L....LL...", "Hailey Mejia": "....MON.....OOM....NNM.....N", "Trinity Powell": ".......O.O.O.........O.O.O..", "Collins Frates": "..X.XNWX....WW..X.XWWX...XNW", "Khloe Kelly": "...X.WW...XX.W.X....W.X...WW", "Sienna Palmer": "XX...WN.XX..WNX..X.WN..XX.WN"};
+const P0={"Alexis Mills": "C.MOC.OMOMO....OM.OOBO.MO.OB", "Kylah VanDergriend": "MOO..CBOC..MBOM.OO.CC.MO.CBO", "Breena McGinnity": ".OC.MBOC.OM.OCC.C.MOOMO.O.CC", "Alia Olson": "O..OOOC.M.OOCBO..MCBOC..CMOO", "Kaitlyn Tracht": "S.S..O..S...N..SSS.N..S...N.", "Lydia Wilson": ".....NN.....NNS...SNN....SNN", "Shaean Johnson": ".L.L.....LLL...L.L....LL....", "Hailey Mejia": ".M.MO.......OO.M...NN...M..N", "Trinity Powell": ".......O.O.O.........O.O.O..", "Collins Frates": "..X..WWX....WW..X.XWWX...XNW", "Khloe Kelly": "...XXNW...XX.W.X....W.X...WW", "Sienna Palmer": "XX...WN.XX..WNX..X.WN..XX.WN"};
 const MGR="Tenya Benjamin",LAB={O:"Open",S:"Short open",M:"Mid",B:"Long mid",N:"Short mid",C:"Close",L:"Late close",W:"Weekend close",X:"Short close",G:"Mgr"};
+// New Year's Day 2027: the store opens at 9a, so openers and the manager start later.
+const LATE="2027-01-01";
+function infoFor(k,pos,iso){
+  if(iso===LATE&&k==="O")return pos?{t:"8:45a-2:00p",rest:"10:30a, 1:15p",meal:"11:45a-12:15p"}:{t:"8:45a-2:00p",rest:"10:15a, 1:00p",meal:"11:15-11:45a"};
+  if(iso===LATE&&k==="G")return {t:"8:30a-5:00p",rest:"10:30a, 3:00p",meal:"12:30-1:00p"};
+  return shiftInfo(k,pos);
+}
+const paidFor=(k,iso)=>k==="G"?8:iso===LATE&&k==="O"?4.75:PAID[k];
 let state={p:0,v:{}};const cache={};
 try{const s=JSON.parse(localStorage.getItem("everbowl-schedule-v4"));if(s&&typeof s.p==="number")state={p:s.p,v:s.v||{}};}catch(e){}
 function save(){try{localStorage.setItem("everbowl-schedule-v4",JSON.stringify(state));}catch(e){}}
@@ -337,11 +346,11 @@ function render(){
     const count=Array(7).fill(0);let total=0;
     for(const r of rows){const tr=el("tr"),nm=el("td",null,r.n);nm.append(el("span","tag",tag[r.t]));tr.append(nm);let h=0;
       for(let i=0;i<7;i++){const d=w*7+i,td=el("td");let k=r.t==="MGR"?(i<5?"G":null):S[r.n][d];
-        if(k){const pos=k==="G"?0:posOf(S,r.n,d),inf=shiftInfo(k,pos);
+        if(k){const pos=k==="G"?0:posOf(S,r.n,d),iso=addDays(start,d),inf=infoFor(k,pos,iso);
           td.append(el("span","chip "+k,LAB[k]));
           td.append(el("span","brk",inf.t));td.append(el("span","brk","Rest "+inf.rest));
           if(inf.meal)td.append(el("span","brk","Meal "+inf.meal));
-          h+=k==="G"?8:PAID[k];if(k!=="G")count[i]++;}
+          h+=paidFor(k,iso);if(k!=="G")count[i]++;}
         tr.append(td);}
       tr.append(el("td","num",String(h)));hrs[r.n][w]=h;if(r.t!=="MGR")total+=h;tb.append(tr);}
     const ft=el("tr","foot");ft.append(el("td",null,"Crew on the schedule"));count.forEach(c=>ft.append(el("td",null,String(c))));ft.append(el("td","num",String(total)));tb.append(ft);
@@ -353,7 +362,7 @@ function render(){
 function csv(){
   const S=sched(state.p),start=periodStart(state.p),out=[["Date","Day","Shift","Clock in-out","Employee","Rest break","Meal"]];
   for(let d=0;d<28;d++){const iso=addDays(start,d),day=fmt(iso,{weekday:"short"});
-    const row=(n,k,pos)=>{const inf=shiftInfo(k,pos);out.push([iso,day,k==="G"?"Manager":LAB[k],inf.t,n,inf.rest.replace(", "," and "),inf.meal||"none"]);};
+    const row=(n,k,pos)=>{const inf=infoFor(k,pos,iso);out.push([iso,day,k==="G"?"Manager":LAB[k],inf.t,n,inf.rest.replace(", "," and "),inf.meal||"none"]);};
     if(d%7<5)row(MGR,"G",0);
     for(const k of "OSMBNCLWX")CREW.filter(e=>S[e.n][d]===k).forEach((e,i)=>row(e.n,k,i));}
   return out.map(r=>r.join(",")).join("\n");
