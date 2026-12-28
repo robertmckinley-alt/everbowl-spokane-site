@@ -7478,4 +7478,52 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
     `,
   },
+
+  {
+    slug: "dry-january-mocktail-transition-spokane-valley",
+    title: "Thinking About Dry January? Start the Transition Before New Year's Eve, Not After",
+    description:
+      "Dry January is easier when the habit starts a few days early. Here's a Spokane Valley guide to building a real alcohol-free routine before the resolution pressure hits.",
+    category: "Health",
+    date: "2026-12-28",
+    readMins: 5,
+    image: "/blog-img/dates-cup.jpg",
+    imageAlt: "Dates Cup from Everbowl",
+    keywords: [
+      "dry january spokane valley",
+      "alcohol free drinks spokane",
+      "mocktail alternatives everbowl",
+      "new year's resolution nutrition",
+    ],
+    body: `<p>By December 28th, a lot of Spokane Valley households have already started talking about Dry January, even if the actual plan doesn't start until the calendar flips. It's become one of the most common New Year's resets out there, and for good reason: a full month off alcohol is long enough to notice real differences in sleep, energy, and how mornings feel, without asking for a permanent lifestyle overhaul. The problem isn't the idea. It's the timing. Most people wait until January 1st to make the switch, which means the first attempt at a new habit lands on the same day as a holiday hangover, a houseful of leftover party food, and zero routine to lean on. That's a hard way to start anything.</p>
+
+      <h2>Why the first few days are the ones that actually fail</h2>
+      <p>Dry January doesn't usually fall apart in week three because someone finally cracks under pressure. It falls apart in the first 72 hours, because the only plan was "don't drink," with nothing built in to replace the habit it's competing against — the glass in hand at 6pm, the toast at a gathering, the wind-down ritual at the end of a long day. Willpower alone is a thin strategy against a routine that's been in place for months. The fix isn't more discipline. It's starting the swap a few days early, while the stakes are lower and there's still room to figure out what actually works before January 1st makes it official.</p>
+      <ul>
+        <li><strong>Starting cold on January 1st stacks two hard things at once.</strong> A new habit and a holiday comedown don't belong on the same day.</li>
+        <li><strong>The habit that needs replacing is often the ritual, not the alcohol itself.</strong> It's the 6pm pour, the toast, the "something in hand" at a party — all of that needs a real substitute, not just an absence.</li>
+        <li><strong>A few practice days change the whole month.</strong> Trying the swap on December 28th through 31st means the system is already working by the time resolutions officially start.</li>
+      </ul>
+
+      <blockquote>Dry January doesn't start on a date on the calendar. It starts the first time you reach for something else instead, and that can happen this week just as easily as next.</blockquote>
+
+      <h2>Building a real alcohol-free routine this week</h2>
+      <p>The easiest way to make an alcohol-free month stick is to have something you actually want to reach for, not just a rule about what you're avoiding. Everbowl Spokane, at <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>, has a full lineup built for exactly this kind of swap. A <a href="/#sips">Strawberry Lemonade</a> or <a href="/#sips">Dragon Fruit Lemonade</a> covers the "something bright and a little celebratory" slot that a cocktail usually fills at a gathering — real flavor, a little bit of an occasion, nothing to undo it the next morning. For the end-of-day wind-down ritual, a <a href="/#smoothies">Pitaya Paradise</a> smoothie works the same way a glass of wine does for a lot of people: a signal that the workday's over and it's time to switch gears, just built from real fruit instead of alcohol.</p>
+
+      <ol>
+        <li><strong>Pick your replacement ritual before January 1st.</strong> Decide now what fills the 6pm slot — a specific drink, not just "water," since "just water" rarely beats the habit it's replacing.</li>
+        <li><strong>Practice it at least once this week.</strong> Order a Strawberry Lemonade or Dragon Fruit Lemonade sometime between now and New Year's Eve so it's already a known, enjoyed option by the time the month officially starts.</li>
+        <li><strong>Have a plan for parties, not just home.</strong> A lemonade in hand at a New Year's Eve gathering removes the moment where it's easiest to cave — nobody has to ask what you're drinking.</li>
+        <li><strong>Order ahead for busy nights.</strong> <a href="/#order">Order online</a> so the alcohol-free option is as fast and easy as pouring a drink at home, which matters more than it sounds like on a tired weeknight.</li>
+      </ol>
+
+      <h2>What a month off actually tends to change</h2>
+      <p>Everyone's body responds a little differently, but the pattern people report most often during an alcohol-free month is better and more consistent sleep, steadier energy through the afternoon instead of a mid-day crash, and a noticeable difference in how mornings feel generally. None of that is a guarantee, and it's worth talking to a doctor about anything specific to your own health — but it's also exactly the kind of thing that's easy to miss if the only measure of success is "did I drink or not." Tracking how you actually feel, not just the rule you're following, tends to be what keeps a Dry January going past the first discouraging Tuesday.</p>
+
+      <h2>Start now, not later</h2>
+      <p>The version of Dry January that actually survives the full month is the one that starts building momentum before the calendar forces it. This week — between Christmas wind-down and New Year's Eve — is the easiest stretch all year to try out a real alcohol-free routine with low stakes and no pressure attached to it yet. Stop by Everbowl Spokane Valley for a Strawberry Lemonade, a Dragon Fruit Lemonade, or a Pitaya Paradise smoothie, and let December 28th through 31st be the quiet practice run that makes January 1st feel like a continuation instead of a cold start. Check the full <a href="/#menu">menu</a> for more of what's on hand when the usual 6pm ritual needs a real substitute.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about alcohol use or changes to their drinking should talk with a doctor or qualified health professional.</em></p>
+    `,
+  },
 ];

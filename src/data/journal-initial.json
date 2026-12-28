@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "dry-january-mocktail-transition-spokane-valley",
+      "title": "Thinking About Dry January? Start the Transition Before New Year's Eve, Not After",
+      "category": "Health",
+      "dateLabel": "December 28, 2026",
+      "isoDate": "2026-12-28",
+      "excerpt": "Dry January is easier when the habit starts a few days early. Here's a Spokane Valley guide to building a real alcohol-free routine before the resolution pressure hits.",
+      "image": "/blog-img/dates-cup.jpg",
+      "imageAlt": "Dates Cup from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/dry-january-mocktail-transition-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "cold-brew-cinnamon-foam",
+          "name": "Cold Brew with Cinnamon Cold Foam",
+          "shortPrice": "$6.99",
+          "price": "$6.99 / $7.99",
+          "ingredients": "Chilled cold brew topped with cinnamon cold foam, Regular or Large.",
+          "image": "/assets/menu/cold-brew-cinnamon-foam.png",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
+        },
+        {
+          "id": "oats-whatever-bowl",
+          "name": "Oats Whatever Bowl",
+          "shortPrice": "$7.99",
+          "price": "$7.99",
+          "ingredients": "Everoats overnight oats layered with your choice of fruit and toppings.",
+          "image": "/assets/menu/oats-whatever-bowl.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058b"
+        }
+      ]
+    },
+    {
       "slug": "potholes-state-park-frenchman-hills-first-day-hike",
       "title": "Start the Year on the Frenchman Hills Trail at Potholes State Park",
       "category": "Inland Northwest",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505ba"
         }
       ]
-    },
-    {
-      "slug": "spokane-bloc-yard-first-indoor-bouldering-visit",
-      "title": "Try Your First Indoor Boulder at Spokane’s Bloc Yard",
-      "category": "Spokane Area",
-      "dateLabel": "December 26, 2026",
-      "isoDate": "2026-12-26",
-      "excerpt": "Plan a winter break visit to Bloc Yard’s beginner area, with a Full Moon bowl or Cold Brew with Cinnamon Cold Foam at Everbowl Spokane Valley.",
-      "image": "/new/assets/brand/full-moon-stylized.webp",
-      "imageAlt": "Everbowl Full Moon bowl topped with banana, strawberry, and cacao nibs against a pink backdrop",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/spokane-bloc-yard-first-indoor-bouldering-visit",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "full-moon",
-          "name": "Full Moon",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, Cacao Wow, granola, banana, strawberry, peanut butter, cacao nibs.",
-          "image": "/assets/menu/full-moon.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650605"
-        },
-        {
-          "id": "cold-brew-cinnamon-foam",
-          "name": "Cold Brew with Cinnamon Cold Foam",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Chilled cold brew topped with cinnamon cold foam, Regular or Large.",
-          "image": "/assets/menu/cold-brew-cinnamon-foam.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 213,
+  "totalCount": 214,
   "syncedDate": "2026-12-28",
   "source": "live"
 }
