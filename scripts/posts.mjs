@@ -7433,4 +7433,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
     `,
   },
+
+  {
+    slug: "everbowl-gift-card-redemption-week-spokane-valley",
+    title: "Got an Everbowl Gift Card for Christmas? Here's How to Spend It Right",
+    description:
+      "The week after Christmas is prime gift-card season. Here's a Spokane Valley local's guide to getting the most out of an Everbowl gift card before New Year's.",
+    category: "Local Events",
+    date: "2026-12-28",
+    readMins: 5,
+    image: "/blog-img/cold-brew-pb-foam.jpg",
+    imageAlt: "Cold Brew PB Foam from Everbowl",
+    keywords: [
+      "everbowl gift card spokane valley",
+      "spokane valley gift card ideas",
+      "what to order at everbowl",
+      "post christmas gift card spending",
+    ],
+    body: `<p>Every Christmas morning produces a small, predictable stack: a few gift cards tucked into stockings or taped to the outside of a bigger present, the kind of gift that says someone knows what you like without having to guess your size or flavor preference. If one of those envelopes had an Everbowl gift card inside, you're not alone — by December 28th, Spokane Valley is full of people holding a little plastic card and trying to decide exactly how to use it. This is the week for it. School's still out, work is slow or closed entirely, and there's a specific kind of satisfaction in actually spending a gift instead of letting it sit in a junk drawer until spring.</p>
+
+      <h2>Why this week is the right time to use it</h2>
+      <p>Gift cards have a well-known habit of getting lost in the shuffle — tucked into a wallet, forgotten in a coat pocket, remembered six months later when the receipt's long gone and the exact amount left on it is a mystery. The week between Christmas and New Year's is the easiest window all year to actually use one, because the normal routine is already paused. No packed lunches to make, no rushed commute, just open days that are perfect for a slower errand like an actual sit-down visit instead of a five-minute drive-through grab. If the card's been sitting on the kitchen counter since Christmas morning, this is the week it stops being a to-do and becomes an easy win.</p>
+
+      <blockquote>A gift card is already paid for. The only cost left is deciding what you actually want — which is the fun part, not the hard part.</blockquote>
+
+      <h2>How to actually spend it</h2>
+      <p>The smartest way to use a gift card is to treat it like real money you're excited to spend, not a coupon you're trying to stretch. A few ways to make the most of a visit to <a href="/#location">13216 E Sprague Ave in Spokane Valley</a>:</p>
+      <ul>
+        <li><strong>Order the bowl you've been curious about but never ordered.</strong> If your go-to is always the same smoothie, a gift card is the built-in excuse to finally try the <a href="/#menu">PB Everbowl</a> or the <a href="/#menu">Pitayum</a> instead of defaulting to habit.</li>
+        <li><strong>Make it a two-person trip.</strong> Split the balance across a bowl and a smoothie, or bring a kid who's been asking to try a <a href="/#toast">PB Crunch Toast</a> since they saw it on someone else's table.</li>
+        <li><strong>Pair it with a day you're already out.</strong> Spokane Valley sees a steady run of families heading toward Mt. Spokane and Schweitzer for ski season this week, and a stop for a <a href="/#smoothies">Nanaberry Bliss</a> smoothie on the way out, or an <a href="/#sips">Iced Matcha</a> on the way back, turns a gift card into part of a day you were taking anyway.</li>
+        <li><strong>Order ahead if the schedule's tight.</strong> Between holiday errands and houseguests, a five-minute walk-in isn't always realistic. <a href="/#order">Order online</a>, apply the balance at checkout, and pick it up on your way through.</li>
+        <li><strong>Check the balance before you go.</strong> Nothing deflates a gift faster than guessing wrong at the counter. A quick balance check means you know exactly what you're working with before you order.</li>
+      </ul>
+
+      <h2>A genuinely useful kind of gift</h2>
+      <p>There's a reason food-based gift cards tend to get used faster, and used happier, than most other gift cards: they don't require you to need anything new. A clothing gift card means hoping the size and style land right. An Everbowl gift card just means someone thought of you on an ordinary Tuesday and wanted your next bowl or smoothie covered — no guesswork, no returns, no awkward re-gifting. It's also a low-stakes way to actually eat something with real fruit, real protein, and ingredients you can picture, right in the middle of a week that's otherwise full of cookie trays and leftover pie. Acai, granola, bananas, nut butters — the kind of food that fits into a normal day instead of feeling like a special occasion you have to plan around.</p>
+
+      <p>If you're the one who gave gift cards this year instead of receiving them, this week is also a good nudge to follow up. A simple "hey, did you use that gift card yet?" text does more for someone's holiday mood than it seems like it should — it turns a present from something that happened into something that's actually being enjoyed.</p>
+
+      <h2>Still deciding?</h2>
+      <p>If the card's still sitting on the counter as the new year gets closer, don't overthink it. A simple plan works best: pick a day this week, pick whoever's around to come with you, and walk into <a href="/#location">13216 E Sprague Ave</a> without a strict agenda. Order what sounds good, split something if there's more than one of you, and let the gift do exactly what it was meant to do — give you one easy, already-paid-for reason to eat something real before the new year's resolutions and routines take back over.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual nutrition needs vary; talk with your doctor about questions specific to you, especially regarding significant changes to your normal diet.</em></p>
+    `,
+  },
 ];
