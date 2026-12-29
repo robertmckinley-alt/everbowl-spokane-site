@@ -1,5 +1,33 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-convention-center-bodies-science-within-winter-visit",
+    title: "Follow a Question Through Spokane’s Bodies Exhibit",
+    description: "Plan a winter visit to Bodies: The Science Within at the Spokane Convention Center, with a Greek Yogurt Bowl or Bruschetta Avocado Toast on the way.",
+    category: "Spokane Area",
+    date: "2026-12-29",
+    readMins: 4,
+    image: "/blog-img/spokane-convention-center-exhibit-hall.webp",
+    imageAlt: "The curved roof and glass exterior of the Spokane Convention Center exhibit hall seen from downtown",
+    keywords: ["Bodies The Science Within Spokane", "Spokane Convention Center January 2027", "Spokane indoor winter outing", "Greek Yogurt Bowl", "Bruschetta Avocado Toast"],
+    disclaimer: "Check the venue and ticketing pages for schedule or entry changes, and confirm Everbowl’s holiday hours before stopping.",
+    body: `
+      <p>What has to happen for you to bend a finger or stand up from a chair? Bring one everyday question to <strong>Bodies: The Science Within</strong> and see what you can learn by looking closely. The <a href="https://spokanecenter.com/event-calendar/entertainment/bodies-the-science-within/">Spokane Convention Center lists the exhibit through January 18, 2027</a>. It uses preserved human specimens to show how the body is put together.</p>
+      <h2>Decide what you want to find out</h2>
+      <p>Pick a movement you do all the time, like turning your head or picking up a mug. Think about which parts of the body you already associate with it. Then look for a display that gives you more information. Read the label after you’ve spent a moment looking. The name of a structure can help you place it, and an explanation can give you a reason to go back for another look.</p>
+      <p>If you’re with someone else, try choosing different questions. One person can pay attention to how the parts fit together. Another can look for something that surprised them. Trade observations halfway through so you each have a fresh detail to look for. You might notice that the clearest answer comes from putting two displays together.</p>
+      <h2>Talk about the specimens before you arrive</h2>
+      <p>The ticketing page describes the exhibit as open to all ages and says it uses real preserved human specimens. If you are bringing children, let them know what they’ll see before you book and decide together whether they’re comfortable. During the visit, give everyone time to pause or move on from a display. A question you didn’t get to answer on the floor can make a good conversation on the way home.</p>
+      <p>TicketsWest says the exhibit is wheelchair accessible and welcomes strollers. Its listing also says photography is allowed without flash. If you want to remember a detail, you can jot down a few words or make a simple sketch of how two parts fit together.</p>
+      <h2>Pick an entry time and plan your arrival</h2>
+      <p>The <a href="https://www.ticketswest.com/events/detail/bodies-the-science-within">TicketsWest listing</a> shows an 11 a.m. opening on <strong>Saturday, January 2, 2027</strong>. Choose your entry slot through the ticketing page and check the time in your confirmation. TicketsWest suggests arriving about 15 minutes early and allowing about an hour for the exhibit.</p>
+      <p>The convention center is at <strong>334 W. Spokane Falls Blvd., Spokane</strong>. Use its <a href="https://spokanecenter.com/directions-and-parking/">directions and parking page</a> and follow your ticket instructions for the exhibit entrance. The photo above shows the convention center’s exhibit hall from downtown in 2011.</p>
+      <h2>Two Everbowl picks on East Sprague</h2>
+      <p>For a sit-down stop before your entry time, find the Greek Yogurt Bowl under <a href="https://everbowlspokane.com/#menu">Yogurt &amp; everFuel on the Spokane Valley menu</a>. It comes with plain Greek yogurt, granola, strawberries, bananas, blueberries, and creamy peanut butter. If you’d rather stop for something savory afterward, look for Bruschetta Avocado Toast under <a href="https://everbowlspokane.com/#menu">Artisan Toast on the Spokane Valley menu</a>. It has avocado spread, marinated tomatoes, basil, and balsamic glaze on toasted rustic bread.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Confirm holiday hours with the store if you’re planning an early stop, and use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> if you’d like to order ahead.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Spokane_Convention_Center_-_Exhibit_Hall_from_Parkade.jpg">Spokane Convention Center exhibit hall, 2011</a> by Jdubman via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "sandpoint-library-lego-open-play-build-a-bridge",
     title: "Build a Bridge at Sandpoint Library’s Lego Open Play",
     description: "Try a simple building challenge at Sandpoint Library on January 2 and plan a Spokane Valley stop for a Kids Bowl or PB Cacao Dream smoothie.",
