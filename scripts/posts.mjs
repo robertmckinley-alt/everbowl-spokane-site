@@ -7526,4 +7526,50 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about alcohol use or changes to their drinking should talk with a doctor or qualified health professional.</em></p>
     `,
   },
+
+  {
+    slug: "post-holiday-grocery-budget-reset-spokane-valley",
+    title: "The Post-Holiday Budget Reset: Eating Well in Spokane Valley Without Overspending in January",
+    description:
+      "December spending catches up fast. Here's a realistic Spokane Valley plan for eating well through the budget-tight stretch between Christmas and a normal paycheck again.",
+    category: "Health",
+    date: "2026-12-29",
+    readMins: 5,
+    image: "/blog-img/dried-mango-pile.jpg",
+    imageAlt: "Dried Mango Pile from Everbowl",
+    keywords: [
+      "post holiday budget spokane valley",
+      "eating healthy on a budget spokane",
+      "january grocery budget inland northwest",
+      "everbowl spokane valley affordable",
+    ],
+    body: `<p>The Christmas receipts are still sitting on the counter, the credit card statement hasn't closed yet, and a lot of Spokane Valley households are already feeling it: December spending catches up fast, and the first few weeks of January ask everyone to tighten up at exactly the moment motivation is lowest. The usual instinct is one of two extremes — swear off eating out entirely until the bill clears, or keep spending the same way and just feel a little guilty about it every time. Neither one tends to last. The households that actually make it through this stretch without a financial hangover usually land somewhere in the middle: a few simple defaults that keep food real and filling without pretending a tighter budget means eating worse.</p>
+
+      <h2>Why this particular week matters more than it seems</h2>
+      <p>The days between Christmas and a normal paycheck are an odd pocket of the calendar. School's out, routines are loose, and there's often still candy and cookie trays around the house, but the credit card is also due and nobody's in a rush to cook a big meal from scratch. That combination quietly pushes a lot of families toward two bad options at once: expensive takeout because cooking feels like too much right now, or constant grazing on holiday leftovers that never actually adds up to a real meal. Both end up costing more — in dollars, in how sluggish everyone feels, or both — than a slightly more intentional plan would.</p>
+      <ul>
+        <li><strong>Takeout fatigue sets in fast.</strong> After weeks of restaurant meals, parties, and travel food, a $40 delivery order on a Tuesday feels normal even when the budget says otherwise.</li>
+        <li><strong>Leftover grazing isn't actually free.</strong> Picking at cookie trays and party food all day often leaves people under-fed on real protein and produce, which makes the 4pm vending machine run more likely.</li>
+        <li><strong>Grocery trips feel overwhelming right now.</strong> A full week of meal-planning and cooking is the last thing most people have energy for between Christmas and New Year's.</li>
+      </ul>
+
+      <blockquote>A tight budget doesn't have to mean worse food. It usually just means fewer decisions — the same handful of reliable, affordable stops instead of a different splurge every night.</blockquote>
+
+      <h2>Where a bowl shop actually fits into a tighter budget</h2>
+      <p>This is the part people don't expect: a place like Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, can genuinely be a budget-smart stop rather than a splurge, if it replaces a $14 drive-thru combo or a $20 expensive delivery order instead of competing with a home-cooked dinner. A <a href="/#menu">PB Everbowl</a> or a <a href="/#menu">Chia Pudding Bowl</a> covers real fruit, fiber, and protein in one stop — the kind of meal that actually holds someone over, instead of the fast-food run that's satisfying for twenty minutes and then isn't. For a lighter, cheaper option that still beats grazing on cookie trays, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie is an easy stand-in for a rushed breakfast or an afternoon slump, without the sugar crash that follows a second plate of holiday desserts.</p>
+
+      <h2>A simple reset for the next few weeks</h2>
+      <ol>
+        <li><strong>Pick two or three default meals, not a full plan.</strong> Trying to meal-plan an entire tight-budget month usually fails by day three. Two or three go-to options — one at home, one quick stop like Everbowl — are easier to actually stick with.</li>
+        <li><strong>Stop grazing on leftovers as meals.</strong> If the holiday treats are still around, treat them as dessert after a real meal, not the meal itself.</li>
+        <li><strong>Batch the decision, not just the food.</strong> <a href="/#order">Order ahead online</a> once or twice a week instead of deciding fresh every evening — fewer decisions usually means fewer impulse splurges.</li>
+        <li><strong>Keep one "easy win" in rotation.</strong> A <a href="/#toast">Classic Avocado Toast</a> or a quick bowl run gives the week at least one meal that takes zero effort and doesn't feel like a diet.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>Tightening up after the holidays doesn't have to mean bland food, strict rules, or white-knuckling it until the next paycheck clears. It usually just means cutting down on the number of expensive, last-minute decisions and replacing them with a couple of reliable, genuinely filling stops. Swing by Everbowl Spokane Valley this week for a bowl or smoothie that actually works as a meal, or check the full <a href="/#menu">menu</a> for more options that fit a tighter January without feeling like a sacrifice.</p>
+
+      <p><em>This article is for general information and is not medical advice or financial advice. Individual needs vary; talk with a qualified professional about questions specific to your own health or finances.</em></p>
+    `,
+  },
 ];
