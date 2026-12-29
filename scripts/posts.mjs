@@ -7572,4 +7572,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice or financial advice. Individual needs vary; talk with a qualified professional about questions specific to your own health or finances.</em></p>
     `,
   },
+
+  {
+    slug: "winter-break-ends-school-routine-reset-spokane-valley",
+    title: "Winter Break Is Almost Over: Resetting Spokane Valley Kids' Sleep and Breakfast Routine Before School Returns",
+    description:
+      "With winter break ending soon, Spokane Valley families can ease the shift back to school mornings. A realistic plan for sleep, breakfast, and the first week back.",
+    category: "Family",
+    date: "2026-12-29",
+    readMins: 5,
+    image: "/blog-img/dried-pineapple-cup.jpg",
+    imageAlt: "Dried Pineapple Cup from Everbowl",
+    keywords: [
+      "winter break ends spokane valley",
+      "back to school routine january",
+      "kids sleep schedule winter break",
+      "everbowl spokane valley breakfast",
+    ],
+    body: `<p>Winter break in Spokane Valley has a quiet midpoint most families don't notice until it's almost too late: the days are still loose and unstructured, but the return to school is close enough that the old alarm-clock routine needs to start creeping back before the first morning actually arrives. Right now, with New Year's still ahead and school not resuming until the first week of January, is exactly the window to start that shift — not the Sunday night before classes start, when it's really just a last-minute scramble disguised as a plan.</p>
+
+      <h2>Why the schedule drifts this far in the first place</h2>
+      <p>Two full weeks off removes almost every anchor a normal school day runs on. There's no bus to catch, no set lunch period, and no predictable bedtime tied to a 6 a.m. wake-up. Add in later nights from holiday gatherings, cousins staying up watching movies, and mornings that start whenever the house gets loud, and most kids end up an hour or two off their normal rhythm by the time New Year's Eve rolls around. None of that is a problem on its own — rest and a looser routine are part of what makes a break feel like a break. The trouble only shows up when the shift back happens all at once instead of gradually.</p>
+      <ul>
+        <li><strong>A sudden bedtime jump doesn't work.</strong> Trying to move a 10:30 p.m. bedtime back to 8:30 in one night usually just produces a wide-awake kid staring at the ceiling, followed by a rough first morning anyway.</li>
+        <li><strong>Breakfast habits slip quietly.</strong> Two weeks of whatever's easiest — cereal standing at the counter, or skipping it some mornings entirely — means the structured school-morning breakfast has to be rebuilt, not just resumed.</li>
+        <li><strong>Screen time and sleep fight each other.</strong> Later nights on a tablet or console push bedtime later, which pushes the next morning later, and the cycle compounds over the length of the break.</li>
+      </ul>
+
+      <blockquote>You don't need a strict schedule for the rest of winter break. You need a gradual slide back toward the old one, started a few days before the first bell rings, not the morning of.</blockquote>
+
+      <h2>A gradual plan that actually survives the week</h2>
+      <p>The easiest version of this reset moves bedtime and wake-up time in small steps rather than one jump. Shift both by fifteen to twenty minutes every couple of nights starting now, so that by the night before school resumes, the family is already close to the real schedule instead of trying to force it cold. Pair that with one non-negotiable: a real breakfast on the mornings you're practicing the schedule, not just on the actual first day back. A kid's body learns the new rhythm faster when wake-up time, food, and daylight line up consistently, rather than only on the day it technically counts.</p>
+
+      <h2>Make breakfast the easy part</h2>
+      <p>This is where Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, earns its keep during the reset. A <a href="/#menu">Hot Oats</a> bowl — warm rolled oats, banana, and a swirl of peanut butter — is close enough to a real sit-down breakfast to help set the morning routine, without anyone standing over a stove at 6:45 a.m. once school actually starts back up. For a faster version on practice mornings, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie takes minutes to drink in the car and still delivers real fruit and protein instead of the quick-sugar cereal bowl most kids default to when mornings feel rushed. <a href="/#order">Order ahead online</a> on a practice morning so the whole routine — alarm, dressed, breakfast, out the door — gets a real dry run before it has to work under actual school-day pressure.</p>
+
+      <h2>A simple checklist for the week before school starts</h2>
+      <ol>
+        <li><strong>Pick a target wake-up time now.</strong> Work backward from the real school morning and start shifting toward it in small steps today, not the night before.</li>
+        <li><strong>Cut off screens earlier, a little at a time.</strong> A slightly earlier screen cutoff each night helps the earlier bedtime actually stick instead of fighting it.</li>
+        <li><strong>Run at least one full practice morning.</strong> Alarm, breakfast, getting dressed, out the door on time — doing it once before the real thing removes most of the surprises.</li>
+        <li><strong>Keep breakfast boring and reliable.</strong> The first week back isn't the time to experiment; the same two or three go-to breakfasts, repeated, beat a new idea every morning.</li>
+      </ol>
+
+      <h2>The bottom line</h2>
+      <p>The shift from winter break's loose mornings back to a real school schedule goes a lot smoother when it starts a few days early instead of all at once. Nudge bedtime and wake-up time gradually, run a practice morning or two, and let Everbowl Spokane Valley handle breakfast while the rest of the routine gets rebuilt. By the time the first real school morning arrives, it won't feel like a shock to anyone in the house.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about a child's sleep or nutrition should talk with a pediatrician or qualified health professional.</em></p>
+    `,
+  },
 ];

@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "winter-break-ends-school-routine-reset-spokane-valley",
+      "title": "Winter Break Is Almost Over: Resetting Spokane Valley Kids' Sleep and Breakfast Routine Before School Returns",
+      "category": "Family",
+      "dateLabel": "December 29, 2026",
+      "isoDate": "2026-12-29",
+      "excerpt": "With winter break ending soon, Spokane Valley families can ease the shift back to school mornings. A realistic plan for sleep, breakfast, and the first week back.",
+      "image": "/blog-img/dried-pineapple-cup.jpg",
+      "imageAlt": "Dried Pineapple Cup from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/winter-break-ends-school-routine-reset-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "nutella-banana-toast",
+          "name": "Nutella Banana Toast",
+          "shortPrice": "$6.99",
+          "price": "$6.99",
+          "ingredients": "Toasted artisan rustic bread topped with creamy Nutella and sliced banana.",
+          "image": "/assets/menu/nutella-banana-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f5"
+        },
+        {
+          "id": "pitaya-paradise",
+          "name": "Pitaya Paradise",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Pitaya and Coco Love base, strawberries, pineapple, and coconut milk.",
+          "image": "/assets/menu/pitaya-paradise.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
+        }
+      ]
+    },
+    {
       "slug": "sandpoint-library-lego-open-play-build-a-bridge",
       "title": "Build a Bridge at Sandpoint Library’s Lego Open Play",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058b"
         }
       ]
-    },
-    {
-      "slug": "potholes-state-park-frenchman-hills-first-day-hike",
-      "title": "Start the Year on the Frenchman Hills Trail at Potholes State Park",
-      "category": "Inland Northwest",
-      "dateLabel": "December 27, 2026",
-      "isoDate": "2026-12-27",
-      "excerpt": "Join the January 1 First Day Hike near Othello and plan a Spokane Valley stop for a Mango Majic bowl or Classic Avocado Toast.",
-      "image": "/blog-img/potholes-reservoir-tedder-2023.webp",
-      "imageAlt": "A summer aerial photograph of water winding around sandy islands in Washington’s Potholes Reservoir",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/potholes-state-park-frenchman-hills-first-day-hike",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "classic-avocado-toast",
-          "name": "Classic Avocado Toast",
-          "shortPrice": "$6.99",
-          "price": "$6.99",
-          "ingredients": "Toasted artisan rustic bread, house-made avocado spread, everything seasoning, chili flakes, and honey.",
-          "image": "/assets/menu/classic-avocado-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f2"
-        },
-        {
-          "id": "mango-majic",
-          "name": "Mango Majic",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Mango, Blue Majic, granola, pineapple, strawberry, kiwi, coconut.",
-          "image": "/assets/menu/mango-majic.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f65060b"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 216,
+  "totalCount": 217,
   "syncedDate": "2026-12-29",
   "source": "live"
 }
