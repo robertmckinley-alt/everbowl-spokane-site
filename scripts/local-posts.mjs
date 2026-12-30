@@ -1,5 +1,32 @@
 export const LOCAL_POSTS = [
   {
+    slug: "coeur-dalene-mining-in-focus-historic-photographs",
+    title: "Read the Stories in North Idaho’s Early Mining Photographs",
+    description: "Visit Mining in Focus at the Museum of North Idaho in Coeur d’Alene and plan a Spokane Valley stop for a PB Everbowl or Iced Strawberry Matcha.",
+    category: "North Idaho",
+    date: "2026-12-30",
+    readMins: 4,
+    image: "/blog-img/wardner-kellogg-usgs-1904.webp",
+    imageAlt: "A 1904 black-and-white photograph looking down over Wardner toward Kellogg, Idaho, between steep hills",
+    keywords: ["Mining in Focus", "Museum of North Idaho January 2027", "Coeur d’Alene Mining District photography", "PB Everbowl", "Iced Strawberry Matcha"],
+    disclaimer: "Check the museum’s exhibit schedule and Everbowl’s holiday hours before making the trip.",
+    body: `
+      <p>Before reading the caption on an old mining photograph, see what the landscape tells you. Where do the buildings fit? Which path connects them? Bring those questions to <strong>Mining in Focus</strong> at the Museum of North Idaho in Coeur d’Alene. The <a href="https://museumni.org/exhibits/">museum’s exhibit page</a> lists the show from <strong>January 9 through May 23, 2027</strong>. It features photographs of the Coeur d’Alene Mining District from the late nineteenth and early twentieth centuries, including work by Thomas Barnard and Nellie Stockbridge.</p>
+      <h2>Start with a wide view</h2>
+      <p>The 1904 U.S. Geological Survey photograph above looks north from above Wardner toward Kellogg. Pick out the buildings at the bottom of the valley, then follow the visible roads up the slope. The <a href="https://commons.wikimedia.org/wiki/File:Wardner%26Kellog.jpg">photo’s archive description</a> identifies the conical hill as Haystack Peak, which partly hides Kellogg. That detail gives you a way to orient yourself before looking for smaller features.</p>
+      <p>Try the same approach in the gallery. Begin with a town or landscape photograph and stand far enough back to see how much of the frame the buildings occupy. From closer up, look for a street, fence, or open area that helps you work out how people moved through the scene. Read the label and compare what it confirms with what you guessed. The photo above is a separate archival image to try this with before you go.</p>
+      <h2>Switch from the town to the people</h2>
+      <p>The museum says the show covers the people and industries of the district as well as its towns and landscapes. When you reach a photograph with people in it, look at what they’re standing near and where the camera was placed. A detail at the edge of a picture can tell you as much about the setting as the subject in the middle.</p>
+      <p>With a younger visitor, take turns choosing a detail for the other person to find. Then ask what the picture leaves unanswered. You might wonder who took it, what happened beyond the edge of the frame, or whether the people in it knew they were being photographed. Keep one question for a second pass through the room and see whether a nearby label or another photograph gives you a clue.</p>
+      <h2>Plan a winter visit</h2>
+      <p>The Museum of North Idaho is at <strong>720 E. Young Ave., Coeur d’Alene</strong>. Its <a href="https://museumni.org/visit/">visitor page</a> lists gallery hours from <strong>10 a.m. to 4 p.m. Pacific, Tuesday through Saturday</strong>, from October through April. It lists admission at $6 for ages 13 to 64, $5 for seniors, and $2 for ages 5 to 12. Members and children 4 and under are free. Check the visitor page for directions and any schedule changes before making the drive.</p>
+      <h2>Two Everbowl picks for the drive</h2>
+      <p>For a sit-down stop in the Valley, look for PB Everbowl under <a href="https://everbowlspokane.com/#menu">Signature Bowls on the Spokane Valley menu</a>. It pairs açaí, granola, and peanut butter with banana, strawberry, and blueberry. For a drink, look for Iced Strawberry Matcha under <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>. It layers iced matcha with strawberry.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Confirm hours before making a special stop or use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> to order ahead.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Wardner%26Kellog.jpg">Wardner and Kellogg, July 1904</a> by F. L. Ransome, U.S. Geological Survey, via Wikimedia Commons. Public domain in the United States. Converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "moses-lake-museum-free-family-saturday-movie-day",
     title: "Make Movie Day a Winter Outing at the Moses Lake Museum",
     description: "Plan a January 2 visit to Moses Lake’s Free Family Saturday Movie Day, with a Pitaya Paradise smoothie or Vanilla Everwich at Everbowl Spokane Valley.",
