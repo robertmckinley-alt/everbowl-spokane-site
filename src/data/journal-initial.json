@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "new-years-eve-fuel-plan-spokane-valley",
+      "title": "Countdown to 2027: A Lighter Way to Fuel New Year's Eve in Spokane Valley",
+      "category": "Spokane & Movement",
+      "dateLabel": "December 30, 2026",
+      "isoDate": "2026-12-30",
+      "excerpt": "Whether you're heading to a torchlight run on Mt. Spokane or staying in until midnight, here's how to eat through New Year's Eve in Spokane Valley without the sugar crash.",
+      "image": "/blog-img/dry-topping-tins.jpg",
+      "imageAlt": "Dry Topping Tins from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/new-years-eve-fuel-plan-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "pb-everbowl",
+          "name": "PB Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
+          "image": "/assets/menu/pb-everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
+        },
+        {
+          "id": "berry-boost",
+          "name": "Berry Boost",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, chia pudding, banana, strawberry, blueberry, goji berry.",
+          "image": "/assets/menu/berry-boost.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650601"
+        }
+      ]
+    },
+    {
       "slug": "spokane-convention-center-bodies-science-within-winter-visit",
       "title": "Follow a Question Through Spokane’s Bodies Exhibit",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505ba"
         }
       ]
-    },
-    {
-      "slug": "dry-january-mocktail-transition-spokane-valley",
-      "title": "Thinking About Dry January? Start the Transition Before New Year's Eve, Not After",
-      "category": "Health",
-      "dateLabel": "December 28, 2026",
-      "isoDate": "2026-12-28",
-      "excerpt": "Dry January is easier when the habit starts a few days early. Here's a Spokane Valley guide to building a real alcohol-free routine before the resolution pressure hits.",
-      "image": "/blog-img/dates-cup.jpg",
-      "imageAlt": "Dates Cup from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/dry-january-mocktail-transition-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "cold-brew-cinnamon-foam",
-          "name": "Cold Brew with Cinnamon Cold Foam",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Chilled cold brew topped with cinnamon cold foam, Regular or Large.",
-          "image": "/assets/menu/cold-brew-cinnamon-foam.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
-        },
-        {
-          "id": "oats-whatever-bowl",
-          "name": "Oats Whatever Bowl",
-          "shortPrice": "$7.99",
-          "price": "$7.99",
-          "ingredients": "Everoats overnight oats layered with your choice of fruit and toppings.",
-          "image": "/assets/menu/oats-whatever-bowl.jpg",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650590.6b217ae3a20762848f65058f.6b217ae3a20762848f65058b"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 217,
-  "syncedDate": "2026-12-29",
+  "totalCount": 218,
+  "syncedDate": "2026-12-30",
   "source": "live"
 }

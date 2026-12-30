@@ -7621,4 +7621,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about a child's sleep or nutrition should talk with a pediatrician or qualified health professional.</em></p>
     `,
   },
+  {
+    slug: "new-years-eve-fuel-plan-spokane-valley",
+    title: "Countdown to 2027: A Lighter Way to Fuel New Year's Eve in Spokane Valley",
+    description:
+      "Whether you're heading to a torchlight run on Mt. Spokane or staying in until midnight, here's how to eat through New Year's Eve in Spokane Valley without the sugar crash.",
+    category: "Spokane & Movement",
+    date: "2026-12-30",
+    readMins: 5,
+    image: "/blog-img/dry-topping-tins.jpg",
+    imageAlt: "Dry Topping Tins from Everbowl",
+    keywords: [
+      "new years eve spokane valley",
+      "mt spokane torchlight parade",
+      "nye snacks spokane",
+      "everbowl new years eve",
+    ],
+    body: `<p>Tonight is one of those nights in Spokane Valley where the day gets stretched thin — a late afternoon errand run, a family dinner, maybe a drive up to Mt. Spokane for a torchlight run under the lifts, and then a countdown that doesn't wrap up until well past midnight. The problem with New Year's Eve isn't usually a lack of food. It's the shape of it: a plate of appetizers at 6, nothing substantial until a slice of pizza at 11, and a sugar-heavy dessert table in between. By the time the ball drops, most people are running on crackers and momentum.</p>
+
+      <h2>Why New Year's Eve eating goes sideways</h2>
+      <p>A few things stack up on this particular night. Dinner often gets pushed later than usual, so there's a long stretch of grazing on chips, dip, and whatever's on the snack table instead of a real meal. If you're out in the cold — whether that's a torchlight parade on Mt. Spokane, a walk through Riverfront Park, or just standing in the driveway for fireworks — your body is burning through fuel faster than it would on an ordinary evening indoors. And if there's champagne or cocktails involved, alcohol on a mostly-empty stomach tends to accelerate the crash that shows up around 1 a.m., long before the night is actually over.</p>
+      <ul>
+        <li><strong>Grazing replaces meals.</strong> A table of chips and cookies feels like eating, but it rarely has the protein or substance to actually hold you through a six-hour evening.</li>
+        <li><strong>Cold weather burns more fuel.</strong> Standing outside for a parade or fireworks display costs more energy than most people account for.</li>
+        <li><strong>Late nights compound the sugar spike.</strong> A dessert-heavy spread at 9 p.m. means a harder crash right around the time you most want to stay alert for the countdown.</li>
+      </ul>
+
+      <blockquote>You don't need to skip the celebration food. You just need something with real substance underneath it, eaten before the grazing starts — not after.</blockquote>
+
+      <h2>A simple plan for tonight</h2>
+      <p>The easiest fix is a solid, protein-forward stop before the evening really gets going — late afternoon, before you head out the door to wherever you're spending the countdown. At Everbowl Spokane Valley, <a href="/#location">13216 E Sprague Ave</a>, a <a href="/#menu">Nutty Butty</a> bowl — acai, peanut butter, banana, and granola — gives you real carbohydrate and protein instead of the quick sugar hit a cookie tray provides. If you're headed up to Mt. Spokane or Schweitzer for a cold-weather send-off, that kind of base matters more than usual; standing around outside for an hour burns through a light lunch fast.</p>
+      <p>If you'd rather sip your way through the evening instead of eating a full bowl beforehand, a <a href="/#smoothies">Mango Majic</a> smoothie travels well in the car and still delivers real fruit and fiber, not just sugar and ice. And if your countdown plan involves staying up well past midnight, skip the extra pot of coffee and reach for an <a href="/#sips">Iced Matcha</a> instead — steadier energy without the jittery crash that regular coffee can bring on a night that's already running long.</p>
+
+      <h2>Building a better snack table</h2>
+      <p>If you're hosting, the fix isn't complicated: put something with protein next to the chips, not instead of them. A few ideas that work well on a New Year's Eve spread:</p>
+      <ol>
+        <li><strong>A bowl of mixed berries and granola</strong> next to the cookie tray gives guests a lower-sugar option without anyone feeling like they're missing out.</li>
+        <li><strong>A pitcher of something fruit-based</strong> — a <a href="/#sips">Strawberry Lemonade</a> or <a href="/#sips">Dragon Fruit Lemonade</a> picked up on the way home — gives kids and non-drinkers something that still feels like a celebration drink.</li>
+        <li><strong>One real dinner item</strong>, even something simple, served before 8 p.m. so the grazing that follows is topping off a meal instead of replacing one.</li>
+      </ol>
+
+      <h2>The morning after matters too</h2>
+      <p>However tonight goes, January 1st tends to start slow in Spokane Valley — later mornings, leftover dessert for breakfast, and not much motivation to cook. That's a fine way to ease into the new year, but it's worth knowing Everbowl is open to make the first morning of 2027 easy: swing by for a cold, hydrating bowl or <a href="/#order">order ahead online</a> so it's ready whenever you actually roll out of bed. No pressure to start resolutions on day one — just a lighter option when regular food still sounds like too much effort.</p>
+
+      <h2>The bottom line</h2>
+      <p>New Year's Eve in the Inland Northwest doesn't have to mean running on snack-table crumbs until midnight. Eat something with real substance before the evening gets going, keep one protein-forward option on the snack table if you're hosting, and let Everbowl Spokane Valley handle the easy parts — before the countdown and after it. Happy New Year from the whole team at <a href="/#location">13216 E Sprague Ave</a>.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet, alcohol, or health conditions should talk with a qualified health professional.</em></p>
+    `,
+  },
 ];
