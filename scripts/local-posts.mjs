@@ -1,5 +1,30 @@
 export const LOCAL_POSTS = [
   {
+    slug: "moses-lake-museum-free-family-saturday-movie-day",
+    title: "Make Movie Day a Winter Outing at the Moses Lake Museum",
+    description: "Plan a January 2 visit to Moses Lake’s Free Family Saturday Movie Day, with a Pitaya Paradise smoothie or Vanilla Everwich at Everbowl Spokane Valley.",
+    category: "Inland Northwest",
+    date: "2026-12-30",
+    readMins: 4,
+    image: "/new/assets/brand/vanilla-everwich.webp",
+    imageAlt: "Everbowl’s Vanilla Everwich with vanilla filling between two oatmeal cookies",
+    keywords: ["Moses Lake Museum Movie Day", "Free Family Saturday January 2027", "Moses Lake winter break", "Pitaya Paradise", "Vanilla Everwich"],
+    disclaimer: "Check the city’s registration and event information, and confirm Everbowl’s holiday hours before traveling.",
+    body: `
+      <p>For an indoor outing before winter break ends, take the family to Movie Day at the Moses Lake Museum &amp; Art Center. The <a href="https://www.moseslakewa.gov/m/calendar/event/detail/6305">city’s calendar</a> lists it for <strong>Saturday, January 2, 2027, from noon to 2 p.m. Pacific</strong>. It’s part of Free Family Saturday, the museum’s program for all ages. The museum’s program page lists the movie title as forthcoming, so check with staff if the title or rating matters for your group.</p>
+      <h2>Register for the free program</h2>
+      <p>The <a href="https://moseslakewa.gov/487/Free-Family-Saturday">Free Family Saturday page</a> says registration is required and that families can register on the day. It also says a legal guardian must be present to sign waivers. If you’d rather handle registration ahead of time, look for the <strong>2027 Free Family Saturday Pass</strong>, activity <strong>11472</strong>, in the <a href="https://anc.apm.activecommunities.com/moseslake/activity/search?activity_category_ids=50&amp;activity_select_param=2&amp;locale=en-US&amp;onlineSiteId=0&amp;viewMode=list">city’s recreation portal</a>.</p>
+      <p>Admission to the program is free. The museum says activities fill in arrival order, so give yourself time to find the room and check in. The city lists <strong>Classroom 126</strong> in the Moses Lake Civic Center at <strong>401 S. Balsam St.</strong> If you’re driving over just for the movie, call the museum at 509-764-3830 with questions about seating, the film, or the check-in process before leaving.</p>
+      <h2>Give everyone one thing to notice</h2>
+      <p>A movie is more fun to talk about afterward if everyone was watching for something different. One person can listen for a sound that keeps coming back. Another can look for a moment when a character changes their mind. A younger child might simply choose one thing on screen they wish they could draw. Save the guesses and comparisons for after the movie.</p>
+      <p>If the group has time before or after the program, the city’s <a href="https://moseslakewa.gov/Facilities/Facility/Details/Moses-Lake-Museum-amp-Art-Center-25">museum listing</a> also describes local history displays and a metal Columbian mammoth sculpture. The <a href="https://moseslakewa.gov/526/Plan-Your-Visit">visitor page</a> lists regular Saturday museum hours of 10 a.m. to 4 p.m. Ask at the front desk where to find the mammoth. See what details make it look like an animal in motion, even though the sculpture is standing still.</p>
+      <h2>Two picks for a Spokane Valley stop</h2>
+      <p>For a fruity option before the drive, look for Pitaya Paradise under <a href="https://everbowlspokane.com/#menu">Smoothies on the Spokane Valley menu</a>. It blends pitaya and Coco Love bases with strawberries, pineapple, and coconut milk. For dessert back in the Valley, the Vanilla Everwich pictured here is under <a href="https://everbowlspokane.com/#menu">Take Me Homes on the Spokane Valley menu</a>. It has vanilla base between two oatmeal cookies.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">store’s location page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Confirm holiday hours before making the stop, or check the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> to order ahead.</p>
+      <p><small>Photo courtesy of Everbowl.</small></p>
+    `
+  },
+  {
     slug: "spokane-convention-center-bodies-science-within-winter-visit",
     title: "Follow a Question Through Spokane’s Bodies Exhibit",
     description: "Plan a winter visit to Bodies: The Science Within at the Spokane Convention Center, with a Greek Yogurt Bowl or Bruschetta Avocado Toast on the way.",
