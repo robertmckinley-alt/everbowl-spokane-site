@@ -7670,4 +7670,53 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet, alcohol, or health conditions should talk with a qualified health professional.</em></p>
     `,
   },
+  {
+    slug: "beat-new-years-ski-crowds-early-powder-day-spokane-valley",
+    title: "Beat the New Year's Rush: Fueling an Early Powder Day at Mt. Spokane, Silver, or Schweitzer",
+    description:
+      "School's out and the lift lines are longer this week. Here's how Spokane Valley skiers and riders can get an early start on the mountain and still eat right before and after.",
+    category: "Spokane & Movement",
+    date: "2026-12-30",
+    readMins: 5,
+    image: "/blog-img/everbowl-crew-truck.jpg",
+    imageAlt: "Everbowl Crew Truck from Everbowl",
+    keywords: [
+      "mt spokane ski crowds",
+      "silver mountain new years week",
+      "schweitzer holiday crowds",
+      "spokane valley ski breakfast",
+      "everbowl spokane valley",
+    ],
+    body: `<p>This is the one stretch of winter when Mt. Spokane, Silver Mountain, and Schweitzer all get genuinely crowded. School is still out, a lot of workplaces are running skeleton crews between Christmas and New Year's, and anyone with a pass is trying to squeeze in one more day before the break ends. The parking lots fill earlier, the lift lines stretch longer by mid-morning, and the easiest way around all of it is the same trick locals have used for years: get there early. That only works, though, if your fuel plan gets you out the door before sunrise instead of slowing you down.</p>
+
+      <h2>Why this particular week is the busiest</h2>
+      <p>New Year's week stacks several things on top of each other. Kids are still on winter break, so families who'd normally be stuck on a school schedule are free to go midweek. Out-of-town visitors who came in for the holidays often tack on a ski day before they head home. And with fresh snow typically on the ground from December storms, nobody wants to waste the conditions. The result is a lift line at 10 a.m. that would normally show up at noon on a regular Saturday.</p>
+      <ul>
+        <li><strong>First chair beats the crowd, not just the lines.</strong> Getting on the mountain in the first hour usually means better snow, too, before it's tracked out.</li>
+        <li><strong>An early start means an early breakfast.</strong> If you're leaving Spokane Valley by 6:30 or 7 to make first chair at Mt. Spokane, Silver, or Schweitzer, there usually isn't time to sit down and cook.</li>
+        <li><strong>Cold, high-altitude days burn through fuel fast.</strong> A thin breakfast at dawn tends to catch up with you by your third or fourth run, right when your legs need the energy most.</li>
+      </ul>
+
+      <blockquote>The people who beat the New Year's crowds aren't just leaving earlier — they've already figured out breakfast before they ever get in the car.</blockquote>
+
+      <h2>Fueling the drive out</h2>
+      <p>Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, is set up for exactly this kind of early start. A <a href="/#menu">Hot Oats</a> bowl — warm rolled oats, banana, and peanut butter — holds up far better on a cold mountain morning than a drive-through pastry, giving you real carbohydrate and protein instead of a sugar spike that fades before you've even clicked into your bindings. If you're the one driving and want something you can sip on the way to Silver Mountain or Schweitzer, a <a href="/#sips">PB Protein Ice Blended Coffee</a> covers the caffeine and the protein in one cup, which matters more on a day you'll be moving for six or seven hours straight. <a href="/#order">Order ahead online</a> the night before if you know you're leaving before the shop normally gets its morning rush, so it's ready the moment you swing by.</p>
+
+      <h2>What to pack for the lodge</h2>
+      <p>A solid breakfast buys you a couple of runs, but a long day on snow still needs a midday refuel. A few things worth having in your bag or the car for a break between runs:</p>
+      <ol>
+        <li><strong>A banana or a handful of dried fruit</strong> for a quick, real-sugar boost that doesn't crash as hard as a vending machine candy bar.</li>
+        <li><strong>A refillable water bottle.</strong> Cold air and altitude both mask thirst, and dehydration shows up as fatigue and clumsy turns before it ever feels like thirst.</li>
+        <li><strong>A <a href="/#menu">Nutty Butty</a> bowl picked up before you leave,</strong> packed in a small cooler for the lodge table — acai, peanut butter, banana, and granola holds its texture well enough for a midday lodge break and gives you real fuel instead of another basket of fries.</li>
+      </ol>
+
+      <h2>The post-mountain refuel</h2>
+      <p>The drive back down from Mt. Spokane, Silver, or Schweitzer is when most people realize how hard they actually worked. Skiing and riding burn more calories than people expect, especially on a day with that many runs in before the crowds hit midday. A cold, protein-forward bowl waiting back in Spokane Valley does more for sore legs than another gas station stop on the way home. Swinging by Everbowl before you even unload the car means recovery starts right away instead of after you've talked yourself into fast food because cooking sounds impossible.</p>
+
+      <h2>The bottom line</h2>
+      <p>New Year's week crowds at Mt. Spokane, Silver Mountain, and Schweitzer are real, but an early start still works — if breakfast doesn't hold you up. Grab something warm and real before you leave Spokane Valley, pack smart fuel for the lodge, and let Everbowl handle the refuel when you're back. First chair, fewer crowds, and a bowl waiting at <a href="/#location">13216 E Sprague Ave</a> when the legs are done.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet, altitude, or exercise should talk with a qualified health professional.</em></p>
+    `,
+  },
 ];
