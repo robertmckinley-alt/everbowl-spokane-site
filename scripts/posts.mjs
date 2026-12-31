@@ -7770,4 +7770,48 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet, alcohol, or health conditions should talk with a qualified health professional.</em></p>
     `,
   },
+  {
+    slug: "noon-years-eve-kids-countdown-spokane-valley",
+    title: "Noon Year's Eve: Fueling Spokane Valley's Kid-Friendly Countdown That Happens Hours Before Midnight",
+    description:
+      "Libraries and family centers across the Inland Northwest run a confetti-drop 'Noon Year's Eve' for kids who won't make it to midnight. Here's how to fuel the whole day.",
+    category: "Family",
+    date: "2026-12-31",
+    readMins: 5,
+    image: "/blog-img/everbowl-team.jpg",
+    imageAlt: "Everbowl Team from Everbowl",
+    keywords: [
+      "noon year's eve spokane valley",
+      "new years eve with kids spokane",
+      "family new years eve inland northwest",
+      "kids countdown party spokane",
+    ],
+    body: `
+      <p>Somewhere around the time most adults are still deciding what to wear tonight, a lot of Spokane Valley and Coeur d'Alene families are already counting down — just twelve hours early. "Noon Year's Eve" has become a staple at libraries, children's museums, and family centers across the Inland Northwest every December 31: a confetti drop, a countdown, maybe some kazoos, all wrapped up well before anyone's bedtime is at risk. It's a genuinely smart idea for households with toddlers or early-elementary kids who have zero interest in staying up until an actual midnight. But a noon celebration still asks a lot of a body on a day that's already lopsided — and it deserves its own fueling plan, separate from however the grown-ups are handling tonight.</p>
+
+      <h2>Why the timing catches families off guard</h2>
+      <p>A Noon Year's party usually means an earlier-than-usual outing, a bit of excitement-driven energy spending, and a schedule that doesn't look like a normal Wednesday. Kids get keyed up before the countdown, crash a little after the confetti falls, and then there's still an entire afternoon and evening left to fill before actual bedtime — on a day when the rest of the household may also be prepping for tonight's celebration. That's a lot of start-and-stop energy for small bodies to manage on their own, and skipping straight to snacks they'll ask for (candy, juice boxes, whatever's left over from Christmas) tends to make the afternoon crash harder than it needs to be.</p>
+
+      <blockquote>A countdown at noon is still a countdown. The kids feel the buildup just as much as they would at midnight — they just get to feel it on a schedule that works for everyone.</blockquote>
+
+      <h2>Fueling the morning before the countdown</h2>
+      <p>Treat the morning of a Noon Year's Eve outing the way you'd treat any morning with built-in excitement and a destination: real food first, so the sugar from party favors and cookies isn't the first thing hitting an empty stomach. A <a href="/#menu">Chia Pudding Bowl</a> is an easy pick for younger kids — it's naturally sweet, holds its texture if you're eating in the car on the way to a library or community center, and the fiber and healthy fats from the chia keep energy steadier than a bowl of cereal alone. For a quicker option when you're already running behind, a <a href="/#smoothies">Nanaberry Bliss</a> smoothie covers fruit and a bit of protein in a cup a kid can hold in a car seat without much mess.</p>
+
+      <h2>Getting parents through the gap afterward</h2>
+      <p>Once the confetti's swept up, most families aren't done for the day — there's still an afternoon to get through, a nap to protect if you've got a toddler, and whatever tonight's plans are, whether that's a full countdown to midnight or an early bedtime while the grown-ups have their own low-key celebration. An <a href="/#sips">Iced Matcha</a> gives parents a steadier lift than another cup of coffee after a morning of herding excited kids through a crowded room, without the jittery crash a sugary gas-station latte can bring on right when patience is running thinnest.</p>
+
+      <h2>A simple plan for the rest of the day</h2>
+      <ul>
+        <li><strong>Before the party:</strong> a Chia Pudding Bowl or a quick smoothie — something with real fruit and a little protein, eaten before the excitement starts.</li>
+        <li><strong>Right after:</strong> water first, since kids running on adrenaline rarely remember they're thirsty until they're already cranky.</li>
+        <li><strong>Mid-afternoon lull:</strong> a small, real snack rather than whatever leftover holiday candy is easiest to grab — it buys you calmer hours before dinner.</li>
+        <li><strong>This evening:</strong> whatever your family's actual countdown looks like, keep it light and let the kids' Noon Year's Eve stand on its own as the celebration it already was.</li>
+      </ul>
+
+      <h2>The bottom line</h2>
+      <p>Noon Year's Eve exists because midnight doesn't work for every age in the house, and that's a genuinely good trade — but the day around it still benefits from the same basics as any other big outing: real food before the excitement, water after it, and something calmer in the gap before tonight. Swing through Everbowl at <a href="/#location">13216 E Sprague Ave</a> on your way to this year's countdown, or place a pickup order through <a href="/#order">online ordering</a> so breakfast is ready before the confetti is. However your family counts down today, happy New Year from all of us in Spokane Valley.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet or a child's nutrition should talk with a qualified health professional.</em></p>
+    `,
+  },
 ];

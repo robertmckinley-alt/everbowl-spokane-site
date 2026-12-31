@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "noon-years-eve-kids-countdown-spokane-valley",
+      "title": "Noon Year's Eve: Fueling Spokane Valley's Kid-Friendly Countdown That Happens Hours Before Midnight",
+      "category": "Family",
+      "dateLabel": "December 31, 2026",
+      "isoDate": "2026-12-31",
+      "excerpt": "Libraries and family centers across the Inland Northwest run a confetti-drop 'Noon Year's Eve' for kids who won't make it to midnight. Here's how to fuel the whole day.",
+      "image": "/blog-img/spokane-valley-city-hall-howpper-2018.webp",
+      "imageAlt": "Spokane Valley City Hall along E. Sprague Avenue",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/noon-years-eve-kids-countdown-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "nanaberry-bliss",
+          "name": "Nanaberry Bliss",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Vanilla base, bananas, strawberries, and almond milk.",
+          "image": "/assets/menu/nanaberry-bliss.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f650625"
+        },
+        {
+          "id": "everbowl",
+          "name": "Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, banana, strawberry, blueberry.",
+          "image": "/assets/menu/everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
+        }
+      ]
+    },
+    {
       "slug": "coeur-dalene-mining-in-focus-historic-photographs",
       "title": "Read the Stories in North Idaho’s Early Mining Photographs",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650601"
         }
       ]
-    },
-    {
-      "slug": "beat-new-years-ski-crowds-early-powder-day-spokane-valley",
-      "title": "Beat the New Year's Rush: Fueling an Early Powder Day at Mt. Spokane, Silver, or Schweitzer",
-      "category": "Spokane & Movement",
-      "dateLabel": "December 30, 2026",
-      "isoDate": "2026-12-30",
-      "excerpt": "School's out and the lift lines are longer this week. Here's how Spokane Valley skiers and riders can get an early start on the mountain and still eat right before and after.",
-      "image": "/blog-img/spokane-valley-city-hall-howpper-2018.webp",
-      "imageAlt": "Spokane Valley City Hall along E. Sprague Avenue",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/beat-new-years-ski-crowds-early-powder-day-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "classic-avocado-toast",
-          "name": "Classic Avocado Toast",
-          "shortPrice": "$6.99",
-          "price": "$6.99",
-          "ingredients": "Toasted artisan rustic bread, house-made avocado spread, everything seasoning, chili flakes, and honey.",
-          "image": "/assets/menu/classic-avocado-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f2"
-        },
-        {
-          "id": "cold-brew-cinnamon-foam",
-          "name": "Cold Brew with Cinnamon Cold Foam",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Chilled cold brew topped with cinnamon cold foam, Regular or Large.",
-          "image": "/assets/menu/cold-brew-cinnamon-foam.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 223,
+  "totalCount": 224,
   "syncedDate": "2026-12-31",
   "source": "live"
 }
