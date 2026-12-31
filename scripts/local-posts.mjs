@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "spokane-hive-open-studio-january",
+    title: "Bring One Question to Open Studio at Spokane’s Hive",
+    description: "Visit Spokane Public Library’s Open Studio at The Hive on January 13 and make a Spokane Valley stop for a Blue Lagoon bowl or Cinnamon Ice Blended Coffee.",
+    category: "Spokane Area",
+    date: "2026-12-31",
+    readMins: 4,
+    image: "/new/assets/brand/bowls-together.webp",
+    imageAlt: "People sharing colorful Everbowl fruit bowls around a tiled table",
+    keywords: ["The Hive Spokane", "Spokane Public Library Open Studio", "Spokane artist residencies", "January indoor activities in Spokane", "Blue Lagoon", "Cinnamon Ice Blended Coffee"],
+    disclaimer: "Check Spokane Public Library’s event listing for schedule changes and confirm Everbowl’s hours before making a special trip.",
+    body: `
+      <p>A finished piece rarely shows you the decisions that went into it. At <strong>Open Studio at The Hive</strong>, you can ask an artist how a piece started and see what’s still taking shape. <a href="https://events.spokanelibrary.org/event/17906160">Spokane Public Library’s event calendar</a> lists an Open Studio for <strong>Wednesday, January 13, 2027, from 4 to 6 p.m. Pacific</strong>. It’s an indoor outing for a January afternoon, especially if you have a curious kid in tow or only a short window after work.</p>
+      <h2>Start with one thing you can see</h2>
+      <p>The library invites visitors to tour the building, stop by the artists-in-residence studios, and ask questions. Start with something that catches your eye. Maybe there’s a test piece beside a larger work, a mark that runs off the edge, or two versions of the same shape. If an artist is available to chat, ask about that detail. “What did this look like when you started?” is a simple way to hear about a part of the process you otherwise wouldn’t see.</p>
+      <p>The library sets aside <a href="https://www.spokanelibrary.org/artist-residencies">four studios for its artist residency program</a>, where artists have space to develop projects and share their work through public programming. If a conversation makes you curious to try a technique, ask whether the artist has a workshop coming up. You can also ask a library staff member where to find the program calendar before you leave.</p>
+      <p>If you arrive while someone is already talking with the artist, take a moment to look around. From where you’re invited to stand, see how the artist has set up the work. Compare a small study with a larger piece if both are out. Ask before touching tools or taking a photo. Studios are workspaces, and some pieces may still be in progress.</p>
+      <h2>Give a younger visitor the first question</h2>
+      <p>The calendar lists Open Studio for all ages. On the way in, suggest that everyone pick one thing they want to find out. A child might ask which tool an artist reaches for first, what was hardest to make, or how they knew it was time to stop. Give them a chance to ask in their own words and listen for the answer before moving on to another room.</p>
+      <p>Before you go, compare notes. What did someone else notice that you missed? You could borrow the idea of making a small test first. At home, fold a sheet of paper in half and draw the same everyday object two ways, changing just the scale or the angle. A shoe by the door or a mug on the table is enough. Look at the two sketches side by side and decide what each version helps you see.</p>
+      <h2>Plan your visit on East Sprague</h2>
+      <p><a href="https://www.spokanelibrary.org/hive/">The Hive</a> is at <strong>2904 E. Sprague Ave. in Spokane</strong>. It is an event and studio space with access during programs such as Open Studio and through reservations. Use the January 13 event listing to confirm the time before heading out. The library lists <a href="mailto:sday@spokanelibrary.org">sday@spokanelibrary.org</a> for accommodation requests and <a href="tel:+15094445300">509-444-5300</a> for event questions.</p>
+      <p>For a short visit, pick one studio conversation and leave time to see the rest of the building. If you have more time, try asking the same question in two studios. Pay attention to how the answers change with the materials, the stage of the work, or the way each artist likes to start.</p>
+      <h2>Two Everbowl picks in Spokane Valley</h2>
+      <p>If your afternoon takes you farther east on Sprague, the <strong>Blue Lagoon</strong> bowl on the <a href="https://everbowlspokane.com/#menu">Spokane Valley signature bowls menu</a> layers Blue Majic, pitaya, and Coco Love with chia pudding and adds strawberry, pineapple, and coconut. For a coffee stop, look for <strong>Cinnamon Ice Blended Coffee</strong> in <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>. It’s a chilled, blended coffee flavored with cinnamon.</p>
+      <p>Everbowl Spokane Valley is at <strong>13216 E. Sprague Ave.</strong> The <a href="https://everbowlspokane.com/#find-us">location page</a> lists regular hours of 7 a.m. to 7 p.m. daily. If you’re headed that way after Open Studio, check the store’s hours or use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> to order ahead.</p>
+      <p><small>Photo courtesy of Everbowl.</small></p>
+    `
+  },
+  {
     slug: "coeur-dalene-mining-in-focus-historic-photographs",
     title: "Read the Stories in North Idaho’s Early Mining Photographs",
     description: "Visit Mining in Focus at the Museum of North Idaho in Coeur d’Alene and plan a Spokane Valley stop for a PB Everbowl or Iced Strawberry Matcha.",

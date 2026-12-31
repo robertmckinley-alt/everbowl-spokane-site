@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "spokane-hive-open-studio-january",
+      "title": "Bring One Question to Open Studio at Spokane’s Hive",
+      "category": "Spokane Area",
+      "dateLabel": "December 31, 2026",
+      "isoDate": "2026-12-31",
+      "excerpt": "Visit Spokane Public Library’s Open Studio at The Hive on January 13 and make a Spokane Valley stop for a Blue Lagoon bowl or Cinnamon Ice Blended Coffee.",
+      "image": "/new/assets/brand/bowls-together.webp",
+      "imageAlt": "People sharing colorful Everbowl fruit bowls around a tiled table",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/spokane-hive-open-studio-january",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "cinnamon-ice-blended-coffee",
+          "name": "Cinnamon Ice Blended Coffee",
+          "shortPrice": "$6.99",
+          "price": "$6.99 / $7.99",
+          "ingredients": "Ice blended coffee with warm cinnamon, Regular or Large.",
+          "image": "/assets/menu/cinnamon-ice-blended-coffee.jpg",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505c6"
+        },
+        {
+          "id": "blue-lagoon",
+          "name": "Blue Lagoon",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Blue Majic, pitaya, Coco Love, chia pudding, strawberry, pineapple, coconut.",
+          "image": "/assets/menu/blue-lagoon.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f65060f"
+        }
+      ]
+    },
+    {
       "slug": "hosting-new-years-eve-grazing-table-spokane-valley",
       "title": "Hosting New Year's Eve in Spokane Valley? Build a Grazing Table Your Guests Will Actually Remember",
       "category": "Spokane & Movement",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505e8"
         }
       ]
-    },
-    {
-      "slug": "spokane-convention-center-bodies-science-within-winter-visit",
-      "title": "Follow a Question Through Spokane’s Bodies Exhibit",
-      "category": "Spokane Area",
-      "dateLabel": "December 29, 2026",
-      "isoDate": "2026-12-29",
-      "excerpt": "Plan a winter visit to Bodies: The Science Within at the Spokane Convention Center, with a Greek Yogurt Bowl or Bruschetta Avocado Toast on the way.",
-      "image": "/blog-img/spokane-convention-center-exhibit-hall.webp",
-      "imageAlt": "The curved roof and glass exterior of the Spokane Convention Center exhibit hall seen from downtown",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/spokane-convention-center-bodies-science-within-winter-visit",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "bruschetta-avocado-toast",
-          "name": "Bruschetta Avocado Toast",
-          "shortPrice": "$7.99",
-          "price": "$7.99",
-          "ingredients": "Toasted artisan rustic bread, house-made avocado spread, marinated tomatoes, basil, and balsamic glaze.",
-          "image": "/assets/menu/bruschetta-avocado-toast.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f8"
-        },
-        {
-          "id": "greek-yogurt-bowl",
-          "name": "Greek Yogurt Bowl",
-          "shortPrice": "$9.99",
-          "price": "$9.99 / $11.49",
-          "ingredients": "High protein plain nonfat Greek yogurt, gluten free granola, strawberries, bananas, blueberries, and creamy peanut butter.",
-          "image": "/assets/menu/greek-yogurt-bowl.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506d1.6b217ae3a20762848f6506d0.6b217ae3a20762848f6506cf"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 222,
+  "totalCount": 223,
   "syncedDate": "2026-12-31",
   "source": "live"
 }
