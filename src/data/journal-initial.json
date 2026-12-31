@@ -1,6 +1,39 @@
 {
   "posts": [
     {
+      "slug": "hosting-new-years-eve-grazing-table-spokane-valley",
+      "title": "Hosting New Year's Eve in Spokane Valley? Build a Grazing Table Your Guests Will Actually Remember",
+      "category": "Spokane & Movement",
+      "dateLabel": "December 31, 2026",
+      "isoDate": "2026-12-31",
+      "excerpt": "Skip the chip bowl and the oven entirely. Here's how to build a no-cook New Year's Eve grazing table in Spokane Valley, anchored by real food from Everbowl.",
+      "image": "/blog-img/campbell-house-kitchen-antony-22-2018.webp",
+      "imageAlt": "Historic Campbell House kitchen in Spokane's Browne's Addition",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/hosting-new-years-eve-grazing-table-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "pitaya-paradise",
+          "name": "Pitaya Paradise",
+          "shortPrice": "$9.99",
+          "price": "$9.99 / $10.99",
+          "ingredients": "Pitaya and Coco Love base, strawberries, pineapple, and coconut milk.",
+          "image": "/assets/menu/pitaya-paradise.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f65065f.6b217ae3a20762848f65065e.6b217ae3a20762848f65062b"
+        },
+        {
+          "id": "classic-avocado-toast",
+          "name": "Classic Avocado Toast",
+          "shortPrice": "$6.99",
+          "price": "$6.99",
+          "ingredients": "Toasted artisan rustic bread, house-made avocado spread, everything seasoning, chili flakes, and honey.",
+          "image": "/assets/menu/classic-avocado-toast.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505fa.6b217ae3a20762848f6505f9.6b217ae3a20762848f6505f2"
+        }
+      ]
+    },
+    {
       "slug": "coeur-dalene-mining-in-focus-historic-photographs",
       "title": "Read the Stories in North Idaho’s Early Mining Photographs",
       "category": "North Idaho",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6506d1.6b217ae3a20762848f6506d0.6b217ae3a20762848f6506cf"
         }
       ]
-    },
-    {
-      "slug": "post-holiday-grocery-budget-reset-spokane-valley",
-      "title": "The Post-Holiday Budget Reset: Eating Well in Spokane Valley Without Overspending in January",
-      "category": "Health",
-      "dateLabel": "December 29, 2026",
-      "isoDate": "2026-12-29",
-      "excerpt": "December spending catches up fast. Here's a realistic Spokane Valley plan for eating well through the budget-tight stretch between Christmas and a normal paycheck again.",
-      "image": "/blog-img/dried-mango-pile.jpg",
-      "imageAlt": "Dried Mango Pile from Everbowl",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/post-holiday-grocery-budget-reset-spokane-valley",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "nutty-butty",
-          "name": "Nutty Butty",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, everoats, banana, strawberry, peanut butter, almond butter, almonds, cinnamon.",
-          "image": "/assets/menu/nutty-butty.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650609"
-        },
-        {
-          "id": "full-moon",
-          "name": "Full Moon",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Vanilla, Cacao Wow, granola, banana, strawberry, peanut butter, cacao nibs.",
-          "image": "/assets/menu/full-moon.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650605"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 221,
-  "syncedDate": "2026-12-30",
+  "totalCount": 222,
+  "syncedDate": "2026-12-31",
   "source": "live"
 }
