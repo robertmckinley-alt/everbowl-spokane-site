@@ -7814,4 +7814,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet or a child's nutrition should talk with a qualified health professional.</em></p>
     `,
   },
+
+  {
+    slug: "gonzaga-conference-play-january-watch-party-spokane-valley",
+    title: "Zags Conference Play: Fueling Spokane Valley's January Basketball Watch Nights",
+    description:
+      "January is when Gonzaga's WCC schedule gets serious and most fans watch from home, not the Kennel. A practical fueling plan for Spokane Valley watch parties.",
+    category: "Spokane & Movement",
+    date: "2027-01-01",
+    readMins: 5,
+    image: "/blog-img/everbowl.jpg",
+    imageAlt: "Everbowl from Everbowl",
+    keywords: [
+      "gonzaga basketball january spokane",
+      "zags watch party spokane valley",
+      "wcc conference play spokane",
+      "everbowl spokane valley game night",
+    ],
+    body: `
+      <p>By the time the calendar turns to January, Gonzaga basketball has already shifted gears. The nonconference showcase games are behind the Zags, West Coast Conference play is underway, and the season stops being a string of exhibitions against ranked opponents and starts being a grind — road trips to Portland and Santa Clara, rematches with Saint Mary's, and the kind of close, physical conference games that actually decide seeding come March. For a lot of Spokane Valley fans, that also means a shift in how the games get watched. October's Kraziness in the Kennel is a student event with lines out the door; a Tuesday night WCC game in January is far more likely to be watched from a couch, a kitchen table, or a booth at a sports bar, with work the next morning and a driveway that needs shoveling before any of it happens.</p>
+
+      <h2>Why a January watch night wears on you more than it should</h2>
+      <p>Nobody thinks of watching basketball as physically demanding, but the night around it often is. You're coming off a full workday, the sun set before 5pm, and dinner gets pushed later and later while you wait for tip-off — which is exactly the setup for grabbing whatever's fastest and saltiest once the game actually starts. Add a couple of hours of tense, close-game stress eating and it's easy to end the night feeling more drained than the final score should leave you, especially on a back-to-back week when the Zags play twice in four days.</p>
+
+      <h2>Build the night around one real meal, not snacks all night</h2>
+      <p>The fix isn't complicated — it's just rarely the first thing on anyone's mind when tip-off is an hour out. A few ways to set the night up better:</p>
+      <ul>
+        <li><strong>Eat something real before the opening tip.</strong> A bowl with real carbohydrate and protein beats grazing on chips for three hours once the game gets tight and you stop paying attention to what you're eating.</li>
+        <li><strong>Pick a drink that won't crash you by the second half.</strong> A sugary energy drink or a third soda tends to leave you flatter by the under-8 media timeout than you started.</li>
+        <li><strong>Plan the order before the game, not during a timeout.</strong> Once the Zags are in a one-possession game in the final minutes, nobody's thinking clearly about dinner.</li>
+      </ul>
+
+      <h2>A Spokane Valley game-night routine that actually works</h2>
+      <p>Everbowl Spokane Valley, at <a href="/#location">13216 E Sprague Ave</a>, sits close enough to most of the Valley that it fits naturally into a pre-tipoff routine instead of adding a special trip. A <a href="/#menu">Mango Majic</a> bowl — mango, pineapple, banana — is bright, filling, and quick enough to eat before you settle onto the couch, giving you steady energy through a full 40 minutes instead of the spike-and-crash that comes from candy or chips grabbed on the way to the TV. If you're hosting a small watch party, a few <a href="/#toast">Classic Avocado Toast</a> orders make a far better halftime spread than another bag of chips, and they're easy to portion out for a handful of friends without anyone standing over the kitchen counter.</p>
+
+      <blockquote>A close conference game in January doesn't need a bigger TV or a louder living room — it needs everyone in the room not running on an empty stomach by the second half.</blockquote>
+
+      <h2>For the late tip-offs and road trips</h2>
+      <p>Road games against Saint Mary's or BYU often tip later than home games, stretching into a late weeknight. For those nights, a <a href="/#sips">Cacao Ice Blended Coffee</a> gives you enough of a lift to stay sharp through a late finish without the jitters a third cup of drip coffee can bring on right as the game tightens up. If you're ordering ahead so everything's ready before tip-off, <a href="/#order">online ordering</a> lets you skip the line entirely and get back to the couch before the starting lineups are even announced.</p>
+
+      <h2>The bottom line</h2>
+      <p>October's Kraziness in the Kennel is the loud, electric kickoff to the season — January's conference stretch is where the Zags' actual season gets decided, one close road game at a time, mostly watched from Spokane Valley living rooms instead of the student section. Build the night around a real meal instead of three hours of snacking, swing by Everbowl for a <a href="/#menu">Mango Majic</a> bowl or a <a href="/#sips">Cacao Ice Blended Coffee</a> before tip-off, and let the rest of the night be about the game instead of how hungry everyone is by halftime.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet should talk with a qualified health professional.</em></p>
+    `,
+  },
 ];
