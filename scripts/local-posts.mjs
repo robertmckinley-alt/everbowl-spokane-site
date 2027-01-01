@@ -1,5 +1,34 @@
 export const LOCAL_POSTS = [
   {
+    slug: "wenatchee-multicultural-fest-family-passport",
+    title: "Follow a Festival Passport Through Wenatchee’s Multicultural Fest",
+    description: "Plan a January 16 family visit to Wenatchee’s free Multicultural Fest, with a Perfect Date bowl or Dragon Fruit Lemonade at Everbowl Spokane Valley.",
+    category: "Inland Northwest",
+    date: "2027-01-01",
+    readMins: 4,
+    image: "/blog-img/wenatchee-columbia-river-thayne-tuason-2018.webp",
+    imageAlt: "Evening lights reflect across the Columbia River from Walla Walla Point Park in Wenatchee in January",
+    keywords: ["Wenatchee Multicultural Fest", "MLK weekend Wenatchee 2027", "Wenatchee High School", "family festival passport", "Perfect Date bowl", "Dragon Fruit Lemonade"],
+    disclaimer: "Check the festival listing and current road conditions before leaving, and confirm Everbowl’s hours if you plan to stop.",
+    body: `
+      <p>At Wenatchee’s Martin Luther King, Jr. Multicultural Fest, a child can start with a paper passport and work their way from booth to booth. The <a href="https://www.wenatcheevalleymuseum.org/event/multicultural-fest-at-wenatchee-high-school/">Wenatchee Valley Museum &amp; Cultural Center</a> says children receive a stamp at each cultural booth they visit. The event is free and takes place on <strong>Saturday, January 16, 2027, from 10 a.m. to 3 p.m. Pacific</strong> at <strong>Wenatchee High School Auditorium, 1101 Millerdale Ave.</strong></p>
+      <h2>Let the passport set the pace</h2>
+      <p>The museum says the booths will share art, crafts, and photographs from cultural and heritage groups in the region. The passport gives children a reason to move around the room, and you can give them the job of choosing where to start. If a picture or a craft holds their attention, stay with it long enough for them to describe what they see or try one of the activities.</p>
+      <p>Stamps make a handy way to find your place again after a break. When the room feels busy, agree on one booth to visit next and give everyone time to finish what they’re doing. A family with different ages can make this work by letting each child pick one stop. An older child might want time to look at photographs, while a younger one might settle in at a craft table.</p>
+      <h2>Make time for the stories behind the displays</h2>
+      <p>At a booth with photographs, see if a label gives you a place or a person’s name. If a volunteer is free to talk, ask how the people in the picture are connected to Wenatchee or what occasion the picture shows. A detail about a neighborhood gathering or a family celebration can help a child understand why the group chose to share that image.</p>
+      <p>At a craft table, look for the materials the host has set out to handle and follow their directions. You might learn that a color, pattern, or way of folding has a particular meaning to the person showing it. Ask before photographing someone or their display. If you’re visiting with a group, give the volunteer a moment to finish explaining before everyone starts working or heads for the next stamp.</p>
+      <p>Before you leave, have each person pick a stamp or a booth they want to remember. Jot down the name of the group and one detail about what its members shared. That small note gives you something specific to talk about once you’re home. If a booth offers an event flyer or a link, keep it with the passport so you can look up the group’s next public program later.</p>
+      <h2>Make the drive work for your family</h2>
+      <p>The venue for the festival is the high school auditorium. Save the school address so your map takes you there. The museum lists the event in partnership with the NCW Equity Alliance and the City of Wenatchee. Check the organizer’s listing for any updates before heading out.</p>
+      <p>If you’re coming across central Washington from Spokane Valley, check <a href="https://wsdot.com/travel/real-time/mountain-pass-conditions">WSDOT’s real-time road reports</a> before you leave and again before heading home. Give yourself enough room in the day to take a break or adjust your plans if conditions change. The photograph above is a January view across the Columbia River from Wenatchee’s Walla Walla Point Park.</p>
+      <h2>Two menu picks on the Spokane Valley end</h2>
+      <p>For a bowl before the drive or after you get back, the <strong>Perfect Date</strong> on the <a href="https://everbowlspokane.com/#menu">Spokane Valley signature bowls menu</a> layers Cacao Wow and Coco Love with granola, peanut butter, banana, blueberry, and date. If you’re looking for a drink, <strong>Dragon Fruit Lemonade</strong> is a chilled pick from <a href="https://everbowlspokane.com/#menu">Sips &amp; Matcha on the Spokane Valley menu</a>.</p>
+      <p>Everbowl is at <strong>13216 E. Sprague Ave. in Spokane Valley</strong>. The <a href="https://everbowlspokane.com/#find-us">store page</a> lists regular hours of 7 a.m. to 7 p.m. daily. Check your return time before planning a stop, or use the <a href="https://order.incentivio.com/c/everbowl/locations/spokanewa/menu">Spokane Valley pickup menu</a> if you’ll be passing through while the shop is open. Pair the bowl and lemonade if you’re sitting down together, or pick whichever fits the time you have before getting back on the road.</p>
+      <p><small><a href="https://commons.wikimedia.org/wiki/File:Columbia_River_from_Walla_Walla_Point_Park.jpg">Columbia River from Walla Walla Point Park</a> by Thayne Tuason via Wikimedia Commons, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>. Resized and converted to WebP.</small></p>
+    `
+  },
+  {
     slug: "spokane-hive-open-studio-january",
     title: "Bring One Question to Open Studio at Spokane’s Hive",
     description: "Visit Spokane Public Library’s Open Studio at The Hive on January 13 and make a Spokane Valley stop for a Blue Lagoon bowl or Cinnamon Ice Blended Coffee.",
