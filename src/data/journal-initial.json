@@ -67,6 +67,39 @@
       ]
     },
     {
+      "slug": "ice-fishing-opener-inland-northwest-lakes-spokane-valley",
+      "title": "Ice Fishing Season: Fueling a Cold, Still Morning on an Inland Northwest Lake",
+      "category": "Spokane & Movement",
+      "dateLabel": "January 1, 2027",
+      "isoDate": "2027-01-01",
+      "excerpt": "Newman Lake, Williams Lake, and Loon Lake ice over most Januaries. Here's how to fuel a day of sitting still in the cold without running out of steam.",
+      "image": "/blog-img/trail-run-bw.jpg",
+      "imageAlt": "Trail Run Bw from Everbowl",
+      "imageFit": "cover",
+      "sourceUrl": "https://everbowlspokane.com/journal/ice-fishing-opener-inland-northwest-lakes-spokane-valley",
+      "source": "everbowlspokane",
+      "pairedItems": [
+        {
+          "id": "iced-matcha",
+          "name": "Iced Matcha",
+          "shortPrice": "$4.99",
+          "price": "$4.99 / $5.99",
+          "ingredients": "Chilled matcha poured over ice, Regular or Large.",
+          "image": "/assets/menu/iced-matcha.png",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505be"
+        },
+        {
+          "id": "pb-everbowl",
+          "name": "PB Everbowl",
+          "shortPrice": "$11.99",
+          "price": "$11.99 / $14.99",
+          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
+          "image": "/assets/menu/pb-everbowl.webp",
+          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
+        }
+      ]
+    },
+    {
       "slug": "spokane-hive-open-studio-january",
       "title": "Bring One Question to Open Studio at Spokane’s Hive",
       "category": "Spokane Area",
@@ -164,39 +197,6 @@
           "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650603"
         }
       ]
-    },
-    {
-      "slug": "coeur-dalene-mining-in-focus-historic-photographs",
-      "title": "Read the Stories in North Idaho’s Early Mining Photographs",
-      "category": "North Idaho",
-      "dateLabel": "December 30, 2026",
-      "isoDate": "2026-12-30",
-      "excerpt": "Visit Mining in Focus at the Museum of North Idaho in Coeur d’Alene and plan a Spokane Valley stop for a PB Everbowl or Iced Strawberry Matcha.",
-      "image": "/blog-img/wardner-kellogg-usgs-1904.webp",
-      "imageAlt": "A 1904 black-and-white photograph looking down over Wardner toward Kellogg, Idaho, between steep hills",
-      "imageFit": "cover",
-      "sourceUrl": "https://everbowlspokane.com/journal/coeur-dalene-mining-in-focus-historic-photographs",
-      "source": "everbowlspokane",
-      "pairedItems": [
-        {
-          "id": "iced-strawberry-matcha",
-          "name": "Iced Strawberry Matcha",
-          "shortPrice": "$6.99",
-          "price": "$6.99 / $7.99",
-          "ingredients": "Layered iced matcha with real strawberry, Regular or Large.",
-          "image": "/assets/menu/iced-strawberry-matcha.png",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f6505ea.6b217ae3a20762848f6505e9.6b217ae3a20762848f6505dc"
-        },
-        {
-          "id": "pb-everbowl",
-          "name": "PB Everbowl",
-          "shortPrice": "$11.99",
-          "price": "$11.99 / $14.99",
-          "ingredients": "Acai, granola, peanut butter, banana, strawberry, blueberry.",
-          "image": "/assets/menu/pb-everbowl.webp",
-          "orderUrl": "https://order.incentivio.com/c/everbowl/locations/spokanewa/menu?mik=6b217ae3a20762848f650611.6b217ae3a20762848f650610.6b217ae3a20762848f650607"
-        }
-      ]
     }
   ],
   "categories": [
@@ -212,7 +212,7 @@
     "Spokane Area",
     "Sports & Movement"
   ],
-  "totalCount": 226,
+  "totalCount": 227,
   "syncedDate": "2027-01-01",
   "source": "live"
 }

@@ -7859,4 +7859,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet should talk with a qualified health professional.</em></p>
     `,
   },
+
+  {
+    slug: "ice-fishing-opener-inland-northwest-lakes-spokane-valley",
+    title: "Ice Fishing Season: Fueling a Cold, Still Morning on an Inland Northwest Lake",
+    description:
+      "Newman Lake, Williams Lake, and Loon Lake ice over most Januaries. Here's how to fuel a day of sitting still in the cold without running out of steam.",
+    category: "Spokane & Movement",
+    date: "2027-01-01",
+    readMins: 5,
+    image: "/blog-img/trail-run-bw.jpg",
+    imageAlt: "Trail Run Bw from Everbowl",
+    keywords: [
+      "ice fishing spokane valley",
+      "newman lake ice fishing",
+      "williams lake ice fishing",
+      "loon lake ice fishing inland northwest",
+    ],
+    body: `
+      <p>Once a real cold snap settles in, a handful of lakes around the Inland Northwest quietly become the destination for a whole different crowd than they draw in summer. Newman Lake northeast of Spokane Valley, Williams Lake south of Cheney, Loon Lake up toward Springdale — when the ice gets thick enough and word gets around, you'll find trucks parked along the shoulder before sunrise and a scatter of tip-ups and folding chairs spread out across the ice. Ice fishing doesn't get anywhere near the attention skiing or sledding does in this region, but for the people who do it, a January morning on a frozen lake is exactly the kind of quiet, slow start to the year that a crowded ski hill can't offer. It's also a lot harder on your body than it looks from the shore.</p>
+
+      <h2>Why sitting still is the hard part</h2>
+      <p>Drilling a hole and dropping a line doesn't sound like exercise, and compared to skiing or snowshoeing, it isn't much of one — which is exactly the problem. Moving around generates body heat; sitting on a bucket or a folding chair for four or five hours straight does not, and a body that isn't working to stay warm burns through its reserves faster than people expect, even while it feels like you're barely doing anything. Add the wind that has nothing to break it out on open ice, and a morning that was supposed to be relaxing can turn into a shivery slog by the second hour if you didn't show up ready for it.</p>
+
+      <blockquote>Cold doesn't announce itself the way hunger does. By the time you notice you're freezing and foggy-headed out on the ice, you've usually been running low for a while already.</blockquote>
+
+      <h2>Eat before the sun's up, not after the first bite</h2>
+      <p>Most serious ice anglers are on the water before dawn, which means breakfast has to happen early or not at all. A bowl of <a href="/#menu">Hot Oats</a> is built for exactly this kind of morning — it's warm, it holds you over far longer than cold cereal or a granola bar will in freezing temperatures, and the slow-digesting carbohydrate keeps your energy steadier than a quick sugar hit that fades an hour into the sit. If you're the type who can't eat a full bowl that early, a <a href="/#smoothies">PB Cacao Dream</a> smoothie packed the night before travels well in a thermos and still gets real protein and calories into you before you're out the door toward Newman or Williams Lake.</p>
+
+      <h2>A simple plan for a day on the ice</h2>
+      <ul>
+        <li><strong>Before you leave:</strong> a warm, real breakfast — Hot Oats or a protein-forward smoothie, not just black coffee on an empty stomach.</li>
+        <li><strong>Pack food that won't freeze solid:</strong> a thermos of something warm beats a sandwich that turns into a brick by mid-morning.</li>
+        <li><strong>Drink water even though you're not sweating:</strong> cold air is dry, and dehydration sneaks up on a still, quiet morning just as easily as it does on an active one.</li>
+        <li><strong>Move every so often:</strong> a short walk around your spot every hour keeps blood flowing and makes the cold far more tolerable than sitting motionless for a five-hour stretch.</li>
+      </ul>
+
+      <h2>Closing out the morning right</h2>
+      <p>Whether the bucket's full or the bite never showed up, the drive back into Spokane Valley is the easiest part of the day to get wrong — stopping for a gas-station breakfast sandwich after hours in the cold undoes a lot of the discipline that got you up before sunrise in the first place. Swing by Everbowl at <a href="/#location">13216 E Sprague Ave</a> on your way home from Newman Lake or the Cheney-area lakes, or place a pickup order through <a href="/#order">online ordering</a> so something real is ready the moment you've thawed your hands out enough to eat it.</p>
+
+      <h2>The bottom line</h2>
+      <p>Ice fishing is one of the Inland Northwest's quietest winter traditions — no lift lines, no crowds, just a frozen lake, a line in the water, and a lot more cold-weather endurance required than it looks like from the truck. Eat something warm and real before you head out, pack food that survives the cold, and let Everbowl handle the reset once you're back in Spokane Valley. The fish may or may not cooperate; the fuel plan is the one part of the morning you can actually control.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet should talk with a qualified health professional. Always confirm ice thickness and conditions with local authorities before heading out.</em></p>
+    `,
+  },
 ];
