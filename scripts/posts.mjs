@@ -7904,4 +7904,49 @@ export const POSTS = [
       <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet should talk with a qualified health professional. Always confirm ice thickness and conditions with local authorities before heading out.</em></p>
     `,
   },
+
+  {
+    slug: "nfl-playoff-watch-party-spokane-valley-fueling",
+    title: "NFL Playoff Season: Building a Spokane Valley Watch-Party Spread That Goes the Distance",
+    description:
+      "January playoff football means entire Saturdays and Sundays built around back-to-back games. A practical fueling plan for Spokane Valley watch parties that doesn't leave everyone wrecked by the late game.",
+    category: "Local Events",
+    date: "2027-01-02",
+    readMins: 5,
+    image: "/blog-img/full-moon.jpg",
+    imageAlt: "Full Moon bowl from Everbowl Spokane Valley, built for a long playoff-football afternoon",
+    keywords: [
+      "nfl playoffs watch party spokane valley",
+      "super bowl party food spokane",
+      "game day snacks spokane valley",
+      "everbowl spokane valley football sunday",
+    ],
+    body: `
+      <p>January turns a big chunk of Spokane Valley living rooms into de facto sports bars. Wild Card Weekend kicks off the NFL playoffs with a full slate of games stacked back-to-back across Saturday and Sunday, and unlike a single Tuesday-night Zags game, a playoff Sunday is an all-day commitment — early game, late game, and everything in between. That's a lot of hours to fill with food, and for most households the default plan is chips, queso, and whatever's in the pantry, refreshed every time a commercial break hits. It's fun right up until the fourth quarter of the late game, when everyone in the room is somehow both stuffed and starving at the same time.</p>
+
+      <h2>Why an all-day slate is a different fueling problem than one game</h2>
+      <p>A single game is a two-and-a-half-hour event you can plan a dinner around. A playoff Saturday or Sunday is closer to six or seven hours of grazing, which means blood sugar spends the whole day riding a rollercoaster instead of holding steady. Salty snacks eaten on repeat also mean more sodium and more thirst than people register, especially if drinks are flowing. The result by the late game is a specific kind of couch fatigue — heavy, a little foggy, more interested in a nap than the two-minute drill — that has nothing to do with how exciting the football actually is.</p>
+
+      <blockquote>A playoff Sunday doesn't get less fun if you eat one real meal in the middle of it. It gets a lot more fun, because you're actually awake for the fourth quarter of the late game.</blockquote>
+
+      <h2>Build the day around two real stops, not nonstop snacking</h2>
+      <p>You don't have to fight the chip bowl entirely — just stop treating it as the whole meal plan. A few adjustments that hold up across a full slate of games:</p>
+      <ul>
+        <li><strong>Anchor the early game with something substantial.</strong> A real bowl with protein and fruit before kickoff beats starting the day on coffee and a handful of pretzels.</li>
+        <li><strong>Put something other than chips on the halftime table.</strong> A tray that isn't purely fried and salty changes the whole rhythm of the afternoon.</li>
+        <li><strong>Hydrate between games, not just during them.</strong> Soda and beer both add up over a seven-hour day; water in between keeps the afternoon from catching up with you all at once.</li>
+      </ul>
+
+      <h2>A Spokane Valley playoff-day order that actually works</h2>
+      <p>Everbowl Spokane Valley sits at <a href="/#location">13216 E Sprague Ave</a>, close enough to most of the Valley to fit into a playoff-day routine without derailing it. Before the early game, a <a href="/#menu">Full Moon</a> bowl — a bigger build with real staying power — holds up far better through three hours of football than a bowl of cereal will, and it's easy to order ahead through <a href="/#order">online ordering</a> so it's ready before kickoff instead of during the first commercial break. For the halftime table, a few orders of <a href="/#toast">Bruschetta Avocado Toast</a> cut into smaller pieces make a genuinely good spread alongside the usual chips and dip — real food, no oven required, and nobody has to leave the room during the second quarter to make it.</p>
+
+      <h2>Getting through to the late game</h2>
+      <p>By the time the late afternoon slate kicks off, a lot of rooms are running on fumes and a third helping of queso. A <a href="/#sips">PB Protein Ice Blended Coffee</a> does double duty here — caffeine to get through a four-hour day that started with an early kickoff, plus real protein that a candy bar or another beer can't offer. If the crowd's thinning out and you just want something for yourself before the late game, a <a href="/#smoothies">Glow Up</a> smoothie is a quick, easy reset that doesn't compete with whatever's left on the snack table.</p>
+
+      <h2>The bottom line</h2>
+      <p>Playoff football is one of January's best excuses to gather the whole Valley crew in one living room, and it's a long enough day that how you eat through it actually matters. Anchor the day with one or two real stops instead of nonstop grazing, swing by Everbowl for a <a href="/#menu">Full Moon</a> bowl or a <a href="/#toast">Bruschetta Avocado Toast</a> spread before kickoff, and let the football — not the food coma — decide how the fourth quarter goes.</p>
+
+      <p><em>This article is for general information and is not medical advice. Individual needs vary, and anyone with questions about diet should talk with a qualified health professional.</em></p>
+    `,
+  },
 ];
